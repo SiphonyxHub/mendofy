@@ -2637,3 +2637,6 @@ Vuelta alemana en barra	German hang
 Tocar los pies sentado	Seated toe touch
 Cuclillas profundas	Deep squat hold
 Colgado a una mano	One-arm hang
+Volumen de Mendofy	Mendofy volume
+Silenciar Mendofy	Mute Mendofy
+Activar el sonido	Unmute

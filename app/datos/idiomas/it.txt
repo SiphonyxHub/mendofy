@@ -2637,3 +2637,6 @@ Vuelta alemana en barra	German hang alla sbarra
 Tocar los pies sentado	Toccare i piedi da seduti
 Cuclillas profundas	Squat profondo tenuto
 Colgado a una mano	Appeso con una mano
+Volumen de Mendofy	Volume di Mendofy
+Silenciar Mendofy	Silenzia Mendofy
+Activar el sonido	Riattiva l'audio

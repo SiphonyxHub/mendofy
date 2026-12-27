@@ -2637,3 +2637,6 @@ Vuelta alemana en barra	German Hang an der Stange
 Tocar los pies sentado	Sitzende Vorbeuge
 Cuclillas profundas	Tiefe Hocke
 Colgado a una mano	Einarmiges Hängen
+Volumen de Mendofy	Mendofy-Lautstärke
+Silenciar Mendofy	Mendofy stummschalten
+Activar el sonido	Ton einschalten

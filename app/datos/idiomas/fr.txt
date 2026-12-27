@@ -2637,3 +2637,6 @@ Vuelta alemana en barra	Suspension allemande
 Tocar los pies sentado	Toucher les pieds assis
 Cuclillas profundas	Squat profond tenu
 Colgado a una mano	Suspension à une main
+Volumen de Mendofy	Volume de Mendofy
+Silenciar Mendofy	Couper le son de Mendofy
+Activar el sonido	Rétablir le son

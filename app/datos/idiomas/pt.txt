@@ -2637,3 +2637,6 @@ Vuelta alemana en barra	German hang na barra
 Tocar los pies sentado	Tocar os pés sentado
 Cuclillas profundas	Agachamento profundo
 Colgado a una mano	Pendurado com uma mão
+Volumen de Mendofy	Volume do Mendofy
+Silenciar Mendofy	Silenciar o Mendofy
+Activar el sonido	Ativar o som
