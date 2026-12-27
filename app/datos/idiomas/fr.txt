@@ -1,0 +1,2388 @@
+{} kcal · P {} · C {} · G {}	{} kcal · P {} · G {} · L {}
+P {} · C {} · G {}	P {} · G {} · L {}
+Del celular (idioma)	Du téléphone
+Campana	Cloche
+Arroyo	Ruisseau
+Mar	Mer
+Tono de tu celular	Sonnerie du téléphone
+Alarma para despertar	Alarme de réveil
+Vuelve a sonar en {} minutos	Sonne à nouveau dans {} minutes
+Buenos días	Bonjour
+Son las {}	Il est {}
+{} min más	{} min de plus
+Ya desperté	Je suis réveillé
+Tu alarma sonó 10 minutos	Ton alarme a sonné 10 minutes
+La apagué para no gastar batería.	Je l'ai coupée pour économiser la batterie.
+Dormiste {}	Tu as dormi {}
+{} minutos más	{} minutes de plus
+Alarma	Alarme
+Despertarme	Me réveiller
+Suena en {}	Sonne dans {}
+Suena aunque el celular esté en silencio.	Sonne même en mode silencieux.
+A las	À
+Todos los días	Tous les jours
+Solo los días marcados	Seulement les jours cochés
+Sonido	Son
+Si pides más tiempo	Si tu demandes plus de temps
+{} min	{} min
+El volumen de alarmas de tu celular está en cero. Súbelo o no la oirás.	Le volume des alarmes est à zéro. Monte-le, sinon tu ne l'entendras pas.
+Permitir que encienda la pantalla	Autoriser à allumer l'écran
+Probar	Essayer
+Listo	OK
+Desayuno	Petit-déjeuner
+Almuerzo	Déjeuner
+Cena	Dîner
+Snacks	Collations
+Tu día y misiones	Ta journée et tes missions
+Rachas	Séries
+Atajos	Raccourcis
+Entreno de hoy	Séance du jour
+Calorías y macros	Calories et macros
+Agua	Eau
+Hábitos de hoy	Habitudes du jour
+Sueño	Sommeil
+Sigue escuchando	Continuer l'écoute
+No se pudo leer {}	Impossible de lire {}
+PPL · 6 días	PPL · 6 jours
+Empuje, tirón y pierna, dos vueltas por semana. La primera pesada y la segunda con más repeticiones.	Poussée, tirage et jambes, deux fois par semaine. D'abord lourd, puis plus de répétitions.
+Intermedio	Intermédiaire
+Gimnasio	Salle
+Empuje A	Poussée A
+Tirón A	Tirage A
+Pierna A	Jambes A
+Empuje B	Poussée B
+Tirón B	Tirage B
+Pierna B	Jambes B
+PPL · 3 días	PPL · 3 jours
+Empuje, tirón y pierna una vez cada uno. Para semanas ocupadas.	Poussée, tirage et jambes une fois chacun. Pour les semaines chargées.
+Principiante	Débutant
+Empuje	Poussée
+Tirón	Tirage
+Pierna	Jambes
+Torso y pierna · 4 días	Haut / bas · 4 jours
+El upper/lower: cada músculo dos veces por semana, con descanso en medio.	Chaque muscle deux fois par semaine, avec du repos au milieu.
+Torso A	Haut A
+Torso B	Haut B
+Full body · 3 días	Full body · 3 jours
+Trabajas todo en cada visita. Lo más rendidor si vas empezando.	Tu travailles tout à chaque séance. Le plus rentable pour débuter.
+Completo A	Complet A
+Completo B	Complet B
+Completo C	Complet C
+Arnold split · 6 días	Arnold split · 6 jours
+Pecho con espalda, hombro con brazos, y pierna. Dos vueltas por semana, como lo popularizó Schwarzenegger.	Pectoraux et dos, épaules et bras, puis jambes. Deux fois par semaine, comme l'a popularisé Schwarzenegger.
+Avanzado	Avancé
+Pecho y espalda A	Pectoraux et dos A
+Hombro y brazos A	Épaules et bras A
+Pecho y espalda B	Pectoraux et dos B
+Hombro y brazos B	Épaules et bras B
+PPL con torso y pierna · 5 días	PPL avec haut / bas · 5 jours
+Conocido como PPLUL: tres días por patrón y dos que repiten todo.	Connu comme PPLUL : trois jours par mouvement et deux qui reprennent tout.
+Torso	Haut du corps
+Pierna completa	Jambes complètes
+Empuje y tirón · 4 días	Poussée et tirage · 4 jours
+El push/pull: la pierna se reparte entre los dos días.	Les jambes sont réparties sur les deux jours.
+PHUL · 4 días	PHUL · 4 jours
+Dos días de fuerza y dos de volumen, con torso y pierna.	Deux jours de force et deux de volume, haut et bas.
+Torso fuerza	Haut force
+Pierna fuerza	Jambes force
+Torso volumen	Haut volume
+Pierna volumen	Jambes volume
+PHAT · 5 días	PHAT · 5 jours
+Fuerza al inicio de la semana y músculo al final. Pide buena recuperación.	Force en début de semaine, muscle à la fin. Demande une bonne récupération.
+Espalda y hombro	Dos et épaules
+Pecho y brazos	Pectoraux et bras
+Bro split · 5 días	Bro split · 5 jours
+Un músculo por día y mucho volumen por sesión.	Un muscle par jour et beaucoup de volume.
+Pecho	Pectoraux
+Espalda	Dos
+Hombro	Épaules
+Brazos	Bras
+Anterior y posterior · 4 días	Avant et arrière · 4 jours
+Un día lo de adelante (pecho, cuádriceps) y otro lo de atrás (espalda, femoral).	Un jour l'avant (pectoraux, quadriceps), un autre l'arrière (dos, ischios).
+Anterior A	Avant A
+Posterior A	Arrière A
+Anterior B	Avant B
+Posterior B	Arrière B
+Un básico por día · 4 días	Un mouvement de base par jour · 4 jours
+Al estilo 5/3/1: un levantamiento pesado y accesorios. Alterna semanas de 5, de 3 y de 1 repetición, subiendo el peso.	Style 5/3/1 : un mouvement lourd et des accessoires. Alterne semaines de 5, 3 et 1 répétition en montant la charge.
+Press militar	Développé militaire
+Peso muerto	Soulevé de terre
+Press de banca	Développé couché
+Sentadilla	Squat
+Full body · 2 días	Full body · 2 jours
+Lo mínimo que rinde: dos visitas y todo el cuerpo.	Le minimum efficace : deux séances, tout le corps.
+Full body · 4 días	Full body · 4 jours
+Todo el cuerpo en cada visita, con un acento distinto cada día.	Tout le corps à chaque séance, avec un accent différent chaque jour.
+Acento pierna	Accent jambes
+Acento pecho	Accent pectoraux
+Acento espalda	Accent dos
+Acento femoral	Accent ischios
+Primeros pasos con máquinas	Premiers pas aux machines
+Movimientos guiados para agarrar confianza antes del peso libre.	Mouvements guidés pour prendre confiance avant les poids libres.
+Máquinas A	Machines A
+Máquinas B	Machines B
+Máquinas C	Machines C
+Fuerza 5×5	Force 5×5
+Pocos ejercicios, pesados y con descansos largos.	Peu d'exercices, lourds, avec de longs repos.
+Fuerza A	Force A
+Fuerza B	Force B
+Glúteo y pierna	Fessiers et jambes
+Tres días de tren inferior y uno de torso para no descuidarlo.	Trois jours bas du corps et un jour haut.
+Glúteo pesado	Fessiers lourds
+Torso ligero	Haut léger
+Femoral y glúteo	Ischios et fessiers
+Cuádriceps y aductor	Quadriceps et adducteurs
+Brazos y hombros	Bras et épaules
+Para que las mangas queden chicas, sin dejar pierna ni espalda.	Pour remplir les manches sans oublier jambes ni dos.
+Bíceps y tríceps	Biceps et triceps
+Base completa	Base complète
+Express	Express
+Tres entrenos cortos para semanas sin tiempo.	Trois séances courtes pour les semaines sans temps.
+Express A	Express A
+Express B	Express B
+Express C	Express C
+Quema y abdomen	Cardio et abdos
+Cardio con trabajo de zona media, sin cargas pesadas.	Cardio et gainage, sans charges lourdes.
+Cinta y abdomen	Tapis et abdos
+Bici y abdomen	Vélo et abdos
+Remo y cuerda	Rameur et corde
+Solo mancuernas	Haltères seulement
+Cuerpo completo con un par de mancuernas y un banco.	Tout le corps avec deux haltères et un banc.
+Mancuernas	Haltères
+Mancuernas A	Haltères A
+Mancuernas B	Haltères B
+Mancuernas C	Haltères C
+Mancuernas, cuatro días	Haltères, quatre jours
+Torso y pierna en casa cuando el cuerpo completo ya queda corto.	Haut et bas à la maison quand le full body ne suffit plus.
+Torso con mancuernas	Haut avec haltères
+Pierna con mancuernas	Jambes avec haltères
+En casa, sin equipo	À la maison, sans matériel
+Solo el peso de tu cuerpo y una silla firme.	Juste ton poids et une chaise solide.
+Peso corporal	Poids du corps
+Casa	Maison
+Calistenia	Callisthénie
+Control de tu propio cuerpo. Necesitas barra y paralelas.	Maîtrise ton corps. Il faut une barre et des barres parallèles.
+Tirón en barra	Tirage à la barre
+Empuje en paralelas	Poussée aux parallèles
+Pierna y centro	Jambes et gainage
+Calistenia desde cero	Callisthénie de zéro
+En casa y sin nada. Para llegar a tus primeras flexiones completas.	À la maison, sans rien. Pour tes premières pompes complètes.
+Base A	Base A
+Base B	Base B
+Base C	Base C
+Casa en serie	La maison, sérieusement
+Tres días sin equipo para quien ya domina las flexiones.	Trois jours sans matériel si tu maîtrises les pompes.
+Empuje en casa	Poussée maison
+Pierna en casa	Jambes maison
+Centro y motor	Gainage et cardio
+Parque con barras	Parc avec barres
+Barra, paralelas y aire libre. Fuerza de cuerpo completo en tres visitas.	Barre, parallèles et plein air. Force complète en trois séances.
+Parque	Parc
+Parque A	Parc A
+Parque B	Parc B
+Parque C	Parc C
+Camino al muscle up	Vers le muscle-up
+Fuerza explosiva y trucos en barra. Domina antes diez dominadas seguidas.	Force explosive et figures à la barre. Maîtrise d'abord dix tractions.
+Tirón explosivo	Tirage explosif
+Empuje y equilibrio	Poussée et équilibre
+Pierna de una en una	Une jambe à la fois
+Una sola pesa rusa	Un seul kettlebell
+Todo el cuerpo con una pesa. Aprende primero el swing con poco peso.	Tout le corps avec un kettlebell. Apprends d'abord le swing léger.
+Pesa rusa	Kettlebell
+Pesa A	Kettlebell A
+Pesa B	Kettlebell B
+Pesa C	Kettlebell C
+Pesas rusas, fuerza	Kettlebells, force
+Dos pesas, movimientos completos y pocas repeticiones.	Deux kettlebells, mouvements complets, peu de répétitions.
+Cargada y empuje	Épaulé et développé
+Arranque y tirón	Arraché et tirage
+Bandas en casa	Élastiques à la maison
+Cuerpo completo con bandas elásticas. Entra en una mochila.	Tout le corps avec des élastiques. Tient dans un sac.
+Bandas	Élastiques
+Bandas A	Élastiques A
+Bandas B	Élastiques B
+Movilidad diaria	Mobilité quotidienne
+Diez minutos para soltar cadera, espalda y hombros.	Dix minutes pour délier hanches, dos et épaules.
+Estirar	Étirements
+Movilidad de la mañana	Mobilité du matin
+Estirar después de entrenar	S'étirer après la séance
+Dos rutinas cortas, para torso y para pierna.	Deux courtes routines, haut et bas.
+Estirar pierna	Étirer les jambes
+Estirar torso	Étirer le haut
+Rodillo para recuperar	Rouleau de récupération
+Para los días de descanso o piernas cargadas.	Pour les jours de repos ou jambes lourdes.
+Rodillo completo	Rouleau complet
+Saltos y potencia	Sauts et puissance
+Explosividad para deporte. Pocas repeticiones y bien descansado.	Explosivité pour le sport. Peu de répétitions, bien reposé.
+Salto vertical	Saut vertical
+Salto y cambio	Saut et changement
+Abdomen en diez minutos	Abdos en dix minutes
+Para sumar al final de cualquier entreno.	À ajouter à la fin de chaque séance.
+Abdomen A	Abdos A
+Abdomen B	Abdos B
+Sin nombre	Sans nom
+Ese código no es válido	Ce code n'est pas valide
+Ese es tu propio código	C'est ton propre code
+Ya son amigos	Vous êtes déjà amis
+Sin conexión. La solicitud sale cuando vuelvas a abrir la app.	Pas de connexion. La demande partira à la prochaine ouverture.
+Solicitud enviada	Demande envoyée
+Invitación enviada a {}	Invitation envoyée à {}
+Sin conexión: no se envió	Pas de connexion : non envoyé
+{} quiere agregarte	{} veut t'ajouter
+{} y tú ya son amigos	{} et toi êtes amis
+{} te invita a una jam	{} t'invite à une jam
+Van a escuchar lo mismo a la vez. Si uno pausa o cambia de tema, cambia para todos.	Vous écoutez la même chose en même temps. Si l'un met en pause ou change, ça change pour tous.
+Entrar	Entrer
+Invita a tus amigos	Invite tes amis
+Agregar	Ajouter
+Agrega a un amigo una vez y luego lo invitas con un toque.	Ajoute un ami une fois, puis invite-le d'une touche.
+En la jam	Dans la jam
+Invitado	Invité
+Invitar	Inviter
+Amigos	Amis
+Mi código	Mon code
+Quieren agregarte	Ils veulent t'ajouter
+Rechazar a {}	Refuser {}
+Aceptar a {}	Accepter {}
+Agrega a tu primer amigo	Ajoute ton premier ami
+Pásale tu código o escribe el suyo. Podrán escuchar juntos y comparar sus rangos. Tu peso y tus cargas no se envían.	Donne ton code ou saisis le sien. Vous pourrez écouter ensemble et comparer vos rangs. Ton poids et tes charges ne sont pas envoyés.
+Liga de la semana	Ligue de la semaine
+Rango	Rang
+Simetría	Symétrie
+Entrenos	Séances
+Racha	Série
+Tú	Toi
+{} puntos	{} points
+{} entrenos	{} séances
+{} seguidos	{} d'affilée
+Simetría {}	Symétrie {}
+Esperando respuesta	En attente de réponse
+Cancelar solicitud a {}	Annuler la demande à {}
+Llega cuando abran Mendofy, dentro de las próximas 12 horas.	Arrive quand ils ouvrent Mendofy, dans les 12 heures.
+Tu código de amigo	Ton code ami
+Quien lo tenga puede enviarte una solicitud. Tú decides si aceptas.	Qui l'a peut t'envoyer une demande. Tu décides d'accepter.
+Agrégame en Mendofy: Amigos → Agregar\n{}	Ajoute-moi sur Mendofy : Amis → Ajouter\n{}
+Agregar amigo	Ajouter un ami
+Código MF-XXXX-XXXX-XXXX	Code MF-XXXX-XXXX-XXXX
+Escanear su QR	Scanner son QR
+Enviar solicitud	Envoyer la demande
+{} · simetría {} · {} entrenos esta semana	{} · symétrie {} · {} séances cette semaine
+Escuchar juntos	Écouter ensemble
+Quitar amigo	Retirer l'ami
+¿Quitar a {}?	Retirer {} ?
+Los dos dejan de verse. Pueden volver a agregarse.	Vous ne vous verrez plus. Vous pourrez vous rajouter.
+Quitar	Retirer
+Buen provecho	Bon appétit
+Anotado, disfrútalo	Noté, régale-toi
+Qué rico, ya quedó	Miam, c'est noté
+Listo, a disfrutar	C'est bon, profite
+Qué fresco	Quelle fraîcheur
+Tu cuerpo lo agradece	Ton corps te remercie
+Un vaso más, qué bien	Un verre de plus, bien
+Hecho, qué bien	Fait, bien joué
+Uno menos en la cabeza	Un de moins en tête
+Bien ahí	Bien joué
+Se siente bien, ¿no?	Ça fait du bien, non ?
+Qué bueno verte	Content de te voir
+Noche anotada	Nuit notée
+Descargas de música	Téléchargements de musique
+Recordatorios y rachas	Rappels et séries
+Episodios nuevos	Nouveaux épisodes
+Fin del descanso	Fin du repos
+{}: {} episodios nuevos	{} : {} nouveaux épisodes
+{}: episodio nuevo	{} : nouvel épisode
+¿Cómo dormiste?	Comment as-tu dormi ?
+Anótalo en un toque y mira tu puntaje.	Note-le d'une touche et vois ton score.
+Te falta un hábito	Il te reste une habitude
+Te faltan {} hábitos	Il te reste {} habitudes
+Tu semana está lista	Ta semaine est prête
+Mira lo que escuchaste, comiste, entrenaste y dormiste.	Vois ce que tu as écouté, mangé, entraîné et dormi.
+Descanso terminado	Repos terminé
+Sigue: {}	Ensuite : {}
+A la siguiente serie	À la série suivante
+Terminaste {} minutos	Tu as terminé {} minutes
+Ganaste {}. Descansa un poco.	Tu as gagné {}. Repose-toi un peu.
+Ve cerrando el día	Termine ta journée
+Para dormir {}, acuéstate en media hora.	Pour dormir {}, couche-toi dans une demi-heure.
+Cumpliste tu ayuno de {} horas	Tu as terminé ton jeûne de {} heures
+Entra y termínalo cuando vayas a comer.	Ouvre et termine-le quand tu vas manger.
+¿Qué hubo de {}?	Qu'as-tu pris au {} ?
+Te quedan {} kcal y {} g de proteína.	Il te reste {} kcal et {} g de protéines.
+Un vaso de agua	Un verre d'eau
+Llevas {} de {} ml.	Tu en es à {} sur {} ml.
+Hoy toca {}	Aujourd'hui : {}
+{} ejercicios te esperan. Si no llegas al gym, tienes tu plan B.	{} exercices t'attendent. Si tu ne peux pas aller à la salle, il y a ton plan B.
+{} días de música	{} jours de musique
+{} días de macros	{} jours de macros
+{} días de enfoque	{} jours de concentration
+Tu racha termina hoy	Ta série se termine aujourd'hui
+Todavía puedes salvar {}.	Tu peux encore sauver {}.
+Barra de dominadas	Barre de traction
+Paralelas	Barres parallèles
+Banda elástica	Bande élastique
+Silla o banco firme	Chaise ou banc solide
+Mesa resistente	Table solide
+Mochila con peso	Sac à dos lesté
+Desde cero	De zéro
+Plan B · {}	Plan B · {}
+Tu primera dominada	Ta première traction
+Tirón. Necesitas una barra.	Tirage. Il faut une barre.
+10 dominadas seguidas	10 tractions d'affilée
+De una a diez sin soltar la barra.	D'une à dix sans lâcher la barre.
+20 dominadas seguidas	20 tractions d'affilée
+Fuerza y resistencia de espalda.	Force et endurance du dos.
+50 flexiones sin parar	50 pompes sans pause
+Empieza de rodillas si hace falta.	Commence à genoux si besoin.
+Muscle up	Muscle-up
+De colgar a quedar arriba de la barra.	De suspendu à au-dessus de la barre.
+5 muscle ups seguidos	5 muscle-ups d'affilée
+Cuando el primero ya sale limpio.	Quand le premier est propre.
+Pararte de manos	Tenir sur les mains
+El pino con la pared, hasta aguantar un minuto.	Contre le mur, jusqu'à tenir une minute.
+Flexión de pino	Pompe en équilibre
+Hombro y equilibrio, con una pared.	Épaules et équilibre, avec un mur.
+L-sit	L-sit
+Sentado en el aire, con las piernas rectas.	Assis en l'air, jambes tendues.
+Flexión a una mano	Pompe à une main
+Empuje. Solo necesitas el suelo.	Poussée. Le sol suffit.
+Sentadilla pistola	Pistol squat
+Una sola pierna, hasta abajo.	Une seule jambe, jusqu'en bas.
+Sentadilla camarón	Shrimp squat
+La rodilla de atrás toca el suelo.	Le genou arrière touche le sol.
+Front lever	Front lever
+El cuerpo recto y horizontal, colgado.	Corps droit et horizontal, suspendu.
+Plancha en el aire	Planche
+Todo el peso sobre las manos.	Tout le poids sur les mains.
+Bandera de dragón	Dragon flag
+Abdomen de otro nivel.	Des abdos d'un autre niveau.
+Dominada a una mano	Traction à un bras
+La más difícil de la barra. Toma tiempo.	La plus dure à la barre. Il faut du temps.
+Curl nórdico	Curl nordique
+Femorales fuertes: bajas el cuerpo sin caerte.	Ischios forts : descends sans tomber.
+Colgarte dos minutos	Suspension de deux minutes
+Agarre de hierro.	Une poigne de fer.
+Plancha de tres minutos	Planche de trois minutes
+Zona media que no se rinde.	Un gainage qui ne lâche pas.
+30 burpees seguidos	30 burpees d'affilée
+Condición física sin equipo.	La forme sans matériel.
+Caminar de manos	Marcher sur les mains
+Cuando el pino libre ya no se cae.	Quand l'équilibre libre tient.
+Pino libre	Équilibre libre
+Sin pared y sin moverte del sitio.	Sans mur et sans bouger.
+Subir al pino sin salto	Monter en équilibre sans élan
+Las piernas suben por pura fuerza.	Les jambes montent à la force pure.
+Flexión a 90 grados	Pompe à 90 degrés
+Del pino a la plancha en el aire y de vuelta.	De l'équilibre à la planche et retour.
+Bandera humana	Drapeau humain
+El cuerpo de lado, agarrado de un poste.	Le corps de côté, accroché à un poteau.
+Back lever	Back lever
+Horizontal y boca abajo, colgado de la barra.	Horizontal, face au sol, à la barre.
+Vuelta alemana	Tour allemand
+Pasa las piernas entre los brazos y vuelve.	Passe les jambes entre les bras et reviens.
+Plancha en el aire completa	Planche complète
+Las piernas estiradas y nada toca el suelo.	Jambes tendues, rien ne touche le sol.
+Sostén en V	V-sit
+El L-sit con los pies más altos que la cabeza.	Le L-sit, pieds plus hauts que la tête.
+Equilibrio sobre los codos	Équilibre sur les coudes
+Parece imposible y sale en pocas semanas.	Semble impossible, vient en quelques semaines.
+Postura del cuervo	Posture du corbeau
+El primer equilibrio sobre tus manos.	Le premier équilibre sur les mains.
+Flexión con palmada	Pompe claquée
+Despegas las manos y aplaudes en el aire.	Décolle les mains et tape en l'air.
+Dominada en L	Traction en L
+Subes con las piernas rectas al frente.	Tu montes jambes tendues devant.
+Colgarte a una mano	Suspension à une main
+La puerta a la dominada con un brazo.	La porte vers la traction à un bras.
+Pies a la barra	Pieds à la barre
+De colgado, tocas la barra con la punta.	Suspendu, touche la barre du bout du pied.
+Sentadilla sissy	Sissy squat
+Rodillas al frente y cuerpo recto.	Genoux en avant, corps droit.
+Rueda abdominal de pie	Roue abdominale debout
+Bajas estirado y vuelves sin apoyar rodillas.	Descends tendu, reviens sans les genoux.
+100 flexiones sin parar	100 pompes sans pause
+La meta clásica, sin equipo.	L'objectif classique, sans matériel.
+30 dominadas seguidas	30 tractions d'affilée
+Pocos llegan hasta aquí.	Peu arrivent jusque-là.
+30 fondos seguidos	30 dips d'affilée
+Pecho y tríceps en paralelas.	Pectoraux et triceps aux parallèles.
+100 sentadillas seguidas	100 squats d'affilée
+Piernas y pulmones.	Jambes et poumons.
+Plancha de cinco minutos	Planche de cinq minutes
+Cinco minutos quieto. Más difícil de lo que suena.	Cinq minutes immobile. Plus dur qu'il n'y paraît.
+Silla en la pared, tres minutos	Chaise au mur, trois minutes
+Las piernas van a temblar.	Tes jambes vont trembler.
+50 burpees seguidos	50 burpees d'affilée
+Condición de verdad.	Une vraie condition.
+Hollow de un minuto	Hollow d'une minute
+La base de casi todos los trucos.	La base de presque toutes les figures.
+Apertura de piernas	Grand écart
+Baja poco a poco; nunca con dolor.	Descends petit à petit ; jamais avec douleur.
+Tocar tus pies	Toucher tes pieds
+Espalda larga y piernas estiradas.	Dos long et jambes tendues.
+Puente de espalda	Pont
+Abre hombros y columna.	Ouvre épaules et colonne.
+Cinco minutos en cuclillas	Cinq minutes accroupi
+Talones en el suelo y espalda tranquila.	Talons au sol et dos détendu.
+60 kg en banca	60 kg au développé couché
+La barra con un disco grande a cada lado.	La barre avec un gros disque de chaque côté.
+100 kg en banca	100 kg au développé couché
+La meta más pedida del gym.	L'objectif le plus demandé de la salle.
+140 kg en banca	140 kg au développé couché
+Tres discos por lado.	Trois disques par côté.
+100 kg en sentadilla	100 kg au squat
+Dos discos por lado, hasta abajo.	Deux disques par côté, jusqu'en bas.
+140 kg en sentadilla	140 kg au squat
+100 kg en peso muerto	100 kg au soulevé de terre
+Levantar tu peso y más del suelo.	Soulever ton poids et plus du sol.
+180 kg en peso muerto	180 kg au soulevé de terre
+Cuatro discos por lado.	Quatre disques par côté.
+60 kg en press militar	60 kg au développé militaire
+De pie y sin impulso.	Debout et sans élan.
+140 kg en hip thrust	140 kg au hip thrust
+Glúteo fuerte de verdad.	Des fessiers vraiment forts.
+40 kg en curl	40 kg au curl
+Con barra y sin balancearte.	À la barre et sans se balancer.
+180 kg en sentadilla	180 kg au squat
+220 kg en peso muerto	220 kg au soulevé de terre
+Cinco discos por lado.	Cinq disques par côté.
+80 kg en press militar	80 kg au développé militaire
+Hombros de acero.	Des épaules d'acier.
+100 kg en cargada y envión	100 kg à l'épaulé-jeté
+Del suelo a sobre la cabeza.	Du sol au-dessus de la tête.
+70 kg en arranque	70 kg à l'arraché
+Un solo movimiento, del suelo arriba.	Un seul mouvement, du sol en haut.
+100 kg en remo con barra	100 kg au rowing barre
+Espalda gruesa y sin tirones.	Un dos épais, sans à-coups.
+100 kg en sentadilla frontal	100 kg au front squat
+La barra adelante y el torso recto.	Barre devant et buste droit.
+32 kg en levantada turca	32 kg au relevé turc
+De acostado a de pie con la pesa arriba.	D'allongé à debout, le poids en haut.
+Dominada con 40 kg colgados	Traction avec 40 kg
+Tirón de otro nivel.	Du tirage d'un autre niveau.
+Dominada con 20 kg colgados	Traction avec 20 kg
+Con cinturón o mochila.	Avec ceinture ou sac à dos.
+Fondos con 40 kg colgados	Dips avec 40 kg
+Pecho y tríceps con lastre.	Pectoraux et triceps lestés.
+¿Dónde entrenas?	Où t'entraînes-tu ?
+¿Qué tienes en casa?	Qu'as-tu à la maison ?
+Nada marcado: se usa solo tu peso.	Rien de coché : seulement ton poids.
+En el parque cuentan además la barra, las paralelas y el banco.	Au parc, la barre, les parallèles et le banc comptent aussi.
+Tu nivel sin pesas	Ton niveau sans poids
+Aún no te salen flexiones completas.	Tu ne fais pas encore de pompes complètes.
+Te salen algunas flexiones.	Tu fais quelques pompes.
+Te salen dominadas o fondos.	Tu fais des tractions ou des dips.
+Buscas trucos: pino, pistola, muscle up.	Tu veux des figures : équilibre, pistol, muscle-up.
+Dónde y con qué	Où et avec quoi
+Con esto se arman tus entrenos en casa, en el parque y el plan B.	Cela sert à créer tes séances maison, parc et plan B.
+Plan B	Plan B
+La que elijas sale siempre como tu plan B.	Celle que tu choisis sera toujours ton plan B.
+Armar uno distinto cada vez	En créer un différent à chaque fois
+Tu rutina de repuesto: {}.	Ta routine de secours : {}.
+Los mismos músculos de «{}», sin ir al gym.	Les mêmes muscles que « {} », sans la salle.
+Cuerpo completo, sin ir al gym.	Tout le corps, sans la salle.
+Empezar	Commencer
+Otro	Autre
+Guardar	Enregistrer
+Guardado. Será tu plan B	Enregistré. Ce sera ton plan B
+Mi equipo y nivel	Mon matériel et niveau
+Sin equipo	Sans matériel
+Usar siempre una rutina mía	Toujours utiliser une de mes routines
+Elige cuál sale cuando no llegas al gym	Choisis laquelle s'affiche quand tu ne vas pas à la salle
+¿Hoy no llegas al gym?	Pas de salle aujourd'hui ?
+Entrena en casa o en el parque y conserva tu racha.	Entraîne-toi à la maison ou au parc et garde ta série.
+{} segundos	{} secondes
+una repetición	une répétition
+{} repeticiones	{} répétitions
+Meta: {}	Objectif : {}
+Meta: {} con {}{} kg	Objectif : {} avec {}{} kg
+Habilidades	Compétences
+Trucos	Figures
+Aguante	Endurance
+Movilidad	Mobilité
+Fuerza	Force
+Cada meta se consigue por pasos.	Chaque objectif s'atteint par étapes.
+Llega a cada peso con al menos una repetición limpia.	Atteins chaque charge avec au moins une répétition propre.
+ Al cumplir la meta en un entreno, el paso queda hecho solo. Llevas {} de {}.	 Quand tu atteins l'objectif en séance, l'étape se valide seule. Tu en as {} sur {}.
+Ahora: {} kg	Actuel : {} kg
+Ahora: {}	Actuel : {}
+Conseguido	Réussi
+{} kg	{} kg
+Superado	Dépassé
+Haz tu primera serie de este ejercicio y te digo cuánto te falta.	Fais ta première série et je te dirai ce qu'il manque.
+Tu máximo estimado es {} kg. Ya puedes intentarlo, con alguien que te cuide.	Ton max estimé est de {} kg. Tu peux essayer, avec un pareur.
+Tu máximo estimado es {} kg. Te faltan {}.	Ton max estimé est de {} kg. Il te manque {}.
+Entrena con {} kg, de 5 a 6 repeticiones. Cuando salgan todas, sube 2,5 kg.	Entraîne-toi à {} kg, 5 à 6 répétitions. Quand tout passe, ajoute 2,5 kg.
+Practicar este paso	Travailler cette étape
+Ya tienes un entreno en curso	Une séance est déjà en cours
+No se pudo conectar. Acerquen los celulares y prueba otra vez.	Connexion impossible. Rapprochez les téléphones et réessayez.
+Cerca	À proximité
+No se pudo usar la conexión cercana. Enciende Bluetooth y wifi, y actualiza los Servicios de Google Play.	Connexion à proximité impossible. Active Bluetooth et Wi-Fi et mets à jour les services Google Play.
+Código {}: debe verse igual en el otro celular	Code {} : il doit être identique sur l'autre téléphone
+No te dejaron entrar o se cortó la conexión	Accès refusé ou connexion coupée
+Se cortó la jam cercana	La jam à proximité s'est coupée
+Crear mi receta	Créer ma recette
+Mis recetas	Mes recettes
+Ideas para hoy	Idées du jour
+Hacer mi versión	Faire ma version
+Editar receta	Modifier la recette
+porción	portion
+ · {} minutos	 · {} minutes
+  kcal por porción de {} g	  kcal par portion de {} g
+Proteína	Protéines
+Carbos	Glucides
+Grasa	Lipides
+Agregar a mi día	Ajouter à ma journée
+Ingredientes	Ingrédients
+Arroz, pastas, menestras y carnes van en peso cocido, salvo que digan crudo.	Riz, pâtes, légumes secs et viandes en poids cuit, sauf mention cru.
+Preparación	Préparation
+¿En qué comida?	À quel repas ?
+Porciones	Portions
+Agregada a {}	Ajoutée à {}
+kcal al día	kcal par jour
+proteína al día	protéines par jour
+días registrados	jours notés
+Calorías	Calories
+La línea punteada es tu meta.	La ligne pointillée est ton objectif.
+Peso	Poids
+Anotar	Noter
+Anótalo un par de días para ver la línea.	Note-le quelques jours pour voir la courbe.
+Tus cambios	Tes changements
+Fotos de antes y después, y medidas	Photos avant/après et mesures
+Ayuno	Jeûne
+y {} h para comer	et {} h pour manger
+Faltan {}	Reste {}
+Meta cumplida	Objectif atteint
+Empezar ayuno	Commencer le jeûne
+Empezó	Commencé
+Termina	Se termine
+Empezó 1 h antes	Commencé 1 h plus tôt
+1 h después	1 h plus tard
+Terminar ayuno	Terminer le jeûne
+No ayunes sin tu médico si estás embarazada, das de lactar, tienes diabetes, has tenido un trastorno alimentario o eres menor de edad.	Ne jeûne pas sans ton médecin si tu es enceinte, allaites, as un diabète, as eu un trouble alimentaire ou es mineur.
+Tus ayunos · {} cumplidos	Tes jeûnes · {} réussis
+meta de {} h · {}	objectif {} h · {}
+¿Terminar antes de la meta?	Terminer avant l'objectif ?
+Queda guardado con el tiempo que llevas.	Il est enregistré avec le temps écoulé.
+Terminar	Terminer
+Comprado	Acheté
+Quitar {}	Retirer {}
+Compras	Courses
+Compartir lista	Partager la liste
+Compras:\n	Courses :\n
+Sale de lo que planeaste desde hoy hasta dentro de 7 días.	D'après ce que tu as prévu pour les 7 prochains jours.
+Agregar algo más	Ajouter autre chose
+Nada por comprar	Rien à acheter
+En Comida → Plan toca «Armar 7 días», o agrega tus alimentos: se suman aquí.	Dans Repas → Plan, touche « Composer 7 jours » ou ajoute tes aliments : ils s'additionnent ici.
+Desmarcar todo	Tout décocher
+Volver	Retour
+Receta nueva	Nouvelle recette
+Eliminar receta	Supprimer la recette
+Nombre	Nom
+Por porción ({} g)	Par portion ({} g)
+Proteína {} g · carbos {} g · grasa {} g	Protéines {} g · glucides {} g · lipides {} g
+Gramos	Grammes
+Agregar ingrediente	Ajouter un ingrédient
+Guardar receta	Enregistrer la recette
+¿Eliminar «{}»?	Supprimer « {} » ?
+Lo que ya registraste con ella no cambia.	Ce que tu as déjà noté ne change pas.
+Eliminar	Supprimer
+¿Qué comiste?	Qu'as-tu mangé ?
+2 huevos, 200 g de arroz y un plátano	2 huevos, 200 g de arroz (en espagnol)
+También puedes dictarlo con el micrófono de tu teclado.	Tu peux aussi le dicter avec le micro du clavier.
+No encontré «{}»	« {} » introuvable
+Agregar {} kcal	Ajouter {} kcal
+Cintura	Taille
+Brazo	Bras
+Cadera	Hanches
+Muslo	Cuisse
+Cuello	Cou
+No se pudo leer esa foto	Impossible de lire cette photo
+Agregar foto	Ajouter une photo
+Antes	Avant
+Después	Après
+Antes y después	Avant et après
+Agrega una foto hoy y otra en unas semanas. Se quedan en tu celular y no entran en el respaldo.	Ajoute une photo aujourd'hui et une autre dans quelques semaines. Elles restent sur ton téléphone, hors sauvegarde.
+Elegir foto	Choisir une photo
+Foto del {}	Photo du {}
+Eliminar foto	Supprimer la photo
+Toca dos fotos para compararlas.	Touche deux photos pour les comparer.
+Medidas	Mesures
+Centímetros	Centimètres
+Escribe los centímetros, por ejemplo 82,5	Saisis les centimètres, ex. 82,5
+¿Eliminar esta foto?	Supprimer cette photo ?
+Se borra de Mendofy. La original de tu galería no se toca.	Elle est supprimée de Mendofy. L'original reste dans ta galerie.
+Hoy	Aujourd'hui
+Ayer	Hier
+Mañana	Demain
+El escáner todavía no está listo. Google lo descarga la primera vez; prueba en un minuto.	Le scanner n'est pas prêt. Google le télécharge la première fois ; réessaie dans une minute.
+pechuga de pollo	blanc de poulet
+atún en agua	thon au naturel
+huevo sancochado	œuf dur
+yogur griego	yaourt grec
+Para tus {} g de proteína que quedan: 	Pour tes {} g de protéines restants : 
+{} g de {}	{} g de {}
+Comida	Repas
+Cambiar mis metas	Modifier mes objectifs
+Diario	Journal
+Recetas	Recettes
+Plan	Plan
+Progreso	Progrès
+Tu semana armada	Ta semaine composée
+Desayuno, almuerzo, cena y snack que suman tus {} kcal.	Petit-déjeuner, déjeuner, dîner et collation pour tes {} kcal.
+Armar comidas	Composer les repas
+Sin plan	Pas de plan
+Lo que necesitas para los próximos 7 días	Ce qu'il te faut pour 7 jours
+Llevas {} de {} h	{} sur {} h
+{}:{}, sin empezar	{}:{}, pas commencé
+Mis metas	Mes objectifs
+Día anterior	Jour précédent
+Día siguiente	Jour suivant
+kcal quedan	kcal restantes
+kcal de más	kcal en trop
+Carbohidratos	Glucides
+Fibra	Fibres
+Azúcar	Sucre
+Sodio	Sodium
+Solo suma los productos cuya etiqueta lo dice.	Ne compte que les produits dont l'étiquette l'indique.
+Escribir	Écrire
+Armar día	Composer
+Este día	Ce jour
+Agregar a {}	Ajouter à {}
+Ya comí {}	J'ai mangé {}
+Marcar todo como comido	Tout marquer comme mangé
+Repetir lo del día anterior	Répéter la veille
+{} de {} ml	{} sur {} ml
+Quitar un vaso	Retirer un verre
+Armar {}	Composer {}
+Te propongo desayuno, almuerzo, cena y snack que suman {} kcal con tus macros. Queda como plan: marcas cada cosa al comerla.	Je te propose petit-déjeuner, déjeuner, dîner et collation pour {} kcal avec tes macros. C'est un plan : coche chaque chose en la mangeant.
+Evitar	Éviter
+Si tienes una alergia revisa siempre la etiqueta: puede haber trazas.	En cas d'allergie, vérifie toujours l'étiquette : il peut y avoir des traces.
+Armar este día	Composer ce jour
+Armar 7 días	Composer 7 jours
+Lo que ya comiste se queda; lo planeado se cambia.	Ce que tu as mangé reste ; le prévu change.
+¿Cuánto pesas hoy?	Combien pèses-tu aujourd'hui ?
+Kilos	Kilos
+Tus metas y rangos se recalculan con este peso.	Tes objectifs et rangs sont recalculés avec ce poids.
+Busca: lomo saltado, plátano…	Chercher (en espagnol) : lomo saltado, plátano…
+Buscando…	Recherche…
+Escanear	Scanner
+Ese producto no está en la base. Cópialo de la etiqueta una vez y quedará guardado.	Ce produit n'est pas dans la base. Copie l'étiquette une fois et il sera enregistré.
+Sin conexión para buscar el código	Pas de connexion pour chercher le code
+Crear	Créer
+Anotar solo calorías	Noter seulement les calories
+Lo que más repites	Ce que tu répètes le plus
+{} kcal en {} g	{} kcal pour {} g
+Agregar una porción de {}	Ajouter une portion de {}
+Productos del mundo	Produits du monde
+Tampoco está en internet. Créalo con los datos de la etiqueta.	Pas en ligne non plus. Crée-le avec l'étiquette.
+De internet	D'internet
+Buscar «{}» en internet	Chercher « {} » en ligne
+No se pudo buscar en internet	Recherche en ligne impossible
+Escribe un poco más o créalo con los datos de la etiqueta.	Précise un peu ou crée-le avec l'étiquette.
+proteína	protéines
+½ porción	½ portion
+1 porción	1 portion
+2 porciones	2 portions
+Alimento nuevo	Nouvel aliment
+Copia los valores por cada 100 g de la etiqueta.	Copie les valeurs pour 100 g de l'étiquette.
+Proteína (g)	Protéines (g)
+Carbohidratos (g)	Glucides (g)
+Grasa (g)	Lipides (g)
+Tu porción (g)	Ta portion (g)
+Tus metas	Tes objectifs
+Mis datos	Mes données
+Hombre	Homme
+Mujer	Femme
+Edad	Âge
+Altura (cm)	Taille (cm)
+Peso (kg)	Poids (kg)
+Objetivo	Objectif
+Bajar grasa	Perdre du gras
+Mantener	Maintenir
+Ganar músculo	Prendre du muscle
+Cuánto te mueves	À quel point tu bouges
+Casi nada	Presque pas
+1-2 días	1-2 jours
+3-4 días	3-4 jours
+5-6 días	5-6 jours
+Meta diaria	Objectif quotidien
+Proteína {} g · Carbos {} g · Grasa {} g	Protéines {} g · Glucides {} g · Lipides {} g
+Poner mis macros a mano	Saisir mes macros à la main
+Si ya tienes un plan de tu nutricionista.	Si tu as déjà un plan de ton nutritionniste.
+Las calorías salen de tus macros (4 por gramo de proteína y carbos, 9 de grasa).	Les calories viennent de tes macros (4 par gramme de protéines et glucides, 9 de lipides).
+Google no dio acceso	Google n'a pas donné l'accès
+Vuelve a entrar con Google para seguir guardando.	Reconnecte-toi avec Google pour continuer à enregistrer.
+No hay conexión con Google. Revisa tu internet e intenta otra vez.	Google injoignable. Vérifie ta connexion et réessaie.
+No se completó el ingreso.	La connexion n'a pas abouti.
+Google no reconoce esta versión de la app (código {}).	Google ne reconnaît pas cette version (code {}).
+Tu cuenta de Google no tiene espacio libre.	Ton compte Google n'a plus d'espace.
+Google no aceptó los datos (código {}).	Google a refusé les données (code {}).
+No se pudo guardar en tu cuenta.	Impossible d'enregistrer sur ton compte.
+Cuenta	Compte
+Sin ese permiso no se pueden guardar tus datos.	Sans cette autorisation, impossible d'enregistrer tes données.
+No elegiste ninguna cuenta.	Aucun compte choisi.
+Este celular no tiene los servicios de Google.	Ce téléphone n'a pas les services Google.
+Entra con tu cuenta para proteger tus datos. Lo que ya tienes en este celular se conserva.	Connecte-toi pour protéger tes données. Ce qui est sur ce téléphone est conservé.
+Entra con tu cuenta y tus listas, comidas, rutinas y rachas te siguen a cualquier celular.	Connecte-toi : listes, repas, routines et séries te suivent sur tout téléphone.
+Entrando…	Connexion…
+Entrar con Google	Se connecter avec Google
+Mendofy guarda sus datos en una carpeta privada de tu propio Google Drive. No puede ver tus otros archivos, tus correos ni tu contraseña. Después de entrar, funciona también sin internet.	Mendofy garde tes données dans un dossier privé de ton propre Google Drive. Il ne voit ni tes autres fichiers, ni tes e-mails, ni ton mot de passe. Ensuite, il marche aussi hors ligne.
+Guardando…	Enregistrement…
+Todavía no se ha guardado.	Pas encore enregistré.
+Guardado {}	Enregistré {}
+Guardar ahora	Enregistrer maintenant
+Cerrar sesión	Se déconnecter
+¿Cerrar sesión?	Se déconnecter ?
+Primero se guarda todo en tu cuenta y luego este celular queda limpio. Al volver a entrar recuperas tus datos.	Tout est d'abord enregistré sur ton compte, puis ce téléphone est vidé. Reconnecte-toi pour tout retrouver.
+No se cerró: todavía no se pudo guardar en tu cuenta	Pas déconnecté : enregistrement impossible pour l'instant
+otro momento	un autre moment
+Hay datos distintos en tu cuenta	Ton compte contient d'autres données
+Tu cuenta tiene datos guardados el {} que no coinciden con los de este celular. Elige con cuáles te quedas; los otros se reemplazan.	Ton compte a des données du {} différentes de ce téléphone. Choisis lesquelles garder ; les autres sont remplacées.
+Usar los de mi cuenta	Garder celles du compte
+Usar los de este celular	Garder celles du téléphone
+Importar	Importer
+Audio	Audio
+No es audio	Pas un audio
+Descargando	Téléchargement
+«{}» ya suena sin internet	« {} » s'écoute hors ligne
+Descarga {}	Télécharger {}
+YouTube no dejó descargar «{}». En ⋮ puedes buscarlo en SoundCloud.	YouTube a refusé le téléchargement de « {} ». Dans ⋮ tu peux le chercher sur SoundCloud.
+No se pudo descargar «{}»	Impossible de télécharger « {} »
+No se pudo guardar	Enregistrement impossible
+{} minutos	{} minutes
+Enfoque	Concentration
+Cómo funciona	Comment ça marche
+Así se usa	Mode d'emploi
+Escribe tus tareas y toca el reloj de una para concentrarte en ella.	Écris tes tâches et touche l'horloge de l'une pour t'y concentrer.
+Gira el aro para elegir el tiempo y deja el celular.	Tourne l'anneau pour choisir le temps et pose le téléphone.
+Al terminar ganas un mineral. Gástalo en la tienda: temas, marcos, sonidos y más.	À la fin tu gagnes un minéral. Dépense-le en boutique : thèmes, cadres, sons et plus.
+Hábitos	Habitudes
+Avance	Progrès
+Tienda	Boutique
+Sonido de fondo	Son d'ambiance
+Ganas {}	Tu gagnes {}
+En pausa	En pause
+Concentrado	Concentré
+¿En qué? (opcional)	Sur quoi ? (facultatif)
+Silenciar el celular	Mettre en silencieux
+Falta el permiso: toca otra vez para darlo.	Autorisation manquante : touche encore pour l'accorder.
+Sin notificaciones hasta que termines.	Aucune notification avant la fin.
+Terminas a las {}	Tu finis à {}
+ · celular en silencio	 · téléphone en silencieux
+Seguir	Continuer
+Pausar	Pause
+Dejar	Arrêter
+¿Dejar este bloque?	Arrêter ce bloc ?
+No cuenta si no lo terminas.	Il ne compte pas s'il n'est pas fini.
+Ganaste {}	Tu as gagné {}
+ en «{}»	 sur « {} »
+Terminé la tarea	Tâche terminée
+Otra ronda	Encore un tour
+Descansar	Se reposer
+Ver todos	Tout voir
+Elige algo pequeño para repetir cada día	Choisis une petite chose à répéter chaque jour
+Leer diez páginas o estirar bastan para empezar.	Lire dix pages ou s'étirer suffit pour commencer.
+Desmarcar	Décocher
+Marcar como hecho	Marquer comme fait
+Hecho	Fait
+Tareas	Tâches
+Nueva tarea	Nouvelle tâche
+Agregar tarea	Ajouter une tâche
+Hechas	Faites
+Quitar todas	Tout retirer
+Concentrarme en {}	Se concentrer sur {}
+Eliminar {}	Supprimer {}
+Esta semana	Cette semaine
+En total	Au total
+Bloques	Blocs
+Meta de minutos al día	Objectif de minutes par jour
+Tus últimas 16 semanas	Tes 16 dernières semaines
+Más intenso, más minutos.	Plus c'est vif, plus il y a de minutes.
+En qué se fue tu tiempo	Où est passé ton temps
+{} días con enfoque	{} jours avec concentration
+Tus minerales	Tes minéraux
+Uno por cada bloque que terminas, hasta {} al día.	Un par bloc terminé, jusqu'à {} par jour.
+Protector de racha	Protection de série
+Úsalo si un día no pudiste. Hoy tu racha no lo necesita.	Utilise-la si tu rates un jour. Ta série n'en a pas besoin aujourd'hui.
+Ayer se te pasó. Te faltan {} de oro para salvarla.	Hier, tu as raté. Il te manque {} d'or pour la sauver.
+Ayer se te pasó. Recupera ese día y sigue tu racha.	Hier, tu as raté. Récupère ce jour et garde ta série.
+Usar por {} de oro	Utiliser pour {} d'or
+Racha salvada	Série sauvée
+Horno	Four
+Junta minerales chicos para sacar uno mejor.	Réunis de petits minéraux pour en obtenir un meilleur.
+Tienes {}	Tu en as {}
+Fundir	Fondre
+Temas para la app	Thèmes de l'app
+Marcos para tu foto	Cadres pour ta photo
+Sonidos de fondo	Sons d'ambiance
+Títulos para tu perfil	Titres pour ton profil
+Ya es tuyo	C'est à toi
+Poner	Mettre
+Usar	Utiliser
+Canjear	Échanger
+{} de {} de {}	{} sur {} de {}
+¿Canjear «{}»?	Échanger « {} » ?
+Cuesta {} de {} y te quedarán {}. No se puede devolver.	Coûte {} de {} et il t'en restera {}. Non remboursable.
+«{}» ya es tuyo	« {} » est à toi
+Leer 10 páginas	Lire 10 pages
+Estudiar inglés	Étudier une langue
+Tender la cama	Faire le lit
+Sin celular al comer	Pas de téléphone à table
+Caminar 20 minutos	Marcher 20 minutes
+Meditar	Méditer
+Ordenar el cuarto	Ranger la chambre
+Acostarme temprano	Me coucher tôt
+Nuevo hábito	Nouvelle habitude
+Empieza con uno	Commence par une
+Los hábitos chicos son los que duran. Toca una idea o escribe el tuyo.	Les petites habitudes durent. Touche une idée ou écris la tienne.
+día seguido	jour d'affilée
+días seguidos	jours d'affilée
+ · hoy no toca	 · pas aujourd'hui
+Pendiente	À faire
+Tus últimas tres semanas	Tes trois dernières semaines
+Se borran también sus {} días marcados.	Ses {} jours cochés sont aussi supprimés.
+Editar hábito	Modifier l'habitude
+Qué quieres hacer	Ce que tu veux faire
+Eliminar hábito	Supprimer l'habitude
+Cuerpo en 3D, desliza para girarlo	Corps en 3D, glisse pour tourner
+Huevo	Œuf
+Lácteos	Produits laitiers
+Pescado	Poisson
+Maní	Arachide
+Gluten	Gluten
+Carnes	Viandes
+Barra	Barre
+Canciones	Chansons
+Listas	Listes
+YouTube pidió una verificación	YouTube demande une vérification
+Demasiadas consultas	Trop de requêtes
+La búsqueda falló	La recherche a échoué
+No está en YouTube Music	Absent de YouTube Music
+No disponible	Indisponible
+Sin audio disponible	Aucun audio disponible
+Entrenar	S'entraîner
+Rangos	Rangs
+Ejercicios	Exercices
+Gym	Gym
+Tu rango	Ton rang
+Simetría {} de 100	Symétrie {} sur 100
+Entreno en curso	Séance en cours
+Tu elección	Ton choix
+Hoy ya entrenaste	Déjà entraîné aujourd'hui
+Hoy toca	Aujourd'hui
+Arma tu plan	Crée ton plan
+Hoy descansas	Repos aujourd'hui
+{}: descanso	{} : repos
+Elige un programa hecho o crea tus propias rutinas.	Choisis un programme prêt ou crée tes routines.
+Puedes entrenar igual: elige cualquiera de abajo o empieza libre.	Tu peux quand même t'entraîner : choisis ci-dessous ou commence libre.
+Agregar rutina	Ajouter une routine
+Entreno libre	Séance libre
+Rutina	Routine
+Generar	Générer
+Libre	Libre
+Discos	Disques
+Intervalos	Intervalles
+Mi máximo	Mon max
+Habilidad	Figure
+Mi equipo	Matériel
+Mis rutinas	Mes routines
+Todavía no tienes ninguna.	Tu n'en as pas encore.
+Opciones de {}	Options de {}
+Programas	Programmes
+Ver los {}	Voir les {}
+Pega la rutina que te pasaron	Colle la routine reçue
+«{}» guardada en tus rutinas	« {} » ajoutée à tes routines
+Ese texto no trae una rutina de Mendofy	Ce texte ne contient pas de routine Mendofy
+Crear desde cero	Créer de zéro
+Eliges cada ejercicio, las series y los días.	Tu choisis exercices, séries et jours.
+Elegir un programa	Choisir un programme
+{} planes completos por semana.	{} plans complets par semaine.
+Rutinas sueltas	Routines à l'unité
+{} entrenos hechos, de a uno.	{} séances prêtes, à l'unité.
+Generar una	En générer une
+Según músculos, equipo y tiempo.	Selon muscles, matériel et temps.
+Importar de un amigo	Importer d'un ami
+Pega el texto que te mandó.	Colle le texte envoyé.
+con rutina	avec routine
+Elige un entreno	Choisis une séance
+Cambiar de entreno	Changer de séance
+Sin días fijos	Sans jours fixes
+Los entrenos que ya hiciste se quedan en tu registro.	Les séances faites restent dans ton journal.
+Rutina eliminada	Routine supprimée
+Editar	Modifier
+Duplicar	Dupliquer
+{} (copia)	{} (copie)
+Copia guardada	Copie enregistrée
+Quitar de plan B	Retirer du plan B
+Usar como plan B	Utiliser comme plan B
+Saldrá cuando no llegues al gym	S'affiche quand tu ne vas pas à la salle
+Subir en la lista	Monter dans la liste
+Compartir	Partager
+Mi rutina «{}» de Mendofy. Cópiala y pégala en Gym → Agregar → Importar:\n\n{}	Ma routine « {} » de Mendofy. Copie-la et colle-la dans Gym → Ajouter → Importer :\n\n{}
+Eliminar rutina	Supprimer la routine
+Se quitan sus {}. Los entrenos que ya hiciste se quedan en tu registro.	Ses {} sont retirés. Les séances faites restent dans ton journal.
+«{}» eliminado	« {} » supprimé
+Cambiar nombre	Renommer
+Quitarle los días de la semana	Retirer ses jours
+Eliminar sus {}	Supprimer ses {}
+Ninguna para ese músculo	Aucune pour ce muscle
+Prueba con otro, o genera una a tu medida desde Gym.	Essaie un autre, ou génères-en une dans Gym.
+Ya la tienes	Tu l'as déjà
+Agregar {}	Ajouter {}
+«{}» en tus rutinas	« {} » dans tes routines
+Cambiar ejercicio	Changer d'exercice
+Editar rutina	Modifier la routine
+Más opciones	Plus d'options
+ · superserie	 · superset
+Cambiar {}	Changer {}
+Empezar entreno	Commencer la séance
+Volver al entreno en curso	Revenir à la séance en cours
+Distribución muscular	Répartition musculaire
+Busca entre {} ejercicios	Cherche parmi {} exercices
+Estiramiento	Étirement
+Rodillo	Rouleau
+Por músculo	Par muscle
+Por equipo	Par matériel
+Cardio	Cardio
+Tuyos	Les tiens
+Mis ejercicios	Mes exercices
+Los que tú creaste.	Ceux que tu as créés.
+Con rango	Avec rang
+Los que cuentan para tus minerales.	Ceux qui comptent pour tes minéraux.
+entrenos en 30 días	séances en 30 jours
+Volumen por semana	Volume par semaine
+Series por músculo, 7 días	Séries par muscle, 7 jours
+Entre 10 y 20 por semana suele bastar para crecer.	10 à 20 par semaine suffisent souvent pour progresser.
+Sin entrenos todavía	Pas encore de séances
+Termina uno y se guarda aquí.	Termines-en une et elle s'enregistre ici.
+Apoya el peso sobre el rodillo y avanza despacio.	Appuie-toi sur le rouleau et avance lentement.
+En el punto que moleste, quédate 20 a 30 segundos respirando.	Sur un point sensible, reste 20 à 30 secondes en respirant.
+No ruedes sobre huesos ni articulaciones.	Ne roule pas sur les os ni les articulations.
+Llega hasta sentir tensión, nunca dolor.	Va jusqu'à la tension, jamais la douleur.
+Mantén de 20 a 40 segundos y respira lento.	Tiens 20 à 40 secondes en respirant lentement.
+Sin rebotes. Repite del otro lado si es de un lado.	Sans à-coups. Répète de l'autre côté si besoin.
+Pies bien abiertos y puntas hacia afuera.	Pieds écartés, pointes vers l'extérieur.
+Empuja las rodillas en la dirección de los pies.	Pousse les genoux dans l'axe des pieds.
+Sube pecho y cadera a la vez, con la barra pegada.	Monte buste et hanches ensemble, barre collée.
+Rodillas apenas dobladas y fijas.	Genoux légèrement fléchis et fixes.
+Lleva la cadera hacia atrás hasta sentir el femoral.	Recule les hanches jusqu'à sentir les ischios.
+Espalda recta todo el recorrido; sube apretando el glúteo.	Dos plat tout du long ; remonte en serrant les fessiers.
+Barra pegada a las piernas y espalda neutra.	Barre contre les jambes, dos neutre.
+Toma aire y aprieta el abdomen antes de despegar.	Inspire et gaine avant de décoller.
+Empuja el suelo con los pies; no jales con los brazos.	Pousse le sol avec les pieds ; ne tire pas avec les bras.
+El impulso sale de la cadera, no de los brazos.	L'élan vient des hanches, pas des bras.
+Espalda recta al bajar entre las piernas.	Dos plat en descendant entre les jambes.
+Arriba aprieta glúteo y abdomen, sin echarte hacia atrás.	En haut serre fessiers et abdos, sans te pencher en arrière.
+Espalda y cadera pegadas al respaldo.	Dos et hanches collés au dossier.
+Baja hasta donde la cadera no se despegue.	Descends sans décoller les hanches.
+No bloquees las rodillas de golpe arriba.	Ne verrouille pas les genoux d'un coup en haut.
+Pies al ancho de hombros, puntas un poco afuera.	Pieds largeur d'épaules, pointes un peu ouvertes.
+Baja con el pecho arriba y las rodillas siguiendo a los pies.	Descends buste haut, genoux dans l'axe des pieds.
+Talones firmes; sube empujando todo el pie.	Talons ancrés ; pousse avec tout le pied.
+Paso lo bastante largo para bajar recto.	Un pas assez long pour descendre droit.
+La rodilla de adelante sigue la línea del pie.	Le genou avant suit la ligne du pied.
+Empuja con el talón de adelante para subir.	Pousse avec le talon avant pour monter.
+Mentón al pecho y costillas abajo.	Menton vers la poitrine, côtes basses.
+Sube con el glúteo hasta alinear tronco y muslo.	Monte avec les fessiers jusqu'à aligner buste et cuisses.
+Aprieta un segundo arriba; no arquees la espalda.	Serre une seconde en haut ; ne cambre pas.
+Cadera quieta y pegada al apoyo.	Hanches immobiles contre l'appui.
+Dobla la rodilla completo y aprieta.	Fléchis complètement le genou et serre.
+Baja en dos o tres segundos.	Descends en deux ou trois secondes.
+Ajusta el rodillo justo sobre el tobillo.	Règle le boudin juste au-dessus de la cheville.
+Extiende sin despegar la cadera.	Tends sans décoller les hanches.
+Aprieta arriba y baja controlando.	Serre en haut et descends en contrôlant.
+Baja hasta estirar bien.	Descends jusqu'à bien étirer.
+Sube lo más alto que puedas y aguanta un segundo.	Monte le plus haut possible et tiens une seconde.
+Sin rebotar abajo.	Sans rebond en bas.
+Tronco quieto durante todo el recorrido.	Buste immobile tout du long.
+Abre y cierra lento, sin que el peso choque.	Ouvre et ferme lentement, sans choc.
+Usa un peso que controles en ambos sentidos.	Prends un poids que tu contrôles dans les deux sens.
+Úsalo solo si tienes buena movilidad de hombro.	Seulement si tes épaules sont mobiles.
+Peso ligero y barra apenas bajo la oreja.	Léger, barre juste sous les oreilles.
+Abdomen firme, sin arquear la espalda.	Abdos serrés, sans cambrer.
+Abdomen y glúteos firmes para no arquear la espalda.	Abdos et fessiers serrés pour ne pas cambrer.
+Baja hasta la altura de la barbilla u orejas.	Descends au niveau du menton ou des oreilles.
+Sube recto y termina con el peso sobre la cabeza.	Pousse droit et finis le poids au-dessus de la tête.
+Codos apuntando al techo o cerca del cuerpo, sin abrirse.	Coudes vers le plafond ou près du corps, sans s'ouvrir.
+Baja lento hasta la frente o el pecho bajo.	Descends lentement vers le front ou le bas du torse.
+Extiende sin mover el hombro.	Tends sans bouger l'épaule.
+Junta los omóplatos y bájalos antes de empezar.	Serre et abaisse les omoplates avant de commencer.
+Baja controlando, con los codos a unos 45 grados.	Descends en contrôlant, coudes à environ 45 degrés.
+Empuja sin despegar los omóplatos ni perder la línea del cuerpo.	Pousse sans perdre l'appui des omoplates ni l'alignement.
+Codos un poco doblados y fijos.	Coudes légèrement fléchis et fixes.
+Abre hasta sentir el estiramiento en el pecho.	Ouvre jusqu'à sentir l'étirement des pectoraux.
+Cierra como abrazando, apretando al final.	Referme comme pour enlacer, serre à la fin.
+Brazos casi rectos y codos fijos.	Bras presque tendus, coudes fixes.
+El movimiento nace en el hombro.	Le mouvement part de l'épaule.
+Costillas abajo, sin arquear la espalda.	Côtes basses, sans cambrer.
+Empieza bajando los omóplatos.	Commence par abaisser les omoplates.
+Lleva los codos hacia las costillas.	Amène les coudes vers les côtes.
+Baja hasta estirar completo, sin balanceo.	Descends jusqu'à l'extension complète, sans balancer.
+Agarre al ancho de hombros o un poco más.	Prise largeur d'épaules ou un peu plus.
+Sube los codos solo hasta la altura del hombro.	Monte les coudes à hauteur d'épaule, pas plus.
+Si molesta el hombro, cambia de ejercicio.	Si l'épaule gêne, change d'exercice.
+Pecho arriba y espalda recta.	Buste haut et dos plat.
+Jala con el codo hacia la cadera.	Tire le coude vers la hanche.
+Junta los omóplatos un segundo y vuelve lento.	Serre les omoplates une seconde et reviens lentement.
+Sube los hombros directo hacia las orejas.	Monte les épaules droit vers les oreilles.
+Aguanta un segundo arriba.	Tiens une seconde en haut.
+No gires los hombros.	Ne roule pas les épaules.
+Codos algo doblados y guiando el movimiento.	Coudes un peu fléchis, qui guident.
+Sube hasta la altura del hombro.	Monte à hauteur d'épaule.
+Sin impulso; baja en dos segundos.	Sans élan ; descends en deux secondes.
+Inclina el tronco con la espalda recta, o jala hacia la cara.	Penche-toi dos plat, ou tire vers le visage.
+Abre con la parte de atrás del hombro.	Ouvre avec l'arrière de l'épaule.
+Peso ligero y sin balanceo.	Léger, sans balancer.
+Peso ligero: es un músculo pequeño.	Léger : c'est un petit muscle.
+Movimiento lento en los dos sentidos.	Lent dans les deux sens.
+Abdomen firme y tronco quieto.	Abdos serrés, buste immobile.
+Antebrazo apoyado y quieto.	Avant-bras posé et immobile.
+Recorrido completo, lento.	Amplitude complète, lente.
+Sube el peso de a poco: los tendones se adaptan lento.	Augmente peu à peu : les tendons s'adaptent lentement.
+Codos pegados al cuerpo y quietos.	Coudes collés au corps, immobiles.
+Sube sin balancear el tronco y aprieta.	Monte sans balancer et serre.
+Baja completo en dos o tres segundos.	Descends complètement en deux ou trois secondes.
+Codos fijos; solo se mueve el antebrazo.	Coudes fixes ; seul l'avant-bras bouge.
+Extiende completo y aprieta un segundo.	Tends complètement et serre une seconde.
+Vuelve despacio hasta sentir el estiramiento.	Reviens lentement jusqu'à l'étirement.
+Cuerpo en línea recta, de la cabeza al talón.	Corps aligné, de la tête aux talons.
+Aprieta abdomen y glúteos y respira corto.	Serre abdos et fessiers, respire court.
+Si la cadera se cae, termina la serie.	Si les hanches tombent, arrête la série.
+Gira desde las costillas, no desde los brazos.	Tourne depuis les côtes, pas les bras.
+Cadera quieta y abdomen firme.	Hanches immobiles, abdos serrés.
+Lento en los dos sentidos.	Lent dans les deux sens.
+Pega la zona lumbar o redondéala; que no se arquee.	Colle ou arrondis le bas du dos ; ne cambre pas.
+Suelta el aire al subir.	Expire en montant.
+No jales el cuello con las manos.	Ne tire pas sur la nuque.
+Cadera apoyada y cuello en línea con la espalda.	Hanches en appui, nuque dans l'axe du dos.
+Sube hasta quedar recto, sin pasarte.	Monte jusqu'à être droit, pas plus.
+Aprieta glúteo arriba.	Serre les fessiers en haut.
+Cae suave, con rodillas dobladas y alineadas.	Atterris en douceur, genoux fléchis et alignés.
+Pocas repeticiones, rápidas y bien hechas.	Peu de répétitions, rapides et propres.
+Descansa completo entre series.	Repos complet entre les séries.
+Espalda neutra y abdomen firme antes de mover la carga.	Dos neutre et abdos serrés avant de bouger la charge.
+Pasos cortos y estables.	Pas courts et stables.
+Suelta la carga con control.	Repose la charge en contrôlant.
+Empieza 5 minutos suave.	Commence par 5 minutes douces.
+Mantén un ritmo en el que puedas decir frases cortas.	Garde un rythme où tu peux dire de courtes phrases.
+Baja la intensidad poco a poco al terminar.	Ralentis peu à peu à la fin.
+Usa un peso que controles en todo el recorrido.	Prends un poids contrôlé sur toute l'amplitude.
+Suelta el aire al hacer la fuerza.	Expire à l'effort.
+Baja más lento de lo que subes.	Descends plus lentement que tu ne montes.
+{} músculos en {}	{} muscles en {}
+Frente	Face
+Sin rango	Sans rang
+Todavía sin rango	Pas encore de rang
+Para llegar a {}	Pour atteindre {}
+series en 7 días	séries en 7 jours
+Nunca	Jamais
+Hace {} días	Il y a {} jours
+última vez	dernière fois
+Discos por lado	Disques par côté
+Peso total (kg)	Poids total (kg)
+Barra {} kg	Barre {} kg
+La barra sola ya pesa {} kg.	La barre seule pèse {} kg.
+Solo la barra.	Juste la barre.
+{} de {}	{} sur {}
+ kg en cada lado	 kg de chaque côté
+Con estos discos llegas a {} kg.	Avec ces disques tu arrives à {} kg.
+Máquina	Machine
+Polea	Poulie
+Smith	Smith
+Banda	Élastique
+Balón	Médecine-ball
+Pelota	Ballon
+Entreno para hoy	Séance pour aujourd'hui
+Marqué tus músculos más atrasados. Cámbialos si quieres.	J'ai coché tes muscles les plus en retard. Change si tu veux.
+Con qué cuentas	Ce que tu as
+Tiempo	Temps
+Armar entreno	Composer la séance
+No hay ejercicios para eso con ese equipo. Marca más equipo u otros músculos.	Aucun exercice avec ce matériel. Ajoute du matériel ou d'autres muscles.
+{} × {}{} · descanso {}	{} × {}{} · repos {}
+Guardada en tus rutinas	Ajoutée à tes routines
+Ejercicio nuevo	Nouvel exercice
+Editar ejercicio	Modifier l'exercice
+Músculos (el primero que marques es el principal)	Muscles (le premier coché est le principal)
+Equipo	Matériel
+Qué se anota	Ce qu'on note
+{}. No se puede cambiar porque ya tienes series guardadas.	{}. Impossible à changer : des séries sont déjà enregistrées.
+Queda en tu historial y suma series, pero no da rango: no existe una marca de élite con qué compararlo.	Il reste dans ton historique et compte des séries, sans rang : aucune marque d'élite pour comparer.
+Eliminar ejercicio	Supprimer l'exercice
+Sale de la lista y de tus rutinas. Los entrenos que ya hiciste se conservan.	Il quitte la liste et tes routines. Les séances faites sont gardées.
+Kilos y reps	Kilos et reps
+Reps	Reps
+Segundos	Secondes
+Minutos	Minutes
+Lun	Lun
+Mié	Mer
+Jue	Jeu
+Vie	Ven
+Sáb	Sam
+Dom	Dim
+{} reps + {} kg	{} reps + {} kg
+{} reps	{} reps
+Cómo se hace	Comment faire
+Este ejercicio suma series y volumen, pero no da rango: no hay una marca de élite confiable con qué compararlo.	Cet exercice compte séries et volume, sans rang : aucune marque d'élite fiable.
+Todavía sin marcas	Pas encore de marques
+Haz una serie y aquí verás tu rango y tu avance.	Fais une série et tu verras ici ton rang et tes progrès.
+Mejor serie: {}	Meilleure série : {}
+Máximo estimado a una repetición: {} kg	Max estimé sur une répétition : {} kg
+Sin permiso de Bluetooth no se puede leer tu pulso	Sans autorisation Bluetooth, impossible de lire ton pouls
+Agrega ejercicios	Ajoute des exercices
+Superserie con el anterior	Superset avec le précédent
+pasa a una versión más difícil	passe à une version plus dure
+sube el peso	augmente le poids
+Busca {} repeticiones. Al llegar al tope en todas, {}.	Vise {} répétitions. Au maximum partout, {}.
+Serie	Série
+kg por mano	kg par main
+Tipo y esfuerzo de la serie	Type et effort de la série
+{}, serie {}, kilos	{}, série {}, kilos
+{}, serie {}, repeticiones	{}, série {}, répétitions
+Marcar serie {} de {}	Valider la série {} de {}
+Hecha	Faite
+Agregar serie de {}	Ajouter une série de {}
+Quitar última serie de {}	Retirer la dernière série de {}
+Qué discos poner	Quels disques mettre
+Volver sin terminar	Revenir sans finir
+{} · {} de {} series	{} · {} sur {} séries
+Opciones del entreno	Options de la séance
+{} latidos por minuto	{} battements par minute
+Buscando tu banda de pulso…	Recherche de ta ceinture cardio…
+Enciende el Bluetooth y toca aquí	Active le Bluetooth et touche ici
+Conectando…	Connexion…
+Entrenan contigo	S'entraînent avec toi
+Primera vez	Première fois
+Antes: 	Avant : 
+Ir a {}	Aller à {}
+Completo	Terminé
+Agregar ejercicios	Ajouter des exercices
+Primera vez. Para antes de perder la técnica.	Première fois. Arrête avant de perdre la technique.
+Primera vez. Empieza con un peso cómodo.	Première fois. Commence avec un poids confortable.
+La última vez: 	La dernière fois : 
+Técnica	Technique
+Cambiar	Changer
+Ya terminaste este ejercicio	Exercice terminé
+Descanso {}	Repos {}
+Nota	Note
+Ver nota	Voir la note
+Anterior	Précédent
+Siguiente	Suivant
+Agrega ejercicios conforme los vayas haciendo.	Ajoute les exercices au fur et à mesure.
+Descanso entre series	Repos entre les séries
+¿Terminar ya?	Terminer maintenant ?
+queda 1 serie	reste 1 série
+quedan {} series	restent {} séries
+Te {} sin marcar. Solo se guardan las hechas.	{} non cochée(s). Seules les séries faites sont enregistrées.
+Ver un ejercicio a la vez	Un exercice à la fois
+Ver todos en una lista	Tout voir en liste
+Conectar banda de pulso	Connecter la ceinture cardio
+Desconectar el pulso	Déconnecter le pouls
+Descartar entreno	Abandonner la séance
+Tipo	Type
+Normal	Normal
+Calentamiento	Échauffement
+Al fallo	À l'échec
+Descendente	Dégressive
+Esfuerzo (RPE)	Effort (RPE)
+Te quedaban 4 o más repeticiones	Il te restait 4 répétitions ou plus
+Te quedaban 3	Il t'en restait 3
+Te quedaban 2	Il t'en restait 2
+Te quedaba 1	Il t'en restait 1
+No salía ni una más	Pas une de plus
+Cuántas repeticiones te quedaban: 10 es el máximo posible.	Combien de répétitions il te restait : 10 est le maximum.
+Las de calentamiento no cuentan para rangos ni volumen.	L'échauffement ne compte ni pour les rangs ni pour le volume.
+Nota para este ejercicio	Note pour cet exercice
+Separar de la superserie	Séparer du superset
+Cambiar por otro	Remplacer par un autre
+Ver historial y técnica	Voir historique et technique
+Quitar del entreno	Retirer de la séance
+¿Descartar este entreno?	Abandonner cette séance ?
+Se pierden las {} series que marcaste.	Tu perds les {} séries validées.
+Descartar	Abandonner
+Descansa	Repose-toi
+Te aviso con una campana.	Une cloche te préviendra.
+15 segundos más	15 secondes de plus
+Saltar descanso	Passer le repos
+Entreno terminado	Séance terminée
+Subiste a {}	Tu passes {}
+Sigues en {}	Tu restes {}
+Series	Séries
+Volumen	Volume
+Pulso medio	Pouls moyen
+Récords	Records
+Para recuperarte	Pour récupérer
+Guardar como rutina	Enregistrer comme routine
+Cuerpo de frente	Corps de face
+Cuerpo de espaldas	Corps de dos
+Tus rangos	Tes rangs
+Lo que más te sube la simetría	Ce qui améliore le plus ta symétrie
+Trabaja {}: es tu punto más bajo.	Travaille {} : c'est ton point faible.
+Sin entrenar	Non entraîné
+La escalera	L'échelle
+El porcentaje compara tu mejor serie con una marca de élite para tu peso y sexo. Simétrico pide casi todo en élite y parejo.	Le pourcentage compare ta meilleure série à une marque d'élite pour ton poids et ton sexe. Symétrique exige presque tout au niveau élite et équilibré.
+Lista importada	Liste importée
+Lista privada o borrada	Liste privée ou supprimée
+Lista de Deezer	Liste Deezer
+Enlace desconocido	Lien inconnu
+Spotify cambió su página	Spotify a changé sa page
+Lista de Spotify	Liste Spotify
+No se pudo leer ese archivo	Impossible de lire ce fichier
+Lista	Liste
+Importar lista	Importer une liste
+Pega el enlace de una lista pública de Spotify, YouTube, Deezer, SoundCloud o Bandcamp.	Colle le lien d'une liste publique Spotify, YouTube, Deezer, SoundCloud ou Bandcamp.
+Enlace o lista de temas	Lien ou liste de titres
+Pegar	Coller
+No has copiado nada todavía	Rien n'est copié
+Archivo CSV	Fichier CSV
+Ver temas	Voir les titres
+Spotify y Deezer dan los nombres. El audio se busca en YouTube Music cuando le das play.	Spotify et Deezer donnent les noms. L'audio est cherché sur YouTube Music à la lecture.
+Spotify muestra hasta unos 100 temas por enlace. Para listas más largas, exporta un CSV y ábrelo aquí.	Spotify montre environ 100 titres par lien. Pour plus, exporte un CSV et ouvre-le ici.
+También sirve texto: un tema por línea, «Artista - Título».	Le texte marche aussi : un titre par ligne, « Artiste - Titre ».
+Playlists hechas	Playlists prêtes
+Ver las {}	Voir les {}
+Toca una para ver sus temas, o agrégala con +.	Touche-en une pour voir ses titres, ou ajoute-la avec +.
+«{}» en tus listas	« {} » dans tes listes
+Oído fino	Oreille fine
+Escucha {} horas de música	Écoute {} heures de musique
+Sin silencio	Jamais silencieux
+Escucha {} días seguidos	Écoute {} jours d'affilée
+Buen gusto	Bon goût
+Marca {} canciones favoritas	Marque {} chansons favorites
+DJ propio	Ton propre DJ
+Crea {} listas	Crée {} listes
+Plato anotado	Assiette notée
+Registra comidas {} días	Note tes repas {} jours
+Constancia en la mesa	Régulier à table
+Registra {} días seguidos	Note {} jours d'affilée
+Bien hidratado	Bien hydraté
+Llega a tu meta de agua {} días	Atteins ton objectif d'eau {} jours
+Paciencia	Patience
+Completa {} ayunos	Termine {} jeûnes
+Presente	Présent
+Termina {} entrenos	Termine {} séances
+Una más	Encore une
+Completa {} series	Termine {} séries
+Toneladas	Tonnes
+Levanta {} toneladas en total	Soulève {} tonnes au total
+Levanta {} kg en banca	Développe {} kg couché
+Levanta {} kg en sentadilla	Squatte {} kg
+Levanta {} kg del suelo	Soulève {} kg du sol
+Coleccionista de trucos	Collectionneur de figures
+Consigue {} habilidades completas	Réussis {} figures complètes
+Diario de sueño	Journal de sommeil
+Anota {} noches	Note {} nuits
+Descanso completo	Repos complet
+Llega a tu meta de sueño {} noches	Atteins ton objectif de sommeil {} nuits
+Enfoque total	Concentration totale
+Concéntrate {} horas en total	Concentre-toi {} heures au total
+Ya es costumbre	C'est une habitude
+Cumple un hábito {} días seguidos	Tiens une habitude {} jours d'affilée
+Pendientes en cero	Plus rien à faire
+Termina {} tareas	Termine {} tâches
+Misión cumplida	Mission accomplie
+Cumple {} misiones del día	Remplis {} missions du jour
+Subiendo	En progression
+Llega al nivel {}	Atteins le niveau {}
+Día completo	Journée complète
+Consigue {} días con todas tus misiones	Réussis {} jours avec toutes les missions
+Logro de {}: {}	Succès {} : {}
+Conseguiste {} logros. Míralos en tu perfil	Tu as obtenu {} succès. Vois-les dans ton profil
+Logros	Succès
+{} medallas	{} médailles
+de {}	sur {}
+Cada logro tiene cinco medallas: cobre, hierro, oro, diamante y netherita. Una vez ganadas no se pierden.	Chaque succès a cinq médailles : cuivre, fer, or, diamant et netherite. Une fois gagnées, elles restent.
+Estás cerca	Tu y es presque
+En toda la app	Dans toute l'app
+Tu foto	Ta photo
+Editar perfil	Modifier le profil
+Tu perfil	Ton profil
+Nivel {}	Niveau {}
+Poner mi foto	Mettre ma photo
+Cambiar foto	Changer la photo
+La foto se queda en este celular. Tus amigos ven solo tu nombre.	La photo reste sur ce téléphone. Tes amis ne voient que ton nom.
+Tu nombre	Ton nom
+Tu frase (opcional)	Ta phrase (facultatif)
+Color de tu tarjeta	Couleur de ta carte
+Color {}	Couleur {}
+Sin foto, usa un mineral o tu inicial	Sans photo, utilise un minéral ou ton initiale
+Inicial	Initiale
+Medallas que luces (hasta tres)	Médailles affichées (trois max.)
+Música	Musique
+Perfil	Profil
+Tu peso de hoy	Ton poids du jour
+Escribe tu peso en kilos, por ejemplo 72,5	Saisis ton poids en kilos, ex. 72,5
+Hola, {}	Salut, {}
+Buenas tardes	Bon après-midi
+Buenas noches	Bonsoir
+Personalizar	Personnaliser
+Listo por hoy. Tu racha está a salvo.	C'est bon pour aujourd'hui. Ta série est sauve.
+Día completo. Tus {} rachas están a salvo.	Journée complète. Tes {} séries sont sauves.
+Hoy todavía no registras nada.	Rien de noté aujourd'hui.
+Vas {} de {} hoy.	{} sur {} aujourd'hui.
+Foco	Focus
+{} ml de agua hoy	{} ml d'eau aujourd'hui
+Respirar	Respirer
+Resumen	Bilan
+En curso	En cours
+Arma tu rutina	Crée ta routine
+Día de descanso	Jour de repos
+{} · {} series	{} · {} séries
+Seguir entrenando	Continuer la séance
+  de {} kcal	  sur {} kcal
+Pon tu primera canción	Mets ta première chanson
+Búscala en YouTube, SoundCloud o Bandcamp, o importa las tuyas.	Cherche sur YouTube, SoundCloud ou Bandcamp, ou importe les tiennes.
+Lo que escuchas	Ce que tu écoutes
+Minutos escuchados	Minutes écoutées
+Lo que más pones	Ce que tu passes le plus
+Aún no hay nada	Rien pour l'instant
+Aparecerá conforme escuches.	Ça apparaîtra au fil de l'écoute.
+{} · {} min · {} series	{} · {} min · {} séries
+ · {} lpm	 · {} bpm
+Eliminar entreno	Supprimer la séance
+¿Eliminar este entreno?	Supprimer cette séance ?
+Tus rangos y récords se recalculan sin él.	Rangs et records sont recalculés sans elle.
+Mes anterior	Mois précédent
+Mes siguiente	Mois suivant
+Neón verde	Néon vert
+Blanco y negro	Noir et blanc
+Neón amarillo	Néon jaune
+Neón azul	Néon bleu
+Neón rosa	Néon rose
+Neón morado	Néon violet
+Neón naranja	Néon orange
+Fruta 3D	Fruit 3D
+Ecualizador	Égaliseur
+Manzana	Pomme
+Audífonos	Casque
+Disco cítrico	Disque agrume
+Pixel	Pixel
+Respaldo guardado	Sauvegarde enregistrée
+Ajustes	Réglages
+Tu nombre (lo ven tus amigos)	Ton nom (visible par tes amis)
+Tu cuenta	Ton compte
+Qué usas en Mendofy	Ce que tu utilises dans Mendofy
+Tema, colores, icono, letra y orden	Thème, couleurs, icône, police et ordre
+Sonido y reproducción	Son et lecture
+Fundido, ecualizador, calidad y gestos	Fondu, égaliseur, qualité et gestes
+Sesión privada	Session privée
+Lo que oigas no entra en tu historial ni en tus mezclas.	Ce que tu écoutes n'entre ni dans l'historique ni dans les mix.
+Descargar en MP3	Télécharger en MP3
+Apagado guarda el audio original, que pesa menos.	Désactivé garde l'audio d'origine, plus léger.
+Descargar solo con wifi	Télécharger en Wi-Fi seulement
+Avisos	Notifications
+Registrar comidas	Noter les repas
+Días de gym	Jours de salle
+Hora de entrenar	Heure de la séance
+Racha en peligro	Série en danger
+A las 9:15 p. m., solo si falta algo.	À 21 h 15, seulement s'il manque quelque chose.
+Tomar agua	Boire de l'eau
+Cada dos horas de 10 a. m. a 8 p. m., hasta llegar a tu meta.	Toutes les deux heures de 10 h à 20 h, jusqu'à l'objectif.
+Hora de dormir	Heure du coucher
+Media hora antes de acostarte.	Une demi-heure avant le coucher.
+Anotar cómo dormiste	Noter ton sommeil
+Una hora después de levantarte, si aún no lo hiciste.	Une heure après le réveil, si ce n'est pas fait.
+Hábitos pendientes	Habitudes à faire
+Una vez al día, solo si te falta alguno.	Une fois par jour, s'il en manque.
+Hora de los hábitos	Heure des habitudes
+Resumen de la semana	Bilan de la semaine
+Los domingos a las 6 p. m.	Le dimanche à 18 h.
+Recordatorios al día, como máximo	Rappels par jour, maximum
+Pocos: 2	Peu : 2
+Normal: 4	Normal : 4
+Varios: 6	Plusieurs : 6
+Llegan con al menos 90 minutos entre uno y otro, y ninguno mientras duermes, entrenas o te concentras.	Au moins 90 minutes d'écart, et aucun quand tu dors, t'entraînes ou te concentres.
+De los podcasts que sigues.	Des podcasts que tu suis.
+Sonidos	Sons
+Vibración	Vibration
+Copia en un archivo	Copie dans un fichier
+Respaldar	Sauvegarder
+Restaurar	Restaurer
+El respaldo lleva listas, comidas, rutinas y ajustes. Los archivos de audio se descargan de nuevo.	La sauvegarde contient listes, repas, routines et réglages. L'audio est retéléchargé.
+Desarrollado por MendozApps	Développé par MendozApps
+Alimentos: Tablas Peruanas (CENAN) y Open Food Facts (ODbL). Letras: LRCLIB. Podcasts: RSS de cada programa y directorio de Apple. Fotos: free-exercise-db. Audio: NewPipe Extractor (GPLv3). Iconos: Lucide (ISC). Calistenia y ambientes: hechos para Mendofy.	Aliments : Tables péruviennes (CENAN) et Open Food Facts (ODbL). Paroles : LRCLIB. Podcasts : RSS de chaque émission et annuaire Apple. Photos : free-exercise-db. Audio : NewPipe Extractor (GPLv3). Icônes : Lucide (ISC). Callisthénie et ambiances : créées pour Mendofy.
+¿Restaurar este respaldo?	Restaurer cette sauvegarde ?
+Reemplaza tus comidas, rutinas, listas y ajustes actuales.	Remplace tes repas, routines, listes et réglages actuels.
+Datos restaurados	Données restaurées
+Ese archivo no es un respaldo de Mendofy. No se cambió nada.	Ce fichier n'est pas une sauvegarde Mendofy. Rien n'a changé.
+Del celular	Du téléphone
+Color propio del tema	Couleur du thème
+Elegir color	Choisir une couleur
+Tono del color	Teinte
+Cancelar	Annuler
+Atrás	Retour
+  {} de {}	  {} sur {}
+Música, comida, gym, sueño y enfoque en un solo lugar. Usa solo lo que quieras.	Musique, repas, gym, sommeil et concentration au même endroit. N'utilise que ce que tu veux.
+¿Cómo te llamas?	Comment t'appelles-tu ?
+¿Qué vas a usar?	Que vas-tu utiliser ?
+Toca para encender o apagar. Puede ser una sola o las cinco, y lo cambias cuando quieras en Ajustes.	Touche pour activer ou non. Une seule ou les cinq, modifiable dans Réglages.
+Elige tu estilo	Choisis ton style
+Sobre ti	À propos de toi
+Con esto se calculan tus rangos.	Sert à calculer tes rangs.
+Tus comidas	Tes repas
+¿A qué hora comes? Te aviso solo si todavía no anotaste.	À quelle heure manges-tu ? Je te préviens seulement si ce n'est pas noté.
+Avisarme para anotar	Me rappeler de noter
+Agua al día	Eau par jour
+Mililitros	Millilitres
+Recordarme tomar agua	Me rappeler de boire
+Cada dos horas, de día.	Toutes les deux heures, le jour.
+Tu sueño	Ton sommeil
+Con esto te digo a qué hora acostarte.	Pour te dire à quelle heure te coucher.
+Me levanto a las	Je me lève à
+Quiero dormir {}	Je veux dormir {}
+Horas de sueño	Heures de sommeil
+Acuéstate a las {}	Couche-toi à {}
+Avisarme para ir a dormir	Me rappeler d'aller dormir
+Media hora antes.	Une demi-heure avant.
+Tu enfoque	Ta concentration
+Elige uno o dos hábitos para empezar. Los marcas con un toque cada día.	Choisis une ou deux habitudes. Coche-les d'une touche chaque jour.
+¿Cuánto quieres concentrarte al día?	Combien de temps veux-tu te concentrer par jour ?
+Tu música	Ta musique
+Suena aunque salgas de la app o apagues la pantalla.	Continue même hors de l'app ou écran éteint.
+Calidad con datos móviles	Qualité en données mobiles
+Ahorro	Économie
+Alta	Haute
+Seguir con canciones parecidas	Continuer avec des titres similaires
+Solo si pones una canción suelta.	Seulement pour une chanson seule.
+Minutos de música al día	Minutes de musique par jour
+¿Dónde entrenas y con qué?	Où t'entraînes-tu et avec quoi ?
+Con esto se arma tu plan B: calistenia para el día que no llegues al gym.	Pour ton plan B : callisthénie quand tu ne vas pas à la salle.
+Avisarme los días de entreno	Me prévenir les jours de séance
+A qué hora entrenas	À quelle heure tu t'entraînes
+Tu gym, a tu manera	Ta salle, à ta façon
+Arma tus rutinas o parte de un programa hecho. En el paso que sigue cambias lo que quieras.	Crée tes routines ou pars d'un programme. À l'étape suivante, tu changes ce que tu veux.
+Crear mis propias rutinas	Créer mes propres routines
+O empieza con un programa	Ou commence par un programme
+¿Cuántos días puedes entrenar por semana?	Combien de jours par semaine peux-tu t'entraîner ?
+Tus rutinas	Tes routines
+Toca una rutina para cambiar sus ejercicios, series, descansos y días.	Touche une routine pour changer exercices, séries, repos et jours.
+Decidir después	Décider plus tard
+Entrar sin rutinas	Continuer sans routine
+Solo calorías	Calories seulement
+Nombre (opcional)	Nom (facultatif)
+Prot. g	Prot. g
+Carb. g	Gluc. g
+Grasa g	Lip. g
+Según tus macros son {} kcal.	D'après tes macros : {} kcal.
+Calorías rápidas	Calories rapides
+Este día no tiene comidas. Anota algo y desde aquí lo repites en otros.	Ce jour n'a pas de repas. Note quelque chose pour le répéter ailleurs.
+Repetir estas comidas en	Répéter ces repas le
+Copiar	Copier
+día	jour
+Copiado a {}	Copié vers {}
+Compartir este día	Partager ce jour
+{}: {} kcal · P {} g · C {} g · G {} g\n	{} : {} kcal · P {} g · G {} g · L {} g\n
+Quitar lo planeado que no comiste	Retirer le prévu non mangé
+Prepárate	Prépare-toi
+Terminaste	C'est fini
+Trabaja	Travaille
+Boxeo	Boxe
+Plancha	Planche
+Trabajo (s)	Travail (s)
+Descanso (s)	Repos (s)
+Rondas	Tours
+Dura {} con los 10 segundos para prepararte.	Dure {} avec 10 secondes de préparation.
+Ronda {} de {}	Tour {} sur {}
+Volver a empezar	Recommencer
+Deja esta hoja abierta: la pantalla no se apaga mientras corre.	Garde cette feuille ouverte : l'écran reste allumé.
+Elige el ejercicio	Choisis l'exercice
+Tu máximo	Ton max
+Buscar ejercicio	Chercher un exercice
+Tu mejor serie: {}	Ta meilleure série : {}
+Sin registros todavía	Pas encore de données
+Pon una serie que hayas hecho hasta casi no poder más.	Entre une série faite presque à l'échec.
+Lastre (kg)	Lest (kg)
+Repeticiones	Répétitions
+con ayuda	avec aide
+tu peso	ton poids
+de lastre, una sola vez	de lest, une seule fois
+una sola vez	une seule fois
+Es tu máximo de verdad.	C'est ton vrai max.
+Entre {} y {}. Con más de 12 repeticiones es poco preciso: prueba con más peso.	Entre {} et {}. Au-delà de 12 répétitions c'est peu précis : essaie plus lourd.
+Lo normal es que esté entre {} y {}.	Normalement entre {} et {}.
+Cuánto poner según las repeticiones	Combien mettre selon les répétitions
+fuerza y músculo	force et muscle
+músculo	muscle
+{} rep.	{} rép.
+Son pesos al límite. Para tus series normales deja 1 o 2 repeticiones sin hacer.	Ce sont des charges limites. En série normale, garde 1 ou 2 répétitions.
+Calentamiento antes de {} kg	Échauffement avant {} kg
+Aquí el máximo se mide en {}, no en kilos. Haz una serie hasta que ya no salga otra con buena forma.	Ici le max se mesure en {}, pas en kilos. Fais une série jusqu'à perdre la bonne forme.
+Aquí el máximo es el tiempo que aguantas con buena forma.	Ici le max est le temps tenu avec une bonne forme.
+Para subir tu marca	Pour améliorer ta marque
+Haz 4 series de {} a {} {}, con dos minutos de descanso.	Fais 4 séries de {} à {} {}, avec deux minutes de repos.
+Próxima meta: {} {}.	Prochain objectif : {} {}.
+De dónde sale	D'où ça vient
+Tabla de {}. Estudio de 2024 con 7289 personas, en PubMed.	Table de {}. Étude de 2024 sur 7289 personnes, sur PubMed.
+día entrenado	jour entraîné
+días entrenados	jours entraînés
+, entrenado	, entraîné
+Tus récords	Tes records
+Aparecen al terminar tu primer entreno.	Ils apparaissent après ta première séance.
+Ver menos	Voir moins
+Hombros	Épaules
+Trapecio	Trapèzes
+Bíceps	Biceps
+Tríceps	Triceps
+Antebrazo	Avant-bras
+Abdomen	Abdos
+Oblicuos	Obliques
+Lumbar	Lombaires
+Glúteos	Fessiers
+Cuádriceps	Quadriceps
+Femorales	Ischios
+Aductores	Adducteurs
+Pantorrillas	Mollets
+press de banca	développé couché
+prensa de piernas	presse à cuisses
+Carbón	Charbon
+Cobre	Cuivre
+Hierro	Fer
+Oro	Or
+Redstone	Redstone
+Lapislázuli	Lapis-lazuli
+Esmeralda	Émeraude
+Diamante	Diamant
+Netherita	Netherite
+Simétrico	Symétrique
+Luna nueva	Nouvelle lune
+Luna creciente	Premier croissant
+Cuarto creciente	Premier quartier
+Gibosa creciente	Gibbeuse croissante
+Luna llena	Pleine lune
+Gibosa menguante	Gibbeuse décroissante
+Cuarto menguante	Dernier quartier
+Luna menguante	Dernier croissant
+Playlist importada	Playlist importée
+Importando {}…	Importation de {}…
+{} canciones importadas	{} chansons importées
+{} importadas; {} no eran audio	{} importées ; {} n'étaient pas de l'audio
+Buscar	Chercher
+Sin conexión o la fuente no responde.	Pas de connexion ou la source ne répond pas.
+Esta fuente no contestó bien. Prueba con otra.	Cette source a mal répondu. Essaie une autre.
+Inicio	Accueil
+Playlists	Playlists
+Canción, artista o enlace	Chanson, artiste ou lien
+Buscaste antes	Recherches récentes
+Borrar	Effacer
+Prueba con	Essaie
+Cumbia peruana	Cumbia péruvienne
+Rock en español	Rock en espagnol
+Reguetón	Reggaeton
+Phonk para entrenar	Phonk pour s'entraîner
+Electrónica	Électronique
+En tu biblioteca	Dans ta bibliothèque
+Lo descargado sigue sonando sin internet.	Les téléchargements marchent hors ligne.
+Nada con ese nombre	Rien à ce nom
+Cambia de fuente o escribe también el artista.	Change de source ou ajoute l'artiste.
+Guardar todo como playlist	Tout enregistrer en playlist
+Playlist guardada	Playlist enregistrée
+{} · {} temas	{} · {} titres
+Descargadas	Téléchargées
+suenan sin internet	écoutables hors ligne
+Mis playlists	Mes playlists
+Ver todas	Tout voir
+Crear playlist	Créer une playlist
+Hecho para ti	Fait pour toi
+Redescubre	Redécouvre
+Historial	Historique
+Mix de {}	Mix {}
+Búscala, trae tus playlists de Spotify o empieza con una hecha.	Cherche, importe tes playlists Spotify ou commence avec une prête.
+Mezclar	Mélanger
+Tu biblioteca está vacía	Ta bibliothèque est vide
+Mis playlists ({})	Mes playlists ({})
+Todavía no tienes playlists	Pas encore de playlists
+Crea una, importa las tuyas de Spotify o YouTube, o agrega una hecha.	Crées-en une, importe de Spotify ou YouTube, ou ajoute-en une prête.
+Mi música	Ma musique
+Favoritas	Favoris
+Todas las canciones	Toutes les chansons
+Mis MP3	Mes MP3
+Código	Code
+Nueva playlist	Nouvelle playlist
+ · compartida	 · partagée
+Reproducir {}	Lire {}
+Con código	Avec un code
+Escanear QR	Scanner un QR
+¿Para qué te dieron el código?	À quoi sert ce code ?
+Es una jam	C'est une jam
+Es una playlist	C'est une playlist
+Los temas llegan cuando un amigo tenga la app abierta	Les titres arrivent quand un ami a l'app ouverte
+Sonará después	Lu ensuite
+En el celular	Sur le téléphone
+De qué trata	De quoi ça parle
+Ver el programa	Voir l'émission
+Marcar como no escuchado	Marquer non écouté
+Marcar como escuchado	Marquer écouté
+Poner después de este	Lire après celui-ci
+Agregar al final de la cola	Ajouter à la fin de la file
+Agregar a una playlist	Ajouter à une playlist
+Borrar la descarga	Supprimer le téléchargement
+Descargar	Télécharger
+Descargando…	Téléchargement…
+Quitar de favoritas	Retirer des favoris
+Agregar a favoritas	Ajouter aux favoris
+Poner después de esta	Lire après celle-ci
+Cancelar la descarga	Annuler le téléchargement
+Descargar y agregar a una playlist	Télécharger et ajouter à une playlist
+Volver a ponerla en mezclas	Remettre dans les mix
+No ponerla en mezclas	Exclure des mix
+Guardar en la biblioteca	Enregistrer dans la bibliothèque
+Editar nombre, artista y portada	Modifier nom, artiste et pochette
+Buscarla en SoundCloud para descargar	La chercher sur SoundCloud pour télécharger
+Ver a {}	Voir {}
+Radio de parecidas	Radio de titres similaires
+Subir en la playlist	Monter dans la playlist
+Quitar de la playlist	Retirer de la playlist
+Eliminar de la biblioteca	Supprimer de la bibliothèque
+Se borra la copia que guarda Mendofy. Tu archivo original no se toca.	La copie de Mendofy est supprimée. Ton fichier original reste.
+Se quita de tu biblioteca y se borra su descarga.	Elle quitte ta bibliothèque et son téléchargement est supprimé.
+Playlist creada. Descargando…	Playlist créée. Téléchargement…
+Playlist creada	Playlist créée
+Descargar y guardar en…	Télécharger et ranger dans…
+Agregar a…	Ajouter à…
+Solo descargar	Télécharger seulement
+Crear playlist nueva	Créer une nouvelle playlist
+Descargando para {}	Téléchargement pour {}
+Editar canción	Modifier la chanson
+Cambiar portada	Changer la pochette
+Artista	Artiste
+{} no eran audio	{} n'étaient pas de l'audio
+Compartir playlist	Partager la playlist
+Aquí no hay nada todavía	Rien ici pour l'instant
+Toca la flecha hacia abajo junto a una canción para guardarla en el celular.	Touche la flèche vers le bas d'une chanson pour la garder sur le téléphone.
+Busca una canción, mantenla presionada y agrégala.	Cherche une chanson, reste appuyé et ajoute-la.
+Reproducir	Lire
+Mezcla inteligente	Mélange intelligent
+Buscar aquí	Chercher ici
+Tu orden	Ton ordre
+Título	Titre
+Duración	Durée
+{} · la puso {}	{} · ajouté par {}
+Playlist compartida	Playlist partagée
+Quien tenga este código ve la playlist, agrega y quita temas.	Qui a ce code voit la playlist, ajoute et retire des titres.
+Únete a mi playlist «{}» en Mendofy: Música → Playlists → Código\n{}	Rejoins ma playlist « {} » sur Mendofy : Musique → Playlists → Code\n{}
+Agregar MP3 del celular	Ajouter des MP3 du téléphone
+Poner en una carpeta	Mettre dans un dossier
+Carpeta: {}	Dossier : {}
+Sumar los temas de otra playlist	Ajouter les titres d'une autre playlist
+Quitar repetidas	Retirer les doublons
+No hay repetidas	Aucun doublon
+Se quitaron {}	{} retirées
+Compartir como texto	Partager en texte
+Eliminar playlist	Supprimer la playlist
+Sumar a {}	Ajouter à {}
+Se sumaron {}	{} ajoutées
+Carpeta	Dossier
+Carpeta nueva	Nouveau dossier
+Sacar de la carpeta	Sortir du dossier
+Las canciones se quedan en tu biblioteca.	Les chansons restent dans ta bibliothèque.
+ Tus amigos conservan su copia.	 Tes amis gardent leur copie.
+No se pudo abrir la playlist	Impossible d'ouvrir la playlist
+Puede ser privada, o no hay conexión.	Elle est peut-être privée, ou pas de connexion.
+Sin temas	Aucun titre
+Revisa que la playlist sea pública o que haya un tema por línea.	Vérifie que la playlist est publique ou qu'il y a un titre par ligne.
+. Spotify solo muestra los primeros; para el resto usa un CSV.	. Spotify ne montre que les premiers ; utilise un CSV pour le reste.
+Guardada en tus playlists	Ajoutée à tes playlists
+Escuchen o vean lo mismo a la vez. Todos pueden pausar, cambiar y agregar.	Écoutez ou regardez la même chose en même temps. Tous peuvent mettre en pause, changer et ajouter.
+A distancia	À distance
+Por internet, cada uno donde esté.	Par internet, chacun où il est.
+Crear una jam	Créer une jam
+Entrar con código	Entrer avec un code
+Mis amigos	Mes amis
+Jam cercana	Jam à proximité
+Esperando a tus amigos	En attente de tes amis
+Sincronizados	Synchronisés
+Ajustando {} ms	Ajustement {} ms
+Mostrar código	Afficher le code
+Salir	Quitter
+Ver el video juntos	Regarder la vidéo ensemble
+Se abre en el reproductor de YouTube y avanza igual para todos.	S'ouvre dans le lecteur YouTube, en synchro pour tous.
+Buscar video	Chercher une vidéo
+Abrir sala	Ouvrir la salle
+Chat	Chat
+Suenan las canciones descargadas o importadas. A quien le falte una, se la pasa el otro celular mientras dura la jam. Con parlantes Bluetooth puede haber un pequeño eco.	On entend les chansons téléchargées ou importées. S'il en manque une, l'autre téléphone la prête pendant la jam. Les enceintes Bluetooth peuvent créer un léger écho.
+Cola	File d'attente
+La cola está vacía	La file est vide
+Pon una canción y suena para todos.	Mets une chanson, tout le monde l'entend.
+Invita a tu jam	Invite à ta jam
+Tu amigo entra en Música → Playlists → Código.	Ton ami va dans Musique → Playlists → Code.
+Entra a mi jam en Mendofy: Música → Biblioteca → Código\n{}	Rejoins ma jam sur Mendofy : Musique → Playlists → Code\n{}
+Sin ese permiso los celulares no se pueden encontrar	Sans cette autorisation, les téléphones ne se trouvent pas
+Cerca, sin internet	À proximité, sans internet
+Los celulares se conectan entre sí por Bluetooth y wifi. No gasta datos.	Les téléphones se connectent par Bluetooth et Wi-Fi. Sans données.
+Crear aquí	Créer ici
+Buscar una cerca	En chercher une proche
+Esperando que te acepten…	En attente d'acceptation…
+Buscando jams cerca…	Recherche de jams proches…
+Preparando…	Préparation…
+Jam de {}	Jam de {}
+Toca para entrar	Touche pour entrer
+{} quiere entrar	{} veut entrer
+Código {}. Debe verse igual en su celular.	Code {}. Il doit être identique sur son téléphone.
+Dejar entrar	Laisser entrer
+No	Non
+Código QR	Code QR
+Enviar código	Envoyer le code
+Guardar como playlist	Enregistrer en playlist
+Cola del {}	File du {}
+Vaciar	Vider
+Sugerida · {}	Suggérée · {}
+Subir {}	Monter {}
+Quitar de la cola	Retirer de la file
+Avance de la canción	Progression du titre
+Cargando…	Chargement…
+Abrir reproductor	Ouvrir le lecteur
+En jam · {}	En jam · {}
+Cerrar	Fermer
+Jam con {}	Jam avec {}
+Sonando	En lecture
+Opciones	Options
+10 segundos atrás	10 secondes en arrière
+10 segundos adelante	10 secondes en avant
+Suena desde YouTube. Deja esta pantalla abierta.	Lecture depuis YouTube. Garde cet écran ouvert.
+Atrás 15 segundos	Reculer de 15 secondes
+Aleatorio	Aléatoire
+En orden	Dans l'ordre
+En la jam suena en el orden de la cola	En jam, lecture dans l'ordre de la file
+Adelante 30 segundos	Avancer de 30 secondes
+Repetir	Répéter
+En una jam no se puede repetir	Pas de répétition en jam
+Elegir audífonos o parlante	Choisir casque ou enceinte
+Ver el video	Voir la vidéo
+Letra	Paroles
+Temporizador	Minuterie
+Velocidad y ecualizador	Vitesse et égaliseur
+Apagar la música en…	Éteindre la musique dans…
+Al terminar este episodio	À la fin de cet épisode
+Al terminar esta canción	À la fin de cette chanson
+Quitar temporizador	Retirer la minuterie
+Velocidad: {}×	Vitesse : {}×
+Velocidad	Vitesse
+Más opciones de sonido	Plus d'options de son
+Sin letra para este tema	Pas de paroles pour ce titre
+Corrige el nombre o el artista en Editar y vuelve a intentar.	Corrige le nom ou l'artiste dans Modifier et réessaie.
+Reproductor oficial: {}	Lecteur officiel : {}
+El dueño de este video solo deja verlo en YouTube	Le propriétaire limite cette vidéo à YouTube
+YouTube no pudo abrir este video ({})	YouTube n'a pas pu ouvrir cette vidéo ({})
+Descargando {} de {} · Detener	Téléchargement {} sur {} · Arrêter
+Playlist descargada	Playlist téléchargée
+Descargar toda la playlist	Télécharger toute la playlist
+Descargar la que falta	Télécharger la manquante
+Descargar las {} que faltan	Télécharger les {} manquantes
+Se descargan cuando haya wifi	Téléchargement dès qu'il y a du Wi-Fi
+Descargando {}	Téléchargement de {}
+Buscando temas parecidos…	Recherche de titres similaires…
+Sin sugerencias por ahora: van tus temas mezclados	Pas de suggestions : voici tes titres mélangés
+1 canción	1 chanson
+{} canciones	{} chansons
+Mensaje	Message
+Se llegó al límite de mensajes de hoy. La jam puede fallar hasta mañana.	Limite de messages atteinte. La jam peut échouer jusqu'à demain.
+Alguien	Quelqu'un
+En la jam cercana solo suenan las descargadas o importadas	En jam à proximité, seuls les titres téléchargés ou importés jouent
+Las canciones importadas del celular no se pueden compartir en la jam	Les chansons importées du téléphone ne se partagent pas en jam
+{} salió de la jam	{} a quitté la jam
+{} terminó la jam	{} a terminé la jam
+{} está en la jam	{} est dans la jam
+{} puso el video	{} a mis la vidéo
+{} dejó solo el audio	{} a laissé l'audio seul
+Lista compartida	Liste partagée
+Las canciones importadas solo se ven en tu celular	Les chansons importées ne se voient que sur ton téléphone
+Canciones, podcasts, listas y jams con amigos	Chansons, podcasts, listes et jams entre amis
+Calorías, macros, agua, recetas y ayuno	Calories, macros, eau, recettes et jeûne
+Rutinas, cargas, calistenia, récords y rangos	Routines, charges, callisthénie, records et rangs
+Tus noches, sonidos para dormir y respiración	Tes nuits, sons pour dormir et respiration
+Hábitos, tareas y tiempo de concentración	Habitudes, tâches et temps de concentration
+Encendida	Activée
+Apagada	Désactivée
+Deja al menos una encendida.	Garde-en au moins une.
+Lo que apagues se esconde de toda la app y no manda avisos. Tus datos quedan guardados por si vuelves.	Ce que tu désactives disparaît de l'app et n'envoie rien. Tes données sont gardées si tu reviens.
+{} h de música	{} h de musique
+{} días de comidas	{} jours de repas
+{} de {} medallas	{} médailles sur {}
+Editar mi perfil	Modifier mon profil
+Foto, frase, color y medallas	Photo, phrase, couleur et médailles
+Tema, colores, letra, barra y pantalla de inicio	Thème, couleurs, police, barre et accueil
+Rachas, listas y jams	Séries, listes et jams
+Compara tus rangos	Compare tes rangs
+solicitud pendiente	demande en attente
+solicitudes pendientes	demandes en attente
+Mis datos y metas	Mes données et objectifs
+Peso, objetivo, calorías y macros	Poids, objectif, calories et macros
+Peso, altura y edad	Poids, taille et âge
+Lo que hiciste, en un vistazo	Ce que tu as fait, en un coup d'œil
+Minutos y canciones más puestas	Minutes et chansons les plus jouées
+Avisos, sonidos, descargas y respaldo	Notifications, sons, téléchargements et sauvegarde
+Fijo	Fixe
+Oculto	Masqué
+Visible	Visible
+Volver a lo original	Rétablir l'original
+Tema	Thème
+Color	Couleur
+Forma	Forme
+Orden	Ordre
+Apps	Apps
+Toca uno y toda la app cambia al momento.	Touche-en un et toute l'app change aussitôt.
+Cambia un color sin tocar el resto del tema.	Change une couleur sans toucher au thème.
+Letra, bordes, movimiento e icono.	Police, coins, mouvement et icône.
+Decide qué se ve y en qué orden.	Décide quoi afficher et dans quel ordre.
+Detalles de cada app que usas.	Détails de chaque app utilisée.
+Todos	Tous
+Oscuros	Sombres
+Claros	Clairs
+Al azar	Au hasard
+Tema {}	Thème {}
+Temas especiales	Thèmes spéciaux
+Oro negro, Geoda y otros se canjean con tus minerales	Or noir, Géode et d'autres s'échangent contre tes minéraux
+Color principal	Couleur principale
+Color de cada app	Couleur de chaque app
+Tamaños	Tailles
+Tamaño de letra	Taille du texte
+Chica	Petite
+Grande	Grande
+Muy grande	Très grande
+Esquinas	Coins
+Del tema	Du thème
+Rectas	Droits
+Suaves	Doux
+Redondas	Ronds
+Muy redondas	Très ronds
+Espacio	Espace
+Compacto	Compact
+Amplio	Large
+Movimiento	Mouvement
+Vidrio de la barra	Verre de la barre
+Automático	Automatique
+Siempre	Toujours
+Apagado, más fluido	Désactivé, plus fluide
+Tu celular daba tirones con el vidrio, así que se apagó solo.	Ton téléphone saccadait avec le verre, il s'est donc coupé.
+En automático se apaga si la app nota tirones.	En automatique, il se coupe si l'app saccade.
+Efectos 3D	Effets 3D
+Cuerpo, minerales y luna que giran con el dedo, y cambio de app con profundidad.	Corps, minéraux et lune qui tournent au doigt, et changement d'app en profondeur.
+Disco de vinilo	Disque vinyle
+En el reproductor, la carátula gira como un disco de verdad.	Dans le lecteur, la pochette tourne comme un vrai disque.
+Animaciones entre pantallas	Animations entre écrans
+Icono de la app	Icône de l'app
+Barra de abajo	Barre du bas
+La app abre en	L'app s'ouvre sur
+Pantalla Hoy	Écran Aujourd'hui
+Durante el entreno	Pendant la séance
+Un ejercicio a la vez	Un exercice à la fois
+Todos en lista	Tous en liste
+Descanso por defecto	Repos par défaut
+Al agregar un ejercicio	À l'ajout d'un exercice
+Nombres de tus comidas	Noms de tes repas
+Comida {}	Repas {}
+Tu vaso, en ml	Ton verre, en ml
+Meta de agua, en ml	Objectif d'eau, en ml
+Minutos al día para llenar el anillo	Minutes par jour pour remplir l'anneau
+¿Volver al aspecto original?	Revenir à l'apparence d'origine ?
+Se reinician tema, colores, forma y orden. Tus canciones, comidas y rutinas no se tocan.	Thème, couleurs, forme et ordre sont réinitialisés. Chansons, repas et routines ne changent pas.
+Reiniciar	Réinitialiser
+Icono cambiado. En la pantalla de inicio puede tardar unos segundos.	Icône changée. Quelques secondes peuvent être nécessaires.
+De {} a {}	De {} à {}
+Menos {}	Moins {}
+Más {}	Plus {}
+Episodio	Épisode
+Eso no es un podcast	Ce n'est pas un podcast
+Sin episodios	Aucun épisode
+Podcasts populares	Podcasts populaires
+Podcast o enlace RSS	Podcast ou lien RSS
+No se pudo buscar	Recherche impossible
+Revisa tu conexión. Si pegaste un enlace, debe ser el RSS del programa.	Vérifie ta connexion. Un lien collé doit être le RSS de l'émission.
+Los exclusivos de una sola plataforma no aparecen.	Les exclusivités d'une plateforme n'apparaissent pas.
+A medias	En cours
+Los que sigues	Ceux que tu suis
+Para empezar	Pour commencer
+Descargados	Téléchargés
+Temas	Thèmes
+Ficción sonora	Fiction audio
+Terror	Horreur
+Crimen real	Faits divers
+Comedia	Comédie
+Historia	Histoire
+Ciencia	Science
+Fútbol	Football
+Fitness	Fitness
+Negocios	Business
+Noticias Perú	Actus du Pérou
+Inglés	Anglais
+Lo más escuchado en Perú	Les plus écoutés au Pérou
+quedan {} min	reste {} min
+Podcast	Podcast
+No se pudo abrir	Impossible d'ouvrir
+Revisa tu conexión. Lo descargado sigue en Podcasts.	Vérifie ta connexion. Les téléchargements restent dans Podcasts.
+Siguiendo	Suivi
+Te aviso cuando salga un episodio nuevo	Je te préviens au prochain épisode
+Continuar: {}	Continuer : {}
+Escuchar: {}	Écouter : {}
+Primero los antiguos	Les plus anciens d'abord
+Primero los nuevos	Les plus récents d'abord
+Todas	Toutes
+Temporada {}	Saison {}
+Buscar episodio	Chercher un épisode
+Descargar la temporada ({})	Télécharger la saison ({})
+Este episodio no trae notas.	Cet épisode n'a pas de notes.
+{} · {} días por semana · {} min	{} · {} jours par semaine · {} min
+{} días	{} jours
+Splits conocidos	Splits connus
+Con el mismo número de series por semana, dividir el cuerpo o entrenarlo completo da resultados parecidos (Ramos-Campo, 2024). Elige el que puedas cumplir.	À séries égales par semaine, diviser le corps ou tout travailler donne des résultats similaires (Ramos-Campo, 2024). Choisis celui que tu tiendras.
+Nada con esos filtros	Rien avec ces filtres
+Quita uno, o crea tu propia rutina.	Retires-en un, ou crée ta routine.
+{}: en tus rutinas	{} : dans tes routines
+Agregar a mis rutinas	Ajouter à mes routines
+Ya tienes rutinas con días	Tu as déjà des routines avec des jours
+Puedes pasar tu semana a este programa o guardarlo sin días para usarlo cuando quieras.	Tu peux passer ta semaine à ce programme ou l'enregistrer sans jours.
+Usarlo en mi semana	L'utiliser pour ma semaine
+Tus otras rutinas se conservan, sin días asignados.	Tes autres routines restent, sans jours.
+Solo guardarlo	L'enregistrer seulement
+Modificar {}	Modifier {}
+Empezar {}	Commencer {}
+Crear otra rutina	Créer une autre routine
+¿Salir sin guardar?	Quitter sans enregistrer ?
+Se pierden los cambios de esta rutina.	Les changements de cette routine seront perdus.
+Nueva rutina	Nouvelle routine
+Duplicar rutina	Dupliquer la routine
+Copia guardada junto a las demás	Copie enregistrée avec les autres
+Compartir rutina	Partager la routine
+Nombre (Pecho y tríceps, Pierna…)	Nom (Pectoraux et triceps, Jambes…)
+Días	Jours
+Elige tus ejercicios	Choisis tes exercices
+Marca todos los que quieras de una vez. Si falta alguno, créalo ahí mismo.	Coches-en autant que tu veux. S'il en manque un, crée-le sur place.
+Ver técnica	Voir la technique
+Reps, desde	Reps, de
+Rango {}	Plage {}
+Usar rango de reps	Utiliser une plage
+Hasta	À
+  Descanso	  Repos
+Sin calentamiento	Sans échauffement
+{} de calentamiento	{} d'échauffement
+Carpeta (opcional: Volumen, Verano…)	Dossier (facultatif : Volume, Été…)
+Música al empezar	Musique au début
+Ninguna	Aucune
+Ponle un nombre arriba para poder guardarla.	Donne-lui un nom ci-dessus pour l'enregistrer.
+Guardar rutina	Enregistrer la routine
+Nota (agarre, asiento, tempo…)	Note (prise, siège, tempo…)
+Ver técnica y marcas	Voir technique et marques
+Bajar un puesto	Descendre d'un rang
+Quitar de la rutina	Retirer de la routine
+Míos	Les miens
+Usados	Utilisés
+Crear ejercicio	Créer un exercice
+Busca por nombre, músculo o equipo	Cherche par nom, muscle ou matériel
+Todo el cuerpo	Tout le corps
+Ya está en la lista	Déjà dans la liste
+Editar {}	Modifier {}
+Ver técnica de {}	Voir la technique de {}
+No hay ninguno así.	Aucun de ce genre.
+¿No está el que buscas?	Tu ne le trouves pas ?
+Crear ejercicio propio	Créer mon exercice
+Agregar 1 ejercicio	Ajouter 1 exercice
+Agregar {} ejercicios	Ajouter {} exercices
+Todavía no lo has hecho.	Tu ne l'as pas encore fait.
+La versión nueva solo existe desde Android 13	La nouvelle version exige Android 13
+Sin sugerencias por ahora. Prueba con internet.	Pas de suggestions. Essaie avec internet.
+Porque escuchas {}	Parce que tu écoutes {}
+Recomendado para ti	Recommandé pour toi
+Otras	D'autres
+Poner todo	Tout lire
+Guardar {}	Enregistrer {}
+«{}» en tu biblioteca	« {} » dans ta bibliothèque
+Pista desconocida	Titre inconnu
+Audio falló ({})	Échec audio ({})
+No se pudo reproducir «{}»	Impossible de lire « {} »
+Se repite esta canción	Cette chanson se répète
+Se repite toda la lista	Toute la liste se répète
+Ya no se repite	Répétition désactivée
+Tu resumen	Ton bilan
+Compartir resumen	Partager le bilan
+año	année
+Mi {} en Mendofy	Mon {} sur Mendofy
+{} minutos de música	{} minutes de musique
+, sobre todo {}	, surtout {}
+{} días registrando comida	{} jours de repas notés
+{} entrenos y {} kg levantados	{} séances et {} kg soulevés
+7 días	7 jours
+Este mes	Ce mois-ci
+Este año	Cette année
+minutos de música	minutes de musique
+1 día con música	1 jour avec musique
+{} días con música	{} jours avec musique
+Tu artista de siempre: {}	Ton artiste de toujours : {}
+kilos levantados	kilos soulevés
+{} entrenos, {} series	{} séances, {} séries
+El que más hiciste: {}	Le plus fait : {}
+día registrando comida	jour de repas noté
+días registrando comida	jours de repas notés
+{} dentro de tu meta de calorías	{} dans ton objectif de calories
+{} vasos de agua	{} verres d'eau
+{} ayunos cumplidos	{} jeûnes réussis
+Tus 5 canciones de siempre	Tes 5 chansons de toujours
+Viendo con 	Avec 
+Video	Vidéo
+Jam e invitar	Jam et inviter
+Salir de pantalla completa	Quitter le plein écran
+Solo audio	Audio seul
+Abrir en YouTube	Ouvrir dans YouTube
+Pantalla completa	Plein écran
+Véanlo juntos	Regardez ensemble
+Crea una jam y el video avanza igual para todos, con chat.	Crée une jam : la vidéo avance pareil pour tous, avec chat.
+Escriban aquí mientras miran o escuchan.	Écrivez ici en regardant ou écoutant.
+Reaccionar {}	Réagir {}
+Enviar	Envoyer
+Plano	Plat
+Más graves	Plus de graves
+Más agudos	Plus d'aigus
+Voz clara	Voix claire
+Acústico	Acoustique
+Parlante chico	Petite enceinte
+Nivelador	Niveleur
+Fundido entre canciones	Fondu entre chansons
+Apagado	Désactivé
+Segundos de fundido	Secondes de fondu
+Banda de {} hercios	Bande de {} hertz
+Baja	Basse
+Una canción termina mientras la otra ya empieza. En las jams no se aplica.	Une chanson finit pendant que l'autre commence. Pas dans les jams.
+Que la música siga	Que la musique continue
+Pone canciones parecidas después de una suelta. Tus playlists no se mezclan con otras.	Enchaîne des titres similaires après une chanson seule. Tes playlists restent intactes.
+Saltar silencios	Passer les silences
+Recorta los vacíos dentro de una canción.	Coupe les vides dans une chanson.
+Nivelar volumen	Niveler le volume
+Acerca las canciones bajas y las fuertes.	Rapproche les chansons faibles et fortes.
+¿Se corta la música sola?	La musique se coupe toute seule ?
+Entra a Batería y elige «Sin restricciones».	Va dans Batterie et choisis « Sans restriction ».
+Audio mono	Audio mono
+Los dos lados suenan igual. Útil con un solo audífono.	Les deux côtés sont identiques. Utile avec un seul écouteur.
+Calidad al escuchar por internet	Qualité en streaming
+Con wifi	En Wi-Fi
+Con datos móviles	En données mobiles
+Vale para la próxima canción que cargue.	Vaut pour la prochaine chanson chargée.
+Gestos	Gestes
+Desliza la barra o la portada a los lados para cambiar de canción.\nToca dos veces la portada para retroceder o adelantar 10 segundos.\nDesliza una canción a la derecha para mandarla a la cola.	Glisse la barre ou la pochette pour changer de chanson.\nTouche deux fois la pochette pour reculer ou avancer de 10 secondes.\nGlisse une chanson à droite pour l'ajouter à la file.
+De {} a {}. Debajo puedes poner la hora exacta.	De {} à {}. Tu peux régler l'heure exacte dessous.
+Meta y horario	Objectif et horaire
+Duerme mejor en tres pasos	Mieux dormir en trois étapes
+Al acostarte, toca «Me voy a dormir».	Au coucher, touche « Je vais dormir ».
+Al levantarte, toca «Ya desperté». Las horas se cuentan solas.	Au lever, touche « Je suis réveillé ». Les heures se comptent seules.
+¿Se te olvidó? Arrastra la luna y el sol del reloj hasta tus horas.	Oublié ? Glisse la lune et le soleil jusqu'à tes heures.
+Relajarme	Me détendre
+Mis noches	Mes nuits
+Quieres dormir {}	Tu veux dormir {}
+Meta de sueño	Objectif de sommeil
+Te levantas a las	Tu te lèves à
+Anotar una noche	Noter une nuit
+Desperté hoy	Réveil aujourd'hui
+Anteayer	Avant-hier
+¿Cómo te sientes?	Comment te sens-tu ?
+Dormiste {}, de {} a {}	Tu as dormi {}, de {} à {}
+Eliminar esta noche	Supprimer cette nuit
+Me dormí	Endormi
+Me desperté	Réveillé
+Esa hora de despertar todavía no llega.	Cette heure de réveil n'est pas encore passée.
+Guardar noche	Enregistrer la nuit
+Puntaje de sueño: {} de 100	Score de sommeil : {} sur 100
+Gran noche	Super nuit
+Buena noche	Bonne nuit
+Noche regular	Nuit moyenne
+Noche corta	Nuit courte
+Horas	Heures
+Horario parejo	Horaire régulier
+Se calcula con cuatro noches anotadas	Calculé avec quatre nuits notées
+Cómo despertaste	Ton réveil
+Toca para decirlo	Touche pour le dire
+Corregir las horas	Corriger les heures
+¿Cómo dormiste anoche?	Comment as-tu dormi cette nuit ?
+Arrastra la luna y el sol hasta tus horas.	Glisse la lune et le soleil jusqu'à tes heures.
+Te faltan {} esta semana	Il te manque {} cette semaine
+Acuéstate un poco antes varios días; una sola noche larga no siempre alcanza.	Couche-toi un peu plus tôt plusieurs jours ; une seule longue nuit ne suffit pas toujours.
+Esta noche	Ce soir
+Dormirás	Tu dormiras
+Te levantas	Lever
+Para dormirte	Pour t'endormir
+Me voy a dormir	Je vais dormir
+Ajustar alarma	Régler l'alarme
+Alarma a las {}	Alarme à {}
+Poner alarma	Mettre une alarme
+Suena desde Mendofy. Toca para cambiarla.	Sonne depuis Mendofy. Touche pour changer.
+Suena desde Mendofy, sin abrir el reloj.	Sonne depuis Mendofy, sans ouvrir l'horloge.
+Buenas noches. Deja el celular y descansa.	Bonne nuit. Pose ton téléphone et repose-toi.
+Llevas {} desde las {}	{} depuis {}
+Fue muy corto o muy largo para contarlo. Puedes anotarlo a mano.	Trop court ou trop long pour compter. Note-le à la main.
+Abrir	Ouvrir
+Respiración guiada	Respiration guidée
+Unos minutos para bajar el ritmo. Vibra para que la sigas con los ojos cerrados.	Quelques minutes pour ralentir. Ça vibre pour suivre les yeux fermés.
+Sonidos para dormir	Sons pour dormir
+Se apaga solo en	S'éteint dans
+Toda la noche	Toute la nuit
+Aún no hay noches	Pas encore de nuits
+Anota la primera en «Hoy» y aquí verás tu semana y tu promedio.	Note la première dans « Aujourd'hui » et tu verras ta semaine et ta moyenne.
+Tu horario	Ton horaire
+Cada barra va desde que te dormiste hasta que despertaste.	Chaque barre va de l'endormissement au réveil.
+Promedio	Moyenne
+Te acuestas	Coucher
+Varía	Varie
+Tu horario es parejo.	Ton horaire est régulier.
+Acostarte a una hora más pareja suele ayudar a dormir mejor.	Une heure de coucher plus régulière aide souvent à mieux dormir.
+Cómo te afecta	Comment ça t'affecte
+Cuando tengas al menos tres días bien dormidos y tres mal dormidos con entrenos o bloques de enfoque, aquí verás la diferencia.	Avec au moins trois jours bien dormis et trois mal dormis avec séances ou concentration, tu verras ici la différence.
+Días en que duermes tu meta frente a los que no.	Jours où tu atteins ton objectif de sommeil face aux autres.
+Bien dormido	Bien dormi
+Mal dormido	Mal dormi
+Es una comparación de tus registros, no prueba que el sueño sea la causa.	C'est une comparaison de tes données, pas une preuve que le sommeil est la cause.
+Tus noches	Tes nuits
+Sin anotar	Non noté
+Cristal	Cristal
+Cristal claro	Cristal clair
+Claro	Clair
+Oscuro	Sombre
+Noche	Nuit
+Aero de noche	Aero de nuit
+Cueva	Grotte
+Atardecer	Crépuscule
+Vinilo	Vinyle
+Rojo y negro	Rouge et noir
+Ciudad neón	Ville néon
+Océano	Océan
+Bosque	Forêt
+Uva	Raisin
+Vino tinto	Vin rouge
+Café	Café
+Volcán	Volcan
+Medianoche	Minuit
+Grafito	Graphite
+Hielo	Glace
+Cerezo	Cerisier
+Menta	Menthe
+Lavanda	Lavande
+Cielo	Ciel
+Arena	Sable
+Limón	Citron
+Oro negro	Or noir
+Bosque esmeralda	Forêt d'émeraude
+Geoda	Géode
+Minero	Mineur
+Se ve bajo tu nombre.	S'affiche sous ton nom.
+Constante	Constant
+Mente clara	Esprit clair
+Imparable	Inarrêtable
+Leyenda	Légende
+Noche de grillos	Nuit de grillons
+Para dormir o concentrarte.	Pour dormir ou se concentrer.
+Gotas en la cueva	Gouttes dans la grotte
+Campanas de viento	Carillon à vent
+Cambia los colores de toda la app.	Change les couleurs de toute l'app.
+Marco de hierro	Cadre en fer
+Rodea tu foto de perfil.	Entoure ta photo de profil.
+Marco de oro	Cadre en or
+Marco de esmeralda	Cadre en émeraude
+Marco de diamante	Cadre en diamant
+Marco de netherita	Cadre en netherite
+Peso levantado por entreno	Poids soulevé par séance
+Minutos concentrado	Minutes concentré
+{} min de música	{} min de musique
+Tres comidas ricas	Trois bons repas
+{} g de proteína	{} g de protéines
+{} ml de agua	{} ml d'eau
+Muévete un poco	Bouge un peu
+Diez series a tu ritmo	Dix séries à ton rythme
+25 min para ti	25 min pour toi
+Tus hábitos de hoy	Tes habitudes du jour
+Misión cumplida: +20 puntos	Mission accomplie : +20 points
+Entendido	Compris
+Durmiendo	En train de dormir
+Toca al despertar	Touche au réveil
+Anótalo en un toque	Note-le d'une touche
+A dormir	Au lit
+Crea tu primer hábito	Crée ta première habitude
+O concéntrate un rato y gana un mineral.	Ou concentre-toi et gagne un minéral.
+Tu día: {} de 100	Ta journée : {} sur 100
+Tu día	Ta journée
+Mi día en Mendofy: {} de 100, nivel {}.\n	Ma journée sur Mendofy : {} sur 100, niveau {}.\n
+{} de 100	{} sur 100
+de 100	sur 100
+Misiones de hoy	Missions du jour
+Cumplida	Réussie
+Vas {} de {}	{} sur {}
+Te faltan {} puntos para el nivel {}. Ganas al entrenar, registrar, dormir, concentrarte y cumplir misiones.	Il te manque {} points pour le niveau {}. Tu en gagnes en t'entraînant, notant, dormant, te concentrant et avec les missions.
+{} medallas ganadas	{} médailles gagnées
+{} puntos tuyos. Compárate con tus amigos.	{} points à toi. Compare avec tes amis.
+Últimos siete días	Sept derniers jours
+Lluvia	Pluie
+Fogata	Feu de camp
+Viento	Vent
+Lluvia en el techo	Pluie sur le toit
+Ventilador	Ventilateur
+Ruido marrón	Bruit brun
+Ambiente	Ambiance
+Sal de la jam para poner un ambiente	Quitte la jam pour mettre une ambiance
+Parar	Arrêter
+Mal	Mal
+Regular	Moyen
+Bien	Bien
+Muy bien	Très bien
+Calma	Calme
+Caja	Carrée
+Respiración	Respiration
+Inhala	Inspire
+Sostén	Retiens
+Exhala	Expire
+Cuando quieras	Quand tu veux
+Inhala {} s	Inspire {} s
+, sostén {}	, retiens {}
+, exhala {}	, expire {}
+ y sostén {}	 et retiens {}
+Si te mareas, para y respira normal.	En cas de vertige, arrête et respire normalement.
+Añádeme en Mendofy: Amigos → Agregar. Te paso mi código:	Ajoute-moi sur Mendofy : Amis → Ajouter. Voici mon code :
+Ese código ya lo usó otra persona. Pídele uno nuevo.	Ce code a déjà été utilisé. Demandes-en un nouveau.
+Invita a un amigo	Invite un ami
+Los dos pueden agregar y quitar canciones.	Vous pouvez tous les deux ajouter et retirer des titres.
+Sirve para una sola persona y vence en 7 días. Para otro amigo, abre esto de nuevo.	Valable pour une personne, expire dans 7 jours. Pour un autre ami, rouvre cet écran.
+Toca para escuchar juntos	Touche pour écouter ensemble
+Ya pueden escuchar juntos	Vous pouvez écouter ensemble
+{} te invita a una playlist	{} t'invite à une playlist
+{} te invita a «{}»	{} t'invite à « {} »
+Ábrelo para aceptar o rechazar	Ouvre pour accepter ou refuser
+Amigos y jams	Amis et jams
+Aventura	Aventure
+Cambiar de app	Changer de section
+Cambiar de sección	Changer de section
+Cambiar de pestaña	Changer d'onglet
+Volver atrás	Revenir
+Abrir algo	Ouvrir quelque chose
+Consola	Console
+Gotas	Gouttes
+Lo-fi	Lo-fi
+Madera	Bois
+Recreativa	Arcade
+Suave	Doux
+Teclado	Clavier
+Tu Mendofy Wrapped está listo	Ton Mendofy Wrapped est prêt
+Tus canciones, tus artistas y tus kilos del año.	Tes titres, tes artistes et tes kilos de l'année.
+YouTube no dejó descargar «{}»	YouTube n'a pas permis de télécharger « {} »
+Anime de robots: pantalla de piloto	Anime de robots : écran de pilote
+Anime: luna grande y pétalos	Anime : grande lune et pétales
+Anime: nubes altas y sol	Anime : grands nuages et soleil
+Cabina	Cockpit
+Carreras: sol retro y horizonte	Course : soleil rétro et horizon
+Carretera neón	Route néon
+Casete	Cassette
+Cielo de verano	Ciel d'été
+Clásico	Classique
+Hiperespacio	Hyperespace
+Lluvia en la ventana	Pluie sur la vitre
+Lo-fi: ciudad borrosa de noche	Lo-fi : ville floue la nuit
+Los 70: franjas cálidas y carretes	Les années 70 : bandes chaudes et bobines
+Los colores de tu tema y la carátula	Les couleurs de ton thème et la pochette
+Manga en tinta con líneas de acción	Manga à l'encre avec lignes d'action
+Mazmorra	Donjon
+Máquina de los 80 con líneas de tubo	Borne des années 80 avec balayage
+Naves: las estrellas pasan volando	Vaisseaux : les étoiles défilent
+Noche de cerezos	Nuit de cerisiers
+Pantalla verde de consola de bolsillo	Écran vert de console portable
+Portátil	Portable
+Rol de 8 bits: ladrillos y antorchas	RPG 8 bits : briques et torches
+Usar {}	Utiliser {}
+Viñeta	Case de manga
+Mira tu Mendofy Wrapped	Découvre ton Mendofy Wrapped
+Tu {} está listo	Ton {} est prêt
+Agregar a la jam	Ajouter à la jam
+Ahora el código	Maintenant le code
+Ahora no	Pas maintenant
+Ajuste fino	Réglage fin
+Con amigos	Avec des amis
+Copiar código	Copier le code
+Código copiado	Code copié
+Descargar {}	Télécharger {}
+Elige otra versión	Choisis une autre version
+Entra a mi jam en Mendofy: Música → Playlists → Código	Rejoins ma jam sur Mendofy : Musique → Playlists → Code
+Enviar invitación	Envoyer l'invitation
+Invita con un toque o pasa el código. Todos agregan y quitan canciones.	Invite d'une touche ou partage le code. Tout le monde ajoute et retire des titres.
+La cortó el ahorro de batería. Busca Mendofy en la lista y ponla en «Sin restricciones».	L'économie de batterie l'a coupée. Trouve Mendofy dans la liste et choisis « Sans restriction ».
+No encontré otra copia. Vuelve a intentarlo en un rato: el bloqueo de YouTube se va solo.	Aucune autre copie. Réessaie plus tard : le blocage de YouTube disparaît tout seul.
+Playlist con amigos	Playlist entre amis
+Se envían dos mensajes: el aviso y luego el código solo.	Deux messages partent : l'annonce, puis le code seul.
+Si tus audífonos o parlante Bluetooth suenan tarde, adelanta tu celular hasta que coincidan.	Si ton casque ou enceinte Bluetooth est en retard, avance ton téléphone jusqu'à ce que ça colle.
+Sin ajuste	Aucun réglage
+Tema del reproductor	Thème du lecteur
+Tu celular cerró la música	Ton téléphone a coupé la musique
+YouTube no dejó descargar «{}» ahora mismo. Estas copias sí se pueden guardar.	YouTube n'a pas permis de télécharger « {} » pour l'instant. Ces copies peuvent être enregistrées.
+Únete a mi playlist «{}» en Mendofy: Música → Playlists → Código	Rejoins ma playlist « {} » sur Mendofy : Musique → Playlists → Code
+La jam sigue	La jam continue
+La música sigue solo en tu celular	La musique continue seulement sur ton téléphone
+Saliste de la jam	Tu as quitté la jam
+Te quedaste a solas en la jam	Il ne reste que toi dans la jam
+Terminaste la jam	Tu as terminé la jam
+Volvió la música que escuchabas antes	La musique d'avant est revenue
+{} entró a la jam	{} a rejoint la jam
+Cambia la escena donde suena tu música. Se mueve mientras escuchas.	Change le décor de ta musique. Il bouge pendant l'écoute.
+Cómo se ve la pantalla de la canción que suena.	L'apparence de l'écran du titre en cours.
+Lo que oyes al moverte por la app. Toca uno para escucharlo.	Ce que tu entends en naviguant. Touche un son pour l'écouter.
+Reproductor	Lecteur
+Paquete	Pack
+Uno para cada momento	Un pour chaque moment
+El del paquete	Celui du pack
+Del paquete	Du pack
+En el tema Clásico, la carátula gira como un disco de verdad.	Dans le thème Classique, la pochette tourne comme un vrai disque.
+Sin sonido	Aucun son
+Sonidos de la app	Sons de l'app
+Toca un paquete para oírlo y dejarlo puesto.	Touche un pack pour l'écouter et le garder.
+Tu año en historias, para compartir	Ton année en stories, à partager
+Tu año en historias	Ton année en stories
+Uno por uno	Un par un
+Volumen de los sonidos	Volume des sons
+Lo nuevo para ti	Nouveautés pour toi
+Canción, video o enlace	Titre, vidéo ou lien
+En la cola	Dans la file
+Lo último que escuchaste	Tes dernières écoutes
+Tus descargadas	Tes téléchargements
+ Son {} días enteros sin parar.	 Ça fait {} jours entiers sans arrêt.
+ Tu favorito: {}.	 Ton préféré : {}.
+Tu favorito: {}	Ton préféré : {}
+. Pasaron por aquí {} canciones distintas.	. {} titres différents sont passés par ici.
+Casi nunca pones dos veces lo mismo	Tu n'écoutes presque jamais deux fois la même chose
+Compartir imagen	Partager l'image
+Cuando una canción te atrapa, no la sueltas	Quand un titre t'accroche, tu ne le lâches plus
+Dormiste en promedio	En moyenne tu as dormi
+Y te concentraste	Et tu t'es concentré pendant
+En el gym levantaste	À la salle tu as soulevé
+Ese día sonaron {} minutos.	Ce jour-là, {} minutes ont tourné.
+Tu día más musical fue el	Ton jour le plus musical a été le
+Ese fue	Voilà
+tu {}	ton {}
+Tu {}	Ton {}
+en Mendofy	sur Mendofy
+Un repaso de lo que escuchaste y lograste. Toca para seguir.	Un retour sur tes écoutes et tes réussites. Touche pour continuer.
+Escuchaste	Tu as écouté
+repartidos en {} días con música.	sur {} jours en musique.
+en un día con música.	en un jour de musique.
+Tu artista del año	Ton artiste de l'année
+Tu forma de escuchar	Ta façon d'écouter
+Tus {}	Tes {}
+en {} entrenos.	en {} séances.
+en un entreno.	en une séance.
+días cuidando lo que comes	jours à soigner ton assiette
+día cuidando lo que comes	jour à soigner ton assiette
+y {} litros de agua.	et {} litres d'eau.
+Exploras sin parar	Tu explores sans arrêt
+Una y otra vez	Encore et encore
+Recién llegas	Tu viens d'arriver
+Tu historia musical apenas empieza	Ton histoire musicale commence à peine
+Un artista se llevó casi todo tu año	Un artiste a pris presque toute ton année
+Fan de corazón	Fan dans l'âme
+Guárdalo o mándaselo a tus amigos.	Garde-le ou envoie-le à tes amis.
+La canción que más pusiste	Le titre que tu as le plus écouté
+Mezclas lo de siempre con cosas nuevas	Tu mêles tes classiques et du nouveau
+Mis artistas	Mes artistes
+Mis canciones	Mes titres
+Mi artista	Mon artiste
+Mi canción	Mon titre
+Mi {}	Mon {}
+Minutos de música	Minutes de musique
+Kilos levantados	Kilos soulevés
+Sueño por noche	Sommeil par nuit
+Tiempo de enfoque	Temps de concentration
+No se pudo guardar la imagen. Toma una captura de pantalla.	Impossible d'enregistrer l'image. Fais une capture d'écran.
+Oído inquieto	Oreille curieuse
+Playlist «Mi {}» creada	Playlist « Mon {} » créée
+Este archivo está en otro equipo	Ce fichier est sur un autre appareil
+Escena	Décor
+kilos	kilos
+minutos	minutes
+minuto	minute

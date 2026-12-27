@@ -1,0 +1,1131 @@
+ceviche|Ceviche de pescado|84|8.6|11.1|0.7|390|cebiche
+arroz_chaufa|Arroz chaufa|144|9.4|14.7|4.9|360|chaufa arroz frito
+lomo_saltado|Lomo saltado|173|7.9|17.2|8|500|saltado carne
+arroz_con_pollo|Arroz con pollo|149|8.7|16.1|5.6|438|
+aji_de_gallina|Ají de gallina|131|9.3|13.6|4.1|475|aji gallina
+papa_huancaina|Papa a la huancaína|114|3.6|14.5|4.6|320|huancaina
+causa|Causa limeña|146|6.6|12.8|7.8|250|causa rellena
+tallarines_verdes|Tallarines verdes|152|9.5|11.7|7.2|450|pesto fideos
+tallarin_saltado|Tallarín saltado|122|7.9|11.3|5.1|440|fideos saltados
+seco_res|Seco de res con frejoles|166|12.2|15.7|5.9|458|seco carne cabrito
+anticuchos|Anticuchos|132|14.6|11.6|3|380|corazon
+pollo_brasa|Pollo a la brasa|221|14.3|13.8|12|460|pollo asado rostizado
+salchipapa|Salchipapa|335|6.7|27|22.3|315|
+chicharron|Chicharrón de cerdo|300|25|2|21|150|chancho frito
+tamal|Tamal|190|6|20|10|200|humita
+empanada|Empanada|290|9|30|15|120|
+caldo_pollo|Caldo de pollo / sopa|125|9.2|13.1|4.1|260|sopa caldo de gallina
+menestra|Menestra (lentejas/frejoles)|65|6.4|10.4|0.1|250|lentejas frejoles pallares garbanzos
+pescado_frito|Pescado frito|123|9.7|10|4.5|395|jalea
+pescado_plancha|Pescado a la plancha|130|24|0|3.5|150|filete pescado
+arroz_blanco|Arroz blanco|115|2.4|25.2|0.1|150|arroz graneado
+papa|Papa sancochada|87|2.1|19.9|0.1|150|papa hervida
+papas_fritas|Papas fritas|312|3.4|41|15|150|french fries
+pure_papa|Puré de papa|110|2|16|4|200|pure
+camote|Camote|95|2|20.5|0|150|batata
+yuca|Yuca sancochada|136|0.5|34.6|0.2|150|mandioca
+choclo|Choclo|104|3.3|25.1|0.8|150|maiz mazorca elote
+huevo_frito|Huevo frito|196|13.6|0.8|15|50|
+huevo|Huevo sancochado|145|12.8|0|9.9|50|huevo duro cocido
+omelette|Tortilla de huevo / omelette|154|11|1|12|120|revuelto huevos revueltos
+pan_frances|Pan francés|277|8.4|60.5|0.2|40|pan
+pan_integral|Pan integral|250|13|41|3.4|35|pan de molde
+sandwich|Sándwich (pollo/jamón)|243|15.9|30.4|6.1|160|butifarra pan con pollo
+avena|Avena cocida|54|1.3|10.9|0.5|250|quaker porridge
+yogurt|Yogur|61|3.5|4.7|3.3|200|yogurt
+leche|Leche entera|61|3.2|4.8|3.3|250|
+cafe_leche|Café con leche|40|2|4|1.8|250|
+cafe|Café negro|2|0.3|0|0|250|espresso
+queso_fresco|Queso fresco|264|17.5|3.3|20.1|40|queso
+jamon|Jamón|145|21|1.5|6|30|
+mantequilla|Mantequilla|717|0.9|0.1|81.1|10|margarina
+mermelada|Mermelada|250|0.4|63|0.1|20|
+panqueques|Panqueques|227|6|28|10|150|hotcakes crepes
+waffle|Waffle|290|8|33|14|100|wafles
+cereal|Cereal con leche|110|3.5|19|2|250|corn flakes
+granola|Granola|470|10|64|20|50|
+pollo_plancha|Pechuga a la plancha|165|31|0|3.6|150|pollo pechuga
+pollo_frito|Pollo frito / broaster|260|24|9|14|200|broaster nuggets alitas
+bistec|Bistec de res|250|26|0|15|150|carne res steak
+cerdo|Carne de cerdo|242|27|0|14|150|chancho chuleta
+chorizo|Chorizo / salchicha|330|14|3|29|60|salchicha hot dog
+atun|Atún en lata|116|25.5|0|0.8|80|atun
+salmon|Salmón|208|20|0|13|150|
+albondigas|Albóndigas|200|14|8|12|150|
+pastel_carne|Pastel de carne|210|15|9|13|150|asado
+hamburguesa|Hamburguesa|247|15.5|19|12.5|230|burger
+hot_dog|Hot dog|337|10.6|26.8|20.8|120|perro caliente
+pizza|Pizza|266|11|33|10|220|
+tallarines|Tallarines / pasta|95|5.5|13.9|2.2|400|spaghetti fideos tallarines rojos
+lasagna|Lasaña|135|8|13|5.5|300|lasagna
+mac_cheese|Macarrones con queso|165|7|20|6|250|
+burrito|Burrito|210|9|25|8|250|
+tacos|Tacos|220|10|20|11|150|
+quesadilla|Quesadilla|300|13|25|16|150|
+nachos|Nachos|340|8|36|19|150|
+sushi|Sushi / makis|150|6|28|1.5|200|maki
+ramen|Ramen / sopa de fideos|90|4|12|3|500|sopa wantan
+pollo_curry|Pollo al curry|140|12|5|8|300|
+paella|Paella|160|9|20|5|350|
+dumplings|Wantán / dumplings|200|8|25|7|150|wantan
+pad_thai|Fideos salteados|180|8|25|6|300|pad thai
+ensalada|Ensalada verde|20|1.3|3.5|0.2|150|lechuga verduras
+ensalada_papa|Ensalada de papa|143|2.7|11|8|200|
+brocoli|Brócoli|34|2.8|7|0.4|100|
+coliflor|Coliflor|25|1.9|5|0.3|100|
+zapallito|Zapallito italiano|17|1.2|3.1|0.3|100|zucchini
+zapallo|Zapallo|28|0.6|7.1|0.2|150|calabaza
+pepino|Pepino|15|0.7|3.6|0.1|100|
+pimiento|Pimiento|26|1|6|0.3|100|aji
+champinones|Champiñones|22|3.1|3.3|0.3|80|hongos
+tomate|Tomate|12|0.8|2.4|0.2|100|
+zanahoria|Zanahoria|41|0.9|10|0.2|80|
+palta|Palta / guacamole|104|1.9|6.5|8.9|70|aguacate guacamole
+platano|Plátano|74|1.5|18.4|0.3|120|banana guineo
+manzana|Manzana|52|0.3|14|0.1|180|
+naranja|Naranja|36|1.2|8.5|0.2|150|
+mandarina|Mandarina|53|0.8|13|0.3|100|
+limon|Limón|29|1.1|9|0.3|50|
+fresas|Fresas|32|0.7|7.7|0.3|150|frutillas
+pina|Piña|50|0.5|13|0.1|150|ananas
+papaya|Papaya|43|0.5|11|0.3|200|
+mango|Mango|60|0.8|15|0.4|200|
+uvas|Uvas|69|0.7|18|0.2|100|
+granada|Granada|83|1.7|19|1.2|150|
+chirimoya|Chirimoya|75|1.6|18|0.7|150|
+sandia|Sandía|30|0.6|7.6|0.2|250|
+higo|Higo|74|0.8|19|0.3|50|
+ensalada_frutas|Ensalada de frutas|60|0.7|15|0.2|200|salpicon
+galletas|Galletas|480|6|68|20|30|galleta
+chocolate|Chocolate|545|5|60|31|30|sublime
+helado|Helado|207|3.5|24|11|100|marciano
+torta|Torta / keke|370|5|53|15|80|pastel queque cupcake
+donut|Dona|452|5|51|25|60|donut rosquilla
+churro|Churro|410|5|45|23|60|
+flan|Flan / crema volteada|150|4.5|22|4.5|120|crema volteada
+arroz_con_leche|Arroz con leche|130|3.5|23|2.5|200|
+mazamorra|Mazamorra morada|100|0.5|24|0.1|200|
+brownie|Brownie|466|6|50|28|60|
+picarones|Picarones|280|4|40|12|150|
+alfajor|Alfajor|430|5|65|17|40|
+paneton|Panetón|330|7|55|10|80|paneton
+chips|Papitas de bolsa|536|7|53|35|40|snack lays
+mani|Maní|590|27.1|8.9|51|30|cacahuate
+frutos_secos|Frutos secos|600|20|20|52|30|nueces almendras pecanas
+gaseosa|Gaseosa|42|0|10.6|0|500|inca kola coca cola refresco
+jugo_naranja|Jugo de naranja|45|0.7|10|0.2|250|zumo
+jugo_papaya|Jugo de fruta|50|0.5|12|0.1|300|surtido papaya
+chicha|Chicha morada|45|0.1|11|0|250|
+cerveza|Cerveza|43|0.5|3.6|0|355|chela
+vino|Vino|85|0.1|2.6|0|150|
+carne_res|Carne de res (lomo)|217|26|0|12|120|res lomo carne salteada
+carne_molida|Carne molida|250|26|0|17|100|
+corazon|Corazón de res|175|28|0|6|180|
+pollo_cocido|Pollo cocido (pierna)|193|20.2|4.4|10.5|150|pierna encuentro
+pollo_asado|Pollo a la brasa (solo pollo)|215|24|0|13|250|cuarto de pollo
+pescado_crudo|Pescado (corvina/bonito)|95|19|0|1.5|150|corvina bonito
+cebolla|Cebolla|40|1.4|9.9|0.2|60|cebolla roja
+lechuga|Lechuga|7|0.6|1.2|0.1|30|
+arvejas|Arvejas|81|5.4|14|0.4|40|
+frejoles|Frejoles cocidos|127|8.7|22.8|0.5|150|frijoles canario
+fideos|Fideos cocidos|90|3.1|19.5|0|220|pasta cocida
+aceite|Aceite|884|0|0|100|10|aceite vegetal oliva
+mayonesa|Mayonesa|680|1|0.6|75|15|
+salsa_soya|Sillao|53|8|4.9|0.6|10|soya
+salsa_tomate|Salsa de tomate|30|1.3|7|0.2|80|tuco
+salsa_aji|Crema de ají|150|4|9|11|120|aji amarillo
+salsa_huancaina|Salsa huancaína|190|5|8|15|80|
+salsa_pesto|Salsa verde (pesto)|200|5|5|18|80|albahaca espinaca
+mariscos|Mariscos (langostinos, pota)|99|21|1|1.2|150|camarones langostinos calamar pota choros
+espinaca|Espinaca|23|2.9|3.6|0.4|50|
+quinua|Quinua cocida|89|2.8|16.3|1.3|150|quinoa
+arroz_integral|Arroz integral|112|2.6|23|0.9|150|
+garbanzos|Garbanzos cocidos|127|6.9|20.2|2.5|150|
+mantequilla_mani|Mantequilla de maní|588|25|20|50|15|crema de mani
+miel|Miel|304|0.3|82|0|10|miel de abeja
+chia|Chía|486|17|42|31|10|semillas
+tortilla_trigo|Tortilla de trigo|310|8|52|8|60|wrap rapiditas
+ajo|Ajo|149|6.4|33|0.5|5|
+x_pera|Pera|57|0.4|15|0.1|180|
+x_durazno|Durazno|39|0.9|10|0.3|150|melocoton
+x_melon|Melón|34|0.8|8|0.2|200|
+x_kiwi|Kiwi|61|1.1|15|0.5|75|
+x_maracuya|Maracuyá|97|2.2|23|0.7|50|fruta de la pasion
+x_granadilla|Granadilla|97|2.4|23|0.7|90|
+x_aguaymanto|Aguaymanto|53|1.9|11|0.7|50|physalis
+x_lucuma|Lúcuma|99|1.5|25|0.5|100|
+x_guanabana|Guanábana|66|1|17|0.3|150|
+x_tuna_fruta|Tuna (fruta)|41|0.7|10|0.5|100|higo chumbo
+x_camu_camu|Camu camu|17|0.4|4.7|0.2|50|
+x_coco|Coco|354|3.3|15|33|40|
+x_cerezas|Cerezas|63|1.1|16|0.2|100|
+x_arandanos|Arándanos|57|0.7|14|0.3|100|blueberries
+x_frambuesas|Frambuesas|52|1.2|12|0.7|100|
+x_ciruela|Ciruela|46|0.7|11|0.3|70|
+x_pasas|Pasas|299|3.1|79|0.5|30|uvas pasas
+x_datiles|Dátiles|282|2.5|75|0.4|30|
+x_platano_verde_bellaco|Plátano verde (bellaco)|122|1.3|32|0.4|150|platano de freir
+x_platano_frito|Plátano frito|260|1|40|11|100|maduro frito tostones
+x_toronja|Toronja|42|0.8|11|0.1|200|pomelo
+x_pepino_dulce|Pepino dulce|22|0.5|5|0.1|150|
+x_carambola|Carambola|31|1|6.7|0.3|100|
+x_membrillo|Membrillo|57|0.4|15|0.1|100|
+x_apio|Apio|16|0.7|3|0.2|50|
+x_beterraga|Beterraga|43|1.6|10|0.2|80|remolacha betarraga
+x_vainitas|Vainitas|31|1.8|7|0.2|80|ejotes judias verdes
+x_repollo|Repollo|25|1.3|5.8|0.1|80|col
+x_caigua|Caigua|17|0.6|3.5|0.1|100|
+x_berenjena|Berenjena|25|1|6|0.2|100|
+x_esparragos|Espárragos|20|2.2|3.9|0.1|80|
+x_alcachofa|Alcachofa|47|3.3|11|0.2|100|
+x_rabanito|Rabanito|16|0.7|3.4|0.1|30|rabano
+x_nabo|Nabo|28|0.9|6.4|0.1|80|
+x_poro|Poro|61|1.5|14|0.3|50|puerro
+x_cebolla_china|Cebolla china|32|1.8|7.3|0.2|20|cebollita verdeo
+x_culantro|Culantro|23|2.1|3.7|0.5|5|cilantro
+x_perejil|Perejil|36|3|6.3|0.8|5|
+x_albahaca|Albahaca|23|3.2|2.7|0.6|5|
+x_huacatay|Huacatay|40|3|7|0.5|5|
+x_kion|Kion|80|1.8|18|0.8|5|jengibre
+x_aji_amarillo_fresco|Ají amarillo fresco|40|1.9|9|0.4|15|
+x_rocoto|Rocoto|40|1.9|9|0.4|30|
+x_aji_limo|Ají limo|40|1.9|9|0.4|5|
+x_olluco|Olluco|59|1.1|14.3|0.1|150|ulluco
+x_oca|Oca|61|1|13|0.6|100|
+x_yacon|Yacón|54|0.4|12|0.1|100|
+x_papa_amarilla|Papa amarilla|97|2|21|0.1|150|
+x_papa_al_horno|Papa al horno|93|2.5|21|0.1|150|papas doradas
+x_yuca_frita|Yuca frita|260|1.4|38|12|150|
+x_ensalada_rusa|Ensalada rusa|170|2|12|13|150|
+x_ensalada_de_col|Ensalada de col|150|1|12|11|100|coleslaw
+x_verduras_salteadas|Verduras salteadas|70|2|7|4|150|saltado de verduras chop suey
+x_verduras_al_vapor|Verduras al vapor|35|2|7|0.3|150|verduras sancochadas
+x_maiz_en_grano|Maíz en grano|86|3.3|19|1.4|80|choclo desgranado maiz dulce lata
+x_palmito|Palmito|28|2.5|4.6|0.6|50|
+x_aceitunas|Aceitunas|115|0.8|6|11|30|aceitunas de botija
+x_pepinillos|Pepinillos|11|0.3|2.3|0.2|30|
+x_salsa_criolla|Salsa criolla|30|0.8|7|0.1|40|
+x_arroz_arabe|Arroz árabe|170|3.5|30|4|200|
+x_arroz_verde|Arroz verde|165|3|29|4|200|
+x_tacu_tacu|Tacu tacu|200|7|28|7|250|
+x_fideos_integrales|Fideos integrales|124|5.3|26|0.5|200|pasta integral
+x_cuscus|Cuscús|112|3.8|23|0.2|150|couscous
+x_trigo_cocido|Trigo cocido|110|3.6|23|0.5|150|trigo mote
+x_mote_de_maiz|Mote de maíz|120|3|25|1|150|mote
+x_cancha_serrana|Cancha serrana|430|9|72|12|30|cancha tostada
+x_canchita|Canchita|387|13|78|4.5|30|popcorn palomitas
+x_kiwicha|Kiwicha|102|3.8|19|1.6|150|amaranto
+x_avena_en_hojuelas|Avena en hojuelas|333|13.3|61.6|4|40|avena cruda quaker
+x_cereal_azucarado|Cereal azucarado|380|7|84|2|30|zucaritas chocapic
+x_corn_flakes|Corn flakes|357|7.5|84|0.4|30|hojuelas de maiz
+x_pan_de_molde|Pan de molde|317|6.8|66.8|2.5|30|pan blanco bimbo
+x_pan_ciabatta|Pan ciabatta|271|9|51|3.5|60|
+x_pan_de_yema|Pan de yema|300|8|52|6|50|
+x_pan_chuta|Pan chuta|280|8|56|2|80|
+x_pan_arabe|Pan árabe|275|9|56|1.2|60|pita
+x_bizcocho|Bizcocho|380|6|60|13|50|
+x_tostadas|Tostadas|407|11|74|7|20|pan tostado
+x_galletas_de_soda|Galletas de soda|421|9|71|11|25|soda crackers
+x_galleta_integral|Galleta integral|440|8|65|17|30|
+x_wafer|Wafer|520|5|65|26|30|barquillo
+x_galleta_rellena_de_chocolate|Galleta rellena de chocolate|480|5|69|21|36|oreo casino
+x_galletas_de_animalitos|Galletas de animalitos|430|6|76|11|30|
+x_pan_con_chicharron|Pan con chicharrón|300|14|28|15|200|
+x_pan_con_pollo|Pan con pollo|230|13|26|8|180|
+x_pan_con_huevo|Pan con huevo|260|11|28|11|120|
+x_pan_con_queso|Pan con queso|290|12|35|11|100|
+x_pan_con_mantequilla|Pan con mantequilla|360|8|47|15|60|
+x_pan_con_mermelada|Pan con mermelada|300|6|60|3|60|
+x_pan_con_palta|Pan con palta|230|5|32|9|100|
+x_pan_con_jamon|Pan con jamón|240|13|29|7|100|
+x_sandwich_triple|Sándwich triple|250|8|22|14|180|triple
+x_butifarra|Butifarra|230|12|25|9|200|
+x_pan_de_hamburguesa|Pan de hamburguesa|280|9|50|4.5|60|
+x_tortilla_de_maiz|Tortilla de maíz|218|5.7|45|2.9|30|
+x_arepa|Arepa|220|5|40|4|120|
+x_tequenos|Tequeños|320|9|30|18|100|
+x_croissant|Croissant|406|8|46|21|60|cachito
+x_pie_de_manzana|Pie de manzana|237|2|34|11|120|
+x_turron_de_dona_pepa|Turrón de Doña Pepa|380|3|76|7|60|turron
+x_suspiro_limeno|Suspiro limeño|340|6|55|11|100|
+x_king_kong|King kong|400|6|70|11|50|
+x_chocotejas|Chocotejas|450|5|60|21|30|
+x_leche_asada|Leche asada|130|5.5|19|4|120|
+x_gelatina|Gelatina|62|1.2|14|0|150|
+x_budin_de_pan|Budín de pan|250|6|38|8|100|
+x_marciano|Marciano|60|0.5|15|0|80|chupete de fruta
+x_caramelos|Caramelos|390|0|97|0.2|10|dulces
+x_gomitas|Gomitas|330|6|77|0|30|
+x_barra_de_cereal|Barra de cereal|400|6|70|11|25|
+x_chocolate_oscuro|Chocolate oscuro|600|7.8|46|43|20|chocolate bitter 70
+x_queso_helado|Queso helado|210|4|30|8|150|
+x_arroz_zambito|Arroz zambito|180|3|35|3|150|
+x_azucar|Azúcar|384|0|99.2|0|10|azucar blanca rubia
+x_manjar_blanco|Manjar blanco|315|7|55|7.5|20|dulce de leche
+x_chancaca|Chancaca|380|0.4|95|0.1|10|panela
+x_stevia|Stevia|0|0|0|0|1|endulzante
+x_leche_descremada|Leche descremada|35|3.4|5|0.1|250|
+x_leche_semidescremada|Leche semidescremada|47|3.3|4.9|1.5|250|
+x_leche_evaporada|Leche evaporada|134|6.8|10|7.6|50|gloria
+x_leche_condensada|Leche condensada|321|8|54|8.7|20|
+x_leche_de_almendras|Leche de almendras|17|0.6|0.6|1.2|250|
+x_leche_de_soya|Leche de soya|43|3.3|3|1.8|250|
+x_yogur_griego|Yogur griego|97|9|4|5|150|
+x_yogur_light|Yogur light|45|4|6|0.2|200|
+x_yogur_bebible|Yogur bebible|75|2.5|13|1.4|200|
+x_queso_mantecoso|Queso mantecoso|330|23|1|26|30|
+x_queso_edam|Queso edam|357|25|1.4|28|30|
+x_queso_parmesano|Queso parmesano|431|38|4|29|10|
+x_queso_crema|Queso crema|342|6|4|34|20|philadelphia
+x_queso_mozzarella|Queso mozzarella|280|28|3|17|30|
+x_requeson|Requesón|98|11|3.4|4.3|100|ricotta
+x_crema_de_leche|Crema de leche|340|2.1|2.8|36|15|nata
+x_clara_de_huevo|Clara de huevo|55|11.9|0|0.3|33|claras
+x_huevo_de_codorniz|Huevo de codorniz|158|13|0.4|11|10|
+x_batido_de_fresa|Batido de fresa|80|3|12|2.3|300|frutilla con leche
+x_chocolate_caliente|Chocolate caliente|77|3.5|11|2.3|250|cocoa chocolatada
+x_capuchino|Capuchino|45|2.3|4|2.3|250|cappuccino
+x_te_o_infusion|Té o infusión|1|0|0.2|0|250|te manzanilla anis hierba luisa
+x_emoliente|Emoliente|35|0.1|9|0|250|
+x_avena_con_leche|Avena con leche|90|3.5|14|2.3|250|quaker con leche
+x_quinua_con_manzana|Quinua con manzana|60|1|14|0.2|250|
+x_jugo_de_fresa|Jugo de fresa|50|0.5|12|0.2|300|
+x_limonada|Limonada|40|0.1|10|0|300|
+x_gaseosa_light|Gaseosa light|1|0|0.1|0|500|zero sin azucar
+x_bebida_energizante|Bebida energizante|45|0|11|0|250|volt red bull
+x_bebida_isotonica|Bebida isotónica|25|0|6|0|500|gatorade sporade
+x_nectar_de_frutas|Néctar de frutas|55|0.2|13.5|0|250|frugos
+x_smoothie_de_frutas|Smoothie de frutas|60|1|14|0.3|300|batido de frutas
+x_pisco|Pisco|231|0|0|0|45|alcohol
+x_pisco_sour|Pisco sour|170|1.5|14|0|150|alcohol
+x_ron|Ron|231|0|0|0|45|alcohol
+x_whisky|Whisky|250|0|0|0|45|alcohol
+x_vodka|Vodka|231|0|0|0|45|alcohol
+x_alitas_de_pollo|Alitas de pollo|290|27|0|19|150|alitas
+x_pollo_guisado|Pollo guisado|150|17|4|7|200|estofado de pollo
+x_pechuga_de_pavo|Pechuga de pavo|135|30|0|1.5|120|pavo
+x_higado_de_res|Hígado de res|175|27|4|5|120|higado
+x_mollejitas|Mollejitas|154|30|0|2.7|120|mollejas
+x_carne_guisada|Carne guisada|190|25|3|8.5|150|estofado de res
+x_chuleta_de_cerdo|Chuleta de cerdo|231|24|0|14|150|
+x_lechon|Lechón|300|25|0|22|150|cerdo horneado chancho
+x_cordero|Cordero|294|25|0|21|150|
+x_cabrito|Cabrito|143|27|0|3|150|
+x_cuy|Cuy|165|21|0|9|150|
+x_conejo|Conejo|173|33|0|3.5|150|
+x_jamonada|Jamonada|230|13|5|18|30|mortadela
+x_tocino|Tocino|541|37|1.4|42|15|bacon
+x_medallon_de_hamburguesa|Medallón de hamburguesa|250|17|3|19|90|carne de hamburguesa
+x_milanesa_de_pollo|Milanesa de pollo|260|20|14|14|150|pollo apanado
+x_milanesa_de_res|Milanesa de res|280|21|14|16|150|bistec apanado
+x_salchicha_huachana|Salchicha huachana|330|14|5|28|80|
+x_pescado_sudado|Pescado sudado|110|18|3|3|250|sudado
+x_jalea_mixta|Jalea mixta|240|17|18|11|250|jalea
+x_chicharron_de_pescado|Chicharrón de pescado|230|18|12|12|200|
+x_arroz_con_mariscos|Arroz con mariscos|170|9|24|4.5|300|
+x_chupe_de_camarones|Chupe de camarones|110|8|8|5|400|chupe
+x_parihuela|Parihuela|80|10|3|3|400|
+x_tiradito|Tiradito|85|15|4|1|200|
+x_leche_de_tigre|Leche de tigre|60|7|5|1|150|
+x_atun_en_aceite|Atún en aceite|198|29|0|8|80|
+x_sardinas_en_lata|Sardinas en lata|208|25|0|11|80|sardinas
+x_trucha|Trucha|148|21|0|6.6|150|
+x_tilapia|Tilapia|128|26|0|2.7|150|
+x_bonito|Bonito|113|23.8|0|1.3|150|
+x_jurel|Jurel|120|19.7|0|4|150|caballa
+x_calamar_frito|Calamar frito|175|18|8|7.5|150|rabas
+x_pulpo|Pulpo|82|15|2.2|1|100|
+x_choros|Choros|86|12|3.7|2.2|100|mejillones
+x_pota|Pota|80|16|1|1|150|
+x_tofu|Tofu|76|8|1.9|4.8|100|
+x_proteina_en_polvo|Proteína en polvo|380|80|8|5|30|whey batido proteina
+x_pallares|Pallares|115|7.8|21|0.4|150|
+x_arvejas_partidas|Arvejas partidas|118|8|21|0.4|150|pure de arvejas
+x_habas|Habas|88|7.6|18|0.4|100|
+x_frejol_de_soya|Frejol de soya|172|18|8.4|9|100|soya
+x_chocho|Chocho|116|17|7|5|100|tarwi
+x_almendras|Almendras|579|21|22|50|30|
+x_nueces|Nueces|654|15|14|65|30|
+x_pecanas|Pecanas|691|9|14|72|30|
+x_castanas|Castañas|656|14|12|66|30|nuez de brasil
+x_pistachos|Pistachos|560|20|28|45|30|
+x_semillas_de_girasol|Semillas de girasol|584|21|20|51|20|pepas de girasol
+x_linaza|Linaza|534|18|29|42|10|
+x_ajonjoli|Ajonjolí|573|18|23|50|10|sesamo
+x_aceite_de_oliva|Aceite de oliva|884|0|0|100|10|oliva
+x_margarina|Margarina|717|0.2|0.7|80|10|
+x_manteca|Manteca|900|0|0|100|10|manteca de cerdo
+x_mayonesa_light|Mayonesa light|330|1|8|33|15|
+x_ketchup|Kétchup|112|1.3|26|0.2|15|ketchup
+x_mostaza|Mostaza|66|4|5|4|10|
+x_crema_de_aji|Crema de ají|80|2|8|5|20|aji salsa picante
+x_ocopa|Ocopa|200|5|9|16|80|salsa ocopa
+x_salsa_golf|Salsa golf|400|1|12|39|15|
+x_vinagreta|Vinagreta|300|0|3|32|15|alino
+x_hummus|Hummus|166|8|14|9.6|60|
+x_sal|Sal|0|0|0|0|5|sal de mesa
+x_pimienta|Pimienta|251|10|64|3|1|
+x_comino|Comino|375|18|44|22|2|
+x_oregano|Orégano|265|9|50|4|1|
+x_aji_panca|Ají panca|80|2|12|3|15|pasta aji panca
+x_aji_amarillo_en_pasta|Ají amarillo en pasta|60|1.5|9|2|15|pasta aji amarillo
+x_palillo|Palillo|312|9.7|67|3.3|2|curcuma
+x_paprika|Paprika|282|14|34|13|2|pimenton
+x_caldo_en_cubo|Caldo en cubo|200|10|15|11|10|maggi cubito
+x_vinagre|Vinagre|15|0|0|0|15|
+x_agua|Agua|0|0|0|0|250|agua de coccion
+x_harina_de_trigo|Harina de trigo|364|10|76|1|30|harina
+x_maicena|Maicena|381|0.3|91|0.1|10|almidon fecula
+x_carapulcra|Carapulcra|160|8|15|7.5|300|
+x_cau_cau|Cau cau|110|9|8|4.5|300|mondongo
+x_olluquito_con_charqui|Olluquito con charqui|95|6|12|2.5|300|olluquito
+x_arroz_tapado|Arroz tapado|180|8|24|6|300|
+x_humita|Humita|190|4|27|7.5|150|
+x_papa_rellena|Papa rellena|200|8|22|9|200|
+x_rocoto_relleno|Rocoto relleno|170|9|10|10|250|
+x_pachamanca|Pachamanca|170|15|10|8|400|
+x_aeropuerto|Aeropuerto|200|8|25|7.5|400|chaufa con tallarin
+x_sopa_seca|Sopa seca|170|8|22|5.5|300|
+x_juane|Juane|190|8|25|6.5|350|
+x_sopa_criolla|Sopa criolla|90|5|9|3.5|400|
+x_sopa_de_verduras|Sopa de verduras|35|1.5|6|0.7|400|
+x_shambar|Shambar|110|6|15|3|400|
+x_patasca|Patasca|90|8|8|3|400|
+x_caldo_de_gallina|Caldo de gallina|70|7|4|3|400|
+x_wantan_frito|Wantán frito|430|9|42|25|100|
+x_adobo_de_cerdo|Adobo de cerdo|180|17|4|11|300|adobo
+x_locro_de_zapallo|Locro de zapallo|90|3|12|3.5|300|locro
+x_menestron|Menestrón|80|4|12|2|400|
+x_pollo_con_papas|Pollo con papas|260|16|20|13|400|pollo broaster con papas combo
+x_shawarma|Shawarma|215|12|20|10|300|kebab
+x_alitas_bbq|Alitas BBQ|270|22|8|17|200|
+x_aros_de_cebolla|Aros de cebolla|411|4|38|27|100|onion rings
+x_kam_lu_wantan|Kam lu wantán|220|10|25|9|350|kam lu
+x_pollo_chijaukay|Pollo chijaukay|260|18|15|14|250|chi jau kay
+x_tipakay|Tipakay|240|17|18|11|250|
+x_sopa_wantan|Sopa wantán|60|4|7|1.5|400|
+x_siu_mai|Siu mai|210|10|18|11|100|
+x_chifles|Chifles|500|2|60|28|30|
+x_camote_chips|Camote chips|500|2.5|60|27|30|
+x_mani_confitado|Maní confitado|500|15|50|27|30|
+x_chizitos|Chizitos|540|6|55|33|30|cheetos
+x_doritos|Doritos|500|7|62|25|30|nachos de bolsa tortillas chips
+t_a1|Achita, kiwicha o achis (crudo)|351|12.8|59.8|6.6|100|peru
+t_a2|Arroz pilado o pulido cocido|115|2.4|25.2|0.1|100|peru
+t_a3|Arroz blanco corriente (crudo)|358|7.8|77.6|0.7|100|peru
+t_a4|Arroz con cáscara (crudo)|332|5.9|71.6|2|100|peru
+t_a6|Avena, hojuela cocida|54|1.3|10.9|0.5|100|peru
+t_a7|Avena, hojuela cruda|333|13.3|61.6|4|100|peru
+t_a8|Cañihua, variedad amarilla (crudo)|381|15.7|62.5|7.5|100|peru
+t_a10|Cañihua, hojuela de (crudo)|318|14.5|45.5|8.9|100|peru
+t_a11|Cañihua parda (crudo)|355|13.8|66.2|3.5|100|peru
+t_a12|Cebada con cáscara (crudo)|284|8.4|60.2|2|100|peru
+t_a13|Cebada, llunka de (morón americano) (crudo)|249|1.9|59.8|0.7|100|peru
+t_a14|Cebada, mashka o machica (crudo)|302|8.6|67.3|0.7|100|peru
+t_a15|Cebada para mote, pelada (crudo)|328|8.2|73.3|1.1|100|peru
+t_a16|Cebada tostada, harina integral|274|8.7|54.8|3.2|100|peru
+t_a17|Cebada perlada o resbalada cocida|59|1|13.9|0.1|100|peru
+t_a18|Cebada perlada o resbalada cruda|277|5.3|64.2|0.6|100|peru
+t_a19|Cebada tostada y molida (chaquepa)|349|7.7|79.7|0.8|100|peru
+t_a20|Chancay (bizcocho) (crudo)|355|8.8|64.4|6.9|100|peru
+t_a21|Fideo crudo fortificado con hierro|337|9.4|74.5|0.2|100|peru
+t_a22|Fideo tallarín crudo fortificado con hierro|305|9.5|66.4|0.1|100|peru
+t_a23|Fideo tallarín sancochado fortiticado con hierro|90|3.1|19.5|0|100|peru
+t_a24|Galleta de soda (salada)|433|10.1|65|14.7|100|peru
+t_a25|Galleta de vainilla (dulce)|434|6|73.8|12.7|100|peru
+t_a27|Maíz alazán, jora fresca de (crudo)|289|5.4|62.3|2.8|100|peru
+t_a28|Maíz alazán, jora seca de (crudo)|347|7|73.8|3.6|100|peru
+t_a30|Maíz blanco crudo|343|5.9|72.9|4|100|peru
+t_a31|Maíz blanco tostado|389|7.2|82.1|4.6|100|peru
+t_a32|Maíz cancha tostada de|342|6.7|74.6|2.7|100|peru
+t_a33|Maíz, chochoca de (crudo)|349|5.2|78|2.5|100|peru
+t_a34|Maíz, grano fresco (choclo) (crudo)|104|3.3|25.1|0.8|100|peru
+t_a35|Maíz, germinado seco|314|6.2|67|3.2|100|peru
+t_a36|Maíz, harina de|326|8.7|61.6|6.5|100|peru
+t_a37|Maiz, maicena (crudo)|365|0.3|90.4|0.1|100|peru
+t_a38|Maíz, morado sin coronta (crudo)|355|7.3|76.2|3.4|100|peru
+t_a39|Maíz, mote de (sancochado)|103|2.6|21.1|1.3|100|peru
+t_a40|Maíz, pachuco de (crudo)|349|7.3|73.5|3.9|100|peru
+t_a41|Maíz, para mote pelado (crudo)|349|5.9|78.3|2.1|100|peru
+t_a42|Maíz, para mote sin pelar (crudo)|345|5.7|78.7|1.5|100|peru
+t_a43|Maíz, polenta cruda de|324|8.3|72.4|1.2|100|peru
+t_a44|Maíz, tocosh crudo|192|2.6|41.3|2.2|100|peru
+t_a45|Pan de cebada (serrano)|295|7.2|66.2|0.2|100|peru
+t_a46|Pan de labranza|328|9.6|71.8|0.3|100|peru
+t_a47|Pan de molde|317|6.8|66.8|2.5|100|peru
+t_a48|Pan bollo o bollitos de queso de Huancavelica|310|9.5|51.7|7.3|100|peru
+t_a49|Pan francés fortificado con hierro|277|8.4|60.5|0.2|100|peru
+t_a50|Quinua, afrecho de (crudo)|351|10.7|65.9|4.5|100|peru
+t_a51|Quinua blanca, (Junín) (crudo)|334|12.5|56|6.5|100|peru
+t_a52|Quinua blanca (�uno) (crudo)|355|13.3|61.2|6.1|100|peru
+t_a53|Quinua cocida|89|2.8|16.3|1.3|100|peru
+t_a54|Quinua (crudo)|351|13.6|60.7|5.8|100|peru
+t_a55|Quinua dulce, blanca (�unín)|361|11.1|61.5|7.7|100|peru
+t_a56|Quinua dulce, blanca (�uno)|349|11.6|63|5.3|100|peru
+t_a57|Quinua dulce, rosada (�unín)|360|12.3|61.2|7.2|100|peru
+t_a58|Quinua, harina de|337|12.4|57.9|6|100|peru
+t_a59|Quinua, hojuelas de (crudo)|376|13.9|63.1|7.4|100|peru
+t_a60|Quinua rosada (�uno) (crudo)|356|12.5|61.7|6.4|100|peru
+t_a61|Quinua, sémola de (crudo)|362|19.5|47.9|10.7|100|peru
+t_a62|Sorgo (crudo)|309|8|66.5|4|100|peru
+t_a63|Trigo, harina fortificada con hierro de|362|10.5|73.6|2|100|peru
+t_a64|Trigo, llunka de (crudo)|312|9.1|71.8|1|100|peru
+t_a65|Trigo, harina tostada de (machica)|330|7.9|77.2|1.2|100|peru
+t_a66|Trigo, mote de (sancochado)|154|2.5|37|0.6|100|peru
+t_a67|Trigo para mote pelado cocido|63|1.9|14.7|0.1|100|peru
+t_a68|Trigo para mote pelado crudo|325|9.8|74.6|0.9|100|peru
+t_a69|Trigo, pelado (crudo)|330|8.4|76.1|1.4|100|peru
+t_a70|Trigo resbalado cocido|83|2.8|18.6|0.3|100|peru
+t_a71|Trigo resbalado crudo|327|11.4|71.8|1.8|100|peru
+t_a72|Trigo, sémola de (crudo)|319|7.8|74.5|1.1|100|peru
+t_a73|Trigo (crudo)|289|10.3|62.5|1.9|100|peru
+t_a74|Barra de cereales (avena y arrocillo) con maní y pasas (crudo)|391|5.8|70.9|9.4|100|peru
+t_a75|Barra de cereales con sabor a chocolate y chocochips (crudo)|386|4.9|72.4|8.5|100|peru
+t_a76|Barra de cereales (avena, arroz) con aguaymanto (crudo)|371|5.3|71|7.3|100|peru
+t_a77|Barra de cereales (maíz, trigo, arroz) sabor a miel con leche, vitaminas y minerales|397|4.4|75.5|8.5|100|peru
+t_a78|Bollito de maíz de Huánuco (crudo)|426|9.6|57.5|17.5|100|peru
+t_a79|Bollito de yema de Huánuco (crudo)|384|9.9|57.5|12.6|100|peru
+t_a80|Cañihua, harina de|327|15.2|48.2|8.3|100|peru
+t_a81|Cañihua, variedad roja (crudo)|381|15.4|62.7|7.5|100|peru
+t_a82|Cañihua, variedad blanca (crudo)|382|15.4|62.5|7.7|100|peru
+t_a83|Galleta de soda (San Jorge)|440|9.3|70.8|13.3|100|peru
+t_a84|Galleta de vainilla (Field)|462|7.3|73.1|15.6|100|peru
+t_a85|Galleta dulce con avena y base sabor a chocolate (con fibra)|461|6.7|64.1|19.8|100|peru
+t_a86|Galleta dulce con avena y base sabor a frutos rojos|465|6.7|62.8|20.8|100|peru
+t_a87|Galleta dulce con avena y granola (con fibra)|444|8|65.2|16.9|100|peru
+t_a88|Galleta dulce con avena, manzana y canela (con fibra)|426|7.2|67.4|14.3|100|peru
+t_a89|Galleta dulce con avena y uvas pasas (con fibra)|433|7.2|67.6|14.9|100|peru
+t_a90|Galleta dulce con relleno (Casino)|499|4.7|70.5|22|100|peru
+t_a91|Galleta dulce con relleno "chocolate" (Coronita)|492|5.7|69.8|21.1|100|peru
+t_a92|Galletas nutritivas de maca|443|7|67.6|16.1|100|peru
+t_a93|Hiwicto marfil oscuro (crudo)|368|9|76.8|2|100|peru
+t_a94|Hiwicto negro (crudo)|365|9|74.6|2.7|100|peru
+t_a95|Kara ceniza o kala (crudo)|367|11.6|73.6|2.3|100|peru
+t_a96|Kara color pajizo (crudo)|366|7.2|76.9|2.5|100|peru
+t_a97|Kiwicha, harina de|352|12.2|58|7.9|100|peru
+t_a98|Kiwicha pop de Huánuco (crudo)|370|13.1|59.5|8.9|100|peru
+t_a99|Kiwicha, precocida, hojuela de|400|13.4|68|8.1|100|peru
+t_a100|Kiwicha, precocida, hojuela de (orgánica)|352|11.9|58.9|7.6|100|peru
+t_a101|Llipta sara, variedad de maíz (crudo)|370|7.4|75.9|4.2|100|peru
+t_a102|Maíz blanco, harina|343|5.5|71|5|100|peru
+t_a103|Maíz blanco precocido, harina de (chochoca)|328|6.8|65.9|5.2|100|peru
+t_a104|Maíz morado, harina de (api)|318|8.5|64.5|4.2|100|peru
+t_a105|Pan árabe|290|10.3|54.3|3.5|100|peru
+t_a106|Pan cachanga|445|7.7|47.4|26.1|100|peru
+t_a107|Pan campesino de Lima|276|10|46|5.7|100|peru
+t_a108|Pan ciabatta|265|9.2|52.6|2|100|peru
+t_a109|Pan chapla|321|9.3|63.2|3.5|100|peru
+t_a111|Pan cortadillo de Cajamarca|361|6.9|67.2|7.1|100|peru
+t_a112|Pan cuay de trigo de Carhuaz|358|10|53.4|11.6|100|peru
+t_a113|Pan cuay de trigo de Huaraz|297|7.6|43.8|10.1|100|peru
+t_a114|Pan de calabaza de Huancavelica|274|11.5|48.4|3.9|100|peru
+t_a115|Pan de chicharrón de Chiclayo|338|9.9|54.3|9|100|peru
+t_a116|Pan de girasol de Lima|267|10.7|38.7|7.7|100|peru
+t_a117|Pan de hamburguesa de Iquitos|316|10.8|57.7|4.7|100|peru
+t_a119|Pan de maíz|319|7.7|52.6|8.7|100|peru
+t_a120|Pan de maíz de Carhuaz|323|9.2|53.5|8|100|peru
+t_a121|Pan de maíz de Huaraz|359|8|47.5|15.2|100|peru
+t_a122|Pan de quinua de Lima|241|9.5|47|1.7|100|peru
+t_a123|Pan de trigo artesanal de Carhuaz|286|8.8|52.4|4.6|100|peru
+t_a124|Pan de yema|321|9.4|52.5|8.1|100|peru
+t_a125|Pan de yema de Cajamarca|365|9.2|52.9|12.9|100|peru
+t_a126|Pan dulce de Lima|290|11.9|49.5|5|100|peru
+t_a128|Pan Huascarán de Lima|265|9.4|46.3|4.8|100|peru
+t_a130|Pan marraqueta de Chiclayo|321|6.4|68.9|2.2|100|peru
+t_a131|Pan mestizo de Huánuco|399|9.6|54.8|15.7|100|peru
+t_a132|Pan mishtishongo de Huánuco|410|9.1|48.5|20|100|peru
+t_a133|Pan mollete de Chiclayo|284|10.2|52.3|3.8|100|peru
+t_a134|Pan mollete, chico|364|9.6|44.7|16.3|100|peru
+t_a135|Pan torta de Cajamarca|355|9.4|61.5|8|100|peru
+t_a136|Pan 3 granos (quinua, cañihua y kiwicha) de Lima|219|8.6|40.5|2.5|100|peru
+t_a138|Pan vico de Iquitos|333|11.6|62.4|4.1|100|peru
+t_a139|Pasta con huevo sin fortificar, cruda|375|14.2|68|4.4|100|peru
+t_a140|Pasta con huevo fortificada, cruda|375|14.2|68|4.4|100|peru
+t_a141|Pasta fortificada, cruda|360|13|71.5|1.5|100|peru
+t_a142|Pasta sin fortificar, cruda|360|13|71.5|1.5|100|peru
+t_a143|Quinua, variedad real (crudo)|331|14.2|56.7|5.1|100|peru
+t_a144|Quinua, variedad Ayara (�uno) (crudo)|276|14|41.1|6.3|100|peru
+t_a145|Quinua, variedad blanca de Juli (�uno) (crudo)|347|11.6|63.7|4.8|100|peru
+t_a146|Quinua, variedad CICA-18 (Puno) (crudo)|345|14.4|58.7|5.7|100|peru
+t_a147|Quinua, variedad CICA-127 (Puno) (crudo)|360|15.8|62|5.2|100|peru
+t_a148|Quinua, variedad Cuchiwilla (Puno) (crudo)|317|15.2|52.1|5.2|100|peru
+t_a149|Quinua, variedad Choclito (Puno) (crudo)|342|13.4|59.9|5.2|100|peru
+t_a150|Quinua, variedad Chullpi- roja (Puno) (crudo)|330|13.7|55.9|5.5|100|peru
+t_a151|Quinua, variedad Misa Jiura (Puno) (crudo)|349|12.3|62.2|5.4|100|peru
+t_a152|Quinua, variedad Pasankalla-roja (Puno) (crudo)|355|12.7|61.6|6.2|100|peru
+t_a153|Quinua, variedad Q’ OITU-negra (Puno) (crudo)|308|11.6|53.9|4.9|100|peru
+t_a154|Quinua, variedad Wariponcho (Puno) (crudo)|347|12.6|61.2|5.5|100|peru
+t_a155|Quinua, variedad Witulla (Puno) (crudo)|350|13.7|60.2|5.9|100|peru
+t_a156|Rosquita de almidón de Iquitos (crudo)|469|1.8|74.2|18.3|100|peru
+t_a157|Siete harinas (trigo, habas, arvejas, kiwicha, cañihua, cebada, quinua)|347|8.8|70.8|3.2|100|peru
+t_a158|Trigo, hojuela de (chaque) (crudo)|322|10|70.2|2.5|100|peru
+t_a159|Trigo sin tostar (chaquepa) (crudo)|338|7|77.9|2.2|100|peru
+t_a160|Trigo tostado (chaquepa)|369|7.6|84.9|2.5|100|peru
+t_b1|Acelga, hojas de (sin tallo)|8|2.1|0.8|0.1|100|peru
+t_b2|Acelga, tallos de|9|0.7|1.2|0.3|100|peru
+t_b3|Ají amarillo fresco|39|0.9|8.8|0.7|100|peru
+t_b4|Ají amarillo molido fresco sin sal|52|1.9|9.2|1.7|100|peru
+t_b5|Ají amarillo seco|199|7.3|36.1|6.3|100|peru
+t_b7|Ají colorado no picante (molido con sal)|43|1.9|7.7|1.3|100|peru
+t_b8|Ají colorado molido|37|2.1|6.5|1|100|peru
+t_b13|Ajo sin cáscara|121|5.6|28.3|0.8|100|peru
+t_b14|Albahaca sin tallo|29|2.9|3.4|1.2|100|peru
+t_b16|Alfalfa brotes tiernos|20|4|1.3|0.7|100|peru
+t_b17|Apio, tallo sin hojas|8|1|1.1|0.2|100|peru
+t_b19|Berenjena Costeña o tomate de árbol|41|1.3|9.8|0.3|100|peru
+t_b24|Calabaza china|13|0.7|2.9|0.1|100|peru
+t_b25|Calabaza italiana|15|0.5|3.2|0.3|100|peru
+t_b26|Cebolla blanca|24|0.9|6|0.1|100|peru
+t_b27|Cebolla chilena|19|0.8|4.5|0.1|100|peru
+t_b29|Cebolla de cabeza|40|1.4|9.9|0.2|100|peru
+t_b30|Cebolla de cola|26|0.9|6.4|0.1|100|peru
+t_b32|Col crespa o repollo, sin cogollo|15|1.5|2.6|0.3|100|peru
+t_b33|Col china sin tallo|22|1.8|4.3|0.3|100|peru
+t_b34|Col de "Bruselas"|45|4.6|8.5|0.4|100|peru
+t_b35|Col, hojas de|32|2.7|5.6|0.6|100|peru
+t_b38|Coliflor sin tallo y sin hojas|17|2.2|1.9|0.6|100|peru
+t_b39|Culantro sin tallo|34|3.3|4.2|1.3|100|peru
+t_b40|Chiclayo, calabaza|16|0.6|3.9|0.1|100|peru
+t_b44|Espinaca blanca|24|1.9|4.1|0.6|100|peru
+t_b45|Espinaca negra sin tronco|24|2.8|2.7|0.9|100|peru
+t_b46|Frejolito chino germinado|9|1.4|1.5|0.1|100|peru
+t_b48|Huacatay sin tallo|50|5|8.8|0.8|100|peru
+t_b49|Janchoy, hojas de|27|1.6|6|0.2|100|peru
+t_b52|Kailán, tallos de|24|1.2|5.2|0.3|100|peru
+t_b53|Lechuga americana|7|0.6|1.2|0.1|100|peru
+t_b55|Lechuga redonda|8|1.3|0.8|0.2|100|peru
+t_b57|Mastuerzo, hojas de|44|1.8|8.1|1.3|100|peru
+t_b58|Mostaza, hojas de|21|3.5|2.1|0.6|100|peru
+t_b61|Nabo, hojas de|24|2.9|3.8|0.4|100|peru
+t_b63|Pacchoy, hojas de|25|1.3|5.3|0.3|100|peru
+t_b64|Pacchoy, tallos de|18|0.4|4.4|0.2|100|peru
+t_b67|Pepinillo sin cáscara|9|0.5|1.9|0.1|100|peru
+t_b68|Perejil sin tallo|41|4.8|6.6|0.7|100|peru
+t_b69|Pimiento rojo|27|1.2|3.7|1.3|100|peru
+t_b71|Poro sin hojas|34|2.7|5.8|0.8|100|peru
+t_b75|Radicheta o achicoria|17|1.9|2.2|0.5|100|peru
+t_b78|Siuca culantro|28|1.9|5.3|0.5|100|peru
+t_b80|Tomate italiano|12|0.8|2.4|0.2|100|peru
+t_b81|Tomate, con carne salsa de|106|2.7|11|5.7|100|peru
+t_b82|Tomate, salsa de|18|1.5|2.4|0.7|100|peru
+t_b83|Tomate, salsa concentrada de|75|2.7|16.8|1|100|peru
+t_b86|Zanahoria, harina de|293|7.3|67.7|1.5|100|peru
+t_b88|Zapallo loche|58|2.6|13.9|0.2|100|peru
+t_b92|Ají colorado seco|328|9.5|78.8|2.8|100|peru
+t_b94|Ajos variedad Barranquino|115|6.2|27.2|0.3|100|peru
+t_b95|Ajos variedad Napuri|115|7.7|26.4|0.3|100|peru
+t_b96|Ajos variedad Napuri fresco, molido en aceite sin sal|203|5.1|31.9|9.1|100|peru
+t_b97|Ajos variedad Napuri fresco, molido en aceite con sal|185|4.8|36.3|5.2|100|peru
+t_b98|Ajos variedad Napuri fresco, molido en agua sin sal|77|4.9|17.8|0.2|100|peru
+t_b99|Ajos variedad Napuri fresco, molido en agua con sal|84|5|19.6|0.3|100|peru
+t_b101|Cebolla variedad americana|22|1.4|4.4|0.4|100|peru
+t_b102|Cebolla variedad perilla|28|1.4|6|0.4|100|peru
+t_b104|Chullcos, ajos silvestres|92|1.8|23.5|0.5|100|peru
+t_b105|Col china con hoja y tallo|15|1.4|0.7|1.1|100|peru
+t_b106|Coliflor con tallo y sin hojas|20|2.1|2.9|0.6|100|peru
+t_b107|Culantro, con hojas y tallo|15|3.5|1.2|0.2|100|peru
+t_b108|Espinaca, hojas sin tallo|30|4.8|1.9|1.4|100|peru
+t_b109|Estragón, secos|269|22.8|42.8|7.2|100|peru
+t_b110|Hinojo, tallo, fresco, crudo|19|1.9|3.6|0.2|100|peru
+t_b111|Kión sin cáscara|49|0.1|11.8|0.4|100|peru
+t_b112|Lechuga de seda|10|1.3|1.7|0.1|100|peru
+t_b113|Llampun Cjana "Cjana-cjana"|254|29.5|36.8|6|100|peru
+t_b114|Pacchoy con hojas y tallo|5|1|0.1|0.3|100|peru
+t_b115|Paico, Hojas de|28|5.7|3.2|0.3|100|peru
+t_b116|Pimiento verde|31|1.3|7.5|0.2|100|peru
+t_b117|Rocoto molido con cáscara en agua sin sal|17|0.2|4.2|0.1|100|peru
+t_b118|Romero fresco|81|3.3|6.6|5.9|100|peru
+t_b119|Tomate de palito|44|1.6|10.8|0.2|100|peru
+t_b120|Tomate redondo, con cáscara|18|0.7|4|0.3|100|peru
+t_b121|Tomillo seco|181|9.1|26.9|7.4|100|peru
+t_b124|Zapallo criollo|28|0.6|7.1|0.2|100|peru
+t_c3|Aceitunas negras preparadas|292|2.2|27.1|22.4|100|peru
+t_c7|Durazno-Melocotón|43|0.8|10.8|0.2|100|peru
+t_c21|Granadilla, jugo enlatado de|62|1.1|16.1|0|100|peru
+t_c24|Guayaba amarilla con cáscara|13|1.2|1.7|0.3|100|peru
+t_c25|Guayaba rosada|37|0.5|9.3|0.2|100|peru
+t_c36|Lúcuma, harina de|329|4|82|2.4|100|peru
+t_c37|Macambo, pulpa y semilla|177|6.7|21.5|9.2|100|peru
+t_c38|Macambo, pulpa de|44|2.1|8.3|0.8|100|peru
+t_c42|Manzana nacional|50|0.3|13.3|0.1|100|peru
+t_c43|Maracuyá, jugo puro de|61|0.9|15.9|0.1|100|peru
+t_c49|Naranja agria, jugo de|32|0.5|8|0.2|100|peru
+t_c50|Naranja de Guayaquil|31|0.5|7.8|0.2|100|peru
+t_c51|Naranja de Huando|36|1.2|8.5|0.2|100|peru
+t_c56|Pan de árbol con semilla|117|4.5|24.1|1.8|100|peru
+t_c57|Pan de árbol sin semilla|30|1.6|5.6|0.5|100|peru
+t_c60|Pasa sin pepa|228|2.4|60.1|0.4|100|peru
+t_c62|Pera chilena|38|0.3|10.1|0.1|100|peru
+t_c63|Pera de agua|42|0.4|9.9|0.6|100|peru
+t_c68|Pijuayo sancochado, sin cáscara y sin pepas|120|2.1|22.1|4|100|peru
+t_c70|Plátano de isla|75|1.2|19.5|0.1|100|peru
+t_c71|Plátano de seda|74|1.5|18.4|0.3|100|peru
+t_c72|Plátano guineo|111|1.4|29.1|0.2|100|peru
+t_c73|Plátano manzano|80|1.1|20.8|0.2|100|peru
+t_c74|Plátano, harina de|302|4|79.3|0.4|100|peru
+t_c75|Plátano maduro|103|1.2|27|0.2|100|peru
+t_c76|Plátano morado|97|1|25.5|0.2|100|peru
+t_c77|Plátano seco (orejón)|232|3.7|58.3|1.2|100|peru
+t_c78|Plátano verde|144|1|38.6|0.2|100|peru
+t_c79|Plátano verde asado|243|1.5|65.7|0.2|100|peru
+t_c80|Plátano verde sancochado|129|0.7|34.5|0.3|100|peru
+t_c84|Shiwawaco (semilla)|249|6.6|45.5|7.5|100|peru
+t_c86|Mango ciruelo (taperibá)|56|0.6|14.2|0.3|100|peru
+t_c89|Tumbo serrano sin cáscara|37|2.1|7.4|0.4|100|peru
+t_c94|Uva borgoña|79|0.9|20.4|0.3|100|peru
+t_c100|Aguaymanto|51|1.9|12.4|0|100|peru
+t_c101|Blanquillo|47|1|11.6|0.3|100|peru
+t_c103|Carambola, refresco cocido de|6|0.2|0.9|0.3|100|peru
+t_c104|Carambola, refresco natural de|5|0.2|0.5|0.3|100|peru
+t_c105|Coco rallado|596|7.4|3.3|66.8|100|peru
+t_c107|Durazno, néctar envasado|6|0|1.4|0|100|peru
+t_c108|Granadilla, jugo natural|25|1.1|5.4|0.2|100|peru
+t_c110|Kiwi, sin cáscara|39|2.9|7.3|0.3|100|peru
+t_c111|Limón dulce, sin cáscara|20|1.4|4.8|0.4|100|peru
+t_c112|Limón, néctar envasado|57|0|14.1|0|100|peru
+t_c113|Mango, néctar envasado|44|0|11|0|100|peru
+t_c114|Manzana chilena verde con cáscara|38|0.2|9.7|0.3|100|peru
+t_c115|Manzana delicia "helada" con cáscara|47|0.2|12.6|0.1|100|peru
+t_c116|Manzana delicia roja con cáscara|52|0.3|14|0.1|100|peru
+t_c117|Manzana israel con cáscara|40|0.4|10.5|0.1|100|peru
+t_c118|Manzana, jugo natural, envasado|43|0|10.7|0|100|peru
+t_c119|Manzana, néctar envasado|38|0|9.5|0|100|peru
+t_c120|Manzana pero con cáscara (para agua)|31|0.3|8.3|0.1|100|peru
+t_c121|Manzana santa rosa (golden) con cáscara|53|0.2|14.4|0.1|100|peru
+t_c122|Manzana winter con cáscara|44|0.3|12|0.1|100|peru
+t_c123|Maracuyá, jugo natural, envasado|35|0|8.7|0|100|peru
+t_c124|Maracuyá, néctar envasado|9|0|2.1|0|100|peru
+t_c125|Naranja, bebida envasada|56|0|14|0|100|peru
+t_c126|Naranja, jugo natural, envasado|16|0|4.1|0|100|peru
+t_c127|Naranja, néctar envasado|43|0|10.7|0|100|peru
+t_c128|Naranja tangelo|24|1|5.2|0.2|100|peru
+t_c129|Naranja tangelo, jugo natural|16|0.7|3.5|0.2|100|peru
+t_c131|Palta "fuerte"|104|1.9|6.5|8.9|100|peru
+t_c132|Papaya arequipeña|17|1|3.3|0.3|100|peru
+t_c133|Pera, néctar envasado|46|0|11.4|0|100|peru
+t_c134|Piña, bebida envasada|29|0|7.2|0|100|peru
+t_c135|Plátano "bellaco"|102|1.3|26.9|0.1|100|peru
+t_c136|Plátano "moquicho"|100|1.2|26.5|0.1|100|peru
+t_c137|Plátano palillo|105|0.9|27.8|0.3|100|peru
+t_c138|Plátano palillo maduro, harina de|293|4.1|75.1|1.1|100|peru
+t_c139|Plátano palillo verde, harina de|295|3.3|78.3|0.2|100|peru
+t_d1|Aceite compuesto (vegetal 70% pescado 30%)|884|0|0|100|100|peru
+t_d2|Aceite de pescado, hidrogenado|884|0|0|100|100|peru
+t_d3|Aceite vegetal de algodón|884|0|0|100|100|peru
+t_d4|Aceite vegetal de girasol|884|0|0|100|100|peru
+t_d5|Aceite vegetal de maíz|884|0|0|100|100|peru
+t_d6|Aceite vegetal de maní|884|0|0|100|100|peru
+t_d7|Aceite vegetal de olivo|884|0|0|100|100|peru
+t_d8|Aceite vegetal de palma|884|0|0|100|100|peru
+t_d9|Aceite vegetal de soya|884|0|0|100|100|peru
+t_d11|Avellana|497|12.6|2.6|52.9|100|peru
+t_d12|Cacao, semillas secas|570|12|34.7|46.3|100|peru
+t_d13|Castaña peruana (nuez de Brasil)|646|15.4|3.7|69|100|peru
+t_d14|Maní crudo, pelado con película|559|24.1|9.2|48.2|100|peru
+t_d15|Maní sancochado|374|15.9|13.1|27.5|100|peru
+t_d16|Maní tostado, sin película|590|27.1|8.9|51|100|peru
+t_d17|Manteca de cerdo|879|0|0|99.4|100|peru
+t_d18|Manteca vegetal|880|0|0|99.5|100|peru
+t_d20|Mantequilla con sal|717|0.9|0.1|81.1|100|peru
+t_d21|Margarina vegetal con sal|720|0.6|0.3|81|100|peru
+t_d24|Chía, semilla de|360|23.4|1.7|32.5|100|peru
+t_d26|Margarina, Astra de La Danesa 60% grasa vegetal|506|0|0|57.2|100|peru
+t_d27|Margarina, Dorina Batida al 70% de grasa|597|0|0|67.6|100|peru
+t_d28|Margarina, Dorina Clásica al 70% de grasa|578|0|0|65.4|100|peru
+t_d29|Margarina, Dorina Light al 50% de grasa|409|0|0|46.2|100|peru
+t_d30|Margarina, La Danesa 70% de grasa vegetal|590|0|0|66.8|100|peru
+t_d31|Margarina, La Preferida 70% grasa|598|0|0|67.6|100|peru
+t_d32|Margarina, Manty 40% de grasa vegetal|325|0|0|36.8|100|peru
+t_d33|Margarina, Sello de Oro|607|0|0|68.6|100|peru
+t_d34|Margarina, Swis Light|407|0|0|46.1|100|peru
+t_d35|Margarina, Swis 60% de grasa|479|0|0|54.1|100|peru
+t_d38|Sacha Inchi tostado|572|30.2|2.8|54.4|100|peru
+t_d39|Semilla de ajonjolí|525|17.7|11.7|49.7|100|peru
+t_d40|Semilla de ajonjoli negro|499|18.9|0.9|51.3|100|peru
+t_d41|Semilla de girasol|585|23.8|3|58.6|100|peru
+t_e2|Aska (crustáceo), al estado natural (crudo)|462|56.6|11.1|19.4|100|peru
+t_e3|Aska, sometido a cocción (crustáceo) (crudo)|467|56|10.9|20.3|100|peru
+t_e5|Camaroncito seco (chino)|247|52.3|1.6|1.9|100|peru
+t_e6|Camarones frescos (crudo)|88|17.8|2.6|0.2|100|peru
+t_e10|Chanque, loco o tolina (crudo)|104|21.9|1.8|0.3|100|peru
+t_e12|Concha de abanico (crudo)|92|15.9|1.9|1.8|100|peru
+t_e17|Pescado acarabuazú, salado deshidratado|292|47.5|0|9.9|100|peru
+t_e18|Pescado anchoveta (crudo)|156|19.1|0|8.2|100|peru
+t_e19|Pescado atún, en conserva|181|22.9|0|9.9|100|peru
+t_e20|Pescado atún, enlatado en agua|116|25.5|0|0.8|100|peru
+t_e21|Pescado atún, enlatado en aceite|186|26.5|0|8.1|100|peru
+t_e22|Pescado atún, fresco (crudo)|141|23.3|0|4.6|100|peru
+t_e23|Pescado ayanque o cachema (crudo)|88|19.6|0|0.5|100|peru
+t_e24|Pescado bacalao fresco (crudo)|82|17.8|0|0.7|100|peru
+t_e25|Pescado bacalao seco salado|290|62.8|0|2.4|100|peru
+t_e28|Pescado bonito, huevera de (crudo)|101|17.2|0|3|100|peru
+t_e29|Pescado bonito, músculo claro (crudo)|113|23.8|0|1.3|100|peru
+t_e30|Pescado bonito, músculo oscuro (crudo)|140|21.1|0|5.5|100|peru
+t_e31|Pescado bonito, pulpa asada|136|24|0|3.7|100|peru
+t_e32|Pescado bonito, seco salado|184|32.3|0|5.1|100|peru
+t_e33|Pescado boquichico, salado deshidratado|287|47.9|0|9.1|100|peru
+t_e34|Pescado caballa, en conserva|225|24.8|0|14|100|peru
+t_e35|Pescado caballa, fresco (crudo)|127|19.5|0|4.9|100|peru
+t_e36|Pescado caballa, salado|152|25.2|0|4.9|100|peru
+t_e39|Pescado carachama (crudo)|64|14.2|0|0.4|100|peru
+t_e42|Pescado chita, huevera de (crudo)|62|12.3|0|1|100|peru
+t_e43|Pescado chita, pulpa asada|99|21|0|1|100|peru
+t_e45|Pescado cojinova (crudo)|103|20.7|0|1.6|100|peru
+t_e47|Pescado corvina (crudo)|124|19.5|0|4.5|100|peru
+t_e48|Pescado fuasaco, con espinas (crudo)|72|16.3|0|0.3|100|peru
+t_e49|Pescado jurel, en conserva|127|23.2|0|3.8|100|peru
+t_e50|Pescado jurel, fresco (crudo)|120|19.7|0|4|100|peru
+t_e51|Pescado lenguado (crudo)|91|18.8|0|1.2|100|peru
+t_e53|Pescado lorna, fresco (crudo)|96|18.5|0|1.9|100|peru
+t_e54|Pescado lorna, pulpa seca salada|150|30.9|0|2|100|peru
+t_e56|Pescado maparate, con espinas (crudo)|73|15.1|0|0.9|100|peru
+t_e57|Pescado merluza, fresco (crudo)|72|15.8|0|0.5|100|peru
+t_e58|Pescado merluza, seco|363|73.8|0|5.3|100|peru
+t_e59|Pescado mero, fresco (crudo)|110|20.8|0|2.3|100|peru
+t_e60|Pescado paiche, seco|247|38.2|0|9.3|100|peru
+t_e61|Pescado pampanito (crudo)|106|19.2|0|2.7|100|peru
+t_e62|Pescado paña, salado deshidratado|288|54.3|0|6.2|100|peru
+t_e65|Pescado pejesapo, pulpa asada|87|19.5|0|0.4|100|peru
+t_e66|Pescado pejesapo, pulpa sancochada|83|18.7|0|0.3|100|peru
+t_e68|Pescado pintadilla (crudo)|85|18.8|0|0.5|100|peru
+t_e69|Pescado ractacara, con espinas (crudo)|87|15.4|0|2.3|100|peru
+t_e70|Pescado raya, pulpa asada|136|31.1|0|0.4|100|peru
+t_e72|Pescado sardina, con aceite|267|21.7|0|20|100|peru
+t_e73|Pescado sardina, con tomate (crudo)|151|22.2|0|6.9|100|peru
+t_e74|Pescado sardina, en grated (en conserva)|171|22.4|0|9|100|peru
+t_e75|Pescado sardina, filete (en conserva)|202|25.8|0|11|100|peru
+t_e76|Pescado sardina, fresco (crudo)|146|20.2|0|6.6|100|peru
+t_e77|Pescado tilapia, cruda|96|20.1|0|1.7|100|peru
+t_e78|Pescado toyo, fresco (crudo)|89|19.5|0|0.6|100|peru
+t_e79|Pescado toyo, seco salado|186|38.6|0|2.3|100|peru
+t_e80|Pescado tramboyo (crudo)|85|19.2|0|0.3|100|peru
+t_e81|Pescado trucha rosada (crudo)|110|20.9|0|2.3|100|peru
+t_e82|Pescado trucha, en conserva|167|21.5|0|9|100|peru
+t_e83|Pescado trucha, fresca (crudo)|111|19.5|0|3.1|100|peru
+t_e84|Pescado yahuarachi, con espinas (crudo)|86|15.5|0|2.2|100|peru
+t_e85|Pescado yuliya, con espinas (crudo)|85|16.9|0|1.4|100|peru
+t_e86|Pescado zúngaro, salado deshidratado|286|47.3|0|9.3|100|peru
+t_e89|Pota, concentrado proteico de (crudo)|396|91.8|0.5|0.3|100|peru
+t_f1|Ballena, carne pulpa de (crudo)|90|18.6|0|1.2|100|peru
+t_f2|Carnero, cabeza sancochada de|111|14.2|0|5.6|100|peru
+t_f3|Carnero, corazón de (crudo)|115|15.9|1.4|4.6|100|peru
+t_f4|Carnero, hígado de (crudo)|131|19.9|2.6|4|100|peru
+t_f5|Carnero, panza de (mondongo) (crudo)|72|15.7|0|0.6|100|peru
+t_f6|Carnero, patas sancochadas de|108|20.9|0|2.1|100|peru
+t_f7|Carnero, pulmón de (bofe) (crudo)|77|13.4|0|2.2|100|peru
+t_f8|Carnero, riñón (crudo)|109|18|0.8|3.2|100|peru
+t_f9|Carnero, sesos de (crudo)|113|10|0|7.8|100|peru
+t_f10|Carnero, pulpa gorda (crudo)|267|16.9|0|21.6|100|peru
+t_f11|Carnero, pulpa muy magra (crudo)|136|19|0|6.1|100|peru
+t_f12|Carnero, pulpa semigorda (crudo)|253|18.2|0|19.4|100|peru
+t_f13|Cerdo, carne sin hueso (crudo)|198|14.4|0.1|15.1|100|peru
+t_f14|Cerdo, hígado de (crudo)|128|18.5|1.7|4.7|100|peru
+t_f15|Cerdo, patas semigordas (crudo)|284|20|0|22|100|peru
+t_f16|Cerdo, pulmón de (bofe) (crudo)|79|13.5|0|2.4|100|peru
+t_f17|Cerdo, riñón de (crudo)|139|13.9|0|8.8|100|peru
+t_f18|Chivo, carne pulpa de (crudo)|115|19.4|0|3.6|100|peru
+t_f19|Conejo, carne pulpa de (crudo)|136|20.1|0|5.6|100|peru
+t_f20|Gallina, pechuga de (sin piel) (crudo)|108|19.2|0|2.9|100|peru
+t_f21|Gallina, pierna de (sin piel) (crudo)|120|20.6|0|3.6|100|peru
+t_f22|Majaz, carne pulpa de (crudo)|108|21.4|1.4|1.2|100|peru
+t_f23|Motelo, carne pulpa de (crudo)|113|21.4|1.4|1.8|100|peru
+t_f24|Pato, carne de (crudo)|326|16|0|28.6|100|peru
+t_f25|Pavo, carne de (crudo)|160|20.4|0|8|100|peru
+t_f26|Pollo, carne pulpa (crudo)|119|21.4|0|3.1|100|peru
+t_f27|Pollo, corazón de (crudo)|157|15.6|1.6|9.3|100|peru
+t_f28|Pollo, hígado de (crudo)|125|18|3.4|3.9|100|peru
+t_f29|Pollo, sangre cocida|69|16|0|0.1|100|peru
+t_f30|Pollo, sangre cruda de|65|15|0|0.1|100|peru
+t_f31|Rana, carne de (crudo)|73|16.4|0|0.3|100|peru
+t_f32|Tortuga charapa, carne de (crudo)|79|16.4|0.1|0.9|100|peru
+t_f33|Res, bazo de (crudo)|92|18.9|0|1.2|100|peru
+t_f34|Res, cabeza sancochada de|111|18.6|0.2|3.4|100|peru
+t_f35|Res, carne pulpa de (crudo)|105|21.3|0|1.6|100|peru
+t_f36|Res, corazón de (crudo)|103|16.6|0.1|3.5|100|peru
+t_f37|Res, criadillas de (crudo)|60|9.8|0.4|1.8|100|peru
+t_f38|Res, hígado de (crudo)|140|20|3.3|4.6|100|peru
+t_f39|Res, lengua de (crudo)|173|16.5|0.3|11.2|100|peru
+t_f40|Res, panza de (mondongo) (crudo)|104|16.9|0|3.5|100|peru
+t_f41|Res, pata sancochada de|152|23.7|0|5.6|100|peru
+t_f42|Res, pulmón de (bofe) (crudo)|83|17.2|0|1.1|100|peru
+t_f43|Res, riñón de (crudo)|92|15.1|0.3|2.9|100|peru
+t_f44|Res, sesos de (crudo)|135|11.3|0|9.6|100|peru
+t_f45|Res, ubre de (crudo)|233|14.1|0|19.2|100|peru
+t_f46|Carnero, carne seca sin hueso (chalona) (crudo)|320|50.3|0|11.7|100|peru
+t_f47|Chicharrón de cerdo (cocido)|602|11.3|0|61.4|100|peru
+t_f48|Chicharrón de prensa|438|23.9|0|37.2|100|peru
+t_f50|Jamón del país (crudo)|344|24.7|0|26.4|100|peru
+t_f54|Queso de chancho|242|20.1|0|17.3|100|peru
+t_f56|Salchicha blanca chica|449|12|2|43.2|100|peru
+t_f57|Salchicha blanca grande|363|13.6|3.5|32.3|100|peru
+t_f59|Salchicha de "Huacho"|461|12.9|2.4|44|100|peru
+t_f61|Alpaca, carne pulpa de (crudo)|109|24.1|0.3|0.5|100|peru
+t_f62|Carnero, criadillas fritas|97|15.8|1.6|3|100|peru
+t_f63|Carnero, panza cocida (mondongo)|92|12.3|3.7|3.1|100|peru
+t_f64|Carnero, pierna cocida|260|24.8|0.5|17.6|100|peru
+t_f65|Carnero, sangre cocida|122|20.4|0|4.5|100|peru
+t_f66|Cerdo, carne magra, cruda|143|21.4|0|5.7|100|peru
+t_f67|Cerdo, corazón de (crudo)|131|15.9|2.9|6.2|100|peru
+t_f68|Cerdo, costilla, cruda|282|16.1|0|23.6|100|peru
+t_f69|Cerdo, churrasco c/piel (crudo)|527|58.5|4.6|30.5|100|peru
+t_f70|Cerdo, cuero (crudo)|505|48.4|0|34.6|100|peru
+t_f71|Cerdo, lengua cocida de|325|6.1|13|27.5|100|peru
+t_f72|Cordero, pierna cruda|128|20.6|0|4.5|100|peru
+t_f73|Codorniz, carne cocida de|199|21.1|9.6|8.4|100|peru
+t_f74|Cuy, carne de (crudo)|96|19|0.1|1.6|100|peru
+t_f75|Llama, carne fresca de (crudo)|130|22.5|2.7|3.3|100|peru
+t_f76|Llama, carne seca de (charqui) (crudo)|279|57.7|1.1|3.6|100|peru
+t_f77|Pate de hígado de pollo, envasado|201|13.5|6.6|13.1|100|peru
+t_f78|Pollo, alas con piel, crudas|222|18.3|0|16|100|peru
+t_f79|Pollo, molleja, cruda|94|17.7|0|2.1|100|peru
+t_f80|Pollo, mollejas cocidas de|149|23.7|2.6|4.9|100|peru
+t_f81|Pollo, pata con piel, cruda|170|16.9|3.1|10|100|peru
+t_f82|Pollo, pechuga cocida de|213|18.9|8.8|11.3|100|peru
+t_f83|Pollo, pechuga frita de|393|19.6|8|31.5|100|peru
+t_f84|Pollo, pierna cocida de|193|20.2|4.4|10.5|100|peru
+t_f85|Pollo, pierna frita de|218|20.7|5.9|12.4|100|peru
+t_f86|Pollo, vísceras o menudencia cruda|168|17.9|2.1|9.2|100|peru
+t_f87|Res, bazo cocido de|116|18.2|6.3|2|100|peru
+t_f88|Res, carne frita|182|15.4|6.1|10.7|100|peru
+t_f89|Res, carne cruda molida|152|20.1|0.7|7.7|100|peru
+t_f90|Res, carne molida frita|196|15.6|1.8|14.1|100|peru
+t_f91|Res, charque crudo|292|62.4|1.4|4.1|100|peru
+t_f92|Res, cuadril, churrasco (crudo)|133|22|0|5|100|peru
+t_f93|Res (ternera), costilla cruda|95|20|0|1.7|100|peru
+t_f94|Res, hígado frito|174|21|8|6.4|100|peru
+t_f95|Res, lengua cocida|269|16.6|9.5|18.2|100|peru
+t_f96|Res, panza cocida|116|19.7|0.4|4.1|100|peru
+t_f97|Res, pata de (crudo)|120|8.2|19.3|1.1|100|peru
+t_f98|Res, sangre cocida|137|19.5|0|6.6|100|peru
+t_f99|Res, sangre cruda|135|19.8|0|6.2|100|peru
+t_f100|Sajino, carne pulpa de (crudo)|106|21.4|1.3|1.1|100|peru
+t_f101|Venado, carne pulpa de (crudo)|110|22.9|1.4|0.8|100|peru
+t_f102|Venado, carne seca de (crudo)|160|32.4|2.4|1.4|100|peru
+t_f103|Ziqui - zapa (hormiga) (crudo)|487|36.3|18.4|28.9|100|peru
+t_g1|Crema de leche, espesa|345|2.1|2.8|37|100|peru
+t_g2|Crema de leche, rala|195|2.7|3.7|19.3|100|peru
+t_g3|Leche condensada endulzada|322|7.9|53.7|9.2|100|peru
+t_g4|Leche en polvo descremada|362|36.2|52|0.8|100|peru
+t_g5|Leche en polvo entera|484|27|36.1|26.1|100|peru
+t_g6|Leche evaporada descremada|79|7.1|10.5|0.9|100|peru
+t_g7|Leche evaporada entera|133|6.3|10.9|7.7|100|peru
+t_g8|Leche fresca c/menos de 1% grasa|43|3.5|4.7|1|100|peru
+t_g9|Leche fresca entera (plusa)|64|3.2|5.1|3.2|100|peru
+t_g10|Leche fresca de cabra|66|3.2|5|3.8|100|peru
+t_g11|Leche fresca de vaca|63|3.1|4.9|3.5|100|peru
+t_g12|Leche materna|70|1|6.9|4.4|100|peru
+t_g13|Queso fresco de cabra|173|16.3|3.4|10.3|100|peru
+t_g14|Queso fresco de vaca|264|17.5|3.3|20.1|100|peru
+t_g15|Queso mantecoso|396|28|3.3|30|100|peru
+t_g16|Queso parmesano duro|440|39.1|1.8|30.3|100|peru
+t_g17|Yogurt de leche entera|61|3.5|4.7|3.3|100|peru
+t_g18|Yogurt frutado de leche semidescremada|97|4.1|18.2|2.8|100|peru
+t_g19|Yogurt frutado de leche descremada|95|4.4|19|0.2|100|peru
+t_g20|Yogurt natural de leche descremada|56|5.7|7.7|0.2|100|peru
+t_g21|Leche fresca de vaca, descremada|30|2.5|5|0|100|peru
+t_g22|Leche parcialmente descremada sabor "chocolate" UHT|82|3|11.3|2.8|100|peru
+t_g23|Queso andino|375|22.6|0.6|31.4|100|peru
+t_g24|Queso Paria|298|19.2|0|24.5|100|peru
+t_g25|Yogurt bebible descremado durazno con calcio|50|4.1|8.1|0.1|100|peru
+t_g26|Yogurt bebible de fresa|78|2.7|14.5|1.2|100|peru
+t_h5|Chicha de maíz morado con azúcar|20|0|4.9|0|100|peru
+t_h7|Chicha de pijuayo|47|0.8|10.6|0.1|100|peru
+t_h9|Chicha de yuca (masato)|37|0.2|8.9|0.1|100|peru
+t_h12|Bebida de soya|38|3|2.5|1.4|100|peru
+t_h14|Vino blanco (grado alcohólico: 12,0)|81|0|0|0|100|alcohol peru
+t_h15|Vino tinto (grado alcohólico: 10,2)|69|0|0|0|100|alcohol peru
+t_j1|Huevo de charapa|222|16.3|1.8|16|100|peru
+t_j2|Huevo de gallina, clara de|51|10.9|0.7|0.2|100|peru
+t_j3|Huevo de gallina entero, sancochado en agua|145|12.8|0|9.9|100|peru
+t_j4|Huevo de gallina entero, crudo|156|12.7|0|11.1|100|peru
+t_j5|Huevo de gallina, yema de|354|15.6|1.9|30.9|100|peru
+t_j6|Huevo de tortuga motelo|143|16.4|1.6|7.3|100|peru
+t_j7|Huevo de pata|166|13.1|2.3|11.1|100|peru
+t_j8|Huevo de pata, yema de|426|15.1|2.8|38.8|100|peru
+t_j9|Huevo de tortuga taricaya|178|15.1|2.9|11.3|100|peru
+t_j10|Huevo de gallina, clara sancochada en agua|55|11.9|0|0.3|100|peru
+t_j11|Huevo de gallina, yema sancochada en agua|360|16.3|0|32.1|100|peru
+t_j12|Huevo de codorniz, entero crudo|140|12.6|0|9.4|100|peru
+t_j13|Huevo de codorniz, entero sancochado en agua|168|12.7|0|12.4|100|peru
+t_j14|Huevo de codorniz, clara sancochada en agua|47|10.6|0|0.1|100|peru
+t_j15|Huevo de codorniz, yema sancochada en agua|295|13.5|0|26.2|100|peru
+t_k1|Azúcar granulada o refinada|384|0|99.2|0|100|peru
+t_k2|Azúcar rubia|380|0|97.5|0|100|peru
+t_k4|Miel de abeja|330|0|85.4|0|100|peru
+t_k5|Miel de caña|282|0.3|72|0.2|100|peru
+t_k6|Mermelada de durazno|196|0.6|50.7|0.1|100|peru
+t_k7|Mermelada frutilla|229|0.4|59.4|0.2|100|peru
+t_l3|Azafrán sin cáscara (palillo fresco)|71|1.3|16.7|0.4|100|peru
+t_l5|Cochayuyo fresco|20|1.7|2.5|0.4|100|peru
+t_l8|Extracto de algarrobo en polvo|340|12|65.8|3.2|100|peru
+t_l11|Pimienta negra|255|11|44.5|3.3|100|peru
+t_l12|Té hojas secas|308|8|71.4|4|100|peru
+t_l14|Ají dulce seco, molido (paprika)|362|14.5|49.5|17.9|100|peru
+t_l15|Algarrobina (líquida)|368|5.2|85.5|0.2|100|peru
+t_l16|Anís, semilla|337|17.6|35.4|15.9|100|peru
+t_l18|Caldo de pollo, o gallina|89|0.2|0|9.8|100|peru
+t_l19|Clavo de olor, molido|323|6|27|20.1|100|peru
+t_l21|Condimentos o especies molidas no especificadas|263|6.1|50.5|8.7|100|peru
+t_l22|Cushuro o nostoc deshidratada (alga)|242|29|46.9|0.5|100|peru
+t_l23|Levadura fresca para pan|113|13.4|14.2|0.3|100|peru
+t_l24|Levadura seca|359|41.6|45.5|1.2|100|peru
+t_l25|Nuez moscada, molida|440|5.8|28.5|36.3|100|peru
+t_l26|Pimienta blanca|296|10.4|42.4|2.1|100|peru
+t_l27|Salsa envasada, inglesa|67|0|19.5|0|100|peru
+t_q1|Al 110 maternizada|502|14|55.3|25|100|peru
+t_q2|Cerelac manzana|414|11|75.6|7.4|100|peru
+t_q4|Eledón maternizada|417|27.9|49.8|12|100|peru
+t_q5|Nan maternizada|509|11.4|57.7|26|100|peru
+t_q6|Nestúm cereal mixto|380|9.4|82.9|1.2|100|peru
+t_q7|Nestúm tres cereales|376|10.7|77.8|2.4|100|peru
+t_q8|Pelargón maternizada|458|16.5|59.6|17.1|100|peru
+t_t1|Arveja partida, harina de|346|21.6|64.4|1.1|100|peru
+t_t2|Arveja, fresca sin vaina (crudo)|85|7.1|13.7|0.6|100|peru
+t_t3|Arveja, seca sin cáscara (crudo)|247|21.7|35.6|3.2|100|peru
+t_t5|Frejol aguisho|231|22.7|34.2|1.6|100|peru
+t_t6|Frejol amarillo común (crudo)|232|21.1|35.9|1.5|100|peru
+t_t7|Frejol bayo (crudo)|244|20.3|38.1|2.2|100|peru
+t_t8|Frejol bayo americano (crudo)|232|20.3|36.6|1.5|100|peru
+t_t9|Frejol zarandaja (crudo)|236|21.7|35.7|1.8|100|peru
+t_t10|Frejol bountiful bean (crudo)|334|17.3|65.2|0.9|100|peru
+t_t11|Frejol bush bean (crudo)|227|24.2|31.9|1.6|100|peru
+t_t12|Frejol caballero (crudo)|267|22.9|43.1|1.5|100|peru
+t_t13|Frejol caballero o blanco cocido|67|5.1|11.2|0.4|100|peru
+t_t14|Frejol california (crudo)|232|20.7|35|2.1|100|peru
+t_t15|Frejol canario (crudo)|236|21.9|35|2.1|100|peru
+t_t16|Frejol canario cocido|43|5.2|5.1|0.5|100|peru
+t_t17|Frejol canario, fresco (frejol verde) (crudo)|102|9.7|15.6|0.6|100|peru
+t_t18|Frejol canario serranito (crudo)|238|19.2|38.4|1.8|100|peru
+t_t19|Frejol caraotas (crudo)|228|21.2|35.1|1.4|100|peru
+t_t20|Frejol castilla (crudo)|227|23.3|30.5|2.7|100|peru
+t_t21|Frejol chavín (crudo)|234|19.2|38.2|1.4|100|peru
+t_t22|Frejol chiclayo (crudo)|223|21.4|33.3|1.6|100|peru
+t_t23|Frejol chiclayo dosmesino fresco (crudo)|100|8.4|16.6|0.4|100|peru
+t_t24|Frejol cocacho (crudo)|230|21.3|35.9|1.2|100|peru
+t_t25|Frejol dulce (ancash)|236|19.4|37.8|1.8|100|peru
+t_t26|Frejol negro (crudo)|270|18.2|48.2|1.3|100|peru
+t_t27|Frejol nucya blanco (crudo)|237|20|37.2|1.9|100|peru
+t_t28|Frejol nucya plomo (crudo)|233|19.8|37.1|1.6|100|peru
+t_t29|Frejol palo (crudo)|345|18.4|66.1|1.4|100|peru
+t_t30|Frejol palo, fresco (lenteja verde) (crudo)|82|7|12.5|0.8|100|peru
+t_t31|Frejol panamito (crudo)|235|21.5|35.8|1.7|100|peru
+t_t32|Frejol plomo (crudo)|236|20.1|37.1|1.8|100|peru
+t_t33|Frejol pole bean (crudo)|229|22.4|34.8|1.2|100|peru
+t_t34|Frejol red kidney (crudo)|270|19.2|47.4|1.2|100|peru
+t_t35|Frejol shimpe fresco (crudo)|51|3.7|9.1|0.1|100|peru
+t_t36|Frejol soya (crudo)|369|33.7|23.4|18.7|100|peru
+t_t37|Frejol tarhui o chocho cocido con cáscara|140|11.6|6.7|8.6|100|peru
+t_t38|Frejol tarhui o chocho, harina de|458|49.6|12.9|27.9|100|peru
+t_t39|Frejol tarhui o chocho, seco|277|17.3|17.3|17.5|100|peru
+t_t40|Frejol terciopelo (crudo)|358|21|58.5|5.6|100|peru
+t_t41|Frejol vacapaleta (crudo)|226|18.3|35.2|2.4|100|peru
+t_t42|Frejol white kidney (crudo)|268|22.1|44.7|1.1|100|peru
+t_t43|Garbanzo, cocido|127|6.9|20.2|2.5|100|peru
+t_t44|Garbanzo (crudo)|293|17.6|45.9|5.4|100|peru
+t_t45|Guaba fresco (crudo)|141|10.7|24|0.7|100|peru
+t_t46|Guaba seco|346|20.3|63.3|2.1|100|peru
+t_t47|Habas frescas, sin cáscara y sin vaina (crudo)|134|11.3|21.7|0.8|100|peru
+t_t48|Habas secas con cáscara cruda|340|23.8|60.1|1.5|100|peru
+t_t49|Habas secas sin cáscara (crudo)|233|25.9|30.3|2.4|100|peru
+t_t50|Habas secas sin cáscara cocida|83|7.3|13.1|0.5|100|peru
+t_t51|Habas, harina de|310|22.4|52.5|2.3|100|peru
+t_t52|Lentejas chicas (crudo)|211|22.6|30.5|1|100|peru
+t_t53|Lentejas chicas cocidas|65|6.4|10.4|0.1|100|peru
+t_t54|Lentejas grandes (crudo)|214|23.2|30.5|1.1|100|peru
+t_t55|Pallar morado (crudo)|259|20|43.8|1.3|100|peru
+t_t56|Pallar seco|253|20.4|42.4|1.2|100|peru
+t_t57|Pallar sin cáscara (crudo)|260|21.6|42.6|1.4|100|peru
+t_t58|Pallar cocido, con cáscara|94|7.7|14.9|0.8|100|peru
+t_t59|Arveja colantao, fresca (crudo)|35|3.1|5.9|0.1|100|peru
+t_t60|Arveja, harina de|306|19.9|53.3|2.4|100|peru
+t_t61|Arveja verde partida sancochada|120|10.1|17.3|1.8|100|peru
+t_t62|Caza o parka (crudo)|342|25.1|58.6|2|100|peru
+t_t63|Frejol bayo sancochado|111|9.8|16.9|0.9|100|peru
+t_t64|Frejol castilla sancochado|119|10.1|17.1|1.8|100|peru
+t_t65|Frejol chiclayo marron (crudo)|334|22.6|58.4|2.1|100|alcohol peru
+t_t66|Frejol chiclayo pindayllo (crudo)|343|25.1|57|2.9|100|peru
+t_t67|Frejol chiclayo rojo (crudo)|335|21.8|58.8|2.5|100|peru
+t_t68|Frejol de Iberia (crudo)|343|22.7|62.3|1.3|100|peru
+t_t69|Frejol negro sancochado|104|9.8|13.8|1.7|100|peru
+t_t70|Frejol ñuña (crudo)|271|19.1|47.9|1.2|100|peru
+t_t71|Frejol panamito sancochado|106|9.5|15.1|1.4|100|peru
+t_t72|Frejol soya, bebida (leche de soya UHT)|49|3|6|1.8|100|peru
+t_t73|Frejol soya, cocido|176|15.3|11.1|9.2|100|peru
+t_t74|Frejol soya, harina integral|359|37.4|9.2|23|100|peru
+t_t75|Frejol soya, harina integral tostada|433|40.5|23.9|23.4|100|peru
+t_t76|Frejol ucayalino (crudo)|334|21.7|58.8|2.3|100|peru
+t_t77|Frejol zarandaja sancochado|114|9.9|17.6|1|100|peru
+t_t78|Gigante rojo, cáscara del grano (crudo)|348|4.4|80.3|0.7|100|peru
+t_t79|Gigante rojo, cáscara fresca del grano (crudo)|125|2.7|28|0.2|100|peru
+t_t80|Gigante rojo, pulpa fresca (crudo)|166|16.3|25.7|0.6|100|peru
+t_t81|Gigante rojo, pulpa seca (crudo)|333|31.6|52.3|1.3|100|peru
+t_t82|Hemico leguminoso (crudo)|331|25.6|56.1|1.7|100|peru
+t_t83|Pallar del río Manú (crudo)|329|22|60.2|0.9|100|peru
+t_t84|Poroto de cumbasa (crudo)|357|22.5|57.3|5.5|100|peru
+t_t85|Proteínas, (proteína de soya) (crudo)|350|49.3|36|0.5|100|peru
+t_u1|Arracacha o racacha|94|1.1|22.9|0.3|100|peru
+t_u3|Camote amarillo sin cáscara|95|2|20.5|0|100|peru
+t_u5|Camote morado sin cáscara|105|1.4|25.7|0.3|100|peru
+t_u6|Camote, harina de|341|2.1|81.3|0.9|100|peru
+t_u11|Maca (tubérculo seco)|301|11.8|66.3|1.6|100|peru
+t_u13|Maca, afrechillo|316|10.5|73.4|0.6|100|peru
+t_u15|Maca, pasta integral|310|14|68.4|1|100|peru
+t_u17|Olluco sin cáscara|59|1.1|14.3|0.1|100|peru
+t_u18|Papa amarilla sin cáscara|101|2|22.9|0.4|100|peru
+t_u19|Papa blanca|87|2.1|19.9|0.1|100|peru
+t_u20|Papa chuño negro|333|4|79.4|0.2|100|peru
+t_u21|Papa color morado deshidratada|324|8.7|74.1|0.2|100|peru
+t_u22|Papa helada amarga|180|1.8|42.1|0.6|100|peru
+t_u23|Papa huayro con cáscara|71|1.9|15.9|0.1|100|peru
+t_u24|Papa moraya chuño pelado|323|1.9|77.7|0.5|100|peru
+t_u26|Papa, harina de|308|6.4|71.2|0.4|100|peru
+t_u27|Papas deshidratadas con lejía|319|8|73.1|0.3|100|peru
+t_u28|Pituca o taro|82|1.6|19.1|0.5|100|peru
+t_u29|Pituca, harina de|342|8.1|78.6|0.3|100|peru
+t_u33|Sachapapa blanca, bulbo|126|2.5|29.4|0.1|100|peru
+t_u34|Yuca amarilla fresca sin cáscara|147|0.6|37.3|0.2|100|peru
+t_u35|Yuca asada|168|0.6|42.6|0.3|100|peru
+t_u36|Yuca blanca fresca sin cáscara|115|0.7|28.3|0.5|100|peru
+t_u37|Yuca blanca sancochada|136|0.5|34.6|0.2|100|peru
+t_u38|Yuca, harina de|333|0.3|82.1|0.1|100|peru
+t_u39|Achira blanca (rizoma, raíz)|96|1.4|23.8|0.1|100|peru
+t_u40|Achira morada (rizoma, raíz)|94|1.4|23.2|0.1|100|peru
+t_u41|Camote de Huarayoc|106|1.6|26.1|0.2|100|peru
+t_u42|Camote deshidratado|333|3.7|82.4|0.7|100|peru
+t_u43|Camote deshidratado tratado con lejía|327|5.3|79.6|0.8|100|peru
+t_u44|Cushusho (tubérculo)|287|16.3|61.9|0.5|100|peru
+t_u45|Dale - Dale (tubérculo)|115|4.3|26.5|0.2|100|peru
+t_u46|Iguana papa (tubérculo)|77|5|15.3|0.2|100|peru
+t_u47|Maca, harina de|328|8.7|70.3|4.1|100|peru
+t_u48|Nopu - zumaca (tubérculo)|143|7.1|31.1|0.4|100|peru
+t_u49|Oca deshidratada (ccaya)|311|4.3|75.4|1.1|100|peru
+t_u50|Oca sin cáscara|53|0.7|13.1|0|100|peru
+t_u51|Oca variedad nativa ccaya oga con cáscara|29|0.8|6.2|0.4|100|peru
+t_u52|Oca variedad nativa garwuaricra con cáscara|28|0.9|5.9|0.4|100|peru
+t_u53|Papa canchan|66|2.4|14.4|0.1|100|peru
+t_u54|Papa, chuño negro, harina de|322|5.8|75.6|0.1|100|peru
+t_u55|Papa moraya, harina de|332|2.3|80.6|0.1|100|peru
+t_u56|Papa negra andina|63|1.8|13.6|0.4|100|peru
+t_u57|Papa sin cáscara, variedad amarilis|64|2.1|14.4|0.1|100|peru
+t_u58|Papa sin cáscara, variedad huevo de indio|84|2.1|19.1|0.2|100|peru
+t_u59|Papa sin cáscara, variedad tumbay|86|2|19.8|0.1|100|peru
+t_u60|Papa sin cáscara, variedad única|77|2.3|17.1|0.2|100|peru
+t_u61|Papa sin cáscara, variedad Yungay|86|2.1|19.9|0.1|100|peru
+t_u62|Papa variedad nativa capulí con cáscara|115|1.2|27.1|0.3|100|peru
+t_u63|Papa variedad nativa caramarquina con cáscara|98|1.7|22.4|0.3|100|peru
+t_u64|Papa variedad nativa chimbina amarilla con cáscara|68|2.3|14.8|0.2|100|peru
+t_u65|Papa variedad nativa huagalina con cáscara|54|2.4|11.2|0.2|100|peru
+t_u66|Papa variedad nativa hualash con cáscara|54|2|11|0.4|100|peru
+t_u67|Papa variedad nativa huayro con cáscara|76|1.7|17.3|0.2|100|peru
+t_u68|Papa variedad nativa huevo de toro con cáscara|72|2.4|15.6|0.3|100|peru
+t_u69|Papa variedad nativa limeña con cáscara|68|2.5|14.6|0.3|100|peru
+t_u70|Papa variedad nativa maga blanca con cáscara|65|3|13.5|0.3|100|peru
+t_u71|Papa variedad nativa peruanita con cáscara|78|2|17.3|0.3|100|peru
+t_u72|Papa variedad nativa puca pampamachay con cáscara|81|2|18.3|0.2|100|peru
+t_u73|Papa variedad nativa puca pishgosh con cáscara|99|1.9|22.4|0.5|100|peru
+t_u74|Papa variedad nativa quinuapa tulum con cáscara|70|1.9|15.1|0.5|100|peru
+t_u75|Papa variedad nativa sapa negra con cáscara|72|2.2|15.7|0.3|100|peru
+t_u76|Papa variedad nativa yana shaque con cáscara|108|1.8|24.7|0.4|100|peru
+t_u77|Quillu uncucha (tubérculo)|146|4.5|34.3|0.2|100|peru
+t_u79|Tallapaqui culli (tubérculo)|72|2|16.9|0.2|100|peru
+t_u80|Tallapaqui yurak (tubérculo)|88|2|21.2|0.1|100|peru
