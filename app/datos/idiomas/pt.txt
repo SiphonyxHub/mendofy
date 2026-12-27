@@ -2386,3 +2386,4 @@ Escena	Cena
 kilos	quilos
 minutos	minutos
 minuto	minuto
+Escribe el nombre o pega un enlace.	Escreva o nome ou cole um link.

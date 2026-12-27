@@ -2386,3 +2386,4 @@ Escena	Décor
 kilos	kilos
 minutos	minutes
 minuto	minute
+Escribe el nombre o pega un enlace.	Écris le nom ou colle un lien.

@@ -2386,3 +2386,4 @@ Escena	Szene
 kilos	Kilo
 minutos	Minuten
 minuto	Minute
+Escribe el nombre o pega un enlace.	Gib den Namen ein oder füge einen Link ein.

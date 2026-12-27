@@ -2386,3 +2386,4 @@ Escena	Scena
 kilos	chili
 minutos	minuti
 minuto	minuto
+Escribe el nombre o pega un enlace.	Scrivi il nome o incolla un link.
