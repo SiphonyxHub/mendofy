@@ -2,6 +2,7 @@
 import { tr, actual } from './idioma.js'; import { S } from './estado.js'; import { DIBUJOS, COLORES } from './tres.js';
 export const e = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 export const D = { al: [], prod: [], ej: [], cat: {}, app: {}, listas: [], recetas: [], cuerpo: [], yt: {} };
+export const cat = id => D.cat[id] || S.gym.propios.find(x => x.id === id) || { id, nombre: String(id).replace(/_/g, ' '), musculos: [], equipo: '', tipo: 'peso' };
 export const ic = (n, w) => `<svg class="i${w ? ' x' : ''}" ${w ? `style="--w:${w}px"` : ''} aria-hidden="true"><use href="iconos.svg#${n}"/></svg>`;
 const da = (a, v) => !a ? '' : `data-a="${a}" data-v="${e(v)}"`;
 /** Botón: a = acción, v = valor. */

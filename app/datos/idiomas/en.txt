@@ -2387,3 +2387,253 @@ kilos	kilos
 minutos	minutes
 minuto	minute
 Escribe el nombre o pega un enlace.	Type the name or paste a link.
+También sirve texto: una canción por línea, «Artista - Título».	Text works too: one song per line, “Artist - Title”.
+Carpeta de tu música	Your music folder
+Los amigos están en la app de Android y en la de PC	Friends are in the Android and PC apps
+El servicio que los conecta no deja enviar desde una página web. En esas dos sí funciona.	The service that connects them doesn't allow sending from a web page. It works in those two.
+Ya estaban descargadas	Already downloaded
+Volver a solo audio	Back to audio only
+Buscar más de	Find more by
+Editar nombre y artista	Edit name and artist
+Copiar enlace	Copy link
+¿Borrar la descarga? La canción sigue en tu biblioteca.	Delete the download? The song stays in your library.
+Sin sugerencias por ahora	No suggestions for now
+No hay otras versiones por ahora.	No other versions for now.
+Listo, ahora suena esa versión	Done, that version plays now
+No se pudo abrir ese enlace	Couldn't open that link
+Compartida: ver el código	Shared: see the code
+Compartir con amigos	Share with friends
+Copiar como texto	Copy as text
+No tienes otra playlist.	You don't have another playlist.
+Unirme a una playlist	Join a playlist
+Unirme	Join
+Invitar a	Invite
+Al cumplir la meta en un entreno, el paso queda hecho solo.	When you hit the goal in a workout, the step completes itself.
+Conseguidas:	Achieved:
+Escribe lo que lleva, por ejemplo: 200 g de arroz, 2 huevos.	Type what goes in it, for example: 200 g de arroz, 2 huevos.
+Escribir lo que comí	Type what I ate
+Agrega una foto hoy y otra en unas semanas. Se quedan en este equipo.	Add a photo today and another in a few weeks. They stay on this device.
+¿Eliminar este ejercicio? Sale de tus rutinas. Los entrenos que ya hiciste se conservan.	Delete this exercise? It leaves your routines. Past workouts are kept.
+Ponle un nombre	Give it a name
+¿Eliminar esta receta? Lo que ya registraste con ella no cambia.	Delete this recipe? What you already logged with it won't change.
+¿Eliminar esta foto? Se borra de Mendofy; la original no se toca.	Delete this photo? It's removed from Mendofy; the original isn't touched.
+Papel, detergente…	Paper towels, detergent…
+Copiar lista	Copy list
+No encontré	I didn't find
+Ya tienes esa playlist	You already have that playlist
+Playlist añadida	Playlist added
+Las canciones importadas solo se ven en este equipo	Imported songs only show on this device
+Busca y suena para todos	Search and it plays for everyone
+Copiar para compartir	Copy to share
+Si lo apagas, se guarda el audio original (M4A).	If you turn it off, the original audio (M4A) is saved.
+Reproductor oficial de YouTube	Official YouTube player
+No se pudo abrir el podcast	Couldn't open the podcast
+¡Bloque terminado!	Block finished!
+Logro	Achievement
+{} canciones añadidas	{} songs added
+Ese archivo no es de audio	That isn't an audio file
+¿Eliminar esta playlist?	Delete this playlist?
+Añadir a favoritas	Add to favorites
+Añadir a una playlist	Add to a playlist
+Añadir a la cola	Add to queue
+Quitar de la biblioteca	Remove from library
+Quitar de esta playlist	Remove from this playlist
+Añadida a la cola	Added to queue
+Añadida	Added
+Añadido	Added
+¿Eliminar esta canción de este equipo?	Delete this song from this device?
+Cola mezclada	Queue shuffled
+Apagar solo	Sleep timer
+No apagar	Don't turn off
+Invitación copiada	Invitation copied
+Crear un alimento	Create a food
+Por cada 100 g	Per 100 g
+Cargando los productos, espera un momento…	Loading products, one moment…
+Ningún producto con ese nombre	No product with that name
+No se pudieron cargar los productos	Couldn't load the products
+Añadida a hoy	Added to today
+Escribe un peso entre 30 y 300 kg	Enter a weight between 30 and 300 kg
+Añade ejercicios primero	Add exercises first
+Ya hay un entreno en curso. ¿Descartarlo?	There's a workout in progress. Discard it?
+Descartar y empezar	Discard and start
+Tus rutinas actuales se quedan, pero sin día fijo. ¿Usar este plan?	Your current routines stay, but without a fixed day. Use this plan?
+Usar este plan	Use this plan
+Plan listo	Plan ready
+Crear rutina	Create routine
+¿Eliminar esta rutina? Tus entrenos anteriores se quedan.	Delete this routine? Your past workouts stay.
+Ejercicio añadido	Exercise added
+Marca al menos una serie	Check off at least one set
+¿Descartar este entreno? No se guardará.	Discard this workout? It won't be saved.
+Fue menos de media hora o más de 18: no se anotó	Under half an hour or over 18: it wasn't logged
+Ajustes de sueño	Sleep settings
+¿Dejar este bloque? No sumará minutos.	Leave this block? It won't add minutes.
+Dejarlo	Leave it
+¿Eliminar este hábito y su racha?	Delete this habit and its streak?
+Te faltan {} de {}	You need {} more {}
+¡Es tuyo!	It's yours!
+Copiado	Copied
+Repetir todo el día anterior	Repeat the whole previous day
+Vaciar este día	Clear this day
+¿Quitar todas las comidas de este día?	Remove all meals from this day?
+Combina alimentos hasta cumplir tu meta. Reemplaza lo planeado y respeta lo que ya comiste.	Combines foods to hit your goal. It replaces what's planned and keeps what you already ate.
+Comidas listas	Meals ready
+¿Terminar tu ayuno? Llevas {}.	End your fast? You're at {}.
+Esa imagen no se puede abrir	That image can't be opened
+¿Volver al tema y orden originales?	Go back to the original theme and order?
+Todo guardado en tu cuenta	Everything saved to your account
+¿Dejar de sincronizar aquí? Tus datos se quedan en este equipo y en tu cuenta.	Stop syncing here? Your data stays on this device and in your account.
+Ese día no tiene entreno	No workout that day
+Editar ejercicios y días	Edit exercises and days
+Subir	Move up
+Generar rutina	Generate routine
+Músculos	Muscles
+Equipo (sin elegir, todos)	Equipment (none selected = all)
+Elige al menos un músculo	Pick at least one muscle
+Plan B: en casa o en el parque	Plan B: at home or in the park
+¿Qué tienes a mano?	What do you have at hand?
+Plan B en casa	Plan B at home
+Calculadora de discos	Plate calculator
+Es una estimación: con más de 12 repeticiones pierde exactitud.	It's an estimate: above 12 reps it gets less accurate.
+Sube al levantar más peso o más repeticiones en ejercicios de este músculo.	It goes up when you lift more weight or reps in exercises for this muscle.
+Este entreno	This workout
+Añadir ejercicio	Add exercise
+¡Intervalos terminados!	Intervals done!
+Revisa las horas: entre 30 min y 18 h, y no en el futuro	Check the times: between 30 min and 18 h, and not in the future
+Días (sin elegir, todos)	Days (none selected = all)
+Tu racha está a salvo	Your streak is safe
+Ese archivo no es una copia de Mendofy	That file isn't a Mendofy copy
+La copia reemplaza lo que hay aquí. Antes se descargará una copia de lo actual.	The copy replaces what's here. A copy of the current data downloads first.
+Reemplazar mis datos	Replace my data
+Tus datos ya están aquí	Your data is here now
+Meta guardada	Goal saved
+Algo falló. Inténtalo otra vez.	Something failed. Try again.
+Revisa tu internet y vuelve a cargar la página. En modo privado algunos navegadores no dejan guardar datos.	Check your internet and reload the page. In private mode some browsers don't allow saving data.
+Volver a cargar	Reload
+Búscala o empieza con una playlist hecha.	Search for it or start with a ready-made playlist.
+Búscala, trae tus MP3 o empieza con una playlist hecha.	Search for it, bring your MP3s or start with a ready-made playlist.
+En este equipo	On this device
+Resultados	Results
+Prueba con otras palabras.	Try other words.
+Prueba con menos letras.	Try fewer letters.
+Aquí se busca en Audius y en tu biblioteca. Para YouTube, pega el enlace del video o de la lista.	This searches Audius and your library. For YouTube, paste the video or playlist link.
+Pega el enlace de una lista de YouTube.	Paste the link of a YouTube playlist.
+Aún no tienes playlists.	You don't have playlists yet.
+Tendencias en Audius	Trending on Audius
+Jam con amigos	Jam with friends
+{} episodios	{} episodes
+Esta playlist ya no está	This playlist is gone
+Toca los tres puntos de una canción y elige «Añadir a una playlist».	Tap a song's three dots and choose “Add to a playlist”.
+Las jams están en la app de Android y en la de PC	Jams are in the Android and PC apps
+El servicio que conecta a los amigos no deja enviar desde una página web. En esas dos sí funciona.	The service that connects friends doesn't allow sending from a web page. It works in those two.
+Escuchen lo mismo a la vez	Listen to the same thing at once
+Si uno pausa o cambia de canción, a los demás les pasa igual. Sirve con amigos que usan la app del celular.	If one pauses or changes song, it happens for everyone. Works with friends on the phone app.
+Lo que falta para tu plan	What's missing for your plan
+Cronómetro y horarios	Timer and schedules
+Calorías, macros y agua	Calories, macros and water
+Anota tu peso y verás cómo cambia.	Log your weight and watch it change.
+Arroz, pollo, yogur…	Rice, chicken, yogurt…
+Lo que más comes	What you eat most
+Sin resultados aquí.	No results here.
+Buscar productos de todo el mundo	Search products from around the world
+Receta	Recipe
+Arma tu semana en Plan y aquí sale la lista.	Build your week in Plan and the list shows up here.
+El ayuno no es para todos. Si estás embarazada, eres menor de edad, tienes diabetes o tuviste un trastorno alimentario, consulta antes a un profesional.	Fasting isn't for everyone. If you're pregnant, a minor, have diabetes or had an eating disorder, ask a professional first.
+Tus ayunos	Your fasts
+Es un cálculo aproximado. Si tienes una condición médica, estás embarazada o eres menor de edad, consulta a un profesional.	It's an approximate calculation. If you have a medical condition, are pregnant or a minor, ask a professional.
+Tema, colores y orden de las apps	Theme, colors and app order
+Tema, color, orden y apps	Theme, color, order and apps
+Jams para escuchar juntos	Jams to listen together
+Resumen de hoy	Today's summary
+Tu puntaje, misiones y nivel	Your score, missions and level
+Tus canciones más puestas	Your most played songs
+Cuenta, idioma, sonidos y copias	Account, language, sounds and copies
+Medallas que luces	Medals you show off
+Elige hasta tres. Sin elegir, salen las mejores.	Pick up to three. If none, your best ones show.
+El color principal de la app. Cada parte conserva el suyo.	The app's main color. Each part keeps its own.
+El orden de las partes en la barra y en Hoy.	The order of the parts in the bar and in Today.
+Enciende solo lo que usas. Lo que apagues conserva tus datos.	Turn on only what you use. What you turn off keeps your data.
+El ingreso con Google se enciende cuando esta versión esté publicada. Mientras tanto puedes pasar tus datos con una copia.	Google sign-in turns on once this version is published. Meanwhile you can move your data with a copy.
+Los mismos datos en todos tus equipos	The same data on all your devices
+Entra con la cuenta que usas en el celular. Tus datos se guardan en tu propio Google Drive, en una carpeta que solo Mendofy puede abrir.	Sign in with the account you use on your phone. Your data is saved in your own Google Drive, in a folder only Mendofy can open.
+Tu cuenta de Google	Your Google account
+Un archivo con todos tus datos	A file with all your data
+Traer una copia	Bring in a copy
+La del celular también sirve	The one from your phone works too
+Fotos de ejercicios: Free Exercise DB, dominio público. Alimentos y productos: fuentes abiertas, entre ellas Open Food Facts (ODbL).	Exercise photos: Free Exercise DB, public domain. Foods and products: open sources, including Open Food Facts (ODbL).
+Bienvenido a Mendofy	Welcome to Mendofy
+{} ejercicios · {} min	{} exercises · {} min
+Aún no tienes rutinas.	You don't have routines yet.
+Toca un músculo o arrastra para girar.	Tap a muscle or drag to rotate.
+Anota series y cada músculo irá subiendo desde Carbón hasta Simétrico.	Log sets and each muscle climbs from Coal to Symmetric.
+Todavía no hay entrenos	No workouts yet
+Todavía no hay entrenos.	No workouts yet.
+Programa	Program
+Esta rutina ya no está	This routine is gone
+Crear un ejercicio	Create an exercise
+Ver movimiento	See the movement
+Aún no lo has hecho.	You haven't done it yet.
+Entreno	Workout
+No hay un entreno en curso	No workout in progress
+Elige una rutina en Gym.	Pick a routine in Gym.
+Añade el primer ejercicio con el botón +.	Add the first exercise with the + button.
+Cuando termines uno, sale aquí.	When you finish one, it shows here.
+Lluvia en el tejado	Rain on the roof
+Toca «Me voy a dormir» al acostarte y «Ya desperté» al levantarte.	Tap “Going to sleep” at bedtime and “I'm awake” when you get up.
+Si se te pasa, anota la noche después con sus horas.	If you forget, log the night later with its times.
+Tu puntaje mira cuánto dormiste, qué tan parejo es tu horario y cómo despertaste.	Your score looks at how long you slept, how steady your schedule is and how you woke up.
+Llevas {}	You're at {}
+La alarma está en la app del celular. Aquí usa la del reloj de tu equipo.	The alarm is in the phone app. Here, use your device's clock.
+Unos minutos para bajar el ritmo.	A few minutes to slow down.
+Anota tu primera noche	Log your first night
+Con tres noches se calcula también qué tan parejo es tu horario.	With three nights it also works out how steady your schedule is.
+Minutos concentrados al día.	Focused minutes a day.
+Elige cuánto tiempo y qué vas a hacer, y toca Empezar.	Choose how long and what you'll do, then tap Start.
+Cada bloque que terminas te da un mineral, hasta 8 al día.	Each block you finish gives you a mineral, up to 8 a day.
+Los minerales se canjean en la Tienda por temas, marcos, sonidos y títulos.	Trade minerals in the Shop for themes, frames, sounds and titles.
+Ideas para empezar	Ideas to get started
+Junta varios de uno y sale uno del siguiente.	Combine several of one to get one of the next.
+Descargada: {}	Downloaded: {}
+YouTube no deja descargar “{}” ahora. Prueba otra versión.	YouTube won't allow downloading “{}” right now. Try another version.
+No se pudo descargar “{}”	Couldn't download “{}”
+No se pudo reproducir “{}”	Couldn't play “{}”
+Descargando {} canciones	Downloading {} songs
+Falta el permiso para guardar tus datos. Entra otra vez y márcalo.	Permission to save your data is missing. Sign in again and check it.
+Toca «Sincronizar» para seguir guardando.	Tap “Sync” to keep saving.
+Google no aceptó los datos. Revisa si tu Drive tiene espacio.	Google didn't accept the data. Check if your Drive has space.
+Google no respondió bien. Se intentará otra vez.	Google didn't respond properly. It'll try again.
+Los datos de tu cuenta no se pueden leer. No se cambió nada.	Your account data can't be read. Nothing was changed.
+Sin conexión con Google. Se intentará otra vez.	No connection to Google. It'll try again.
+{} I	{} I
+{} II	{} II
+{} III	{} III
+Flexiones con rodillas apoyadas	Knee push-ups
+Flexión hindú	Hindu push-up
+Flexiones seudoplancha	Pseudo planche push-ups
+Flexiones en pica	Pike push-ups
+Flexiones en pica con pies elevados	Elevated pike push-ups
+Pino contra la pared	Wall handstand
+Inclinación hacia la plancha	Planche lean
+Plancha recogida en el aire	Tuck planche
+Remo bajo una mesa	Table row
+Remo con toalla en la puerta	Door towel row
+Remo con mochila	Backpack row
+Colgarse de la barra	Dead hang
+Dominada negativa	Negative pull-up
+Front lever recogido	Tuck front lever
+Front lever completo	Full front lever
+Sostén en L	L-sit hold
+Hueco en el suelo	Hollow hold
+Superman	Superman
+Silla contra la pared	Wall sit
+Sentadilla búlgara sin peso	Bodyweight Bulgarian split squat
+Elevación de talones sin peso	Bodyweight calf raise
+Burpees	Burpees
+Carrera con rodillas altas	High knees
+Caminata de oso	Bear crawl
+Bandera humana con piernas recogidas	Tuck human flag
+Back lever recogido	Tuck back lever
+Back lever completo	Full back lever
+Vuelta alemana en barra	German hang
+Tocar los pies sentado	Seated toe touch
+Cuclillas profundas	Deep squat hold
+Colgado a una mano	One-arm hang

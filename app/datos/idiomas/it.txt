@@ -2387,3 +2387,253 @@ kilos	chili
 minutos	minuti
 minuto	minuto
 Escribe el nombre o pega un enlace.	Scrivi il nome o incolla un link.
+También sirve texto: una canción por línea, «Artista - Título».	Va bene anche il testo: un brano per riga, «Artista - Titolo».
+Carpeta de tu música	Cartella della tua musica
+Los amigos están en la app de Android y en la de PC	Gli amici sono nell'app Android e in quella per PC
+El servicio que los conecta no deja enviar desde una página web. En esas dos sí funciona.	Il servizio che li collega non permette di inviare da una pagina web. In quelle due funziona.
+Ya estaban descargadas	Erano già scaricate
+Volver a solo audio	Torna al solo audio
+Buscar más de	Cerca altro di
+Editar nombre y artista	Modifica nome e artista
+Copiar enlace	Copia link
+¿Borrar la descarga? La canción sigue en tu biblioteca.	Eliminare il download? Il brano resta nella tua libreria.
+Sin sugerencias por ahora	Nessun suggerimento per ora
+No hay otras versiones por ahora.	Nessun'altra versione per ora.
+Listo, ahora suena esa versión	Fatto, ora suona quella versione
+No se pudo abrir ese enlace	Impossibile aprire quel link
+Compartida: ver el código	Condivisa: vedi il codice
+Compartir con amigos	Condividi con gli amici
+Copiar como texto	Copia come testo
+No tienes otra playlist.	Non hai altre playlist.
+Unirme a una playlist	Unisciti a una playlist
+Unirme	Unisciti
+Invitar a	Invita
+Al cumplir la meta en un entreno, el paso queda hecho solo.	Quando raggiungi l'obiettivo in un allenamento, il passo si completa da solo.
+Conseguidas:	Raggiunte:
+Escribe lo que lleva, por ejemplo: 200 g de arroz, 2 huevos.	Scrivi cosa contiene, per esempio: 200 g de arroz, 2 huevos.
+Escribir lo que comí	Scrivi cosa ho mangiato
+Agrega una foto hoy y otra en unas semanas. Se quedan en este equipo.	Aggiungi una foto oggi e un'altra tra qualche settimana. Restano su questo dispositivo.
+¿Eliminar este ejercicio? Sale de tus rutinas. Los entrenos que ya hiciste se conservan.	Eliminare questo esercizio? Esce dalle tue routine. Gli allenamenti fatti restano.
+Ponle un nombre	Dagli un nome
+¿Eliminar esta receta? Lo que ya registraste con ella no cambia.	Eliminare questa ricetta? Quello già registrato non cambia.
+¿Eliminar esta foto? Se borra de Mendofy; la original no se toca.	Eliminare questa foto? Viene tolta da Mendofy; l'originale non si tocca.
+Papel, detergente…	Carta, detersivo…
+Copiar lista	Copia lista
+No encontré	Non ho trovato
+Ya tienes esa playlist	Hai già quella playlist
+Playlist añadida	Playlist aggiunta
+Las canciones importadas solo se ven en este equipo	I brani importati si vedono solo su questo dispositivo
+Busca y suena para todos	Cerca e suona per tutti
+Copiar para compartir	Copia per condividere
+Si lo apagas, se guarda el audio original (M4A).	Se lo spegni, si salva l'audio originale (M4A).
+Reproductor oficial de YouTube	Player ufficiale di YouTube
+No se pudo abrir el podcast	Impossibile aprire il podcast
+¡Bloque terminado!	Blocco finito!
+Logro	Obiettivo
+{} canciones añadidas	{} brani aggiunti
+Ese archivo no es de audio	Quel file non è audio
+¿Eliminar esta playlist?	Eliminare questa playlist?
+Añadir a favoritas	Aggiungi ai preferiti
+Añadir a una playlist	Aggiungi a una playlist
+Añadir a la cola	Aggiungi alla coda
+Quitar de la biblioteca	Togli dalla libreria
+Quitar de esta playlist	Togli da questa playlist
+Añadida a la cola	Aggiunta alla coda
+Añadida	Aggiunta
+Añadido	Aggiunto
+¿Eliminar esta canción de este equipo?	Eliminare questo brano dal dispositivo?
+Cola mezclada	Coda mescolata
+Apagar solo	Spegnimento automatico
+No apagar	Non spegnere
+Invitación copiada	Invito copiato
+Crear un alimento	Crea un alimento
+Por cada 100 g	Per 100 g
+Cargando los productos, espera un momento…	Carico i prodotti, un momento…
+Ningún producto con ese nombre	Nessun prodotto con quel nome
+No se pudieron cargar los productos	Impossibile caricare i prodotti
+Añadida a hoy	Aggiunta a oggi
+Escribe un peso entre 30 y 300 kg	Scrivi un peso tra 30 e 300 kg
+Añade ejercicios primero	Aggiungi prima degli esercizi
+Ya hay un entreno en curso. ¿Descartarlo?	C'è già un allenamento in corso. Scartarlo?
+Descartar y empezar	Scarta e inizia
+Tus rutinas actuales se quedan, pero sin día fijo. ¿Usar este plan?	Le routine attuali restano, ma senza giorno fisso. Usare questo piano?
+Usar este plan	Usa questo piano
+Plan listo	Piano pronto
+Crear rutina	Crea routine
+¿Eliminar esta rutina? Tus entrenos anteriores se quedan.	Eliminare questa routine? Gli allenamenti passati restano.
+Ejercicio añadido	Esercizio aggiunto
+Marca al menos una serie	Segna almeno una serie
+¿Descartar este entreno? No se guardará.	Scartare questo allenamento? Non verrà salvato.
+Fue menos de media hora o más de 18: no se anotó	Meno di mezz'ora o più di 18: non registrato
+Ajustes de sueño	Impostazioni del sonno
+¿Dejar este bloque? No sumará minutos.	Lasciare questo blocco? Non aggiungerà minuti.
+Dejarlo	Lascialo
+¿Eliminar este hábito y su racha?	Eliminare questa abitudine e la sua serie?
+Te faltan {} de {}	Ti mancano {} di {}
+¡Es tuyo!	È tuo!
+Copiado	Copiato
+Repetir todo el día anterior	Ripeti tutto il giorno prima
+Vaciar este día	Svuota questo giorno
+¿Quitar todas las comidas de este día?	Togliere tutti i pasti di questo giorno?
+Combina alimentos hasta cumplir tu meta. Reemplaza lo planeado y respeta lo que ya comiste.	Combina alimenti fino al tuo obiettivo. Sostituisce il pianificato e tiene ciò che hai già mangiato.
+Comidas listas	Pasti pronti
+¿Terminar tu ayuno? Llevas {}.	Finire il digiuno? Sei a {}.
+Esa imagen no se puede abrir	Quell'immagine non si può aprire
+¿Volver al tema y orden originales?	Tornare al tema e all'ordine originali?
+Todo guardado en tu cuenta	Tutto salvato nel tuo account
+¿Dejar de sincronizar aquí? Tus datos se quedan en este equipo y en tu cuenta.	Smettere di sincronizzare qui? I dati restano su questo dispositivo e nel tuo account.
+Ese día no tiene entreno	Quel giorno non ha allenamento
+Editar ejercicios y días	Modifica esercizi e giorni
+Subir	Sposta su
+Generar rutina	Genera routine
+Músculos	Muscoli
+Equipo (sin elegir, todos)	Attrezzatura (nessuna scelta = tutto)
+Elige al menos un músculo	Scegli almeno un muscolo
+Plan B: en casa o en el parque	Piano B: a casa o al parco
+¿Qué tienes a mano?	Cosa hai a portata di mano?
+Plan B en casa	Piano B a casa
+Calculadora de discos	Calcolatore dischi
+Es una estimación: con más de 12 repeticiones pierde exactitud.	È una stima: oltre 12 ripetizioni perde precisione.
+Sube al levantar más peso o más repeticiones en ejercicios de este músculo.	Sale sollevando più peso o ripetizioni negli esercizi di questo muscolo.
+Este entreno	Questo allenamento
+Añadir ejercicio	Aggiungi esercizio
+¡Intervalos terminados!	Intervalli finiti!
+Revisa las horas: entre 30 min y 18 h, y no en el futuro	Controlla gli orari: tra 30 min e 18 h, e non nel futuro
+Días (sin elegir, todos)	Giorni (nessuna scelta = tutti)
+Tu racha está a salvo	La tua serie è salva
+Ese archivo no es una copia de Mendofy	Quel file non è una copia di Mendofy
+La copia reemplaza lo que hay aquí. Antes se descargará una copia de lo actual.	La copia sostituisce ciò che c'è qui. Prima si scarica una copia dell'attuale.
+Reemplazar mis datos	Sostituisci i miei dati
+Tus datos ya están aquí	I tuoi dati sono qui
+Meta guardada	Obiettivo salvato
+Algo falló. Inténtalo otra vez.	Qualcosa è andato storto. Riprova.
+Revisa tu internet y vuelve a cargar la página. En modo privado algunos navegadores no dejan guardar datos.	Controlla internet e ricarica la pagina. In modalità privata alcuni browser non salvano dati.
+Volver a cargar	Ricarica
+Búscala o empieza con una playlist hecha.	Cercala o inizia con una playlist pronta.
+Búscala, trae tus MP3 o empieza con una playlist hecha.	Cercala, porta i tuoi MP3 o inizia con una playlist pronta.
+En este equipo	Su questo dispositivo
+Resultados	Risultati
+Prueba con otras palabras.	Prova con altre parole.
+Prueba con menos letras.	Prova con meno lettere.
+Aquí se busca en Audius y en tu biblioteca. Para YouTube, pega el enlace del video o de la lista.	Qui si cerca in Audius e nella tua libreria. Per YouTube, incolla il link del video o della lista.
+Pega el enlace de una lista de YouTube.	Incolla il link di una lista YouTube.
+Aún no tienes playlists.	Non hai ancora playlist.
+Tendencias en Audius	Tendenze su Audius
+Jam con amigos	Jam con amici
+{} episodios	{} episodi
+Esta playlist ya no está	Questa playlist non c'è più
+Toca los tres puntos de una canción y elige «Añadir a una playlist».	Tocca i tre puntini di un brano e scegli «Aggiungi a una playlist».
+Las jams están en la app de Android y en la de PC	Le jam sono nell'app Android e in quella per PC
+El servicio que conecta a los amigos no deja enviar desde una página web. En esas dos sí funciona.	Il servizio che collega gli amici non permette di inviare da una pagina web. In quelle due funziona.
+Escuchen lo mismo a la vez	Ascoltate la stessa cosa insieme
+Si uno pausa o cambia de canción, a los demás les pasa igual. Sirve con amigos que usan la app del celular.	Se uno mette in pausa o cambia brano, vale per tutti. Funziona con chi usa l'app del telefono.
+Lo que falta para tu plan	Cosa manca al tuo piano
+Cronómetro y horarios	Timer e orari
+Calorías, macros y agua	Calorie, macro e acqua
+Anota tu peso y verás cómo cambia.	Annota il tuo peso e guarda come cambia.
+Arroz, pollo, yogur…	Riso, pollo, yogurt…
+Lo que más comes	Quello che mangi di più
+Sin resultados aquí.	Nessun risultato qui.
+Buscar productos de todo el mundo	Cerca prodotti da tutto il mondo
+Receta	Ricetta
+Arma tu semana en Plan y aquí sale la lista.	Componi la settimana in Piano e qui esce la lista.
+El ayuno no es para todos. Si estás embarazada, eres menor de edad, tienes diabetes o tuviste un trastorno alimentario, consulta antes a un profesional.	Il digiuno non è per tutti. In gravidanza, se minorenne, con diabete o disturbi alimentari passati, chiedi prima a un professionista.
+Tus ayunos	I tuoi digiuni
+Es un cálculo aproximado. Si tienes una condición médica, estás embarazada o eres menor de edad, consulta a un profesional.	È un calcolo approssimativo. Con una condizione medica, in gravidanza o se minorenne, chiedi a un professionista.
+Tema, colores y orden de las apps	Tema, colori e ordine delle app
+Tema, color, orden y apps	Tema, colore, ordine e app
+Jams para escuchar juntos	Jam per ascoltare insieme
+Resumen de hoy	Riepilogo di oggi
+Tu puntaje, misiones y nivel	Il tuo punteggio, missioni e livello
+Tus canciones más puestas	I tuoi brani più ascoltati
+Cuenta, idioma, sonidos y copias	Account, lingua, suoni e copie
+Medallas que luces	Medaglie in mostra
+Elige hasta tres. Sin elegir, salen las mejores.	Scegline fino a tre. Se no, escono le migliori.
+El color principal de la app. Cada parte conserva el suyo.	Il colore principale dell'app. Ogni parte tiene il suo.
+El orden de las partes en la barra y en Hoy.	L'ordine delle parti nella barra e in Oggi.
+Enciende solo lo que usas. Lo que apagues conserva tus datos.	Accendi solo ciò che usi. Quello che spegni conserva i dati.
+El ingreso con Google se enciende cuando esta versión esté publicada. Mientras tanto puedes pasar tus datos con una copia.	L'accesso con Google si attiva quando questa versione sarà pubblicata. Intanto sposta i dati con una copia.
+Los mismos datos en todos tus equipos	Gli stessi dati su tutti i tuoi dispositivi
+Entra con la cuenta que usas en el celular. Tus datos se guardan en tu propio Google Drive, en una carpeta que solo Mendofy puede abrir.	Entra con l'account che usi sul telefono. I dati si salvano nel tuo Google Drive, in una cartella che solo Mendofy può aprire.
+Tu cuenta de Google	Il tuo account Google
+Un archivo con todos tus datos	Un file con tutti i tuoi dati
+Traer una copia	Importa una copia
+La del celular también sirve	Va bene anche quella del telefono
+Fotos de ejercicios: Free Exercise DB, dominio público. Alimentos y productos: fuentes abiertas, entre ellas Open Food Facts (ODbL).	Foto degli esercizi: Free Exercise DB, pubblico dominio. Alimenti e prodotti: fonti aperte, tra cui Open Food Facts (ODbL).
+Bienvenido a Mendofy	Ti diamo il benvenuto in Mendofy
+{} ejercicios · {} min	{} esercizi · {} min
+Aún no tienes rutinas.	Non hai ancora routine.
+Toca un músculo o arrastra para girar.	Tocca un muscolo o trascina per ruotare.
+Anota series y cada músculo irá subiendo desde Carbón hasta Simétrico.	Annota le serie e ogni muscolo salirà da Carbone a Simmetrico.
+Todavía no hay entrenos	Ancora nessun allenamento
+Todavía no hay entrenos.	Ancora nessun allenamento.
+Programa	Programma
+Esta rutina ya no está	Questa routine non c'è più
+Crear un ejercicio	Crea un esercizio
+Ver movimiento	Vedi movimento
+Aún no lo has hecho.	Non l'hai ancora fatto.
+Entreno	Allenamento
+No hay un entreno en curso	Nessun allenamento in corso
+Elige una rutina en Gym.	Scegli una routine in Gym.
+Añade el primer ejercicio con el botón +.	Aggiungi il primo esercizio con il pulsante +.
+Cuando termines uno, sale aquí.	Quando ne finisci uno, esce qui.
+Lluvia en el tejado	Pioggia sul tetto
+Toca «Me voy a dormir» al acostarte y «Ya desperté» al levantarte.	Tocca «Vado a dormire» quando ti corichi e «Mi sono svegliato/a» quando ti alzi.
+Si se te pasa, anota la noche después con sus horas.	Se te ne dimentichi, annota la notte dopo con gli orari.
+Tu puntaje mira cuánto dormiste, qué tan parejo es tu horario y cómo despertaste.	Il punteggio guarda quanto hai dormito, la regolarità e come ti sei svegliato/a.
+Llevas {}	Sei a {}
+La alarma está en la app del celular. Aquí usa la del reloj de tu equipo.	La sveglia è nell'app del telefono. Qui usa l'orologio del dispositivo.
+Unos minutos para bajar el ritmo.	Qualche minuto per rallentare.
+Anota tu primera noche	Annota la tua prima notte
+Con tres noches se calcula también qué tan parejo es tu horario.	Con tre notti si calcola anche la regolarità.
+Minutos concentrados al día.	Minuti di concentrazione al giorno.
+Elige cuánto tiempo y qué vas a hacer, y toca Empezar.	Scegli quanto tempo e cosa farai, poi tocca Inizia.
+Cada bloque que terminas te da un mineral, hasta 8 al día.	Ogni blocco finito ti dà un minerale, fino a 8 al giorno.
+Los minerales se canjean en la Tienda por temas, marcos, sonidos y títulos.	I minerali si scambiano nel Negozio con temi, cornici, suoni e titoli.
+Ideas para empezar	Idee per iniziare
+Junta varios de uno y sale uno del siguiente.	Unisci più di uno e ottieni il successivo.
+Descargada: {}	Scaricata: {}
+YouTube no deja descargar “{}” ahora. Prueba otra versión.	YouTube non permette di scaricare “{}” ora. Prova un'altra versione.
+No se pudo descargar “{}”	Impossibile scaricare “{}”
+No se pudo reproducir “{}”	Impossibile riprodurre “{}”
+Descargando {} canciones	Scarico {} brani
+Falta el permiso para guardar tus datos. Entra otra vez y márcalo.	Manca il permesso per salvare i dati. Entra di nuovo e spuntalo.
+Toca «Sincronizar» para seguir guardando.	Tocca «Sincronizza» per continuare a salvare.
+Google no aceptó los datos. Revisa si tu Drive tiene espacio.	Google non ha accettato i dati. Controlla lo spazio del Drive.
+Google no respondió bien. Se intentará otra vez.	Google non ha risposto bene. Si riproverà.
+Los datos de tu cuenta no se pueden leer. No se cambió nada.	I dati dell'account non si leggono. Non è cambiato nulla.
+Sin conexión con Google. Se intentará otra vez.	Nessuna connessione a Google. Si riproverà.
+{} I	{} I
+{} II	{} II
+{} III	{} III
+Flexiones con rodillas apoyadas	Piegamenti sulle ginocchia
+Flexión hindú	Piegamento hindu
+Flexiones seudoplancha	Piegamenti pseudo planche
+Flexiones en pica	Piegamenti pike
+Flexiones en pica con pies elevados	Piegamenti pike con piedi rialzati
+Pino contra la pared	Verticale al muro
+Inclinación hacia la plancha	Inclinazione planche
+Plancha recogida en el aire	Planche raccolta
+Remo bajo una mesa	Rematore sotto il tavolo
+Remo con toalla en la puerta	Rematore con asciugamano alla porta
+Remo con mochila	Rematore con zaino
+Colgarse de la barra	Appeso alla sbarra
+Dominada negativa	Trazione negativa
+Front lever recogido	Front lever raccolto
+Front lever completo	Front lever completo
+Sostén en L	Tenuta a L
+Hueco en el suelo	Hollow hold a terra
+Superman	Superman
+Silla contra la pared	Sedia al muro
+Sentadilla búlgara sin peso	Squat bulgaro a corpo libero
+Elevación de talones sin peso	Calf raise a corpo libero
+Burpees	Burpees
+Carrera con rodillas altas	Corsa a ginocchia alte
+Caminata de oso	Camminata dell'orso
+Bandera humana con piernas recogidas	Bandiera umana raccolta
+Back lever recogido	Back lever raccolto
+Back lever completo	Back lever completo
+Vuelta alemana en barra	German hang alla sbarra
+Tocar los pies sentado	Toccare i piedi da seduti
+Cuclillas profundas	Squat profondo tenuto
+Colgado a una mano	Appeso con una mano

@@ -6,6 +6,8 @@ const ARCHIVO = 'mendofy.json', PERMISO = 'https://www.googleapis.com/auth/drive
 const lee = () => { try { return JSON.parse(localStorage[CAJA] || '{}'); } catch { return {}; } }, mem = lee(); // {correo, llave, vence, md5, texto, vez, yo}
 const anota = x => { Object.assign(mem, x); try { localStorage[CAJA] = JSON.stringify(mem); } catch { delete mem.texto; delete mem.md5; try { localStorage[CAJA] = JSON.stringify(mem); } catch { } } };
 export const C = { lista: !!CLIENTE, get dentro() { return !!mem.correo; }, get vez() { return mem.vez; }, mal: '', trabajando: false }; let avisa = () => { };
+/** El número con el que la cuenta te conoce (el del celular); vacío si no hay cuenta. */
+export const yoNube = () => mem.correo ? mem.yo : '';
 const vale = () => mem.llave && mem.vence > Date.now() + 60000;
 
 /** Va a Google y vuelve a esta misma página con el permiso. [callado]: sin preguntar nada, si ya se había entrado. */

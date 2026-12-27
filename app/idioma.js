@@ -31,7 +31,7 @@ let t = null; export let actual = 'es';
 export const tr = s => t ? t(s) : s;
 export async function poner(elegido, ejercicios) {
     const del = navigator.language.slice(0, 2), cod = elegido || (TODOS.some(x => x[0] === del) ? del : 'en');
-    t = null; if (cod !== 'es') try { t = traductor([...lee(await (await fetch(`datos/idiomas/${cod}.txt`)).text()), ...ejercicios.map(e => [e.nombre, e.en])]); } catch { actual = 'es'; return; }
+    t = null; if (cod !== 'es') try { t = traductor([...lee(await (await fetch(`datos/idiomas/${cod}.txt`)).text()), ...ejercicios.filter(e => e.en).map(e => [e.nombre, e.en])]); } catch { actual = 'es'; return; }
     actual = cod; document.documentElement.lang = cod;
 }
 /** Traduce lo ya pintado. Lo que va en .tal (títulos, nombres de personas) se deja igual. */
