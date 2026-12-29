@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Eliminar tu cuenta de Mendofy</title><meta name="description" content="Elimina tu cuenta de Mendofy y todos sus datos, sin instalar la app."><link rel="icon" href="icono.png"><style>*{box-sizing:border-box}body{margin:0;background:#0b0d0f;color:#e9edef;font:18px/1.6 system-ui,sans-serif}main{max-width:680px;margin:0 auto;padding:64px 24px}img{width:128px;height:128px;border-radius:30px}h1{font-size:clamp(2.2rem,8vw,3.4rem);line-height:1.05;letter-spacing:-.02em;margin:24px 0 16px}h2{font-size:1.25rem;margin:40px 0 8px}p,li{color:#b4bcc2;margin:8px 0}ul{padding-left:20px}a{color:#4be36f}strong{color:#e9edef}footer{margin-top:56px;padding-top:24px;border-top:1px solid #23282c}
+button,input{font:inherit;width:100%;min-height:52px;border-radius:16px;border:1px solid #2c3338;padding:12px 16px;margin:8px 0;background:#15191c;color:#e9edef}button{cursor:pointer;font-weight:600}button.si{background:#4be36f;color:#07130b;border:0}button.no{background:#ff6b5e;color:#1b0503;border:0}button:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid #4be36f;outline-offset:2px}label{display:block;margin-top:16px;color:#b4bcc2}.caja{border:1px solid #23282c;border-radius:24px;padding:8px 24px 24px;margin:32px 0}#aviso:empty{display:none}#aviso{color:#ffb4ab}[hidden]{display:none!important}</style></head>
+<body><main><img src="icono.png" alt="Icono de Mendofy"><h1>Eliminar tu cuenta</h1>
+<p>Aquí eliminas tu cuenta de Mendofy y sus datos sin tener la app instalada. También puedes hacerlo en la app para Android: Ajustes, Tu cuenta, Eliminar mi cuenta.</p>
+<div class="caja">
+<section id="entrar"><h2>1. Entra para confirmar que es tuya</h2><button class="si" id="google">Seguir con Google</button>
+<form id="correo"><label>Correo<input type="email" name="correo" autocomplete="username" required></label><label>Contraseña<input type="password" name="clave" autocomplete="current-password" required></label><button>Seguir con correo</button></form></section>
+<section id="confirmar" hidden><h2 tabindex="-1">2. Elimina la cuenta</h2><p>Cuenta: <strong id="quien"></strong></p><p>Se borra para siempre. No se puede deshacer.</p><button class="no" id="borrar">Eliminar para siempre</button><button id="nada">Mejor no</button></section>
+<section id="fin" hidden><h2 tabindex="-1">Cuenta eliminada</h2><p id="hecho"></p><p>Desinstala Mendofy en los celulares donde siga con tu cuenta. Si la abres ahí, puede volver a guardar una copia.</p></section>
+<p id="aviso" role="alert"></p></div>
+<h2>Qué se borra</h2><ul><li>Tu acceso, tu @, tu nombre, tu foto y tu perfil.</li><li>Tus amigos, solicitudes recibidas y personas bloqueadas.</li><li>Las fotos de entrenos que mostraste.</li><li>La copia de tus datos: comidas, peso, entrenos, sueño, hábitos y listas.</li></ul>
+<h2>Qué puede quedar</h2><ul><li>Lo guardado dentro de tu celular, hasta que desinstales la app.</li><li>Las denuncias que enviaste o recibiste, para revisar abusos.</li><li>Si te retiramos la cuenta por romper las reglas o tenías la versión completa, un número interno sin tu nombre.</li><li>Una solicitud que enviaste y aún no te respondieron, hasta que la otra persona la acepte o la rechace.</li></ul>
+<h2>¿No puedes entrar?</h2><p>Escribe al correo que aparece al tocar el nombre de Mendofy en la pantalla de acceso de Google y pide que eliminemos tu cuenta.</p>
+<footer><a href="privacidad.html">Política de privacidad</a> · <a href="terminos.html">Términos</a></footer></main>
+<script type="module">
+const CLAVE = 'AIzaSyD-nzmIno2fLWc3Y3AUiMqLToS3I3uKKd4', CLIENTE = '432251562666-qb66a9eq2t81si3bgqhjcu948ucvdll3.apps.googleusercontent.com', NOMBRE = 'projects/mendofy/databases/(default)/documents', BASE = 'https://firestore.googleapis.com/v1/' + NOMBRE;
+const $ = i => document.getElementById(i); let pase = '', uid = '', drive = '', nueva = false;
+async function llama(u, o = {}) { const r = await fetch(u, o); if (r.ok) return r.status === 204 ? null : r.json(); const j = await r.json().catch(() => null); throw Object.assign(Error(j?.error?.message || r.status), { c: r.status }); }
+const envia = (u, x, l) => llama(u, { method: 'POST', headers: { 'Content-Type': 'application/json', ...(l && { Authorization: 'Bearer ' + l }) }, body: JSON.stringify(x) });
+const id = (m, x) => envia(`https://identitytoolkit.googleapis.com/v1/accounts:${m}?key=${CLAVE}`, x);
+const lee = r => llama(`${BASE}/${r}`, { headers: { Authorization: 'Bearer ' + pase } }).catch(e => { if (e.c === 404) return null; throw e; });
+const quita = l => l.length && envia(BASE + ':commit', { writes: l.map(n => ({ delete: n })) }, pase);
+const solo = x => ['entrar', 'confirmar', 'fin'].forEach(i => { $(i).hidden = i !== x; if (i === x && x !== 'entrar') $(i).querySelector('h2').focus(); });
+const dice = t => { $('aviso').textContent = t; };
+async function hace(f) { const b = [...document.querySelectorAll('button')]; dice(''); b.forEach(x => x.disabled = true); try { await f(); } catch (e) {
+    dice(/INVALID_LOGIN|INVALID_PASSWORD|EMAIL_NOT_FOUND|INVALID_EMAIL/.test(e.message) ? 'El correo o la contraseña no coinciden.' : /TOO_MANY/.test(e.message) ? 'Demasiados intentos. Espera unos minutos.' : /TOO_OLD|EXPIRED|INVALID_ID_TOKEN/.test(e.message) ? 'Pasó mucho tiempo. Recarga la página y entra otra vez.' : 'No se pudo completar. Revisa tu internet y vuelve a intentarlo.');
+} finally { b.forEach(x => x.disabled = false); } }
+
+async function pregunta(j) { pase = j.idToken; uid = j.localId; nueva = !!j.isNewUser; const a = (await lee('usuarios/' + uid))?.fields?.alias?.stringValue; $('quien').textContent = [a && '@' + a, j.email].filter(Boolean).join(' · '); solo('confirmar'); }
+$('correo').onsubmit = e => { e.preventDefault(); const f = new FormData(e.target); hace(async () => { await pregunta(await id('signInWithPassword', { email: f.get('correo').trim(), password: f.get('clave'), returnSecureToken: true })); e.target.reset(); }); };
+// Google solo acepta volver a app/; de ahí index.html reenvía hasta aquí.
+$('google').onclick = () => { const s = 'eliminar' + crypto.randomUUID(); sessionStorage.eliminar = s; location.href = 'https://accounts.google.com/o/oauth2/v2/auth?' + new URLSearchParams({ client_id: CLIENTE, redirect_uri: new URL('app/', location.href).href, response_type: 'token', scope: 'https://www.googleapis.com/auth/drive.appdata openid email profile', state: s, prompt: 'select_account' }); };
+$('nada').onclick = () => hace(async () => { if (nueva) await id('delete', { idToken: pase }); pase = drive = ''; solo('entrar'); });
+$('borrar').onclick = () => hace(async () => {
+    // El archivo de Drive va primero: si algo falla, la cuenta sigue y se puede repetir.
+    let copia = true;
+    if (drive) { const h = { Authorization: 'Bearer ' + drive }, g = 'https://www.googleapis.com/drive/v3/files'; let l; while ((l = (await llama(g + '?spaces=appDataFolder&pageSize=100&fields=files(id)', { headers: h })).files).length) for (const x of l) await llama(`${g}/${x.id}`, { method: 'DELETE', headers: h }).catch(e => { if (e.c !== 404) throw e; }); } else copia = drive !== null;
+    for (const r of [`respaldos/${uid}/partes`, `fotos/${uid}/dias`, `usuarios/${uid}/bloqueados`, `usuarios/${uid}/solicitudes`]) { let l; while ((l = (await lee(r + '?pageSize=50&mask.fieldPaths=ts'))?.documents)?.length) await quita(l.map(x => x.name)); }
+    const a = (await lee('usuarios/' + uid))?.fields?.alias?.stringValue;
+    await quita([`detalle/${uid}`, `publico/${uid}`, `usuarios/${uid}`, a && `alias/${a}`].filter(Boolean).map(x => `${NOMBRE}/${x}`));
+    await id('delete', { idToken: pase }); pase = drive = '';
+    ['mendofy-cuenta', 'mendofy-red'].forEach(k => localStorage.removeItem(k));
+    $('hecho').textContent = copia ? 'Ya no queda nada de tu cuenta en Mendofy, salvo lo que se explica abajo.' : 'Falta tu copia en Google Drive, porque no diste ese permiso. Bórrala en drive.google.com: Configuración, Administrar aplicaciones, Mendofy, borrar datos ocultos.'; solo('fin');
+});
+
+const p = new URLSearchParams(location.hash.slice(1));
+if (p.has('state')) { const bien = p.get('state') === sessionStorage.eliminar; delete sessionStorage.eliminar; history.replaceState(null, '', location.pathname);
+    if (!bien || !p.has('access_token')) dice('No se completó el ingreso con Google.');
+    else hace(async () => { drive = (p.get('scope') || '').includes('drive.appdata') ? p.get('access_token') : null; await pregunta(await id('signInWithIdp', { postBody: new URLSearchParams({ access_token: p.get('access_token'), providerId: 'google.com' }).toString(), requestUri: 'https://mendofy.firebaseapp.com', returnSecureToken: true })); }); }
+</script></body></html>
