@@ -423,6 +423,479 @@ Puente de espalda	Back bridge
 Abre hombros y columna.	Opens shoulders and spine.
 Cinco minutos en cuclillas	Five minutes in a deep squat
 Talones en el suelo y espalda tranquila.	Heels down and back relaxed.
+Barra fija con tu día	Pinned bar with your day
+Descanso	Rest
+Falta	To do
+Hecho	Done
+En curso	In progress
+Anotar	Log
+Entrenar	Train
+Seguir entreno	Resume workout
+Hoy vas {} de {}	Today: {} of {}
+Día completo	Day complete
+Agregar widget	Add widget
+Tu día en la pantalla de inicio	Your day on the home screen
+Agrega el widget de Mendofy: ves cómo vas en cada app y lo que te falta, sin abrir nada.	Add the Mendofy widget: see how you’re doing in each app and what’s left, without opening anything.
+Sigue	Next
+Cumpliste tus misiones de hoy	You finished today’s missions
+Se queda en tus notificaciones: tu avance, agua, entreno y música a un toque. Solo se quita desde aquí.	Stays in your notifications: progress, water, workout and music one tap away. You can only remove it here.
+Idioma	Language
+Tu país	Your country
+Fluidez	Smoothness
+Buscar un ajuste	Search settings
+No encontré ese ajuste. Prueba con otra palabra.	I couldn’t find that setting. Try another word.
+Ajustes · Avisos	Settings · Alerts
+Personalizar · Tema	Customize · Theme
+Personalizar · Color	Customize · Color
+Personalizar · Reproductor	Customize · Player
+Personalizar · Sonidos	Customize · Sounds
+Personalizar · Forma	Customize · Shape
+Personalizar · Orden	Customize · Order
+Personalizar · Apps	Customize · Apps
+Sonido · Calidad	Sound · Quality
+Panel del dueño	Owner panel
+Regalar la completa y revisar denuncias	Gift the full version and review reports
+Tu día siempre a la vista	Your day always in view
+Barra fija en notificaciones y widget para la pantalla de inicio, con agua, entreno y música a un toque.	A pinned notification bar and a home screen widget, with water, workout and music one tap away.
+Busca cualquier ajuste	Search any setting
+Escribe lo que quieres cambiar y Mendofy te lleva hasta ahí.	Type what you want to change and Mendofy takes you there.
+El doble de logros	Twice the achievements
+Medallas nuevas en las cinco apps, minerales renderizados y una celebración al ganarlas.	New medals in all five apps, rendered minerals and a celebration when you earn them.
+Logro de {}	{} achievement
+Y {} más en tu perfil	And {} more on your profile
+Oído viajero	Traveling ear
+Escucha a {} artistas distintos	Listen to {} different artists
+Siempre algo nuevo	Always something new
+Escucha {} canciones distintas	Listen to {} different songs
+En bucle	On loop
+Repite la misma canción {} veces	Play the same song {} times
+Banda sonora	Soundtrack
+Escucha {} minutos en un solo día	Listen for {} minutes in one day
+La lista eterna	The endless list
+Junta {} canciones en una lista	Gather {} songs in one playlist
+Mi colección	My collection
+Ten {} canciones en tu biblioteca	Have {} songs in your library
+Bien construido	Well built
+Llega a tu proteína {} días	Hit your protein goal on {} days
+En el punto	Right on target
+Queda cerca de tus calorías {} días	Land near your calories on {} days
+Paladar curioso	Curious palate
+Prueba {} alimentos distintos	Try {} different foods
+Chef de la casa	House chef
+Guarda {} recetas tuyas	Save {} recipes of your own
+Marea alta	High tide
+Bebe {} litros de agua en total	Drink {} liters of water in total
+Levanta {} kg sobre la cabeza	Lift {} kg overhead
+Arriba del todo	All the way up
+Haz {} dominadas en una serie	Do {} pull-ups in one set
+Semana tras semana	Week after week
+Entrena 3 días o más durante {} semanas seguidas	Train 3+ days for {} weeks in a row
+Tiempo de hierro	Iron time
+Entrena {} horas en total	Train {} hours in total
+Sin contar	Lost count
+Suma {} repeticiones	Add up {} reps
+Día pesado	Heavy day
+Mueve {} kg en un solo entreno	Move {} kg in one workout
+De todo un poco	A bit of everything
+Haz {} ejercicios distintos	Do {} different exercises
+Antes que el sol	Before the sun
+Entrena {} veces antes de las 8 a. m.	Train {} times before 8 a.m.
+Se nota el cambio	The change shows
+Guarda la foto de {} entrenos	Save a photo of {} workouts
+Reloj interno	Body clock
+Anota tu sueño {} días seguidos	Log your sleep {} days in a row
+Antes de medianoche	Before midnight
+Acuéstate antes de las 12 {} noches	Go to bed before midnight on {} nights
+Mil y una horas	A thousand and one hours
+Duerme {} horas en total	Sleep {} hours in total
+Mente en forma	Mind in shape
+Concéntrate {} días seguidos	Focus {} days in a row
+Día de fuego	Day on fire
+Concéntrate {} minutos en un día	Focus {} minutes in one day
+Paso a paso	Step by step
+Cumple tus hábitos {} veces	Complete your habits {} times
+Cinco en uno	Five in one
+Usa 3 apps o más el mismo día, {} días	Use 3+ apps on the same day, {} days
+Aquí todos los días	Here every day
+Usa Mendofy {} días seguidos	Use Mendofy {} days in a row
+Buena compañía	Good company
+Agrega {} amigos	Add {} friends
+Canciones, podcasts, radios y escuchar con amigos	Songs, podcasts, radio and listening with friends
+Calorías, proteínas, agua y recetas	Calories, protein, water and recipes
+Rutinas, tus marcas y tu rango por músculo	Routines, your records and your rank per muscle
+Tus noches, alarma y sonidos para dormir	Your nights, alarm and sleep sounds
+Concentración, hábitos y pendientes	Focus, habits and to-dos
+Música esta semana	Music this week
+Lo que más escucha	Most played
+Entrenos en total	Total workouts
+Racha de entreno	Workout streak
+Último entreno	Last workout
+Días anotando comidas	Days logging meals
+Noches anotadas	Nights logged
+Concentración esta semana	Focus this week
+Creador de Mendofy, verificado	Creator of Mendofy, verified
+Creador de Mendofy	Creator of Mendofy
+Mendofy Completa	Mendofy Full
+Conectado	Online
+Cuenta eliminada	Account deleted
+Buscando su perfil…	Finding their profile…
+Así te ven	How others see you
+En línea	Online
+Desconectado	Offline
+Pasar playlist	Send playlist
+Este perfil es privado. Su foto y lo que hace se ven cuando te acepte.	This profile is private. You’ll see their photo and activity once they accept you.
+Cuando los dos tengan la versión nueva y su @, aquí verás su foto, medallas y actividad.	Once you both have the new version and an @, you’ll see their photo, medals and activity here.
+Simetría {} de 100 · {} entrenos esta semana	Symmetry {} of 100 · {} workouts this week
+Lo que hace	Activity
+Medallas	Medals
+Público o privado, y qué se ve	Public or private, and what shows
+¿Invitar a {} a una jam?	Invite {} to a jam?
+Le llega un aviso y, si entra, escuchan lo mismo a la vez.	They get an alert and, if they join, you listen together.
+Quitar de amigos	Remove friend
+Los dos dejan de verse.	You’ll stop seeing each other.
+Bloquear	Block
+Se quita de tus amigos y no puede volver a escribirte.	They’re removed from your friends and can’t contact you again.
+Denunciar	Report
+Nombre, foto o conducta que rompe las normas.	Name, photo or behavior that breaks the rules.
+¿Bloquear a {}?	Block {}?
+Deja de ser tu amigo y no podrá mandarte solicitudes. Puedes desbloquear desde Amigos.	They won’t be your friend or be able to send you requests. You can unblock from Friends.
+Bloqueado	Blocked
+Denunciar a {}	Report {}
+Lo revisa el equipo de Mendofy. La otra persona no sabrá que fuiste tú.	The Mendofy team reviews it. The other person won’t know it was you.
+Foto o nombre ofensivo	Offensive photo or name
+Acoso o amenazas	Harassment or threats
+Se hace pasar por otra persona	Impersonating someone
+Contenido sexual	Sexual content
+Spam o estafa	Spam or scam
+Gracias. Lo vamos a revisar.	Thanks. We’ll review it.
+Quién ve tu perfil	Who sees your profile
+Perfil público	Public profile
+Cualquiera con Mendofy ve tu perfil y tus fotos.	Anyone with Mendofy can see your profile and photos.
+Solo tus amigos ven tu perfil y tus fotos.	Only your friends see your profile and photos.
+Tu perfil ahora es público	Your profile is now public
+Tu perfil ahora es privado	Your profile is now private
+Tu peso, medidas, calorías, cargas y horas de sueño no se muestran nunca.	Your weight, measurements, calories, loads and sleep hours are never shown.
+Lo que escuchas y cuánto	What you listen to and how much
+Tu rango, tu cuerpo por músculo y tus entrenos	Your rank, muscle map and workouts
+Cuántos días anotas	How many days you log
+Cuántas noches anotas	How many nights you log
+Tu tiempo de concentración	Your focus time
+Pasar una playlist a {}	Send {} a playlist
+Todavía no tienes playlists con canciones.	You don’t have playlists with songs yet.
+canción	song
+Tu @	Your @
+Es único en el mundo: con él te encuentran tus amigos. Lo puedes cambiar después.	It’s one of a kind: friends find you with it. You can change it later.
+@tu_nombre	@your_name
+Es tu @ actual	That’s your current @
+Está libre	It’s available
+Ese @ ya tiene dueño	That @ is taken
+Quedarme con @{}	Keep @{}
+Busca por nombre o @	Search by name or @
+No encontré a nadie con ese nombre. Prueba con su @.	I couldn’t find anyone with that name. Try their @.
+Enviada	Sent
+Si su perfil es privado, su foto y lo que hace se ven cuando te acepte.	If their profile is private, you’ll see their photo and activity once they accept you.
+Ver perfil	View profile
+No has bloqueado a nadie.	You haven’t blocked anyone.
+Desbloquear	Unblock
+Tu cuenta está verificada	Your account is verified
+Ajusta tu foto	Adjust your photo
+Muévela con un dedo y agrándala con dos.	Move it with one finger and zoom with two.
+Vista de tu foto	Photo preview
+Tamaño	Size
+Girar	Rotate
+Usar esta	Use this one
+Oro rosa, Aurora, Cosmos y más se canjean con tus minerales	Rose gold, Aurora, Cosmos and more are redeemed with your minerals
+Máximo	Maximum
+La pantalla de este celular llega a {} fps.	This phone’s screen goes up to {} fps.
+Este celular va a {} fps. Baja solo si hay ahorro de batería o si no alcanza a ir parejo.	This phone runs at {} fps. It only drops with battery saver or if it can’t keep up.
+Gasta menos batería.	Uses less battery.
+Lo más fluido. Gasta más batería.	The smoothest. Uses more battery.
+Encendido	On
+El vidrio desenfoca lo que pasa detrás en cada cuadro: se ve bonito, pero gasta batería y puede dar tirones.	Glass blurs what’s behind it on every frame: it looks nice but uses battery and may stutter.
+Mínimo 3 letras	At least 3 letters
+Máximo 20 letras	At most 20 letters
+Solo letras sin tilde, números y guion bajo	Only plain letters, numbers and underscores
+Ese correo ya tiene cuenta. Toca «Ya tengo cuenta».	That email already has an account. Tap “I already have an account”.
+El correo o la contraseña no coinciden.	Email or password doesn’t match.
+Ese correo no está bien escrito.	That email isn’t valid.
+La contraseña necesita al menos 8 caracteres.	The password needs at least 8 characters.
+Demasiados intentos. Espera unos minutos.	Too many attempts. Wait a few minutes.
+Esta cuenta está suspendida.	This account is suspended.
+Mucha gente a la vez. Intenta en un momento.	Too many people at once. Try again in a moment.
+No tienes permiso para hacer eso.	You don’t have permission to do that.
+No hay conexión. Revisa tu internet e intenta otra vez.	No connection. Check your internet and try again.
+No se pudo completar ({}).	Couldn’t complete ({}).
+Automático: {}	Automatic: {}
+Decide qué música, radios y podcasts se te recomiendan.	Decides which music, radio and podcasts you’re recommended.
+Buscar país	Search country
+Radios en vivo	Live radio
+Buscar más	Search more
+Añadida a tu música	Added to your music
+Compartido	Shared
+Añadir a Mendofy	Add to Mendofy
+No se pudo abrir ese enlace. Escribe el nombre de la canción y la busco.	That link couldn’t be opened. Type the song name and I’ll look for it.
+Buscando la canción…	Finding the song…
+Canción y artista	Song and artist
+Ese video no dice qué canción usa. Escríbela arriba.	That video doesn’t say which song it uses. Type it above.
+Toca la correcta para añadirla.	Tap the right one to add it.
+Guardar como playlist ({})	Save as playlist ({})
+Escuchar {}	Listen to {}
+Poner en una playlist	Add to a playlist
+Añadir {}	Add {}
+Añadida a {}	Added to {}
+un día	one day
+repartidos en {} con música.	spread across {} with music.
+{} · {} veces	{} · {} times
+un entreno	one workout
+en {}.	in {}.
+Ese fue tu {}	That was your {}
+de sueño por noche	of sleep per night
+Video privado o borrado	Private or deleted video
+No está en YouTube	Not on YouTube
+Lista vacía	Empty list
+Sin licencia libre	No free license
+Sin audio	No audio
+Espalda baja pegada al suelo y cabeza arriba, mirando el ombligo.	Lower back on the floor, head up, eyes on your navel.
+Bombea los brazos cortito: cinco tiempos al tomar aire y cinco al soltarlo.	Pump your arms in small beats: five in, five out.
+Si el cuello se cansa, apoya la cabeza.	If your neck gets tired, rest your head.
+Sube despegando vértebra por vértebra, con el abdomen hacia dentro.	Roll up one vertebra at a time, belly pulled in.
+Llega hacia los pies sin tirones.	Reach for your feet without jerking.
+Baja igual de lento. Si no sale, dobla las rodillas.	Go down just as slowly. If it’s hard, bend your knees.
+Una pierna al techo y la otra larga en el suelo.	One leg to the ceiling, the other long on the floor.
+Dibuja círculos pequeños sin que la cadera se mueva.	Draw small circles without moving your hips.
+Cambia de sentido a la mitad.	Switch direction halfway.
+Hazte una bola con la mirada en las rodillas.	Curl into a ball, eyes on your knees.
+Rueda hasta los omóplatos, nunca hasta el cuello.	Roll to your shoulder blades, never to your neck.
+Vuelve y frena un segundo en equilibrio.	Come back and hold your balance for a second.
+Cabeza y hombros arriba, espalda baja pegada.	Head and shoulders up, lower back down.
+Una rodilla al pecho mientras la otra pierna se alarga.	One knee to your chest while the other leg extends.
+Cambia con el aire, sin balancear la cadera.	Switch with your breath, hips steady.
+Abraza las rodillas y suelta el aire.	Hug your knees and breathe out.
+Estira brazos y piernas en direcciones contrarias.	Stretch arms and legs in opposite directions.
+Baja las piernas solo hasta donde la espalda siga pegada.	Lower your legs only while your back stays down.
+Siéntate alto, con las piernas algo abiertas.	Sit tall, legs slightly apart.
+Redondéate hacia delante desde la cabeza.	Round forward from your head.
+Vuelve apilando la espalda, sin encoger los hombros.	Stack your spine back up, shoulders relaxed.
+Siéntate alto con los brazos abiertos.	Sit tall with your arms open.
+Gira y lleva la mano hacia el pie contrario.	Twist and reach for the opposite foot.
+La cadera no se despega del suelo.	Your hips stay on the floor.
+Boca abajo, manos bajo los hombros.	Face down, hands under your shoulders.
+Sube el pecho alargando el cuello, sin empujar de golpe.	Lift your chest, neck long, without pushing hard.
+Glúteos suaves y pubis en el suelo.	Glutes soft, pubic bone down.
+Acuéstate de lado en línea recta.	Lie on your side in a straight line.
+Sube la pierna larga sin rodar la cadera hacia atrás.	Raise the long leg without rolling your hip back.
+Baja más lento de lo que subiste.	Lower slower than you lifted.
+Piernas y tronco suben a la vez hasta formar una uve.	Legs and torso rise together into a V.
+Pecho abierto y hombros abajo.	Chest open, shoulders down.
+Baja con control. Empieza con las rodillas dobladas.	Lower with control. Start with bent knees.
+Boca abajo, brazo y pierna contrarios arriba.	Face down, opposite arm and leg up.
+Alterna rápido y corto, mirando al suelo.	Alternate fast and small, eyes on the floor.
+Alarga el cuerpo en lugar de subir mucho.	Think long rather than high.
+Sube la cadera hasta alinear hombro, cadera y rodilla.	Lift your hips until shoulder, hip and knee line up.
+Estira una pierna sin que la cadera se ladee.	Extend one leg without tilting your hips.
+Baja la cadera vértebra por vértebra.	Lower your hips one vertebra at a time.
+Sentado, con las piernas dobladas a un lado.	Sit with your legs folded to one side.
+Sube un brazo e inclínate alargando el costado.	Raise one arm and lean, lengthening your side.
+Las dos caderas quieren quedarse en el suelo.	Try to keep both hips on the floor.
+Plancha con brazos rectos y abdomen firme.	Straight-arm plank, tight core.
+Sube una pierna larga sin girar la cadera.	Lift one long leg without twisting your hips.
+Alterna, sin hundir la espalda.	Alternate without letting your back sag.
+Cabeza y hombros arriba.	Head and shoulders up.
+Una pierna al techo y la otra cerca del suelo.	One leg to the ceiling, the other near the floor.
+Cambia con dos rebotes cortos y la cadera quieta.	Switch with two small pulses, hips still.
+Banco o cajón	Bench or box
+Full body · 5 días	Full body · 5 days
+Todo el cuerpo a diario con pocas series por músculo. Frecuencia alta y sesiones cortas.	Whole body daily with few sets per muscle. High frequency, short sessions.
+Cuerpo {}	Body {}
+Torso, pierna y cuerpo completo · 3 días	Upper, lower and full body · 3 days
+Un día de cada uno. Cada músculo se toca dos veces por semana con tres visitas.	One day each. Every muscle twice a week in three visits.
+Cuerpo completo	Full body
+PPL con cuerpo completo · 4 días	PPL plus full body · 4 days
+Empuje, tirón y pierna, más un cuarto día que repasa todo.	Push, pull and legs, plus a fourth day that covers it all.
+Repaso	Review
+Pecho-espalda, pierna y hombro-brazo · 3 días	Chest-back, legs and shoulders-arms · 3 days
+Músculos opuestos el mismo día: uno descansa mientras el otro trabaja.	Opposing muscles on the same day: one rests while the other works.
+Pecho y espalda	Chest and back
+Hombro y brazos	Shoulders and arms
+Pecho, espalda, pierna y hombro-brazo · 4 días	Chest, back, legs and shoulders-arms · 4 days
+Un grupo grande por visita, con fines de semana libres.	One big group per visit, weekends off.
+Volumen, alivio e intensidad · 3 días	Volume, light and intensity · 3 days
+Al estilo Texas: un día con muchas series, uno ligero y otro pesado.	Texas style: one high-volume day, one light and one heavy.
+Alivio	Light
+Intensidad	Intensity
+Especial pecho y espalda · 4 días	Chest and back special · 4 days
+Para quien siente esos músculos atrasados. El resto se mantiene.	For when those muscles lag behind. The rest is maintained.
+Pecho pesado	Heavy chest
+Espalda pesada	Heavy back
+Glúteos · 3 días	Glutes · 3 days
+Tres acentos: empuje de cadera, zancada y abducción. Con torso al final para que nada quede atrás.	Three focuses: hip thrust, lunge and abduction. Upper body at the end so nothing falls behind.
+Empuje de cadera	Hip thrust
+Zancada	Lunge
+Abducción y cadera	Abduction and hips
+Glúteo y pierna · 4 días	Glutes and legs · 4 days
+Dos días de glúteo, uno de cuádriceps y uno de torso.	Two glute days, one quad day and one upper day.
+Glúteo y femoral	Glutes and hamstrings
+Tren inferior · 5 días	Lower body · 5 days
+Tres días abajo y dos arriba, repartidos para recuperar bien.	Three lower and two upper days, spread out to recover well.
+Glúteo	Glutes
+Torso definido y glúteo · 4 días	Toned upper body and glutes · 4 days
+Espalda, hombros y brazos con el mismo peso que la pierna.	Back, shoulders and arms get as much work as legs.
+Glúteo {}	Glutes {}
+Primer mes en el gym · 3 días	First month at the gym · 3 days
+Cuerpo completo con movimientos fáciles de aprender, para entrar con confianza.	Full body with easy-to-learn moves, to start with confidence.
+Día {}	Day {}
+Glúteo con mancuernas · 3 días	Dumbbell glutes · 3 days
+En casa con un par de mancuernas y un banco o sillón firme.	At home with a pair of dumbbells and a bench or firm couch.
+Glúteo con bandas · 3 días	Band glutes · 3 days
+Solo una banda y el suelo. Cabe en cualquier cuarto.	Just a band and the floor. Fits in any room.
+Banda {}	Band {}
+Pilates desde cero	Pilates from scratch
+Tres clases cortas de suelo para aprender a respirar, sujetar el centro y moverte lento.	Three short floor classes to learn to breathe, hold your core and move slowly.
+Centro	Core
+Pilates de suelo completo	Full mat Pilates
+La secuencia clásica en orden, sin prisa y con pausas mínimas.	The classic sequence in order, unhurried, with minimal rests.
+Secuencia clásica	Classic sequence
+Pilates, glúteo y abdomen	Pilates, glutes and abs
+Cuatro sesiones cortas para sumar a tus pesas o a tus caminatas.	Four short sessions to add to your weights or walks.
+Para mujeres	For women
+Explora por tema	Explore by topic
+No hay programas de este tema en tu país por ahora.	No shows on this topic in your country yet.
+Lo más escuchado en {}	Most played in {}
+Populares	Popular
+Noticias	News
+Deportes	Sports
+Sociedad y cultura	Society and culture
+Educación	Education
+Tecnología	Technology
+Salud	Health
+Historias	Stories
+Ficción cómica	Comedy fiction
+Ciencia ficción	Science fiction
+Documentales	Documentaries
+Diarios personales	Personal journals
+Para niños	For kids
+Ciencia y mente	Science and mind
+Astronomía	Astronomy
+Química	Chemistry
+Matemáticas	Math
+Naturaleza	Nature
+La Tierra	The Earth
+Filosofía	Philosophy
+Salud mental	Mental health
+Medicina	Medicine
+Aficiones	Interests
+Videojuegos	Video games
+Anime y manga	Anime and manga
+Ocio	Leisure
+Pasatiempos	Hobbies
+Manualidades	Crafts
+Autos	Cars
+Aviación	Aviation
+Cocina	Cooking
+Viajes	Travel
+Aire libre	Outdoors
+Arte y pantalla	Art and screen
+Libros	Books
+Diseño	Design
+Artes	Arts
+Cine y series	Film and TV
+Después del capítulo	After the episode
+Crecer	Grow
+Idiomas	Languages
+Emprender	Entrepreneurship
+Inversión	Investing
+Correr	Running
+Causas sociales	Social causes
+Espiritualidad	Spirituality
+Lucha	Wrestling
+Clásica	Classical
+Rosa pastel	Pastel pink
+Durazno	Peach
+Lila	Lilac
+Turquesa	Turquoise
+Perla	Pearl
+Algodón de azúcar	Cotton candy
+Rosa de noche	Night rose
+Sakura nocturna	Night sakura
+Ciruela	Plum
+Chicle	Bubblegum
+Pergamino	Parchment
+Oro rosa	Rose gold
+Arrecife	Reef
+Otoño	Autumn
+Jade	Jade
+Sirena	Mermaid
+Unicornio	Unicorn
+Aurora boreal	Northern lights
+Prisma	Prism
+Obsidiana	Obsidian
+Nácar	Mother-of-pearl
+Marcos	Frames
+Tarjetas	Cards
+Títulos	Titles
+Madruga siempre	Always up early
+Ave nocturna	Night owl
+Modo zen	Zen mode
+Fuerza titánica	Titanic strength
+En mi mejor versión	At my best
+Poder y calma	Power and calm
+Explora mundos	World explorer
+Mente estratega	Strategic mind
+Brilla con luz propia	Shines on their own
+Fénix	Phoenix
+Guardia del bosque	Forest guardian
+Viaje cósmico	Cosmic journey
+Eternidad	Eternity
+Ruido rosa	Pink noise
+Latido tranquilo	Calm heartbeat
+Aves al amanecer	Birds at dawn
+Viaje en tren	Train ride
+Tormenta lejana	Distant storm
+Cuencos tibetanos	Tibetan bowls
+Fresa con crema	Strawberries and cream
+Cielo abierto	Open sky
+Sandía	Watermelon
+Luz de neón	Neon light
+Campo de lavanda	Lavender field
+Puesta de sol	Sunset
+Ramo de rosas	Bouquet of roses
+Selva	Jungle
+Mar profundo	Deep sea
+Galaxia	Galaxy
+Arcoíris	Rainbow
+Color de tu tarjeta de perfil.	Color of your profile card.
+Rosa chicle	Bubblegum pink
+Hierbabuena	Mint
+Amanecer	Sunrise
+Noche estrellada	Starry night
+Vino y oro	Wine and gold
+Laguna	Lagoon
+Fuego vivo	Live fire
+Orquídea	Orchid
+Ónix	Onyx
+Holograma	Hologram
+Marco prisma	Prism frame
+Marco platino	Platinum frame
+Mecenas	Patron
+Viene con Mendofy Completa.	Comes with Mendofy Full.
+Tu sesión venció. Vuelve a entrar: tus datos siguen aquí.	Your session expired. Sign in again: your data is still here.
+Volver a entrar	Sign in again
+Añadir amigo	Add friend
+Aceptar solicitud	Accept request
+Busca amigos por su @	Find friends by their @
+Entra con tu cuenta de Google para buscar personas, ver su perfil y añadirlas.	Sign in with Google to find people, see their profile and add them.
+Tu @ es	Your @ is
+No pude abrir este perfil	Couldn't open this profile
+Puede que la cuenta ya no exista o que no haya conexión.	The account may no longer exist, or you're offline.
+Fotos de sus entrenos	Their workout photos
+Tus amigos	Your friends
+Las respuestas a tus solicitudes y las jams con amigos llegan a la app de Android y a la de PC.	Replies to your requests and jams with friends arrive in the Android and PC apps.
+Ahora crea tu @	Now create your @
+Ya puedes buscar amigos, @{}	You can now find friends, @{}
+No pude conectar tu cuenta. Inténtalo otra vez.	Couldn't connect your account. Try again.
+Sin conexión	You're offline
+Listo, eres @{}	Done, you're @{}
+Todavía no publica su perfil. Aparecerá cuando abra Mendofy en su celular.	They haven't published their profile yet. It'll show once they open Mendofy on their phone.
 60 kg en banca	60 kg bench press
 La barra con un disco grande a cada lado.	The bar with one big plate per side.
 100 kg en banca	100 kg bench press
@@ -544,7 +1017,6 @@ días registrados	days logged
 Calorías	Calories
 La línea punteada es tu meta.	The dotted line is your goal.
 Peso	Weight
-Anotar	Log
 Anótalo un par de días para ver la línea.	Log it a couple of days to see the line.
 Tus cambios	Your changes
 Fotos de antes y después, y medidas	Before and after photos, and measurements
@@ -784,7 +1256,6 @@ Elige algo pequeño para repetir cada día	Pick something small to repeat each d
 Leer diez páginas o estirar bastan para empezar.	Reading ten pages or stretching is enough to start.
 Desmarcar	Uncheck
 Marcar como hecho	Mark as done
-Hecho	Done
 Tareas	Tasks
 Nueva tarea	New task
 Agregar tarea	Add task
@@ -860,7 +1331,6 @@ La búsqueda falló	Search failed
 No está en YouTube Music	Not on YouTube Music
 No disponible	Not available
 Sin audio disponible	No audio available
-Entrenar	Train
 Rangos	Ranks
 Ejercicios	Exercises
 Gym	Gym
@@ -1283,7 +1753,6 @@ Misión cumplida	Mission accomplished
 Cumple {} misiones del día	Complete {} daily missions
 Subiendo	Climbing
 Llega al nivel {}	Reach level {}
-Día completo	Perfect day
 Consigue {} días con todas tus misiones	Get {} days with all missions done
 Logro de {}: {}	{} achievement: {}
 Conseguiste {} logros. Míralos en tu perfil	You got {} achievements. See them in your profile
@@ -1323,7 +1792,6 @@ Foco	Focus
 {} ml de agua hoy	{} ml of water today
 Respirar	Breathe
 Resumen	Recap
-En curso	In progress
 Arma tu rutina	Build your routine
 Día de descanso	Rest day
 {} · {} series	{} · {} sets
@@ -2640,3 +3108,186 @@ Colgado a una mano	One-arm hang
 Volumen de Mendofy	Mendofy volume
 Silenciar Mendofy	Mute Mendofy
 Activar el sonido	Unmute
+Apagar	Turn off
+Tu alarma ya sonó	Your alarm already rang
+Sonó {} y se apagó sola.	It rang {} and turned itself off.
+¿Encender la pantalla al sonar?	Turn the screen on when it rings?
+Android pide que lo permitas una vez. Así la alarma ocupa toda la pantalla aunque el celular esté bloqueado.	Android asks you to allow it once. Then the alarm fills the screen even when the phone is locked.
+Permitir	Allow
+Cuántas veces suena	How many times it rings
+Permitir que suene a la hora exacta	Allow it to ring at the exact time
+Primero crea tu @ para que sepan quién eres	Create your @ first so they know who you are
+Solicitud enviada a {}	Request sent to {}
+Pedir	Request
+Esta persona no recibe solicitudes	This person isn’t taking requests
+{} quiere ser tu amigo	{} wants to be your friend
+¿Invitar a {}?	Invite {}?
+Le llega un aviso para entrar a tu jam.	They get a notice to join your jam.
+Opciones de amigos	Friend options
+Crea tu @	Create your @
+Es tu nombre único en Mendofy. Con él te buscan, ven tu perfil y te mandan solicitudes.	It’s your unique name on Mendofy. People use it to find you, see your profile and send requests.
+Un momento…	One moment…
+Crear mi @	Create my @
+Ver mi perfil	See my profile
+Búscalo por su nombre o su @, o pásale tu código. Podrán escuchar juntos y comparar sus rangos. Tu peso y tus cargas no se envían.	Search by name or @, or share your code. You can listen together and compare ranks. Your weight and loads are never sent.
+Solicitudes enviadas	Sent requests
+Cambiar mi @	Change my @
+Qué ven mis amigos	What my friends see
+Solo tu nombre y tu nivel	Only your name and level
+Personas bloqueadas	Blocked people
+Enviando…	Sending…
+Tu semana	Your week
+Propuesta para {}	Plan for {}
+Te propongo desayuno, almuerzo, cena y snack que suman {} kcal con tus macros. Lo revisas y cambias lo que quieras antes de aceptar.	Breakfast, lunch, dinner and a snack adding up to {} kcal with your macros. Check it and change anything before accepting.
+Ver propuesta	See plan
+Proponer 7 días	Plan 7 days
+{} kcal	{} kcal
+Otra opción	Another option
+Aceptar la semana	Accept the week
+Aceptar	Accept
+Queda como plan: marca cada cosa al comerla	Saved as a plan: tick each item as you eat it
+Cambiar todo el día	Change the whole day
+Almuerzos y cenas	Lunches and dinners
+Crea tu cuenta y tus listas, comidas, rutinas y rachas te siguen a cualquier celular.	Create your account and your playlists, meals, routines and streaks follow you to any phone.
+Otra cuenta	Another account
+Usar correo	Use email
+Cuenta nueva	New account
+Ya tengo cuenta	I have an account
+Tu correo	Your email
+Contraseña (8 o más caracteres)	Password (8 or more characters)
+Contraseña	Password
+Crear mi cuenta	Create my account
+Correo	Email
+Olvidé mi contraseña	I forgot my password
+Te mandé un correo para poner una contraseña nueva. Mira también en spam.	I sent you an email to set a new password. Check spam too.
+Al continuar aceptas los Términos y la Política de privacidad de Mendofy.	By continuing you accept Mendofy’s Terms and Privacy Policy.
+Leer Términos	Read Terms
+Leer Privacidad	Read Privacy
+Eliminar mi cuenta	Delete my account
+Borra tu @, tu perfil y todo lo guardado	Deletes your @, your profile and everything saved
+Se borran para siempre tu @, tu perfil, tus amigos y los datos guardados en tu cuenta, y este celular queda limpio. No se puede deshacer.	Your @, profile, friends and the data saved in your account are deleted forever, and this phone is wiped of them. This can’t be undone.
+Escribe tu contraseña	Type your password
+Eliminar para siempre	Delete forever
+Mejor no	Not now
+YouTube no soltó «{}». Vuelvo a intentarlo en media hora.	YouTube didn’t release “{}”. I’ll try again in half an hour.
+Agotado	Drained
+Pesado	Heavy
+Con todo	On fire
+No se pudo guardar la foto	The photo couldn’t be saved
+No encontré una app de cámara	I couldn’t find a camera app
+Foto del día	Photo of the day
+Tomar foto	Take photo
+Otra foto	Another photo
+Galería	Gallery
+Mostrar en mi perfil	Show on my profile
+Primero elige tu @ en Amigos.	Choose your @ in Friends first.
+Tu perfil es público: la ve cualquiera.	Your profile is public: anyone can see it.
+Tu perfil es privado: la ven tus amigos.	Your profile is private: your friends can see it.
+Ya está en tu perfil	It’s on your profile now
+Quitada de tu perfil	Removed from your profile
+Borrar la foto	Delete photo
+Te queda 1 serie	You have 1 set left
+Te quedan {} series	You have {} sets left
+¿Qué hago con lo que no marcaste?	What should I do with what you didn’t tick?
+Las hice: rellenarlas	I did them: fill them in
+No las hice: dejarlas fuera	I didn’t: leave them out
+{} kg más que la última vez	{} kg more than last time
+{} kg menos que la última vez	{} kg less than last time
+Comparado con el {}.	Compared with {}.
+¿Cómo te sentiste?	How did it feel?
+Notas del entreno	Workout notes
+Las notas solo las ves tú.	Only you can see the notes.
+Lo que trabajaste	What you worked
+Tus series	Your sets
+Corregir algo	Fix something
+Ejercicio	Exercise
+Récord	Record
+Entreno actualizado	Workout updated
+Editar entreno	Edit workout
+Día	Day
+Quitar serie {} de {}	Remove set {} of {}
+Agregar serie	Add set
+Guardar cambios	Save changes
+¿Guardar los cambios?	Save the changes?
+Cambiaste este entreno y todavía no lo guardas.	You changed this workout and haven’t saved it yet.
+Se quedó sin series, así que no se puede guardar.	It has no sets left, so it can’t be saved.
+Seguir editando	Keep editing
+Sale de tu historial, tus récords y tu racha.	It leaves your history, records and streak.
+¿Qué día fue?	What day was it?
+Fotos	Photos
+Fotos de entrenos	Workout photos
+Pan con huevo y palta	Bread with egg and avocado
+Avena con leche y plátano	Oatmeal with milk and banana
+Pan con pollo	Bread with chicken
+Huevos con tostadas	Eggs on toast
+Pan con queso y palta	Bread with cheese and avocado
+Yogur con avena y fruta	Yogurt with oats and fruit
+Huevos con papas doradas	Eggs with golden potatoes
+Pollo a la plancha con arroz	Grilled chicken with rice
+Bistec con arroz y ensalada	Steak with rice and salad
+Pescado con arroz	Fish with rice
+Fideos con carne molida	Pasta with ground beef
+Menestra con arroz	Beans with rice
+Arroz con atún	Rice with tuna
+Pollo con papas y ensalada	Chicken with potatoes and salad
+Pollo con papas y verduras	Chicken with potatoes and vegetables
+Sándwich de pollo	Chicken sandwich
+Arroz con huevo y palta	Rice with egg and avocado
+Ensalada de atún con papa	Tuna and potato salad
+Fideos con pollo	Pasta with chicken
+Carne con camote	Beef with sweet potato
+Yogur con plátano	Yogurt with banana
+Fruta con maní y huevo duro	Fruit with peanuts and a boiled egg
+Batido de leche y plátano	Banana milkshake
+Pan con queso	Bread with cheese
+Sándwich de jamón	Ham sandwich
+Pan con atún	Bread with tuna
+Música libre	Free music
+Radios	Radio stations
+En vivo	Live
+Superas a cerca del {} % de quienes entrenan	You beat about {} % of people who train
+{} en {}	{} in {}
+Anillas o correas	Rings or straps
+Rueda abdominal	Ab wheel
+Solo salen ejercicios que puedes hacer con lo marcado.	Only exercises you can do with what’s ticked show up.
+Tono de piel {}	Skin tone {}
+Los porcentajes estiman a cuántas personas que entrenan superas, según tu peso y sexo. Parten de tablas de press de banca (Fitness Volt; van den Hoek, 2024) y en otros músculos son aproximados. Frente a quienes no entrenan estarías más arriba. Simétrico pide casi todo en élite y parejo.	The percentages estimate how many people who train you beat, by weight and sex. They come from bench press tables (Fitness Volt; van den Hoek, 2024) and are approximate for other muscles. Against people who don’t train you’d rank higher. Symmetric needs nearly everything at elite and even.
+Spotify no mostró el resto. Prueba con un archivo CSV.	Spotify didn’t show the rest. Try a CSV file.
+Leyendo la lista completa	Reading the full playlist
+Van {} canciones. No cierres esta pantalla.	{} songs so far. Don’t close this screen.
+Quedarme con las que van	Keep the ones so far
+Las listas largas de Spotify se leen de su página pública y tardan unos segundos más.	Long Spotify playlists are read from their public page and take a few seconds more.
+Tus amigos aceptados ven tu foto. Quien te busca solo ve tu nombre, tu @ y tu rango.	Accepted friends see your photo. People searching only see your name, @ and rank.
+Guardando el audio…	Saving the audio…
+Ese archivo no tiene audio	That file has no audio
+Enciende Música en Ajustes para añadir canciones	Turn on Music in Settings to add songs
+Así te verán tus amigos. Pon el nombre que quieras.	This is how friends will see you. Use any name you like.
+Elige una o varias. Después solo te pregunto sobre esas, y lo cambias cuando quieras en Ajustes.	Pick one or more. I’ll only ask about those, and you can change it anytime in Settings.
+Elige tu @	Choose your @
+Elige al menos una	Pick at least one
+ · con notas	 · with notes
+Arreglar	Fix
+Tu @ y tus amigos	Your @ and your friends
+Elige un @ único, busca gente, mira perfiles completos y recibe un aviso cuando te manden solicitud.	Pick a unique @, find people, see full profiles and get a notice when someone sends a request.
+Música que sí te pega	Music that fits you
+Recomendaciones según lo que escuchas, solo canciones y sin repetir lo que acabas de oír. También lo más sonado de tu país.	Picks based on what you listen to: songs only, never what you just heard. Plus your country’s hits.
+Playlists completas	Complete playlists
+Copia listas de Spotify, YouTube y Deezer enteras. También puedes compartir a Mendofy desde TikTok o YouTube.	Copy whole playlists from Spotify, YouTube and Deezer. You can also share to Mendofy from TikTok or YouTube.
+Al terminar el entreno agrega foto, notas y cómo te sentiste. Tú decides quién la ve.	After a workout add a photo, notes and how it felt. You decide who sees it.
+Corrige entrenos pasados	Fix past workouts
+Toca un día del calendario y cambia series, pesos, notas o foto.	Tap a day in the calendar and change sets, weights, notes or photo.
+Cuerpo 3D y rangos	3D body and ranks
+Cuerpo de hombre o de mujer, y a qué porcentaje de la gente que entrena superas.	A male or female body, and what share of people who train you beat.
+Arma tu día de comida	Build your day of meals
+Mira la propuesta antes de aceptarla y cambia el desayuno, el almuerzo o la cena que no te guste.	See the plan before accepting and swap any breakfast, lunch or dinner you don’t like.
+Alarmas que despiertan	Alarms that wake you
+A pantalla completa y con repeticiones, propias de Mendofy.	Full screen, with repeats, built into Mendofy.
+Tienda más grande	Bigger shop
+Marcos, temas y adornos nuevos para gastar tus minerales.	New frames, themes and extras to spend your minerals on.
+Wrapped con vida	Wrapped comes alive
+Escenas en movimiento y transiciones como las del tráiler.	Moving scenes and transitions like the trailer’s.
+Más fluida	Smoother
+Elige 120 o 60 fps, o deja que se adapte a tu celular, en Personalizar.	Choose 120 or 60 fps, or let it adapt to your phone, in Customize.
+Entérate de lo nuevo	See what’s new
+perdió la conexión con la jam	lost connection to the jam
+salió de la jam	left the jam

@@ -1,6 +1,6 @@
 // Arranque, navegación, toques y reproductor.
 import * as N from './nucleo.js'; import { S, cambia, cargar, alCambiar, poner, audio, guardar } from './estado.js'; import * as I from './idioma.js'; import * as M from './musica.js'; import { crearJam, limpiar } from './jam.js';
-import { e, D, ic, bt, bi, pa, pas, bar, foto, campo, elige, paso, suena, gema, reloj, hm, hm24, aro, efecto } from './piezas.js'; import { V, U, PART, color, enPantalla, limpiaPantalla, listaDe, titulo, escenas } from './vistas.js'; import { SONIDOS, NOTAS, RESP, cat, mm, dialNoche, dialFoco, restan, descansoT } from './vistas2.js'; import { olvida, enciende } from './tres.js'; import * as Cu from './cuenta.js'; import { escena, anima, muestra } from './escenas.js'; import * as W from './wrapped.js'; import * as X from './extra.js'; import * as X2 from './mas.js'; import * as Am from './amigos.js';
+import { COLORES } from './tres.js'; import { e, D, ic, bt, bi, pa, pas, bar, foto, campo, elige, paso, suena, gema, reloj, hm, hm24, aro, efecto } from './piezas.js'; import { V, U, PART, color, enPantalla, limpiaPantalla, listaDe, titulo, escenas } from './vistas.js'; import { SONIDOS, NOTAS, RESP, cat, mm, dialNoche, dialFoco, restan, descansoT } from './vistas2.js'; import { olvida, enciende } from './tres.js'; import * as Cu from './cuenta.js'; import { escena, anima, muestra } from './escenas.js'; import * as W from './wrapped.js'; import * as X from './extra.js'; import * as X2 from './mas.js'; import * as Am from './amigos.js';
 const $ = s => document.querySelector(s), R = M.R, tr = I.tr, hoja = $('#hoja'); let aviT;
 const avisa = t => { const a = $('#aviso'); a.textContent = tr(t); a.classList.add('ver'); clearTimeout(aviT); aviT = setTimeout(() => a.classList.remove('ver'), 3200); };
 addEventListener('aviso', x => avisa(x.detail));
@@ -116,10 +116,15 @@ function relojes() {
     if (descansa && descansa <= Date.now()) { descansa = 0; suena('campana', .5); avisa('Descanso terminado'); }
 }
 let descansa = 0, total = 90; setInterval(() => S.vida && relojes(), 1000);
+/** Cae la medalla sobre un estallido de rayos. Se va sola o al tocar. */
+function celebra(l) { const [x, n] = l[0], m = ['COBRE', 'HIERRO', 'ORO', 'DIAMANTE', 'NETHERITA'][n - 1]; document.getElementById('logro')?.remove(); suena('logro', .4);
+    const d = document.createElement('div'); d.id = 'logro'; d.setAttribute('role', 'status'); d.style.setProperty('--c', COLORES[m][3]);
+    d.innerHTML = `<i></i>${Array.from({ length: 22 }, (_, k) => `<b style="--a:${k * 16.4}deg;--d:${120 + k * 53 % 130}px"></b>`).join('')}<img src="min/${m.toLowerCase()}.webp" alt=""><small>${tr('Logro de {}').replace('{}', tr(m[0] + m.slice(1).toLowerCase()).toLowerCase())}</small><strong>${tr(x.n)}</strong><p>${tr(x.t.replace('#', x.e[n - 1]))}</p>${l.length > 1 ? `<em>${tr('Y {} más en tu perfil').replace('{}', l.length - 1)}</em>` : ''}`;
+    const fin = () => { d.classList.add('va'); setTimeout(() => d.remove(), 250); }; d.onclick = fin; setTimeout(fin, 4200); document.body.append(d); }
 /** Marca misiones cumplidas y logros nuevos, una vez por cambio. */
 function premios() {
     if (!S.ajustes.listo) return; const d = N.hoy(), ya = new Set(S.vida.misiones[d] || []), n = N.misiones(S, d).filter(m => m.hecha && !ya.has(m.id) && ya.size < 3); if (n.length) { cambia('vida', v => { v.misiones[d] = [...(v.misiones[d] || []), ...n.map(m => m.id)]; }, true); suena('listo', .4); avisa('Misión cumplida: +20 puntos'); luego(); }
-    for (const l of D.app.logros) { const v = N.avanceLogro(l.id, S), i = l.e.filter(x => v >= x).length; if (i > (S.vida.logros[l.id] || 0)) { cambia('vida', x => { x.logros[l.id] = i; }, true); if (listoLogros) { suena('logro', .4); avisa(tr('Logro') + ': ' + tr(l.n)); } } } listoLogros = true;
+    const nuevos = []; for (const l of D.app.logros) { const v = N.avanceLogro(l.id, S), i = l.e.filter(x => v >= x).length; if (i > (S.vida.logros[l.id] || 0)) { cambia('vida', x => { x.logros[l.id] = i; }, true); if (listoLogros) nuevos.push([l, i]); } } if (nuevos.length) celebra(nuevos.sort((a, b) => b[1] - a[1])); listoLogros = true;
 }
 let listoLogros = false, pr; alCambiar(() => { luego(); clearTimeout(pr); pr = setTimeout(premios, 400); });
 
@@ -238,9 +243,9 @@ document.addEventListener('keydown', x => { if (x.target.closest('input,textarea
 
 // ---------- Arranque ----------
 try {
-    Cu.vuelta(); await cargar(); await datos(); tema(); await I.poner(S.ajustes.idioma, D.ej);
+    const paseG = Cu.vuelta(); await cargar(); await datos(); tema(); await I.poner(S.ajustes.idioma, D.ej);
     U.jam = crearJam({ R, yo: () => ({ id: S.ajustes.yo, nombre: S.ajustes.nombre }), avisa, recordar: M.recordar, pinta: () => { if (ruta()[0] === 'jam') luego(); } }); cambia('ajustes', () => { }, true);
-    antes = location.hash; R.enJam = () => !!U.jam?.codigo; M.pausaCola(); X2.cargaFotos(); pinta(true); premios(); mini(); M.estado(); alCambiar(k => { if (k === 'musica' || k === 'todo') Am.alCambiarListas(); });
+    antes = location.hash; R.enJam = () => !!U.jam?.codigo; M.pausaCola(); X2.cargaFotos(); if (paseG?.length) X2.alEntrarRed(paseG, avisa, () => ruta()[0] === 'amigos' && pinta()); pinta(true); premios(); mini(); M.estado(); alCambiar(k => { if (k === 'musica' || k === 'todo') Am.alCambiarListas(); });
     Am.arranca(avisa, (que, de, c, n) => que === 'jam' ? abre(`${de} te invita a una jam`, `<p class="sub">Van a escuchar lo mismo a la vez. Si uno pausa o cambia de tema, cambia para todos.</p>${bt('Entrar', 'entraJam', c, 'b todo')}`) : abre(`${de} te invita a «${n}»`, `<p class="sub">Los dos pueden agregar y quitar canciones.</p>${bt('Unirme', 'entraLista', c, 'b todo')}`));
     let idi = S.ajustes.idioma, te = S.ajustes.tema + S.ajustes.acento; alCambiar(Cu.arranca(() => { if (te !== S.ajustes.tema + S.ajustes.acento) { te = S.ajustes.tema + S.ajustes.acento; barK = ''; tema(); } if (idi !== S.ajustes.idioma) { idi = S.ajustes.idioma; I.poner(idi, D.ej).then(luego); } luego(); }));
     if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => { });

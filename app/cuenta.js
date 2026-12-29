@@ -1,5 +1,5 @@
 // Cuenta de Google: los mismos datos en el celular, la PC y la web. Viven en la carpeta oculta que Drive le da a Mendofy.
-import { S, poner } from './estado.js'; import { leerCopia, une, iguales, nuevoId } from './nucleo.js';
+import * as Red from './red.js'; import { S, poner } from './estado.js'; import { leerCopia, une, iguales, nuevoId } from './nucleo.js';
 /** Identificador público del cliente web en Google Cloud. Vacío = el ingreso no se muestra. */
 export const CLIENTE = '432251562666-qb66a9eq2t81si3bgqhjcu948ucvdll3.apps.googleusercontent.com';
 const ARCHIVO = 'mendofy.json', PERMISO = 'https://www.googleapis.com/auth/drive.appdata', CAJA = 'mendofy-cuenta';
@@ -11,9 +11,10 @@ export const yoNube = () => mem.correo ? mem.yo : '';
 const vale = () => mem.llave && mem.vence > Date.now() + 60000;
 
 /** Va a Google y vuelve a esta misma página con el permiso. [callado]: sin preguntar nada, si ya se había entrado. */
-export function entrar(callado) {
+export function entrar(callado, red) { // red: además del guardado, el correo para tener @
+
     const estado = nuevoId() + nuevoId(); sessionStorage.estado = estado; sessionStorage.volver = location.hash;
-    location.href = 'https://accounts.google.com/o/oauth2/v2/auth?' + new URLSearchParams({ client_id: CLIENTE, redirect_uri: location.origin + location.pathname, response_type: 'token', scope: PERMISO, state: estado, include_granted_scopes: 'false', ...(callado ? { prompt: 'none', login_hint: mem.correo } : { prompt: 'select_account' }) });
+    location.href = 'https://accounts.google.com/o/oauth2/v2/auth?' + new URLSearchParams({ client_id: CLIENTE, redirect_uri: location.origin + location.pathname, response_type: 'token', scope: PERMISO + (red ? ' openid email profile' : ''), state: estado, include_granted_scopes: 'false', ...(callado ? { prompt: 'none', login_hint: mem.correo } : { prompt: 'select_account', ...(mem.correo && { login_hint: mem.correo }) }) });
 }
 /** Al abrir: recoge la respuesta de Google si la hay. Se llama antes de leer la ruta. */
 export function vuelta() {
@@ -21,7 +22,7 @@ export function vuelta() {
     const bien = p.get('state') === sessionStorage.estado, antes = sessionStorage.volver || ''; delete sessionStorage.estado; history.replaceState(null, '', location.pathname + antes);
     if (!bien) C.mal = 'No se completó el ingreso.'; else if (p.has('error')) C.mal = mem.correo ? 'Vuelve a entrar con Google para seguir guardando.' : 'No se completó el ingreso.';
     else if (!(p.get('scope') || '').includes('drive.appdata')) C.mal = 'Falta el permiso para guardar tus datos. Entra otra vez y márcalo.';
-    else { anota({ llave: p.get('access_token'), vence: Date.now() + (+p.get('expires_in') || 3600) * 1000 }); return true; }
+    else { anota({ llave: p.get('access_token'), vence: Date.now() + (+p.get('expires_in') || 3600) * 1000 }); return (p.get('scope') || '').includes('email') ? p.get('access_token') : true; }
     return false;
 }
 class Falla extends Error { constructor(c) { super('Drive ' + c); this.c = c; } }
@@ -66,7 +67,7 @@ async function guarda(r, t) { const x = await busca(); if (x?.md5Checksum !== r?
 /** Sincroniza ya; si el permiso venció, lo renueva yendo a Google. */
 export const ahora = () => vale() ? sincroniza() : (entrar(!!mem.correo), false);
 /** Deja de sincronizar en este equipo. Los datos se quedan aquí y en la cuenta. */
-export async function salir() { if (vale()) await sincroniza(); for (const k in mem) delete mem[k]; localStorage.removeItem(CAJA); C.mal = ''; avisa(); }
+export async function salir() { if (vale()) await sincroniza(); for (const k in mem) delete mem[k]; localStorage.removeItem(CAJA); Red.cierra(); C.mal = ''; avisa(); }
 /** [f]: volver a pintar. Se sincroniza al abrir, al volver, tras cada cambio y cada minuto con la ventana a la vista. */
 export function arranca(f) {
     avisa = f; if (!C.lista) return () => { }; let t; const luego = ms => { clearTimeout(t); t = setTimeout(() => (mem.correo || vale()) && sincroniza(), ms); };

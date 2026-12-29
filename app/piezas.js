@@ -1,5 +1,5 @@
 // Las piezas de la app de Android (Piezas.kt) hechas en HTML. Todo texto que viene de fuera pasa por e().
-import { tr, actual } from './idioma.js'; import { S } from './estado.js'; import { DIBUJOS, COLORES } from './tres.js';
+import { tr, actual } from './idioma.js'; import { S } from './estado.js'; import { COLORES } from './tres.js';
 export const e = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 export const D = { al: [], prod: [], ej: [], cat: {}, app: {}, listas: [], recetas: [], cuerpo: [], yt: {} };
 export const cat = id => D.cat[id] || S.gym.propios.find(x => x.id === id) || { id, nombre: String(id).replace(/_/g, ' '), musculos: [], equipo: '', tipo: 'peso' };
@@ -10,8 +10,10 @@ export const bt = (txt, a, v = '', c = 'b', mas = '') => `<button type="${a ? 'b
 export const bi = (icono, desc, a, v = '', c = '') => `<button type="button" class="ic ${c}" ${da(a, v)} aria-label="${e(desc)}">${ic(icono)}</button>`;
 export const pa = (txt, si, a, v = '') => `<button type="button" class="pa ${si ? 'on' : ''}" aria-pressed="${!!si}" ${da(a, v)}>${txt}</button>`;
 export const pas = (l, si, a) => `<div class="des">${l.map(([k, n]) => pa(n, si(k), a, k)).join('')}</div>`;
-export const cab = (t, der = '', tal) => `<header class="cab"><h1 class="ds crece ${tal ? 'tal' : ''}">${e(t)}</h1>${der}</header>`;
-export const atras = (t, der = '', tal) => `<header class="cab">${bi('chevron_left', 'Volver', 'volver', '', 'chev')}<h1 class="hm crece ${tal ? 'tal' : ''}">${e(t)}</h1>${der}</header>`;
+// Cabeceras como en el celular: franjas del color de la app, su palabra enorme detrás y la loseta con el icono.
+const DE = { 'Música': 'music', 'Comida': 'utensils', 'Gym': 'dumbbell', 'Sueño': 'moon', 'Enfoque': 'target', 'Perfil': 'chart_column' }, fan = t => `<i class="fan" aria-hidden="true">${e(tr(t))}</i>`;
+export const cab = (t, der = '', tal) => `<header class="cab gran">${fan(t)}<div class="f"><span class="los">${ic(DE[t] || 'house')}</span><span class="crece"></span>${der}</div><h1 class="ds ${tal ? 'tal' : ''}">${e(t)}</h1></header>`;
+export const atras = (t, der = '', tal) => `<header class="cab">${fan(t)}${bi('chevron_left', 'Volver', 'volver', '', 'chev')}<h1 class="hm crece ${tal ? 'tal' : ''}">${e(t)}</h1>${der}</header>`;
 export const sec = (t, enlace, a, v) => `<div class="sec"><h2 class="tl">${t}</h2>${enlace ? `<button class="lm" ${da(a, v)}>${enlace}</button>` : ''}</div>`;
 export const t = (dentro, a, v, c = '', st = '') => a ? `<button class="t ${c}" ${da(a, v)} style="${st}">${dentro}</button>` : `<div class="t ${c}" style="${st}">${dentro}</div>`;
 export const vistas = (l, act, a) => `<div class="vis${l.length > 4 ? ' larga' : ''}" role="tablist" style="--n:${l.length};--i:${Math.max(0, l.findIndex(x => x[0] === act))}"><i></i>${l.map(([k, n]) => `<button role="tab" class="${k === act ? 'on' : ''}" aria-selected="${k === act}" ${da(a, k)}>${n}</button>`).join('')}</div>`;
@@ -44,9 +46,8 @@ export function linea(l, col) { if (l.length < 2) return ''; const a = Math.min(
 export const hm = m => { const h = Math.floor(m / 60), q = Math.round(m % 60); return h ? q ? `${h} h ${q} min` : `${h} h` : `${q} min`; };
 export const hm24 = m => `${String(Math.floor(m / 60) % 24).padStart(2, '0')}:${String(Math.round(m) % 60).padStart(2, '0')}`;
 export const reloj = m => new Date(2024, 0, 1, Math.floor(m / 60) % 24, Math.round(m) % 60).toLocaleTimeString(actual === 'es' ? 'es-PE' : actual, { hour: 'numeric', minute: '2-digit' });
-// Minerales de 16×16: planos en listas, en 3D si son grandes.
-const pix = {}; const sprite = m => pix[m] ||= DIBUJOS[m].flatMap((l, y) => [...l].map((c, x) => c > '0' ? `<rect x="${x}" y="${y}" width="1.02" height="1.02" fill="${COLORES[m][c - 1]}"/>` : '')).join('');
-export const gema = (m, w = 44, clave) => { const id = m.id || m; return w >= 58 ? `<canvas data-3="mineral" data-m="${id}" ${clave ? `data-k="${clave}"` : ''} style="width:${w}px;height:${w}px;flex:none;cursor:grab" role="img" aria-label="${e(m.n || id)}"></canvas>` : `<svg class="gema" style="width:${w}px;height:${w}px" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">${sprite(id)}</svg>`; };
+// Minerales: imagen ya renderizada en listas, en 3D si son grandes.
+export const gema = (m, w = 44, clave) => { const id = m.id || m; return w >= 58 ? `<canvas data-3="mineral" data-m="${id}" ${clave ? `data-k="${clave}"` : ''} style="width:${w}px;height:${w}px;flex:none;cursor:grab" role="img" aria-label="${e(m.n || id)}"></canvas>` : `<img class="gema" src="min/${id.toLowerCase()}.webp" width="${w}" height="${w}" style="width:${w}px;height:${w}px" alt="" loading="lazy" decoding="async">`; };
 const hex = c => { const p = hex.p ||= document.createElement('canvas').getContext('2d', { willReadFrequently: true }); p.fillStyle = '#000'; p.fillStyle = c.replace(/var\((--[\w-]+)\)/g, (_, k) => getComputedStyle(document.documentElement).getPropertyValue(k).trim()); p.fillRect(0, 0, 1, 1); return '#' + [...p.getImageData(0, 0, 1, 1).data].slice(0, 3).map(x => x.toString(16).padStart(2, '0')).join(''); };
 export const esfera = (v, cols, w, dentro = '', clave = 'esfera', mas = '') => `<div class="esf" style="--w:${w}px"><canvas data-3="esfera" data-k="${clave}" data-v="${v}" data-c="${(cols.length ? cols : ['var(--cp)']).map(hex).join()}" ${mas}></canvas><div>${dentro}</div></div>`;
 let est; export const estrellas = () => est ||= `<svg class="es" viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${Array.from({ length: 70 }, (_, i) => { const a = k => { const s = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return s - Math.floor(s); }; return `<circle cx="${a(1) * 300}" cy="${a(2) * 260}" r="${.35 + a(3) * .8}" fill="#fff" opacity="${.25 + a(4) * .6}"/>`; }).join('')}</svg>`;

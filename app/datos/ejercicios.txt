@@ -856,3 +856,19 @@ cal_tocar_pies|Tocar los pies sentado|hamstring,lower-back|Peso corporal|tiempo|
 cal_cuclillas|Cuclillas profundas|quadriceps,gluteal|Peso corporal|tiempo|0|figura
 cal_colgado_una|Colgado a una mano|forearm,upper-back|Peso corporal|tiempo|0|figura
 cal_dominada_l|Dominada en L|upper-back,biceps,abs|Peso corporal|corporal|0|figura
+pil_cien|El cien|abs|Peso corporal|tiempo|0|figura
+pil_enrollar|Enrollar y desenrollar la columna|abs|Peso corporal|corporal|0|figura
+pil_circulos|Círculos de pierna|abs,quadriceps|Peso corporal|corporal|0|figura
+pil_rodar|Rodar como pelota|abs|Peso corporal|corporal|0|figura
+pil_una_pierna|Estirar una pierna|abs|Peso corporal|corporal|0|figura
+pil_dos_piernas|Estirar las dos piernas|abs|Peso corporal|corporal|0|figura
+pil_columna|Estirar la columna sentado|lower-back,hamstring|Peso corporal|corporal|0|figura
+pil_sierra|La sierra|obliques,hamstring|Peso corporal|corporal|0|figura
+pil_cisne|El cisne|lower-back,upper-back|Peso corporal|corporal|0|figura
+pil_patada_lateral|Pierna arriba de lado|gluteal,obliques|Peso corporal|corporal|0|figura
+pil_teaser|Teaser, la uve de pilates|abs|Peso corporal|corporal|0|figura
+pil_nadar|Nadar en el suelo|lower-back,gluteal|Peso corporal|tiempo|0|figura
+pil_puente_pierna|Puente con pierna arriba|gluteal,hamstring|Peso corporal|corporal|0|figura
+pil_sirena|La sirena|obliques|Peso corporal|corporal|0|figura
+pil_plancha_tijera|Plancha subiendo la pierna|abs,gluteal|Peso corporal|corporal|0|figura
+pil_tijeras|Tijeras de pilates|abs|Peso corporal|corporal|0|figura

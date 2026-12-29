@@ -423,6 +423,479 @@ Puente de espalda	Brücke
 Abre hombros y columna.	Öffnet Schultern und Wirbelsäule.
 Cinco minutos en cuclillas	Fünf Minuten in der Hocke
 Talones en el suelo y espalda tranquila.	Fersen am Boden, Rücken entspannt.
+Barra fija con tu día	Feste Leiste mit deinem Tag
+Descanso	Pause
+Falta	Offen
+Hecho	Erledigt
+En curso	Läuft
+Anotar	Eintragen
+Entrenar	Trainieren
+Seguir entreno	Training fortsetzen
+Hoy vas {} de {}	Heute: {} von {}
+Día completo	Tag geschafft
+Agregar widget	Widget hinzufügen
+Tu día en la pantalla de inicio	Dein Tag auf dem Startbildschirm
+Agrega el widget de Mendofy: ves cómo vas en cada app y lo que te falta, sin abrir nada.	Füge das Mendofy-Widget hinzu: Du siehst ohne Öffnen, wie es in jeder App läuft und was noch fehlt.
+Sigue	Als Nächstes
+Cumpliste tus misiones de hoy	Heutige Missionen geschafft
+Se queda en tus notificaciones: tu avance, agua, entreno y música a un toque. Solo se quita desde aquí.	Bleibt in deinen Benachrichtigungen: Fortschritt, Wasser, Training und Musik mit einem Tipp. Nur hier abschaltbar.
+Idioma	Sprache
+Tu país	Dein Land
+Fluidez	Flüssigkeit
+Buscar un ajuste	Einstellung suchen
+No encontré ese ajuste. Prueba con otra palabra.	Einstellung nicht gefunden. Versuch ein anderes Wort.
+Ajustes · Avisos	Einstellungen · Hinweise
+Personalizar · Tema	Anpassen · Design
+Personalizar · Color	Anpassen · Farbe
+Personalizar · Reproductor	Anpassen · Player
+Personalizar · Sonidos	Anpassen · Töne
+Personalizar · Forma	Anpassen · Form
+Personalizar · Orden	Anpassen · Reihenfolge
+Personalizar · Apps	Anpassen · Apps
+Sonido · Calidad	Ton · Qualität
+Panel del dueño	Besitzerbereich
+Regalar la completa y revisar denuncias	Vollversion verschenken und Meldungen prüfen
+Tu día siempre a la vista	Dein Tag immer im Blick
+Barra fija en notificaciones y widget para la pantalla de inicio, con agua, entreno y música a un toque.	Feste Leiste in den Benachrichtigungen und Widget für den Startbildschirm: Wasser, Training und Musik mit einem Tipp.
+Busca cualquier ajuste	Jede Einstellung finden
+Escribe lo que quieres cambiar y Mendofy te lleva hasta ahí.	Schreib, was du ändern willst, und Mendofy bringt dich hin.
+El doble de logros	Doppelt so viele Erfolge
+Medallas nuevas en las cinco apps, minerales renderizados y una celebración al ganarlas.	Neue Medaillen in allen fünf Apps, gerenderte Mineralien und eine Feier, wenn du sie gewinnst.
+Logro de {}	Erfolg: {}
+Y {} más en tu perfil	Und {} weitere in deinem Profil
+Oído viajero	Reisendes Ohr
+Escucha a {} artistas distintos	Höre {} verschiedene Künstler
+Siempre algo nuevo	Immer etwas Neues
+Escucha {} canciones distintas	Höre {} verschiedene Songs
+En bucle	In Dauerschleife
+Repite la misma canción {} veces	Höre denselben Song {} Mal
+Banda sonora	Soundtrack
+Escucha {} minutos en un solo día	Höre {} Minuten an einem Tag
+La lista eterna	Die endlose Liste
+Junta {} canciones en una lista	Sammle {} Songs in einer Playlist
+Mi colección	Meine Sammlung
+Ten {} canciones en tu biblioteca	Habe {} Songs in deiner Bibliothek
+Bien construido	Gut gebaut
+Llega a tu proteína {} días	Erreiche dein Proteinziel an {} Tagen
+En el punto	Genau getroffen
+Queda cerca de tus calorías {} días	Bleib an {} Tagen nah an deinen Kalorien
+Paladar curioso	Neugieriger Gaumen
+Prueba {} alimentos distintos	Probiere {} verschiedene Lebensmittel
+Chef de la casa	Küchenchef
+Guarda {} recetas tuyas	Speichere {} eigene Rezepte
+Marea alta	Hochwasser
+Bebe {} litros de agua en total	Trinke insgesamt {} Liter Wasser
+Levanta {} kg sobre la cabeza	Drücke {} kg über Kopf
+Arriba del todo	Ganz nach oben
+Haz {} dominadas en una serie	Mach {} Klimmzüge in einem Satz
+Semana tras semana	Woche für Woche
+Entrena 3 días o más durante {} semanas seguidas	Trainiere {} Wochen in Folge an mindestens 3 Tagen
+Tiempo de hierro	Eisenzeit
+Entrena {} horas en total	Trainiere insgesamt {} Stunden
+Sin contar	Ungezählt
+Suma {} repeticiones	Sammle {} Wiederholungen
+Día pesado	Schwerer Tag
+Mueve {} kg en un solo entreno	Bewege {} kg in einem Training
+De todo un poco	Von allem etwas
+Haz {} ejercicios distintos	Mach {} verschiedene Übungen
+Antes que el sol	Vor der Sonne
+Entrena {} veces antes de las 8 a. m.	Trainiere {} Mal vor 8 Uhr
+Se nota el cambio	Man sieht es
+Guarda la foto de {} entrenos	Speichere Fotos von {} Trainings
+Reloj interno	Innere Uhr
+Anota tu sueño {} días seguidos	Trage deinen Schlaf {} Tage in Folge ein
+Antes de medianoche	Vor Mitternacht
+Acuéstate antes de las 12 {} noches	Geh an {} Abenden vor Mitternacht ins Bett
+Mil y una horas	Tausendundeine Stunde
+Duerme {} horas en total	Schlafe insgesamt {} Stunden
+Mente en forma	Fitter Kopf
+Concéntrate {} días seguidos	Fokussiere dich {} Tage in Folge
+Día de fuego	Feuertag
+Concéntrate {} minutos en un día	Fokussiere dich {} Minuten an einem Tag
+Paso a paso	Schritt für Schritt
+Cumple tus hábitos {} veces	Erfülle deine Gewohnheiten {} Mal
+Cinco en uno	Fünf in einem
+Usa 3 apps o más el mismo día, {} días	Nutze 3 oder mehr Apps am selben Tag, {} Tage
+Aquí todos los días	Jeden Tag da
+Usa Mendofy {} días seguidos	Nutze Mendofy {} Tage in Folge
+Buena compañía	Gute Gesellschaft
+Agrega {} amigos	Füge {} Freunde hinzu
+Canciones, podcasts, radios y escuchar con amigos	Songs, Podcasts, Radio und Hören mit Freunden
+Calorías, proteínas, agua y recetas	Kalorien, Protein, Wasser und Rezepte
+Rutinas, tus marcas y tu rango por músculo	Pläne, deine Bestwerte und dein Rang pro Muskel
+Tus noches, alarma y sonidos para dormir	Deine Nächte, Wecker und Einschlafgeräusche
+Concentración, hábitos y pendientes	Fokus, Gewohnheiten und Aufgaben
+Música esta semana	Musik diese Woche
+Lo que más escucha	Am meisten gehört
+Entrenos en total	Trainings insgesamt
+Racha de entreno	Trainingsserie
+Último entreno	Letztes Training
+Días anotando comidas	Tage mit Mahlzeiten
+Noches anotadas	Eingetragene Nächte
+Concentración esta semana	Fokus diese Woche
+Creador de Mendofy, verificado	Mendofy-Entwickler, verifiziert
+Creador de Mendofy	Mendofy-Entwickler
+Mendofy Completa	Mendofy Voll
+Conectado	Verbunden
+Cuenta eliminada	Konto gelöscht
+Buscando su perfil…	Profil wird gesucht …
+Así te ven	So sehen dich andere
+En línea	Online
+Desconectado	Offline
+Pasar playlist	Playlist senden
+Este perfil es privado. Su foto y lo que hace se ven cuando te acepte.	Dieses Profil ist privat. Foto und Aktivität siehst du, sobald du angenommen wirst.
+Cuando los dos tengan la versión nueva y su @, aquí verás su foto, medallas y actividad.	Sobald ihr beide die neue Version und ein @ habt, siehst du hier Foto, Medaillen und Aktivität.
+Simetría {} de 100 · {} entrenos esta semana	Symmetrie {} von 100 · {} Trainings diese Woche
+Lo que hace	Aktivität
+Medallas	Medaillen
+Público o privado, y qué se ve	Öffentlich oder privat und was sichtbar ist
+¿Invitar a {} a una jam?	{} zu einer Jam einladen?
+Le llega un aviso y, si entra, escuchan lo mismo a la vez.	Es kommt ein Hinweis an; nach dem Beitritt hört ihr gemeinsam.
+Quitar de amigos	Aus Freunden entfernen
+Los dos dejan de verse.	Ihr seht euch dann nicht mehr.
+Bloquear	Blockieren
+Se quita de tus amigos y no puede volver a escribirte.	Wird aus deinen Freunden entfernt und kann dich nicht mehr kontaktieren.
+Denunciar	Melden
+Nombre, foto o conducta que rompe las normas.	Name, Foto oder Verhalten gegen die Regeln.
+¿Bloquear a {}?	{} blockieren?
+Deja de ser tu amigo y no podrá mandarte solicitudes. Puedes desbloquear desde Amigos.	Ist nicht mehr mit dir befreundet und kann keine Anfragen senden. Entsperren geht unter Freunde.
+Bloqueado	Blockiert
+Denunciar a {}	{} melden
+Lo revisa el equipo de Mendofy. La otra persona no sabrá que fuiste tú.	Das Mendofy-Team prüft es. Die andere Person erfährt nicht, dass du es warst.
+Foto o nombre ofensivo	Anstößiges Foto oder Name
+Acoso o amenazas	Belästigung oder Drohungen
+Se hace pasar por otra persona	Gibt sich als jemand anderes aus
+Contenido sexual	Sexuelle Inhalte
+Spam o estafa	Spam oder Betrug
+Gracias. Lo vamos a revisar.	Danke. Wir prüfen es.
+Quién ve tu perfil	Wer dein Profil sieht
+Perfil público	Öffentliches Profil
+Cualquiera con Mendofy ve tu perfil y tus fotos.	Alle mit Mendofy sehen dein Profil und deine Fotos.
+Solo tus amigos ven tu perfil y tus fotos.	Nur deine Freunde sehen Profil und Fotos.
+Tu perfil ahora es público	Dein Profil ist jetzt öffentlich
+Tu perfil ahora es privado	Dein Profil ist jetzt privat
+Tu peso, medidas, calorías, cargas y horas de sueño no se muestran nunca.	Gewicht, Maße, Kalorien, Lasten und Schlafstunden werden nie gezeigt.
+Lo que escuchas y cuánto	Was du hörst und wie viel
+Tu rango, tu cuerpo por músculo y tus entrenos	Dein Rang, deine Muskelkarte und Trainings
+Cuántos días anotas	An wie vielen Tagen du einträgst
+Cuántas noches anotas	Wie viele Nächte du einträgst
+Tu tiempo de concentración	Deine Fokuszeit
+Pasar una playlist a {}	{} eine Playlist senden
+Todavía no tienes playlists con canciones.	Du hast noch keine Playlists mit Songs.
+canción	Song
+Tu @	Dein @
+Es único en el mundo: con él te encuentran tus amigos. Lo puedes cambiar después.	Einzigartig: So finden dich deine Freunde. Später änderbar.
+@tu_nombre	@dein_name
+Es tu @ actual	Das ist dein aktuelles @
+Está libre	Ist frei
+Ese @ ya tiene dueño	Dieses @ ist vergeben
+Quedarme con @{}	@{} nehmen
+Busca por nombre o @	Nach Name oder @ suchen
+No encontré a nadie con ese nombre. Prueba con su @.	Niemand mit diesem Namen gefunden. Versuch das @.
+Enviada	Gesendet
+Si su perfil es privado, su foto y lo que hace se ven cuando te acepte.	Bei privatem Profil siehst du Foto und Aktivität erst nach der Annahme.
+Ver perfil	Profil ansehen
+No has bloqueado a nadie.	Du hast niemanden blockiert.
+Desbloquear	Entsperren
+Tu cuenta está verificada	Dein Konto ist verifiziert
+Ajusta tu foto	Foto anpassen
+Muévela con un dedo y agrándala con dos.	Mit einem Finger verschieben, mit zwei zoomen.
+Vista de tu foto	Fotovorschau
+Tamaño	Größe
+Girar	Drehen
+Usar esta	Diese verwenden
+Oro rosa, Aurora, Cosmos y más se canjean con tus minerales	Roségold, Aurora, Cosmos und mehr löst du mit deinen Mineralien ein
+Máximo	Maximum
+La pantalla de este celular llega a {} fps.	Der Bildschirm dieses Handys schafft {} fps.
+Este celular va a {} fps. Baja solo si hay ahorro de batería o si no alcanza a ir parejo.	Dieses Handy läuft mit {} fps. Weniger nur im Energiesparmodus oder wenn es nicht mitkommt.
+Gasta menos batería.	Verbraucht weniger Akku.
+Lo más fluido. Gasta más batería.	Am flüssigsten. Verbraucht mehr Akku.
+Encendido	An
+El vidrio desenfoca lo que pasa detrás en cada cuadro: se ve bonito, pero gasta batería y puede dar tirones.	Glas zeichnet den Hintergrund bei jedem Bild weich: schön, kostet aber Akku und kann ruckeln.
+Mínimo 3 letras	Mindestens 3 Buchstaben
+Máximo 20 letras	Höchstens 20 Buchstaben
+Solo letras sin tilde, números y guion bajo	Nur einfache Buchstaben, Ziffern und Unterstriche
+Ese correo ya tiene cuenta. Toca «Ya tengo cuenta».	Diese E-Mail hat schon ein Konto. Tippe auf „Ich habe schon ein Konto“.
+El correo o la contraseña no coinciden.	E-Mail oder Passwort stimmt nicht.
+Ese correo no está bien escrito.	Diese E-Mail ist ungültig.
+La contraseña necesita al menos 8 caracteres.	Das Passwort braucht mindestens 8 Zeichen.
+Demasiados intentos. Espera unos minutos.	Zu viele Versuche. Warte ein paar Minuten.
+Esta cuenta está suspendida.	Dieses Konto ist gesperrt.
+Mucha gente a la vez. Intenta en un momento.	Gerade viel los. Versuch es gleich noch einmal.
+No tienes permiso para hacer eso.	Dazu hast du keine Berechtigung.
+No hay conexión. Revisa tu internet e intenta otra vez.	Keine Verbindung. Prüf dein Internet und versuch es erneut.
+No se pudo completar ({}).	Konnte nicht abgeschlossen werden ({}).
+Automático: {}	Automatisch: {}
+Decide qué música, radios y podcasts se te recomiendan.	Bestimmt, welche Musik, Radios und Podcasts dir empfohlen werden.
+Buscar país	Land suchen
+Radios en vivo	Live-Radio
+Buscar más	Mehr suchen
+Añadida a tu música	Zu deiner Musik hinzugefügt
+Compartido	Geteilt
+Añadir a Mendofy	Zu Mendofy hinzufügen
+No se pudo abrir ese enlace. Escribe el nombre de la canción y la busco.	Link ließ sich nicht öffnen. Schreib den Songnamen, dann suche ich ihn.
+Buscando la canción…	Song wird gesucht …
+Canción y artista	Song und Künstler
+Ese video no dice qué canción usa. Escríbela arriba.	Das Video nennt den Song nicht. Schreib ihn oben hin.
+Toca la correcta para añadirla.	Tippe auf den richtigen, um ihn hinzuzufügen.
+Guardar como playlist ({})	Als Playlist speichern ({})
+Escuchar {}	{} hören
+Poner en una playlist	In eine Playlist legen
+Añadir {}	{} hinzufügen
+Añadida a {}	Zu {} hinzugefügt
+un día	ein Tag
+repartidos en {} con música.	verteilt auf {} mit Musik.
+{} · {} veces	{} · {} Mal
+un entreno	ein Training
+en {}.	in {}.
+Ese fue tu {}	Das war dein {}
+de sueño por noche	Schlaf pro Nacht
+Video privado o borrado	Privates oder gelöschtes Video
+No está en YouTube	Nicht auf YouTube
+Lista vacía	Leere Liste
+Sin licencia libre	Keine freie Lizenz
+Sin audio	Kein Ton
+Espalda baja pegada al suelo y cabeza arriba, mirando el ombligo.	Unterer Rücken am Boden, Kopf oben, Blick zum Nabel.
+Bombea los brazos cortito: cinco tiempos al tomar aire y cinco al soltarlo.	Arme klein pumpen: fünf Schläge ein-, fünf ausatmen.
+Si el cuello se cansa, apoya la cabeza.	Wird der Nacken müde, leg den Kopf ab.
+Sube despegando vértebra por vértebra, con el abdomen hacia dentro.	Wirbel für Wirbel hochrollen, Bauch eingezogen.
+Llega hacia los pies sin tirones.	Ohne Ruck zu den Füßen strecken.
+Baja igual de lento. Si no sale, dobla las rodillas.	Ebenso langsam ab. Klappt es nicht, Knie beugen.
+Una pierna al techo y la otra larga en el suelo.	Ein Bein zur Decke, das andere lang am Boden.
+Dibuja círculos pequeños sin que la cadera se mueva.	Kleine Kreise zeichnen, Hüfte bleibt still.
+Cambia de sentido a la mitad.	Zur Hälfte die Richtung wechseln.
+Hazte una bola con la mirada en las rodillas.	Mach dich klein, Blick auf die Knie.
+Rueda hasta los omóplatos, nunca hasta el cuello.	Bis zu den Schulterblättern rollen, nie auf den Nacken.
+Vuelve y frena un segundo en equilibrio.	Zurück und eine Sekunde balancieren.
+Cabeza y hombros arriba, espalda baja pegada.	Kopf und Schultern hoch, unterer Rücken am Boden.
+Una rodilla al pecho mientras la otra pierna se alarga.	Ein Knie zur Brust, das andere Bein streckt sich.
+Cambia con el aire, sin balancear la cadera.	Mit dem Atem wechseln, Hüfte ruhig.
+Abraza las rodillas y suelta el aire.	Knie umarmen und ausatmen.
+Estira brazos y piernas en direcciones contrarias.	Arme und Beine in Gegenrichtung strecken.
+Baja las piernas solo hasta donde la espalda siga pegada.	Beine nur so weit senken, wie der Rücken aufliegt.
+Siéntate alto, con las piernas algo abiertas.	Aufrecht sitzen, Beine leicht geöffnet.
+Redondéate hacia delante desde la cabeza.	Vom Kopf aus nach vorn einrollen.
+Vuelve apilando la espalda, sin encoger los hombros.	Rücken wieder aufrichten, Schultern locker.
+Siéntate alto con los brazos abiertos.	Aufrecht sitzen, Arme geöffnet.
+Gira y lleva la mano hacia el pie contrario.	Drehen und zur gegenüberliegenden Fußspitze greifen.
+La cadera no se despega del suelo.	Die Hüfte bleibt am Boden.
+Boca abajo, manos bajo los hombros.	Bauchlage, Hände unter den Schultern.
+Sube el pecho alargando el cuello, sin empujar de golpe.	Brust heben, Nacken lang, ohne Ruck.
+Glúteos suaves y pubis en el suelo.	Gesäß locker, Schambein am Boden.
+Acuéstate de lado en línea recta.	Seitlich in gerader Linie liegen.
+Sube la pierna larga sin rodar la cadera hacia atrás.	Gestrecktes Bein heben, Hüfte nicht zurückrollen.
+Baja más lento de lo que subiste.	Langsamer senken als heben.
+Piernas y tronco suben a la vez hasta formar una uve.	Beine und Oberkörper zusammen zum V heben.
+Pecho abierto y hombros abajo.	Brust offen, Schultern tief.
+Baja con control. Empieza con las rodillas dobladas.	Kontrolliert senken. Fang mit gebeugten Knien an.
+Boca abajo, brazo y pierna contrarios arriba.	Bauchlage, Arm und Gegenbein hoch.
+Alterna rápido y corto, mirando al suelo.	Schnell und klein wechseln, Blick zum Boden.
+Alarga el cuerpo en lugar de subir mucho.	Lieber lang werden als hoch.
+Sube la cadera hasta alinear hombro, cadera y rodilla.	Hüfte heben, bis Schulter, Hüfte und Knie eine Linie bilden.
+Estira una pierna sin que la cadera se ladee.	Ein Bein strecken, Hüfte bleibt gerade.
+Baja la cadera vértebra por vértebra.	Hüfte Wirbel für Wirbel senken.
+Sentado, con las piernas dobladas a un lado.	Sitzend, Beine zur Seite gebeugt.
+Sube un brazo e inclínate alargando el costado.	Einen Arm heben und zur Seite neigen, Flanke lang.
+Las dos caderas quieren quedarse en el suelo.	Beide Hüften möglichst am Boden lassen.
+Plancha con brazos rectos y abdomen firme.	Plank mit gestreckten Armen, Bauch fest.
+Sube una pierna larga sin girar la cadera.	Ein gestrecktes Bein heben, Hüfte nicht drehen.
+Alterna, sin hundir la espalda.	Abwechseln, Rücken nicht durchhängen lassen.
+Cabeza y hombros arriba.	Kopf und Schultern hoch.
+Una pierna al techo y la otra cerca del suelo.	Ein Bein zur Decke, das andere knapp über dem Boden.
+Cambia con dos rebotes cortos y la cadera quieta.	Mit zwei kleinen Impulsen wechseln, Hüfte ruhig.
+Banco o cajón	Bank oder Box
+Full body · 5 días	Ganzkörper · 5 Tage
+Todo el cuerpo a diario con pocas series por músculo. Frecuencia alta y sesiones cortas.	Täglich Ganzkörper mit wenigen Sätzen pro Muskel. Hohe Frequenz, kurze Einheiten.
+Cuerpo {}	Körper {}
+Torso, pierna y cuerpo completo · 3 días	Oberkörper, Beine und Ganzkörper · 3 Tage
+Un día de cada uno. Cada músculo se toca dos veces por semana con tres visitas.	Je ein Tag. Jeder Muskel zweimal pro Woche bei drei Besuchen.
+Cuerpo completo	Ganzkörper
+PPL con cuerpo completo · 4 días	PPL plus Ganzkörper · 4 Tage
+Empuje, tirón y pierna, más un cuarto día que repasa todo.	Drücken, Ziehen und Beine, dazu ein vierter Tag für alles.
+Repaso	Wiederholung
+Pecho-espalda, pierna y hombro-brazo · 3 días	Brust-Rücken, Beine und Schultern-Arme · 3 Tage
+Músculos opuestos el mismo día: uno descansa mientras el otro trabaja.	Gegenspieler am selben Tag: Einer ruht, während der andere arbeitet.
+Pecho y espalda	Brust und Rücken
+Hombro y brazos	Schultern und Arme
+Pecho, espalda, pierna y hombro-brazo · 4 días	Brust, Rücken, Beine und Schultern-Arme · 4 Tage
+Un grupo grande por visita, con fines de semana libres.	Eine große Gruppe pro Besuch, Wochenenden frei.
+Volumen, alivio e intensidad · 3 días	Volumen, leicht und intensiv · 3 Tage
+Al estilo Texas: un día con muchas series, uno ligero y otro pesado.	Texas-Stil: ein Tag mit vielen Sätzen, ein leichter und ein schwerer.
+Alivio	Leicht
+Intensidad	Intensität
+Especial pecho y espalda · 4 días	Spezial Brust und Rücken · 4 Tage
+Para quien siente esos músculos atrasados. El resto se mantiene.	Wenn diese Muskeln hinterherhinken. Der Rest wird gehalten.
+Pecho pesado	Brust schwer
+Espalda pesada	Rücken schwer
+Glúteos · 3 días	Gesäß · 3 Tage
+Tres acentos: empuje de cadera, zancada y abducción. Con torso al final para que nada quede atrás.	Drei Schwerpunkte: Hüftstoß, Ausfallschritt und Abduktion. Oberkörper am Ende, damit nichts zurückbleibt.
+Empuje de cadera	Hüftstoß
+Zancada	Ausfallschritt
+Abducción y cadera	Abduktion und Hüfte
+Glúteo y pierna · 4 días	Gesäß und Beine · 4 Tage
+Dos días de glúteo, uno de cuádriceps y uno de torso.	Zwei Tage Gesäß, einer Quadrizeps, einer Oberkörper.
+Glúteo y femoral	Gesäß und Beinbeuger
+Tren inferior · 5 días	Unterkörper · 5 Tage
+Tres días abajo y dos arriba, repartidos para recuperar bien.	Drei Tage unten, zwei oben, gut verteilt zur Erholung.
+Glúteo	Gesäß
+Torso definido y glúteo · 4 días	Definierter Oberkörper und Gesäß · 4 Tage
+Espalda, hombros y brazos con el mismo peso que la pierna.	Rücken, Schultern und Arme genauso viel wie Beine.
+Glúteo {}	Gesäß {}
+Primer mes en el gym · 3 días	Erster Monat im Gym · 3 Tage
+Cuerpo completo con movimientos fáciles de aprender, para entrar con confianza.	Ganzkörper mit leicht erlernbaren Übungen für einen sicheren Start.
+Día {}	Tag {}
+Glúteo con mancuernas · 3 días	Gesäß mit Kurzhanteln · 3 Tage
+En casa con un par de mancuernas y un banco o sillón firme.	Zu Hause mit zwei Kurzhanteln und einer Bank oder festem Sofa.
+Glúteo con bandas · 3 días	Gesäß mit Bändern · 3 Tage
+Solo una banda y el suelo. Cabe en cualquier cuarto.	Nur ein Band und der Boden. Passt in jedes Zimmer.
+Banda {}	Band {}
+Pilates desde cero	Pilates für den Einstieg
+Tres clases cortas de suelo para aprender a respirar, sujetar el centro y moverte lento.	Drei kurze Bodeneinheiten: atmen, Mitte halten, langsam bewegen.
+Centro	Körpermitte
+Pilates de suelo completo	Komplettes Mattenpilates
+La secuencia clásica en orden, sin prisa y con pausas mínimas.	Die klassische Folge der Reihe nach, ohne Eile, mit kurzen Pausen.
+Secuencia clásica	Klassische Folge
+Pilates, glúteo y abdomen	Pilates, Gesäß und Bauch
+Cuatro sesiones cortas para sumar a tus pesas o a tus caminatas.	Vier kurze Einheiten zusätzlich zu Gewichten oder Spaziergängen.
+Para mujeres	Für Frauen
+Explora por tema	Nach Thema entdecken
+No hay programas de este tema en tu país por ahora.	Zu diesem Thema gibt es in deinem Land noch nichts.
+Lo más escuchado en {}	Meistgehört in {}
+Populares	Beliebt
+Noticias	Nachrichten
+Deportes	Sport
+Sociedad y cultura	Gesellschaft und Kultur
+Educación	Bildung
+Tecnología	Technik
+Salud	Gesundheit
+Historias	Geschichten
+Ficción cómica	Komische Fiktion
+Ciencia ficción	Science-Fiction
+Documentales	Dokumentationen
+Diarios personales	Persönliche Tagebücher
+Para niños	Für Kinder
+Ciencia y mente	Wissenschaft und Geist
+Astronomía	Astronomie
+Química	Chemie
+Matemáticas	Mathematik
+Naturaleza	Natur
+La Tierra	Die Erde
+Filosofía	Philosophie
+Salud mental	Mentale Gesundheit
+Medicina	Medizin
+Aficiones	Interessen
+Videojuegos	Videospiele
+Anime y manga	Anime und Manga
+Ocio	Freizeit
+Pasatiempos	Hobbys
+Manualidades	Basteln
+Autos	Autos
+Aviación	Luftfahrt
+Cocina	Kochen
+Viajes	Reisen
+Aire libre	Draußen
+Arte y pantalla	Kunst und Film
+Libros	Bücher
+Diseño	Design
+Artes	Künste
+Cine y series	Filme und Serien
+Después del capítulo	Nach der Folge
+Crecer	Wachsen
+Idiomas	Sprachen
+Emprender	Gründen
+Inversión	Investieren
+Correr	Laufen
+Causas sociales	Soziales
+Espiritualidad	Spiritualität
+Lucha	Ringen
+Clásica	Klassik
+Rosa pastel	Pastellrosa
+Durazno	Pfirsich
+Lila	Flieder
+Turquesa	Türkis
+Perla	Perle
+Algodón de azúcar	Zuckerwatte
+Rosa de noche	Nachtrose
+Sakura nocturna	Nacht-Sakura
+Ciruela	Pflaume
+Chicle	Kaugummi
+Pergamino	Pergament
+Oro rosa	Roségold
+Arrecife	Riff
+Otoño	Herbst
+Jade	Jade
+Sirena	Meerjungfrau
+Unicornio	Einhorn
+Aurora boreal	Nordlicht
+Prisma	Prisma
+Obsidiana	Obsidian
+Nácar	Perlmutt
+Marcos	Rahmen
+Tarjetas	Karten
+Títulos	Titel
+Madruga siempre	Immer früh wach
+Ave nocturna	Nachteule
+Modo zen	Zen-Modus
+Fuerza titánica	Titanenkraft
+En mi mejor versión	Meine beste Version
+Poder y calma	Kraft und Ruhe
+Explora mundos	Weltenentdecker
+Mente estratega	Strategischer Kopf
+Brilla con luz propia	Leuchtet von selbst
+Fénix	Phönix
+Guardia del bosque	Waldwächter
+Viaje cósmico	Kosmische Reise
+Eternidad	Ewigkeit
+Ruido rosa	Rosa Rauschen
+Latido tranquilo	Ruhiger Herzschlag
+Aves al amanecer	Vögel am Morgen
+Viaje en tren	Zugfahrt
+Tormenta lejana	Fernes Gewitter
+Cuencos tibetanos	Klangschalen
+Fresa con crema	Erdbeeren mit Sahne
+Cielo abierto	Weiter Himmel
+Sandía	Wassermelone
+Luz de neón	Neonlicht
+Campo de lavanda	Lavendelfeld
+Puesta de sol	Sonnenuntergang
+Ramo de rosas	Rosenstrauß
+Selva	Dschungel
+Mar profundo	Tiefsee
+Galaxia	Galaxie
+Arcoíris	Regenbogen
+Color de tu tarjeta de perfil.	Farbe deiner Profilkarte.
+Rosa chicle	Kaugummirosa
+Hierbabuena	Minze
+Amanecer	Morgenröte
+Noche estrellada	Sternennacht
+Vino y oro	Wein und Gold
+Laguna	Lagune
+Fuego vivo	Loderndes Feuer
+Orquídea	Orchidee
+Ónix	Onyx
+Holograma	Hologramm
+Marco prisma	Prisma-Rahmen
+Marco platino	Platinrahmen
+Mecenas	Mäzen
+Viene con Mendofy Completa.	In Mendofy Voll enthalten.
+Tu sesión venció. Vuelve a entrar: tus datos siguen aquí.	Deine Sitzung ist abgelaufen. Melde dich wieder an: Deine Daten sind noch hier.
+Volver a entrar	Wieder anmelden
+Añadir amigo	Freund hinzufügen
+Aceptar solicitud	Anfrage annehmen
+Busca amigos por su @	Finde Freunde über ihr @
+Entra con tu cuenta de Google para buscar personas, ver su perfil y añadirlas.	Melde dich mit Google an, um Personen zu suchen, ihr Profil zu sehen und sie hinzuzufügen.
+Tu @ es	Dein @ ist
+No pude abrir este perfil	Profil konnte nicht geöffnet werden
+Puede que la cuenta ya no exista o que no haya conexión.	Das Konto existiert vielleicht nicht mehr oder du bist offline.
+Fotos de sus entrenos	Trainingsfotos
+Tus amigos	Deine Freunde
+Las respuestas a tus solicitudes y las jams con amigos llegan a la app de Android y a la de PC.	Antworten auf deine Anfragen und Jams mit Freunden kommen in der Android- und PC-App an.
+Ahora crea tu @	Erstelle jetzt dein @
+Ya puedes buscar amigos, @{}	Du kannst jetzt Freunde suchen, @{}
+No pude conectar tu cuenta. Inténtalo otra vez.	Konto konnte nicht verbunden werden. Versuch es noch einmal.
+Sin conexión	Keine Verbindung
+Listo, eres @{}	Fertig, du bist @{}
+Todavía no publica su perfil. Aparecerá cuando abra Mendofy en su celular.	Das Profil ist noch nicht veröffentlicht. Es erscheint, sobald Mendofy auf dem Handy geöffnet wird.
 60 kg en banca	60 kg Bankdrücken
 La barra con un disco grande a cada lado.	Die Stange mit einer großen Scheibe pro Seite.
 100 kg en banca	100 kg Bankdrücken
@@ -544,7 +1017,6 @@ días registrados	Tage erfasst
 Calorías	Kalorien
 La línea punteada es tu meta.	Die gepunktete Linie ist dein Ziel.
 Peso	Gewicht
-Anotar	Notieren
 Anótalo un par de días para ver la línea.	Notiere es ein paar Tage, dann siehst du die Linie.
 Tus cambios	Deine Veränderungen
 Fotos de antes y después, y medidas	Vorher-nachher-Fotos und Maße
@@ -784,7 +1256,6 @@ Elige algo pequeño para repetir cada día	Wähle etwas Kleines für jeden Tag
 Leer diez páginas o estirar bastan para empezar.	Zehn Seiten lesen oder Dehnen reicht zum Start.
 Desmarcar	Abwählen
 Marcar como hecho	Als erledigt markieren
-Hecho	Erledigt
 Tareas	Aufgaben
 Nueva tarea	Neue Aufgabe
 Agregar tarea	Aufgabe hinzufügen
@@ -860,7 +1331,6 @@ La búsqueda falló	Suche fehlgeschlagen
 No está en YouTube Music	Nicht auf YouTube Music
 No disponible	Nicht verfügbar
 Sin audio disponible	Kein Audio verfügbar
-Entrenar	Training
 Rangos	Ränge
 Ejercicios	Übungen
 Gym	Gym
@@ -1283,7 +1753,6 @@ Misión cumplida	Mission erfüllt
 Cumple {} misiones del día	Erfülle {} Tagesmissionen
 Subiendo	Aufstieg
 Llega al nivel {}	Erreiche Level {}
-Día completo	Perfekter Tag
 Consigue {} días con todas tus misiones	Schaffe {} Tage mit allen Missionen
 Logro de {}: {}	{}-Erfolg: {}
 Conseguiste {} logros. Míralos en tu perfil	Du hast {} Erfolge. Sieh sie im Profil
@@ -1323,7 +1792,6 @@ Foco	Fokus
 {} ml de agua hoy	Heute {} ml Wasser
 Respirar	Atmen
 Resumen	Rückblick
-En curso	Läuft
 Arma tu rutina	Erstelle deine Routine
 Día de descanso	Ruhetag
 {} · {} series	{} · {} Sätze
@@ -2640,3 +3108,186 @@ Colgado a una mano	Einarmiges Hängen
 Volumen de Mendofy	Mendofy-Lautstärke
 Silenciar Mendofy	Mendofy stummschalten
 Activar el sonido	Ton einschalten
+Apagar	Ausschalten
+Tu alarma ya sonó	Dein Wecker hat schon geklingelt
+Sonó {} y se apagó sola.	Er hat {} geklingelt und ging von selbst aus.
+¿Encender la pantalla al sonar?	Bildschirm beim Klingeln einschalten?
+Android pide que lo permitas una vez. Así la alarma ocupa toda la pantalla aunque el celular esté bloqueado.	Android fragt dich einmal danach. Dann füllt der Wecker den ganzen Bildschirm, auch wenn das Handy gesperrt ist.
+Permitir	Erlauben
+Cuántas veces suena	Wie oft er klingelt
+Permitir que suene a la hora exacta	Klingeln zur genauen Uhrzeit erlauben
+Primero crea tu @ para que sepan quién eres	Erstelle zuerst dein @, damit man weiß, wer du bist
+Solicitud enviada a {}	Anfrage an {} gesendet
+Pedir	Anfragen
+Esta persona no recibe solicitudes	Diese Person nimmt keine Anfragen an
+{} quiere ser tu amigo	{} möchte mit dir befreundet sein
+¿Invitar a {}?	{} einladen?
+Le llega un aviso para entrar a tu jam.	Die Person bekommt eine Einladung zu deiner Jam.
+Opciones de amigos	Freunde-Optionen
+Crea tu @	Erstelle dein @
+Es tu nombre único en Mendofy. Con él te buscan, ven tu perfil y te mandan solicitudes.	Das ist dein einmaliger Name bei Mendofy. Damit findet man dich, sieht dein Profil und schickt Anfragen.
+Un momento…	Einen Moment…
+Crear mi @	Mein @ erstellen
+Ver mi perfil	Mein Profil ansehen
+Búscalo por su nombre o su @, o pásale tu código. Podrán escuchar juntos y comparar sus rangos. Tu peso y tus cargas no se envían.	Suche nach Name oder @ oder gib deinen Code weiter. Ihr könnt zusammen hören und Ränge vergleichen. Dein Gewicht und deine Lasten werden nicht gesendet.
+Solicitudes enviadas	Gesendete Anfragen
+Cambiar mi @	Mein @ ändern
+Qué ven mis amigos	Was meine Freunde sehen
+Solo tu nombre y tu nivel	Nur dein Name und Level
+Personas bloqueadas	Blockierte Personen
+Enviando…	Wird gesendet…
+Tu semana	Deine Woche
+Propuesta para {}	Vorschlag für {}
+Te propongo desayuno, almuerzo, cena y snack que suman {} kcal con tus macros. Lo revisas y cambias lo que quieras antes de aceptar.	Frühstück, Mittag, Abendessen und Snack mit zusammen {} kcal und deinen Makros. Prüfe und ändere alles, bevor du annimmst.
+Ver propuesta	Vorschlag ansehen
+Proponer 7 días	7 Tage vorschlagen
+{} kcal	{} kcal
+Otra opción	Andere Option
+Aceptar la semana	Woche annehmen
+Aceptar	Annehmen
+Queda como plan: marca cada cosa al comerla	Als Plan gespeichert: hake alles ab, wenn du es isst
+Cambiar todo el día	Ganzen Tag ändern
+Almuerzos y cenas	Mittag- und Abendessen
+Crea tu cuenta y tus listas, comidas, rutinas y rachas te siguen a cualquier celular.	Erstelle dein Konto: Playlists, Mahlzeiten, Pläne und Serien folgen dir auf jedes Handy.
+Otra cuenta	Anderes Konto
+Usar correo	E-Mail verwenden
+Cuenta nueva	Neues Konto
+Ya tengo cuenta	Ich habe ein Konto
+Tu correo	Deine E-Mail
+Contraseña (8 o más caracteres)	Passwort (mindestens 8 Zeichen)
+Contraseña	Passwort
+Crear mi cuenta	Mein Konto erstellen
+Correo	E-Mail
+Olvidé mi contraseña	Passwort vergessen
+Te mandé un correo para poner una contraseña nueva. Mira también en spam.	Ich habe dir eine E-Mail für ein neues Passwort geschickt. Schau auch im Spam nach.
+Al continuar aceptas los Términos y la Política de privacidad de Mendofy.	Wenn du fortfährst, akzeptierst du die Nutzungsbedingungen und die Datenschutzerklärung von Mendofy.
+Leer Términos	Bedingungen lesen
+Leer Privacidad	Datenschutz lesen
+Eliminar mi cuenta	Mein Konto löschen
+Borra tu @, tu perfil y todo lo guardado	Löscht dein @, dein Profil und alles Gespeicherte
+Se borran para siempre tu @, tu perfil, tus amigos y los datos guardados en tu cuenta, y este celular queda limpio. No se puede deshacer.	Dein @, Profil, deine Freunde und die Daten deines Kontos werden endgültig gelöscht, auch auf diesem Handy. Das lässt sich nicht rückgängig machen.
+Escribe tu contraseña	Gib dein Passwort ein
+Eliminar para siempre	Endgültig löschen
+Mejor no	Lieber nicht
+YouTube no soltó «{}». Vuelvo a intentarlo en media hora.	YouTube hat „{}“ nicht freigegeben. Ich versuche es in einer halben Stunde erneut.
+Agotado	Erschöpft
+Pesado	Schwer
+Con todo	Voll dabei
+No se pudo guardar la foto	Das Foto konnte nicht gespeichert werden
+No encontré una app de cámara	Keine Kamera-App gefunden
+Foto del día	Foto des Tages
+Tomar foto	Foto machen
+Otra foto	Anderes Foto
+Galería	Galerie
+Mostrar en mi perfil	In meinem Profil zeigen
+Primero elige tu @ en Amigos.	Wähle zuerst dein @ unter Freunde.
+Tu perfil es público: la ve cualquiera.	Dein Profil ist öffentlich: Jeder kann es sehen.
+Tu perfil es privado: la ven tus amigos.	Dein Profil ist privat: Deine Freunde können es sehen.
+Ya está en tu perfil	Jetzt in deinem Profil
+Quitada de tu perfil	Aus deinem Profil entfernt
+Borrar la foto	Foto löschen
+Te queda 1 serie	Noch 1 Satz übrig
+Te quedan {} series	Noch {} Sätze übrig
+¿Qué hago con lo que no marcaste?	Was soll mit den nicht abgehakten Sätzen passieren?
+Las hice: rellenarlas	Gemacht: ausfüllen
+No las hice: dejarlas fuera	Nicht gemacht: weglassen
+{} kg más que la última vez	{} kg mehr als letztes Mal
+{} kg menos que la última vez	{} kg weniger als letztes Mal
+Comparado con el {}.	Verglichen mit {}.
+¿Cómo te sentiste?	Wie hast du dich gefühlt?
+Notas del entreno	Trainingsnotizen
+Las notas solo las ves tú.	Die Notizen siehst nur du.
+Lo que trabajaste	Was du trainiert hast
+Tus series	Deine Sätze
+Corregir algo	Etwas korrigieren
+Ejercicio	Übung
+Récord	Rekord
+Entreno actualizado	Training aktualisiert
+Editar entreno	Training bearbeiten
+Día	Tag
+Quitar serie {} de {}	Satz {} von {} entfernen
+Agregar serie	Satz hinzufügen
+Guardar cambios	Änderungen speichern
+¿Guardar los cambios?	Änderungen speichern?
+Cambiaste este entreno y todavía no lo guardas.	Du hast dieses Training geändert und noch nicht gespeichert.
+Se quedó sin series, así que no se puede guardar.	Es sind keine Sätze mehr da, daher kann es nicht gespeichert werden.
+Seguir editando	Weiter bearbeiten
+Sale de tu historial, tus récords y tu racha.	Es verschwindet aus Verlauf, Rekorden und Serie.
+¿Qué día fue?	Welcher Tag war es?
+Fotos	Fotos
+Fotos de entrenos	Trainingsfotos
+Pan con huevo y palta	Brot mit Ei und Avocado
+Avena con leche y plátano	Haferflocken mit Milch und Banane
+Pan con pollo	Brot mit Hähnchen
+Huevos con tostadas	Eier mit Toast
+Pan con queso y palta	Brot mit Käse und Avocado
+Yogur con avena y fruta	Joghurt mit Hafer und Obst
+Huevos con papas doradas	Eier mit Bratkartoffeln
+Pollo a la plancha con arroz	Gegrilltes Hähnchen mit Reis
+Bistec con arroz y ensalada	Steak mit Reis und Salat
+Pescado con arroz	Fisch mit Reis
+Fideos con carne molida	Nudeln mit Hackfleisch
+Menestra con arroz	Bohnen mit Reis
+Arroz con atún	Reis mit Thunfisch
+Pollo con papas y ensalada	Hähnchen mit Kartoffeln und Salat
+Pollo con papas y verduras	Hähnchen mit Kartoffeln und Gemüse
+Sándwich de pollo	Hähnchen-Sandwich
+Arroz con huevo y palta	Reis mit Ei und Avocado
+Ensalada de atún con papa	Thunfisch-Kartoffelsalat
+Fideos con pollo	Nudeln mit Hähnchen
+Carne con camote	Rind mit Süßkartoffel
+Yogur con plátano	Joghurt mit Banane
+Fruta con maní y huevo duro	Obst mit Erdnüssen und gekochtem Ei
+Batido de leche y plátano	Bananen-Milchshake
+Pan con queso	Brot mit Käse
+Sándwich de jamón	Schinken-Sandwich
+Pan con atún	Brot mit Thunfisch
+Música libre	Freie Musik
+Radios	Radiosender
+En vivo	Live
+Superas a cerca del {} % de quienes entrenan	Du liegst vor etwa {} % der Trainierenden
+{} en {}	{} bei {}
+Anillas o correas	Ringe oder Schlingen
+Rueda abdominal	Bauchroller
+Solo salen ejercicios que puedes hacer con lo marcado.	Es erscheinen nur Übungen, die mit deiner Auswahl möglich sind.
+Tono de piel {}	Hautton {}
+Los porcentajes estiman a cuántas personas que entrenan superas, según tu peso y sexo. Parten de tablas de press de banca (Fitness Volt; van den Hoek, 2024) y en otros músculos son aproximados. Frente a quienes no entrenan estarías más arriba. Simétrico pide casi todo en élite y parejo.	Die Prozentwerte schätzen, vor wie vielen Trainierenden du liegst, nach Gewicht und Geschlecht. Sie beruhen auf Bankdrück-Tabellen (Fitness Volt; van den Hoek, 2024) und sind bei anderen Muskeln ungefähr. Gegenüber Untrainierten lägst du höher. Symmetrisch verlangt fast alles auf Elite-Niveau und ausgeglichen.
+Spotify no mostró el resto. Prueba con un archivo CSV.	Spotify hat den Rest nicht gezeigt. Versuche es mit einer CSV-Datei.
+Leyendo la lista completa	Ganze Liste wird gelesen
+Van {} canciones. No cierres esta pantalla.	Bisher {} Lieder. Schließe diesen Bildschirm nicht.
+Quedarme con las que van	Die bisherigen behalten
+Las listas largas de Spotify se leen de su página pública y tardan unos segundos más.	Lange Spotify-Listen werden von ihrer öffentlichen Seite gelesen und dauern ein paar Sekunden länger.
+Tus amigos aceptados ven tu foto. Quien te busca solo ve tu nombre, tu @ y tu rango.	Bestätigte Freunde sehen dein Foto. Wer dich sucht, sieht nur Name, @ und Rang.
+Guardando el audio…	Audio wird gespeichert…
+Ese archivo no tiene audio	Diese Datei hat keinen Ton
+Enciende Música en Ajustes para añadir canciones	Schalte Musik in den Einstellungen ein, um Lieder hinzuzufügen
+Así te verán tus amigos. Pon el nombre que quieras.	So sehen dich deine Freunde. Nimm einen beliebigen Namen.
+Elige una o varias. Después solo te pregunto sobre esas, y lo cambias cuando quieras en Ajustes.	Wähle eine oder mehrere. Ich frage nur dazu, und du kannst es jederzeit in den Einstellungen ändern.
+Elige tu @	Wähle dein @
+Elige al menos una	Wähle mindestens eine
+ · con notas	 · mit Notizen
+Arreglar	Beheben
+Tu @ y tus amigos	Dein @ und deine Freunde
+Elige un @ único, busca gente, mira perfiles completos y recibe un aviso cuando te manden solicitud.	Wähle ein einmaliges @, finde Leute, sieh ganze Profile und erhalte eine Nachricht bei neuen Anfragen.
+Música que sí te pega	Musik, die zu dir passt
+Recomendaciones según lo que escuchas, solo canciones y sin repetir lo que acabas de oír. También lo más sonado de tu país.	Vorschläge nach dem, was du hörst: nur Lieder und nichts, was gerade lief. Dazu die Hits deines Landes.
+Playlists completas	Vollständige Playlists
+Copia listas de Spotify, YouTube y Deezer enteras. También puedes compartir a Mendofy desde TikTok o YouTube.	Kopiere ganze Listen von Spotify, YouTube und Deezer. Du kannst auch aus TikTok oder YouTube an Mendofy teilen.
+Al terminar el entreno agrega foto, notas y cómo te sentiste. Tú decides quién la ve.	Füge nach dem Training Foto, Notizen und dein Gefühl hinzu. Du entscheidest, wer es sieht.
+Corrige entrenos pasados	Vergangene Trainings korrigieren
+Toca un día del calendario y cambia series, pesos, notas o foto.	Tippe auf einen Kalendertag und ändere Sätze, Gewichte, Notizen oder Foto.
+Cuerpo 3D y rangos	3D-Körper und Ränge
+Cuerpo de hombre o de mujer, y a qué porcentaje de la gente que entrena superas.	Männlicher oder weiblicher Körper und vor wie viel Prozent der Trainierenden du liegst.
+Arma tu día de comida	Stelle deinen Essenstag zusammen
+Mira la propuesta antes de aceptarla y cambia el desayuno, el almuerzo o la cena que no te guste.	Sieh den Vorschlag vorher und tausche Frühstück, Mittag oder Abendessen, wenn es dir nicht gefällt.
+Alarmas que despiertan	Wecker, die wirklich wecken
+A pantalla completa y con repeticiones, propias de Mendofy.	Im Vollbild und mit Wiederholungen, direkt in Mendofy.
+Tienda más grande	Größerer Shop
+Marcos, temas y adornos nuevos para gastar tus minerales.	Neue Rahmen, Designs und Extras für deine Mineralien.
+Wrapped con vida	Wrapped wird lebendig
+Escenas en movimiento y transiciones como las del tráiler.	Bewegte Szenen und Übergänge wie im Trailer.
+Más fluida	Flüssiger
+Elige 120 o 60 fps, o deja que se adapte a tu celular, en Personalizar.	Wähle 120 oder 60 fps oder lass es sich deinem Handy anpassen, unter Anpassen.
+Entérate de lo nuevo	Das ist neu
+perdió la conexión con la jam	hat die Verbindung zur Jam verloren
+salió de la jam	hat die Jam verlassen
