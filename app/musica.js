@@ -92,7 +92,7 @@ export const R = {
                 if (suena) await a.play();
             }
             if (yo === pend) try { localStorage.cola = JSON.stringify({ l: this.cola.slice(0, 300), i: this.i }); } catch { }
-            if (suena && !S.ajustes.privada) cambia('musica', m => { m.recientes = [p.id, ...m.recientes.filter(x => x !== p.id)].slice(0, 60); if (!Object.keys(m.porAno ||= {}).length) m.porAno = { 2026: { ...m.veces } }; const y = m.porAno[new Date().getFullYear()] ||= {}; y[p.id] = (y[p.id] || 0) + 1; m.veces[p.id] = (m.veces[p.id] || 0) + 1; }, true);
+            if (suena && !S.ajustes.privada) cambia('musica', m => { m.recientes = [p.id, ...m.recientes.filter(x => x !== p.id)].slice(0, 60); if (!Object.keys(m.porAno ||= {}).length) m.porAno = { 2026: { ...m.veces } }; for (const k of [hoy().slice(0, 4), hoy().slice(0, 7)]) { const y = m.porAno[k] ||= {}; y[p.id] = (y[p.id] || 0) + 1; } m.veces[p.id] = (m.veces[p.id] || 0) + 1; }, true);
         } catch (e) { if (yo === pend && e.name !== 'AbortError') e.name === 'NotAllowedError' ? (this.suena = false, this.di('estado')) : this._mal(e.message); }
     },
     _mal(m) { if (!this.p) return; if (PC && this.p.fuente === 'youtube' && !this.enYT && navigator.onLine) { this.oficial = this.p.id; return this.carga(this.cargada === this.p.id ? this.pos() : 0, this.suena).then(() => this.di('tema')); } // YouTube no lo dio: queda su reproductor

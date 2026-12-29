@@ -1,0 +1,838 @@
+marco|aro_bosque|Aro · Bosque|0|CARBON|26|aro|2ECC71,0B6B3A,08281A,B9F6A5
+marco|aro_oceano|Aro · Océano|0|HIERRO|9|aro|00A8C6,0A3D91,071A33,7CF5FF
+marco|aro_menta|Aro · Menta|0|HIERRO|9|aro|5EE6B5,1B9C85,0B2A26,E0FFF4
+marco|aro_atardecer|Aro · Atardecer|0|CARBON|26|aro|FFB24B,FF5E62,2E1230,FFE3A8
+marco|aro_limon|Aro · Limón|0|HIERRO|9|aro|E6FF4B,7BC10C,1B2A08,FBFFD0
+marco|aro_aurora|Aro · Aurora|1|HIERRO|14|aro|45FFC8,7C5CFF,071F2B,C8FFF0
+marco|aro_galaxia|Aro · Galaxia|1|ORO|9|aro|7B5CFF,FF7AE0,0D0A2B,54D6FF
+marco|aro_sakura|Aro · Sakura|1|HIERRO|14|aro|FFB7D5,FF6FA8,2B1020,FFF3F8
+marco|aro_zafiro|Aro · Zafiro|1|ORO|9|aro|4D7CFF,1230B8,060E33,BBD0FF
+marco|aro_holograma|Aro · Holograma|2|ORO|15|aro|8FFFE0,C49BFF,101830,FFFFFF
+marco|doble_fresa|Doble aro · Fresa|0|HIERRO|9|doble|FF6B8B,C2185B,33101C,FFD6DF
+marco|doble_arena|Doble aro · Arena|0|CARBON|26|doble|E9C46A,B08968,2B2116,FFF1D0
+marco|doble_cielo|Doble aro · Cielo|0|CARBON|26|doble|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+marco|doble_cereza|Doble aro · Cereza|0|HIERRO|9|doble|E0224E,7A0C2E,25060F,FF9DB2
+marco|doble_grafito|Doble aro · Grafito|0|HIERRO|9|doble|AEB8C4,4A5560,12161B,FFFFFF
+marco|doble_neon|Doble aro · Neón|1|HIERRO|14|doble|FF2BD6,24F0FF,160A2B,FFFFFF
+marco|doble_hielo|Doble aro · Hielo|1|ORO|9|doble|A8E9FF,4FA3E0,0A2233,FFFFFF
+marco|doble_oro|Doble aro · Oro|1|HIERRO|14|doble|FFD24A,B8860B,241A05,FFF6CF
+marco|doble_prisma|Doble aro · Prisma|2|ESMERALDA|9|doble|FF9BE8,9BE8FF,1A1535,FFF7B0
+marco|doble_supernova|Doble aro · Supernova|2|ORO|15|doble|FFF27A,FF3D7F,1A0833,7CF0FF
+marco|puntos_bosque|Collar · Bosque|0|CARBON|26|puntos|2ECC71,0B6B3A,08281A,B9F6A5
+marco|puntos_menta|Collar · Menta|0|HIERRO|9|puntos|5EE6B5,1B9C85,0B2A26,E0FFF4
+marco|puntos_atardecer|Collar · Atardecer|0|CARBON|26|puntos|FFB24B,FF5E62,2E1230,FFE3A8
+marco|puntos_limon|Collar · Limón|0|HIERRO|9|puntos|E6FF4B,7BC10C,1B2A08,FBFFD0
+marco|puntos_aurora|Collar · Aurora|1|HIERRO|14|puntos|45FFC8,7C5CFF,071F2B,C8FFF0
+marco|puntos_lava|Collar · Lava|1|HIERRO|14|puntos|FF3D00,FFC400,260804,FFE9A0
+marco|puntos_galaxia|Collar · Galaxia|1|ORO|9|puntos|7B5CFF,FF7AE0,0D0A2B,54D6FF
+marco|puntos_toxico|Collar · Tóxico|1|ORO|9|puntos|A6FF00,00C853,0C1F06,EAFF9E
+marco|puntos_amatista|Collar · Amatista|1|HIERRO|14|puntos|C77DFF,7B2CBF,1B0A2E,F1DBFF
+marco|puntos_eclipse|Collar · Eclipse|2|ESMERALDA|9|puntos|FF7A18,AF002D,0A0508,FFD9A0
+marco|segmentos_oceano|Reactor · Océano|1|HIERRO|14|segmentos|00A8C6,0A3D91,071A33,7CF5FF
+marco|segmentos_lavanda|Reactor · Lavanda|1|ORO|9|segmentos|B79CFF,7E5BEF,1D1538,F1E9FF
+marco|segmentos_cielo|Reactor · Cielo|1|HIERRO|14|segmentos|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+marco|segmentos_grafito|Reactor · Grafito|1|ORO|9|segmentos|AEB8C4,4A5560,12161B,FFFFFF
+marco|segmentos_neon|Reactor · Neón|1|HIERRO|14|segmentos|FF2BD6,24F0FF,160A2B,FFFFFF
+marco|segmentos_hielo|Reactor · Hielo|1|ORO|9|segmentos|A8E9FF,4FA3E0,0A2233,FFFFFF
+marco|segmentos_oro|Reactor · Oro|2|ORO|15|segmentos|FFD24A,B8860B,241A05,FFF6CF
+marco|segmentos_zafiro|Reactor · Zafiro|2|ORO|15|segmentos|4D7CFF,1230B8,060E33,BBD0FF
+marco|segmentos_prisma|Reactor · Prisma|2|ESMERALDA|9|segmentos|FF9BE8,9BE8FF,1A1535,FFF7B0
+marco|segmentos_holograma|Reactor · Holograma|2|ESMERALDA|9|segmentos|8FFFE0,C49BFF,101830,FFFFFF
+marco|trenza_bosque|Trenza · Bosque|1|HIERRO|14|trenza|2ECC71,0B6B3A,08281A,B9F6A5
+marco|trenza_fresa|Trenza · Fresa|1|HIERRO|14|trenza|FF6B8B,C2185B,33101C,FFD6DF
+marco|trenza_menta|Trenza · Menta|1|ORO|9|trenza|5EE6B5,1B9C85,0B2A26,E0FFF4
+marco|trenza_arena|Trenza · Arena|1|ORO|9|trenza|E9C46A,B08968,2B2116,FFF1D0
+marco|trenza_cereza|Trenza · Cereza|1|HIERRO|14|trenza|E0224E,7A0C2E,25060F,FF9DB2
+marco|trenza_durazno|Trenza · Durazno|1|ORO|9|trenza|FFAD85,F2709C,33161D,FFE7DA
+marco|trenza_lava|Trenza · Lava|1|HIERRO|14|trenza|FF3D00,FFC400,260804,FFE9A0
+marco|trenza_toxico|Trenza · Tóxico|1|ORO|9|trenza|A6FF00,00C853,0C1F06,EAFF9E
+marco|trenza_amatista|Trenza · Amatista|2|ORO|15|trenza|C77DFF,7B2CBF,1B0A2E,F1DBFF
+marco|trenza_eclipse|Trenza · Eclipse|2|ESMERALDA|9|trenza|FF7A18,AF002D,0A0508,FFD9A0
+marco|petalos_oceano|Pétalos · Océano|1|HIERRO|14|petalos|00A8C6,0A3D91,071A33,7CF5FF
+marco|petalos_lavanda|Pétalos · Lavanda|1|ORO|9|petalos|B79CFF,7E5BEF,1D1538,F1E9FF
+marco|petalos_cielo|Pétalos · Cielo|1|HIERRO|14|petalos|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+marco|petalos_limon|Pétalos · Limón|1|HIERRO|14|petalos|E6FF4B,7BC10C,1B2A08,FBFFD0
+marco|petalos_grafito|Pétalos · Grafito|1|ORO|9|petalos|AEB8C4,4A5560,12161B,FFFFFF
+marco|petalos_aurora|Pétalos · Aurora|1|ORO|9|petalos|45FFC8,7C5CFF,071F2B,C8FFF0
+marco|petalos_galaxia|Pétalos · Galaxia|1|HIERRO|14|petalos|7B5CFF,FF7AE0,0D0A2B,54D6FF
+marco|petalos_sakura|Pétalos · Sakura|2|ESMERALDA|9|petalos|FFB7D5,FF6FA8,2B1020,FFF3F8
+marco|petalos_zafiro|Pétalos · Zafiro|2|ORO|15|petalos|4D7CFF,1230B8,060E33,BBD0FF
+marco|petalos_holograma|Pétalos · Holograma|2|ESMERALDA|9|petalos|8FFFE0,C49BFF,101830,FFFFFF
+marco|engrane_fresa|Engranaje · Fresa|1|HIERRO|14|engrane|FF6B8B,C2185B,33101C,FFD6DF
+marco|engrane_arena|Engranaje · Arena|1|ORO|9|engrane|E9C46A,B08968,2B2116,FFF1D0
+marco|engrane_cereza|Engranaje · Cereza|2|ORO|15|engrane|E0224E,7A0C2E,25060F,FF9DB2
+marco|engrane_durazno|Engranaje · Durazno|2|ESMERALDA|9|engrane|FFAD85,F2709C,33161D,FFE7DA
+marco|engrane_lava|Engranaje · Lava|2|ORO|15|engrane|FF3D00,FFC400,260804,FFE9A0
+marco|engrane_hielo|Engranaje · Hielo|2|ORO|15|engrane|A8E9FF,4FA3E0,0A2233,FFFFFF
+marco|engrane_toxico|Engranaje · Tóxico|2|ESMERALDA|9|engrane|A6FF00,00C853,0C1F06,EAFF9E
+marco|engrane_oro|Engranaje · Oro|2|ESMERALDA|9|engrane|FFD24A,B8860B,241A05,FFF6CF
+marco|engrane_prisma|Engranaje · Prisma|3|ESMERALDA|15|engrane|FF9BE8,9BE8FF,1A1535,FFF7B0
+marco|engrane_supernova|Engranaje · Supernova|3|DIAMANTE|12|engrane|FFF27A,FF3D7F,1A0833,7CF0FF
+marco|orbita_bosque|Órbita · Bosque|1|ORO|9|orbita|2ECC71,0B6B3A,08281A,B9F6A5
+marco|orbita_menta|Órbita · Menta|1|HIERRO|14|orbita|5EE6B5,1B9C85,0B2A26,E0FFF4
+marco|orbita_atardecer|Órbita · Atardecer|2|ESMERALDA|9|orbita|FFB24B,FF5E62,2E1230,FFE3A8
+marco|orbita_limon|Órbita · Limón|2|ORO|15|orbita|E6FF4B,7BC10C,1B2A08,FBFFD0
+marco|orbita_aurora|Órbita · Aurora|2|ESMERALDA|9|orbita|45FFC8,7C5CFF,071F2B,C8FFF0
+marco|orbita_galaxia|Órbita · Galaxia|2|ORO|15|orbita|7B5CFF,FF7AE0,0D0A2B,54D6FF
+marco|orbita_sakura|Órbita · Sakura|2|ESMERALDA|9|orbita|FFB7D5,FF6FA8,2B1020,FFF3F8
+marco|orbita_zafiro|Órbita · Zafiro|2|ORO|15|orbita|4D7CFF,1230B8,060E33,BBD0FF
+marco|orbita_eclipse|Órbita · Eclipse|3|ESMERALDA|15|orbita|FF7A18,AF002D,0A0508,FFD9A0
+marco|orbita_holograma|Órbita · Holograma|3|DIAMANTE|12|orbita|8FFFE0,C49BFF,101830,FFFFFF
+marco|destellos_fresa|Destellos · Fresa|1|HIERRO|14|destellos|FF6B8B,C2185B,33101C,FFD6DF
+marco|destellos_lavanda|Destellos · Lavanda|1|HIERRO|14|destellos|B79CFF,7E5BEF,1D1538,F1E9FF
+marco|destellos_arena|Destellos · Arena|1|ORO|9|destellos|E9C46A,B08968,2B2116,FFF1D0
+marco|destellos_cielo|Destellos · Cielo|2|ESMERALDA|9|destellos|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+marco|destellos_grafito|Destellos · Grafito|2|ORO|15|destellos|AEB8C4,4A5560,12161B,FFFFFF
+marco|destellos_neon|Destellos · Neón|2|ESMERALDA|9|destellos|FF2BD6,24F0FF,160A2B,FFFFFF
+marco|destellos_hielo|Destellos · Hielo|2|ORO|15|destellos|A8E9FF,4FA3E0,0A2233,FFFFFF
+marco|destellos_oro|Destellos · Oro|2|ESMERALDA|9|destellos|FFD24A,B8860B,241A05,FFF6CF
+marco|destellos_prisma|Destellos · Prisma|3|ESMERALDA|15|destellos|FF9BE8,9BE8FF,1A1535,FFF7B0
+marco|destellos_supernova|Destellos · Supernova|3|DIAMANTE|12|destellos|FFF27A,FF3D7F,1A0833,7CF0FF
+marco|llamas_bosque|Llamas · Bosque|2|ESMERALDA|9|llamas|2ECC71,0B6B3A,08281A,B9F6A5
+marco|llamas_menta|Llamas · Menta|2|ORO|15|llamas|5EE6B5,1B9C85,0B2A26,E0FFF4
+marco|llamas_atardecer|Llamas · Atardecer|2|ESMERALDA|9|llamas|FFB24B,FF5E62,2E1230,FFE3A8
+marco|llamas_limon|Llamas · Limón|2|ORO|15|llamas|E6FF4B,7BC10C,1B2A08,FBFFD0
+marco|llamas_durazno|Llamas · Durazno|2|ORO|15|llamas|FFAD85,F2709C,33161D,FFE7DA
+marco|llamas_aurora|Llamas · Aurora|3|DIAMANTE|12|llamas|45FFC8,7C5CFF,071F2B,C8FFF0
+marco|llamas_lava|Llamas · Lava|3|DIAMANTE|12|llamas|FF3D00,FFC400,260804,FFE9A0
+marco|llamas_toxico|Llamas · Tóxico|3|ESMERALDA|15|llamas|A6FF00,00C853,0C1F06,EAFF9E
+marco|llamas_amatista|Llamas · Amatista|3|DIAMANTE|12|llamas|C77DFF,7B2CBF,1B0A2E,F1DBFF
+marco|llamas_eclipse|Llamas · Eclipse|3|ESMERALDA|15|llamas|FF7A18,AF002D,0A0508,FFD9A0
+marco|cristales_oceano|Cristales · Océano|2|ESMERALDA|9|cristales|00A8C6,0A3D91,071A33,7CF5FF
+marco|cristales_lavanda|Cristales · Lavanda|2|ORO|15|cristales|B79CFF,7E5BEF,1D1538,F1E9FF
+marco|cristales_cielo|Cristales · Cielo|2|ESMERALDA|9|cristales|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+marco|cristales_grafito|Cristales · Grafito|2|ORO|15|cristales|AEB8C4,4A5560,12161B,FFFFFF
+marco|cristales_neon|Cristales · Neón|3|DIAMANTE|12|cristales|FF2BD6,24F0FF,160A2B,FFFFFF
+marco|cristales_hielo|Cristales · Hielo|3|ESMERALDA|15|cristales|A8E9FF,4FA3E0,0A2233,FFFFFF
+marco|cristales_sakura|Cristales · Sakura|3|ESMERALDA|15|cristales|FFB7D5,FF6FA8,2B1020,FFF3F8
+marco|cristales_oro|Cristales · Oro|3|DIAMANTE|12|cristales|FFD24A,B8860B,241A05,FFF6CF
+marco|cristales_zafiro|Cristales · Zafiro|3|DIAMANTE|12|cristales|4D7CFF,1230B8,060E33,BBD0FF
+marco|cristales_holograma|Cristales · Holograma|3|ESMERALDA|15|cristales|8FFFE0,C49BFF,101830,FFFFFF
+marco|corona_bosque|Corona · Bosque|2|ESMERALDA|9|corona|2ECC71,0B6B3A,08281A,B9F6A5
+marco|corona_fresa|Corona · Fresa|2|ESMERALDA|9|corona|FF6B8B,C2185B,33101C,FFD6DF
+marco|corona_arena|Corona · Arena|2|ORO|15|corona|E9C46A,B08968,2B2116,FFF1D0
+marco|corona_cereza|Corona · Cereza|3|DIAMANTE|12|corona|E0224E,7A0C2E,25060F,FF9DB2
+marco|corona_durazno|Corona · Durazno|3|ESMERALDA|15|corona|FFAD85,F2709C,33161D,FFE7DA
+marco|corona_lava|Corona · Lava|3|DIAMANTE|12|corona|FF3D00,FFC400,260804,FFE9A0
+marco|corona_toxico|Corona · Tóxico|3|ESMERALDA|15|corona|A6FF00,00C853,0C1F06,EAFF9E
+marco|corona_amatista|Corona · Amatista|4|NETHERITA|15|corona|C77DFF,7B2CBF,1B0A2E,F1DBFF
+marco|corona_eclipse|Corona · Eclipse|4|DIAMANTE|20|corona|FF7A18,AF002D,0A0508,FFD9A0
+marco|corona_supernova|Corona · Supernova|4|DIAMANTE|20|corona|FFF27A,FF3D7F,1A0833,7CF0FF
+banner|ondas_bosque|Ondas · Bosque|0|CARBON|26|ondas|2ECC71,0B6B3A,08281A,B9F6A5
+banner|ondas_menta|Ondas · Menta|0|HIERRO|9|ondas|5EE6B5,1B9C85,0B2A26,E0FFF4
+banner|ondas_atardecer|Ondas · Atardecer|0|CARBON|26|ondas|FFB24B,FF5E62,2E1230,FFE3A8
+banner|ondas_limon|Ondas · Limón|0|HIERRO|9|ondas|E6FF4B,7BC10C,1B2A08,FBFFD0
+banner|ondas_aurora|Ondas · Aurora|1|HIERRO|14|ondas|45FFC8,7C5CFF,071F2B,C8FFF0
+banner|ondas_galaxia|Ondas · Galaxia|1|ORO|9|ondas|7B5CFF,FF7AE0,0D0A2B,54D6FF
+banner|ondas_sakura|Ondas · Sakura|1|HIERRO|14|ondas|FFB7D5,FF6FA8,2B1020,FFF3F8
+banner|circulos_cielo|Ecos · Cielo|0|CARBON|26|circulos|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+banner|circulos_grafito|Ecos · Grafito|0|HIERRO|9|circulos|AEB8C4,4A5560,12161B,FFFFFF
+banner|circulos_neon|Ecos · Neón|1|HIERRO|14|circulos|FF2BD6,24F0FF,160A2B,FFFFFF
+banner|circulos_hielo|Ecos · Hielo|1|ORO|9|circulos|A8E9FF,4FA3E0,0A2233,FFFFFF
+banner|circulos_oro|Ecos · Oro|1|HIERRO|14|circulos|FFD24A,B8860B,241A05,FFF6CF
+banner|circulos_prisma|Ecos · Prisma|2|ESMERALDA|9|circulos|FF9BE8,9BE8FF,1A1535,FFF7B0
+banner|circulos_supernova|Ecos · Supernova|2|ORO|15|circulos|FFF27A,FF3D7F,1A0833,7CF0FF
+banner|burbujas_bosque|Burbujas · Bosque|0|CARBON|26|burbujas|2ECC71,0B6B3A,08281A,B9F6A5
+banner|burbujas_menta|Burbujas · Menta|0|HIERRO|9|burbujas|5EE6B5,1B9C85,0B2A26,E0FFF4
+banner|burbujas_atardecer|Burbujas · Atardecer|0|CARBON|26|burbujas|FFB24B,FF5E62,2E1230,FFE3A8
+banner|burbujas_lava|Burbujas · Lava|1|HIERRO|14|burbujas|FF3D00,FFC400,260804,FFE9A0
+banner|burbujas_toxico|Burbujas · Tóxico|1|ORO|9|burbujas|A6FF00,00C853,0C1F06,EAFF9E
+banner|burbujas_amatista|Burbujas · Amatista|1|HIERRO|14|burbujas|C77DFF,7B2CBF,1B0A2E,F1DBFF
+banner|burbujas_eclipse|Burbujas · Eclipse|2|ESMERALDA|9|burbujas|FF7A18,AF002D,0A0508,FFD9A0
+banner|montanas_oceano|Cordillera · Océano|0|CARBON|26|montanas|00A8C6,0A3D91,071A33,7CF5FF
+banner|montanas_lavanda|Cordillera · Lavanda|0|HIERRO|9|montanas|B79CFF,7E5BEF,1D1538,F1E9FF
+banner|montanas_cielo|Cordillera · Cielo|0|CARBON|26|montanas|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+banner|montanas_grafito|Cordillera · Grafito|0|HIERRO|9|montanas|AEB8C4,4A5560,12161B,FFFFFF
+banner|montanas_neon|Cordillera · Neón|1|HIERRO|14|montanas|FF2BD6,24F0FF,160A2B,FFFFFF
+banner|montanas_zafiro|Cordillera · Zafiro|1|HIERRO|14|montanas|4D7CFF,1230B8,060E33,BBD0FF
+banner|montanas_holograma|Cordillera · Holograma|2|ESMERALDA|9|montanas|8FFFE0,C49BFF,101830,FFFFFF
+banner|rejilla_fresa|Rejilla · Fresa|1|HIERRO|14|rejilla|FF6B8B,C2185B,33101C,FFD6DF
+banner|rejilla_arena|Rejilla · Arena|1|ORO|9|rejilla|E9C46A,B08968,2B2116,FFF1D0
+banner|rejilla_cereza|Rejilla · Cereza|1|HIERRO|14|rejilla|E0224E,7A0C2E,25060F,FF9DB2
+banner|rejilla_durazno|Rejilla · Durazno|1|ORO|9|rejilla|FFAD85,F2709C,33161D,FFE7DA
+banner|rejilla_lava|Rejilla · Lava|1|HIERRO|14|rejilla|FF3D00,FFC400,260804,FFE9A0
+banner|rejilla_toxico|Rejilla · Tóxico|1|ORO|9|rejilla|A6FF00,00C853,0C1F06,EAFF9E
+banner|rejilla_amatista|Rejilla · Amatista|2|ORO|15|rejilla|C77DFF,7B2CBF,1B0A2E,F1DBFF
+banner|ecualizador_oceano|Ecualizador · Océano|1|HIERRO|14|ecualizador|00A8C6,0A3D91,071A33,7CF5FF
+banner|ecualizador_limon|Ecualizador · Limón|1|HIERRO|14|ecualizador|E6FF4B,7BC10C,1B2A08,FBFFD0
+banner|ecualizador_aurora|Ecualizador · Aurora|1|ORO|9|ecualizador|45FFC8,7C5CFF,071F2B,C8FFF0
+banner|ecualizador_galaxia|Ecualizador · Galaxia|1|HIERRO|14|ecualizador|7B5CFF,FF7AE0,0D0A2B,54D6FF
+banner|ecualizador_sakura|Ecualizador · Sakura|2|ESMERALDA|9|ecualizador|FFB7D5,FF6FA8,2B1020,FFF3F8
+banner|ecualizador_zafiro|Ecualizador · Zafiro|2|ORO|15|ecualizador|4D7CFF,1230B8,060E33,BBD0FF
+banner|ecualizador_holograma|Ecualizador · Holograma|2|ESMERALDA|9|ecualizador|8FFFE0,C49BFF,101830,FFFFFF
+banner|hexagonos_fresa|Panal · Fresa|1|HIERRO|14|hexagonos|FF6B8B,C2185B,33101C,FFD6DF
+banner|hexagonos_arena|Panal · Arena|1|ORO|9|hexagonos|E9C46A,B08968,2B2116,FFF1D0
+banner|hexagonos_cereza|Panal · Cereza|1|HIERRO|14|hexagonos|E0224E,7A0C2E,25060F,FF9DB2
+banner|hexagonos_hielo|Panal · Hielo|1|HIERRO|14|hexagonos|A8E9FF,4FA3E0,0A2233,FFFFFF
+banner|hexagonos_oro|Panal · Oro|2|ESMERALDA|9|hexagonos|FFD24A,B8860B,241A05,FFF6CF
+banner|hexagonos_prisma|Panal · Prisma|2|ORO|15|hexagonos|FF9BE8,9BE8FF,1A1535,FFF7B0
+banner|hexagonos_supernova|Panal · Supernova|2|ESMERALDA|9|hexagonos|FFF27A,FF3D7F,1A0833,7CF0FF
+banner|estrellas_bosque|Noche estrellada · Bosque|1|ORO|9|estrellas|2ECC71,0B6B3A,08281A,B9F6A5
+banner|estrellas_menta|Noche estrellada · Menta|1|HIERRO|14|estrellas|5EE6B5,1B9C85,0B2A26,E0FFF4
+banner|estrellas_atardecer|Noche estrellada · Atardecer|2|ESMERALDA|9|estrellas|FFB24B,FF5E62,2E1230,FFE3A8
+banner|estrellas_limon|Noche estrellada · Limón|2|ORO|15|estrellas|E6FF4B,7BC10C,1B2A08,FBFFD0
+banner|estrellas_aurora|Noche estrellada · Aurora|2|ESMERALDA|9|estrellas|45FFC8,7C5CFF,071F2B,C8FFF0
+banner|estrellas_galaxia|Noche estrellada · Galaxia|2|ORO|15|estrellas|7B5CFF,FF7AE0,0D0A2B,54D6FF
+banner|estrellas_eclipse|Noche estrellada · Eclipse|3|ESMERALDA|15|estrellas|FF7A18,AF002D,0A0508,FFD9A0
+banner|ciudad_lavanda|Ciudad · Lavanda|1|HIERRO|14|ciudad|B79CFF,7E5BEF,1D1538,F1E9FF
+banner|ciudad_cielo|Ciudad · Cielo|2|ESMERALDA|9|ciudad|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+banner|ciudad_grafito|Ciudad · Grafito|2|ORO|15|ciudad|AEB8C4,4A5560,12161B,FFFFFF
+banner|ciudad_neon|Ciudad · Neón|2|ESMERALDA|9|ciudad|FF2BD6,24F0FF,160A2B,FFFFFF
+banner|ciudad_hielo|Ciudad · Hielo|2|ORO|15|ciudad|A8E9FF,4FA3E0,0A2233,FFFFFF
+banner|ciudad_oro|Ciudad · Oro|2|ESMERALDA|9|ciudad|FFD24A,B8860B,241A05,FFF6CF
+banner|ciudad_prisma|Ciudad · Prisma|3|ESMERALDA|15|ciudad|FF9BE8,9BE8FF,1A1535,FFF7B0
+banner|aurora_bosque|Cortina de luz · Bosque|1|ORO|9|aurora|2ECC71,0B6B3A,08281A,B9F6A5
+banner|aurora_menta|Cortina de luz · Menta|1|HIERRO|14|aurora|5EE6B5,1B9C85,0B2A26,E0FFF4
+banner|aurora_durazno|Cortina de luz · Durazno|2|ORO|15|aurora|FFAD85,F2709C,33161D,FFE7DA
+banner|aurora_lava|Cortina de luz · Lava|2|ESMERALDA|9|aurora|FF3D00,FFC400,260804,FFE9A0
+banner|aurora_toxico|Cortina de luz · Tóxico|2|ORO|15|aurora|A6FF00,00C853,0C1F06,EAFF9E
+banner|aurora_amatista|Cortina de luz · Amatista|2|ESMERALDA|9|aurora|C77DFF,7B2CBF,1B0A2E,F1DBFF
+banner|aurora_eclipse|Cortina de luz · Eclipse|3|ESMERALDA|15|aurora|FF7A18,AF002D,0A0508,FFD9A0
+banner|lluvia_oceano|Lluvia de datos · Océano|2|ESMERALDA|9|lluvia|00A8C6,0A3D91,071A33,7CF5FF
+banner|lluvia_lavanda|Lluvia de datos · Lavanda|2|ORO|15|lluvia|B79CFF,7E5BEF,1D1538,F1E9FF
+banner|lluvia_cielo|Lluvia de datos · Cielo|2|ESMERALDA|9|lluvia|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+banner|lluvia_grafito|Lluvia de datos · Grafito|2|ORO|15|lluvia|AEB8C4,4A5560,12161B,FFFFFF
+banner|lluvia_sakura|Lluvia de datos · Sakura|3|ESMERALDA|15|lluvia|FFB7D5,FF6FA8,2B1020,FFF3F8
+banner|lluvia_zafiro|Lluvia de datos · Zafiro|3|DIAMANTE|12|lluvia|4D7CFF,1230B8,060E33,BBD0FF
+banner|lluvia_holograma|Lluvia de datos · Holograma|3|ESMERALDA|15|lluvia|8FFFE0,C49BFF,101830,FFFFFF
+banner|rayos_fresa|Rayos · Fresa|2|ESMERALDA|9|rayos|FF6B8B,C2185B,33101C,FFD6DF
+banner|rayos_arena|Rayos · Arena|2|ORO|15|rayos|E9C46A,B08968,2B2116,FFF1D0
+banner|rayos_cereza|Rayos · Cereza|2|ESMERALDA|9|rayos|E0224E,7A0C2E,25060F,FF9DB2
+banner|rayos_durazno|Rayos · Durazno|2|ORO|15|rayos|FFAD85,F2709C,33161D,FFE7DA
+banner|rayos_lava|Rayos · Lava|3|DIAMANTE|12|rayos|FF3D00,FFC400,260804,FFE9A0
+banner|rayos_toxico|Rayos · Tóxico|3|ESMERALDA|15|rayos|A6FF00,00C853,0C1F06,EAFF9E
+banner|rayos_supernova|Rayos · Supernova|3|ESMERALDA|15|rayos|FFF27A,FF3D7F,1A0833,7CF0FF
+banner|circuito_atardecer|Circuito · Atardecer|2|ORO|15|circuito|FFB24B,FF5E62,2E1230,FFE3A8
+banner|circuito_limon|Circuito · Limón|2|ESMERALDA|9|circuito|E6FF4B,7BC10C,1B2A08,FBFFD0
+banner|circuito_aurora|Circuito · Aurora|3|ESMERALDA|15|circuito|45FFC8,7C5CFF,071F2B,C8FFF0
+banner|circuito_galaxia|Circuito · Galaxia|3|DIAMANTE|12|circuito|7B5CFF,FF7AE0,0D0A2B,54D6FF
+banner|circuito_sakura|Circuito · Sakura|3|ESMERALDA|15|circuito|FFB7D5,FF6FA8,2B1020,FFF3F8
+banner|circuito_zafiro|Circuito · Zafiro|3|DIAMANTE|12|circuito|4D7CFF,1230B8,060E33,BBD0FF
+banner|circuito_holograma|Circuito · Holograma|3|ESMERALDA|15|circuito|8FFFE0,C49BFF,101830,FFFFFF
+banner|plasma_fresa|Plasma · Fresa|2|ESMERALDA|9|plasma|FF6B8B,C2185B,33101C,FFD6DF
+banner|plasma_arena|Plasma · Arena|2|ORO|15|plasma|E9C46A,B08968,2B2116,FFF1D0
+banner|plasma_neon|Plasma · Neón|3|ESMERALDA|15|plasma|FF2BD6,24F0FF,160A2B,FFFFFF
+banner|plasma_hielo|Plasma · Hielo|3|DIAMANTE|12|plasma|A8E9FF,4FA3E0,0A2233,FFFFFF
+banner|plasma_oro|Plasma · Oro|4|DIAMANTE|20|plasma|FFD24A,B8860B,241A05,FFF6CF
+banner|plasma_prisma|Plasma · Prisma|4|NETHERITA|15|plasma|FF9BE8,9BE8FF,1A1535,FFF7B0
+banner|plasma_supernova|Plasma · Supernova|4|DIAMANTE|20|plasma|FFF27A,FF3D7F,1A0833,7CF0FF
+escena|ondas_bosque|Mareas · Bosque|0|CARBON|26|ondas|2ECC71,0B6B3A,08281A,B9F6A5
+escena|ondas_menta|Mareas · Menta|0|HIERRO|9|ondas|5EE6B5,1B9C85,0B2A26,E0FFF4
+escena|ondas_atardecer|Mareas · Atardecer|0|CARBON|26|ondas|FFB24B,FF5E62,2E1230,FFE3A8
+escena|ondas_limon|Mareas · Limón|0|HIERRO|9|ondas|E6FF4B,7BC10C,1B2A08,FBFFD0
+escena|ondas_aurora|Mareas · Aurora|1|HIERRO|14|ondas|45FFC8,7C5CFF,071F2B,C8FFF0
+escena|ondas_galaxia|Mareas · Galaxia|1|ORO|9|ondas|7B5CFF,FF7AE0,0D0A2B,54D6FF
+escena|burbujas_cielo|Mar de burbujas · Cielo|0|CARBON|26|burbujas|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+escena|burbujas_grafito|Mar de burbujas · Grafito|0|HIERRO|9|burbujas|AEB8C4,4A5560,12161B,FFFFFF
+escena|burbujas_neon|Mar de burbujas · Neón|1|HIERRO|14|burbujas|FF2BD6,24F0FF,160A2B,FFFFFF
+escena|burbujas_hielo|Mar de burbujas · Hielo|1|ORO|9|burbujas|A8E9FF,4FA3E0,0A2233,FFFFFF
+escena|burbujas_oro|Mar de burbujas · Oro|1|HIERRO|14|burbujas|FFD24A,B8860B,241A05,FFF6CF
+escena|burbujas_prisma|Mar de burbujas · Prisma|2|ESMERALDA|9|burbujas|FF9BE8,9BE8FF,1A1535,FFF7B0
+escena|montanas_bosque|Horizonte · Bosque|0|CARBON|26|montanas|2ECC71,0B6B3A,08281A,B9F6A5
+escena|montanas_menta|Horizonte · Menta|0|HIERRO|9|montanas|5EE6B5,1B9C85,0B2A26,E0FFF4
+escena|montanas_lava|Horizonte · Lava|1|HIERRO|14|montanas|FF3D00,FFC400,260804,FFE9A0
+escena|montanas_toxico|Horizonte · Tóxico|1|ORO|9|montanas|A6FF00,00C853,0C1F06,EAFF9E
+escena|montanas_amatista|Horizonte · Amatista|1|HIERRO|14|montanas|C77DFF,7B2CBF,1B0A2E,F1DBFF
+escena|montanas_eclipse|Horizonte · Eclipse|2|ESMERALDA|9|montanas|FF7A18,AF002D,0A0508,FFD9A0
+escena|hexagonos_oceano|Colmena · Océano|1|HIERRO|14|hexagonos|00A8C6,0A3D91,071A33,7CF5FF
+escena|hexagonos_lavanda|Colmena · Lavanda|1|ORO|9|hexagonos|B79CFF,7E5BEF,1D1538,F1E9FF
+escena|hexagonos_cielo|Colmena · Cielo|1|HIERRO|14|hexagonos|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+escena|hexagonos_grafito|Colmena · Grafito|1|ORO|9|hexagonos|AEB8C4,4A5560,12161B,FFFFFF
+escena|hexagonos_zafiro|Colmena · Zafiro|2|ORO|15|hexagonos|4D7CFF,1230B8,060E33,BBD0FF
+escena|hexagonos_holograma|Colmena · Holograma|2|ESMERALDA|9|hexagonos|8FFFE0,C49BFF,101830,FFFFFF
+escena|rejilla_fresa|Mundo digital · Fresa|1|HIERRO|14|rejilla|FF6B8B,C2185B,33101C,FFD6DF
+escena|rejilla_arena|Mundo digital · Arena|1|ORO|9|rejilla|E9C46A,B08968,2B2116,FFF1D0
+escena|rejilla_cereza|Mundo digital · Cereza|1|HIERRO|14|rejilla|E0224E,7A0C2E,25060F,FF9DB2
+escena|rejilla_durazno|Mundo digital · Durazno|1|ORO|9|rejilla|FFAD85,F2709C,33161D,FFE7DA
+escena|rejilla_lava|Mundo digital · Lava|1|HIERRO|14|rejilla|FF3D00,FFC400,260804,FFE9A0
+escena|rejilla_toxico|Mundo digital · Tóxico|1|ORO|9|rejilla|A6FF00,00C853,0C1F06,EAFF9E
+escena|circulos_limon|Resonancia · Limón|1|HIERRO|14|circulos|E6FF4B,7BC10C,1B2A08,FBFFD0
+escena|circulos_aurora|Resonancia · Aurora|1|ORO|9|circulos|45FFC8,7C5CFF,071F2B,C8FFF0
+escena|circulos_galaxia|Resonancia · Galaxia|1|HIERRO|14|circulos|7B5CFF,FF7AE0,0D0A2B,54D6FF
+escena|circulos_sakura|Resonancia · Sakura|2|ESMERALDA|9|circulos|FFB7D5,FF6FA8,2B1020,FFF3F8
+escena|circulos_zafiro|Resonancia · Zafiro|2|ORO|15|circulos|4D7CFF,1230B8,060E33,BBD0FF
+escena|circulos_holograma|Resonancia · Holograma|2|ESMERALDA|9|circulos|8FFFE0,C49BFF,101830,FFFFFF
+escena|estrellas_fresa|Cielo abierto · Fresa|1|HIERRO|14|estrellas|FF6B8B,C2185B,33101C,FFD6DF
+escena|estrellas_arena|Cielo abierto · Arena|1|ORO|9|estrellas|E9C46A,B08968,2B2116,FFF1D0
+escena|estrellas_hielo|Cielo abierto · Hielo|2|ORO|15|estrellas|A8E9FF,4FA3E0,0A2233,FFFFFF
+escena|estrellas_oro|Cielo abierto · Oro|2|ESMERALDA|9|estrellas|FFD24A,B8860B,241A05,FFF6CF
+escena|estrellas_prisma|Cielo abierto · Prisma|3|ESMERALDA|15|estrellas|FF9BE8,9BE8FF,1A1535,FFF7B0
+escena|estrellas_supernova|Cielo abierto · Supernova|3|DIAMANTE|12|estrellas|FFF27A,FF3D7F,1A0833,7CF0FF
+escena|ciudad_bosque|Ciudad de noche · Bosque|1|ORO|9|ciudad|2ECC71,0B6B3A,08281A,B9F6A5
+escena|ciudad_menta|Ciudad de noche · Menta|1|HIERRO|14|ciudad|5EE6B5,1B9C85,0B2A26,E0FFF4
+escena|ciudad_atardecer|Ciudad de noche · Atardecer|2|ESMERALDA|9|ciudad|FFB24B,FF5E62,2E1230,FFE3A8
+escena|ciudad_limon|Ciudad de noche · Limón|2|ORO|15|ciudad|E6FF4B,7BC10C,1B2A08,FBFFD0
+escena|ciudad_aurora|Ciudad de noche · Aurora|2|ESMERALDA|9|ciudad|45FFC8,7C5CFF,071F2B,C8FFF0
+escena|ciudad_eclipse|Ciudad de noche · Eclipse|3|ESMERALDA|15|ciudad|FF7A18,AF002D,0A0508,FFD9A0
+escena|aurora_lavanda|Aurora viva · Lavanda|1|HIERRO|14|aurora|B79CFF,7E5BEF,1D1538,F1E9FF
+escena|aurora_cielo|Aurora viva · Cielo|2|ESMERALDA|9|aurora|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+escena|aurora_grafito|Aurora viva · Grafito|2|ORO|15|aurora|AEB8C4,4A5560,12161B,FFFFFF
+escena|aurora_neon|Aurora viva · Neón|2|ESMERALDA|9|aurora|FF2BD6,24F0FF,160A2B,FFFFFF
+escena|aurora_hielo|Aurora viva · Hielo|2|ORO|15|aurora|A8E9FF,4FA3E0,0A2233,FFFFFF
+escena|aurora_oro|Aurora viva · Oro|2|ESMERALDA|9|aurora|FFD24A,B8860B,241A05,FFF6CF
+escena|lluvia_bosque|Código · Bosque|2|ESMERALDA|9|lluvia|2ECC71,0B6B3A,08281A,B9F6A5
+escena|lluvia_durazno|Código · Durazno|2|ORO|15|lluvia|FFAD85,F2709C,33161D,FFE7DA
+escena|lluvia_lava|Código · Lava|3|DIAMANTE|12|lluvia|FF3D00,FFC400,260804,FFE9A0
+escena|lluvia_toxico|Código · Tóxico|3|ESMERALDA|15|lluvia|A6FF00,00C853,0C1F06,EAFF9E
+escena|lluvia_amatista|Código · Amatista|3|DIAMANTE|12|lluvia|C77DFF,7B2CBF,1B0A2E,F1DBFF
+escena|lluvia_eclipse|Código · Eclipse|3|ESMERALDA|15|lluvia|FF7A18,AF002D,0A0508,FFD9A0
+escena|circuito_oceano|Red de luz · Océano|2|ESMERALDA|9|circuito|00A8C6,0A3D91,071A33,7CF5FF
+escena|circuito_lavanda|Red de luz · Lavanda|2|ORO|15|circuito|B79CFF,7E5BEF,1D1538,F1E9FF
+escena|circuito_cielo|Red de luz · Cielo|2|ESMERALDA|9|circuito|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+escena|circuito_sakura|Red de luz · Sakura|3|ESMERALDA|15|circuito|FFB7D5,FF6FA8,2B1020,FFF3F8
+escena|circuito_zafiro|Red de luz · Zafiro|3|DIAMANTE|12|circuito|4D7CFF,1230B8,060E33,BBD0FF
+escena|circuito_holograma|Red de luz · Holograma|3|ESMERALDA|15|circuito|8FFFE0,C49BFF,101830,FFFFFF
+escena|rayos_fresa|Tempestad · Fresa|2|ESMERALDA|9|rayos|FF6B8B,C2185B,33101C,FFD6DF
+escena|rayos_arena|Tempestad · Arena|2|ORO|15|rayos|E9C46A,B08968,2B2116,FFF1D0
+escena|rayos_cereza|Tempestad · Cereza|2|ESMERALDA|9|rayos|E0224E,7A0C2E,25060F,FF9DB2
+escena|rayos_durazno|Tempestad · Durazno|2|ORO|15|rayos|FFAD85,F2709C,33161D,FFE7DA
+escena|rayos_lava|Tempestad · Lava|3|DIAMANTE|12|rayos|FF3D00,FFC400,260804,FFE9A0
+escena|rayos_supernova|Tempestad · Supernova|3|ESMERALDA|15|rayos|FFF27A,FF3D7F,1A0833,7CF0FF
+escena|plasma_atardecer|Núcleo de plasma · Atardecer|3|ESMERALDA|15|plasma|FFB24B,FF5E62,2E1230,FFE3A8
+escena|plasma_limon|Núcleo de plasma · Limón|3|DIAMANTE|12|plasma|E6FF4B,7BC10C,1B2A08,FBFFD0
+escena|plasma_aurora|Núcleo de plasma · Aurora|3|ESMERALDA|15|plasma|45FFC8,7C5CFF,071F2B,C8FFF0
+escena|plasma_galaxia|Núcleo de plasma · Galaxia|3|DIAMANTE|12|plasma|7B5CFF,FF7AE0,0D0A2B,54D6FF
+escena|plasma_sakura|Núcleo de plasma · Sakura|4|DIAMANTE|20|plasma|FFB7D5,FF6FA8,2B1020,FFF3F8
+escena|plasma_zafiro|Núcleo de plasma · Zafiro|4|NETHERITA|15|plasma|4D7CFF,1230B8,060E33,BBD0FF
+placa|degradado_bosque|Placa lisa · Bosque|0|CARBON|26|degradado|2ECC71,0B6B3A,08281A,B9F6A5
+placa|degradado_menta|Placa lisa · Menta|0|HIERRO|9|degradado|5EE6B5,1B9C85,0B2A26,E0FFF4
+placa|degradado_atardecer|Placa lisa · Atardecer|0|CARBON|26|degradado|FFB24B,FF5E62,2E1230,FFE3A8
+placa|degradado_limon|Placa lisa · Limón|0|HIERRO|9|degradado|E6FF4B,7BC10C,1B2A08,FBFFD0
+placa|degradado_aurora|Placa lisa · Aurora|1|HIERRO|14|degradado|45FFC8,7C5CFF,071F2B,C8FFF0
+placa|degradado_galaxia|Placa lisa · Galaxia|1|ORO|9|degradado|7B5CFF,FF7AE0,0D0A2B,54D6FF
+placa|degradado_sakura|Placa lisa · Sakura|1|HIERRO|14|degradado|FFB7D5,FF6FA8,2B1020,FFF3F8
+placa|degradado_zafiro|Placa lisa · Zafiro|1|ORO|9|degradado|4D7CFF,1230B8,060E33,BBD0FF
+placa|diagonal_fresa|Placa de carrera · Fresa|0|HIERRO|9|diagonal|FF6B8B,C2185B,33101C,FFD6DF
+placa|diagonal_cielo|Placa de carrera · Cielo|0|CARBON|26|diagonal|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+placa|diagonal_grafito|Placa de carrera · Grafito|0|HIERRO|9|diagonal|AEB8C4,4A5560,12161B,FFFFFF
+placa|diagonal_neon|Placa de carrera · Neón|1|HIERRO|14|diagonal|FF2BD6,24F0FF,160A2B,FFFFFF
+placa|diagonal_hielo|Placa de carrera · Hielo|1|ORO|9|diagonal|A8E9FF,4FA3E0,0A2233,FFFFFF
+placa|diagonal_oro|Placa de carrera · Oro|1|HIERRO|14|diagonal|FFD24A,B8860B,241A05,FFF6CF
+placa|diagonal_prisma|Placa de carrera · Prisma|2|ESMERALDA|9|diagonal|FF9BE8,9BE8FF,1A1535,FFF7B0
+placa|diagonal_supernova|Placa de carrera · Supernova|2|ORO|15|diagonal|FFF27A,FF3D7F,1A0833,7CF0FF
+placa|puntos_bosque|Placa de puntos · Bosque|0|CARBON|26|puntos|2ECC71,0B6B3A,08281A,B9F6A5
+placa|puntos_menta|Placa de puntos · Menta|0|HIERRO|9|puntos|5EE6B5,1B9C85,0B2A26,E0FFF4
+placa|puntos_atardecer|Placa de puntos · Atardecer|0|CARBON|26|puntos|FFB24B,FF5E62,2E1230,FFE3A8
+placa|puntos_limon|Placa de puntos · Limón|0|HIERRO|9|puntos|E6FF4B,7BC10C,1B2A08,FBFFD0
+placa|puntos_lava|Placa de puntos · Lava|1|HIERRO|14|puntos|FF3D00,FFC400,260804,FFE9A0
+placa|puntos_toxico|Placa de puntos · Tóxico|1|ORO|9|puntos|A6FF00,00C853,0C1F06,EAFF9E
+placa|puntos_amatista|Placa de puntos · Amatista|1|HIERRO|14|puntos|C77DFF,7B2CBF,1B0A2E,F1DBFF
+placa|puntos_eclipse|Placa de puntos · Eclipse|2|ESMERALDA|9|puntos|FF7A18,AF002D,0A0508,FFD9A0
+placa|ondas_oceano|Placa de olas · Océano|1|HIERRO|14|ondas|00A8C6,0A3D91,071A33,7CF5FF
+placa|ondas_lavanda|Placa de olas · Lavanda|1|ORO|9|ondas|B79CFF,7E5BEF,1D1538,F1E9FF
+placa|ondas_cielo|Placa de olas · Cielo|1|HIERRO|14|ondas|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+placa|ondas_grafito|Placa de olas · Grafito|1|ORO|9|ondas|AEB8C4,4A5560,12161B,FFFFFF
+placa|ondas_neon|Placa de olas · Neón|1|HIERRO|14|ondas|FF2BD6,24F0FF,160A2B,FFFFFF
+placa|ondas_hielo|Placa de olas · Hielo|1|ORO|9|ondas|A8E9FF,4FA3E0,0A2233,FFFFFF
+placa|ondas_zafiro|Placa de olas · Zafiro|2|ORO|15|ondas|4D7CFF,1230B8,060E33,BBD0FF
+placa|ondas_holograma|Placa de olas · Holograma|2|ESMERALDA|9|ondas|8FFFE0,C49BFF,101830,FFFFFF
+placa|brillo_fresa|Placa pulida · Fresa|1|HIERRO|14|brillo|FF6B8B,C2185B,33101C,FFD6DF
+placa|brillo_arena|Placa pulida · Arena|1|ORO|9|brillo|E9C46A,B08968,2B2116,FFF1D0
+placa|brillo_cereza|Placa pulida · Cereza|2|ORO|15|brillo|E0224E,7A0C2E,25060F,FF9DB2
+placa|brillo_durazno|Placa pulida · Durazno|2|ESMERALDA|9|brillo|FFAD85,F2709C,33161D,FFE7DA
+placa|brillo_lava|Placa pulida · Lava|2|ORO|15|brillo|FF3D00,FFC400,260804,FFE9A0
+placa|brillo_toxico|Placa pulida · Tóxico|2|ESMERALDA|9|brillo|A6FF00,00C853,0C1F06,EAFF9E
+placa|brillo_amatista|Placa pulida · Amatista|2|ORO|15|brillo|C77DFF,7B2CBF,1B0A2E,F1DBFF
+placa|brillo_eclipse|Placa pulida · Eclipse|3|DIAMANTE|12|brillo|FF7A18,AF002D,0A0508,FFD9A0
+placa|circuito_oceano|Placa madre · Océano|1|HIERRO|14|circuito|00A8C6,0A3D91,071A33,7CF5FF
+placa|circuito_lavanda|Placa madre · Lavanda|1|ORO|9|circuito|B79CFF,7E5BEF,1D1538,F1E9FF
+placa|circuito_limon|Placa madre · Limón|2|ORO|15|circuito|E6FF4B,7BC10C,1B2A08,FBFFD0
+placa|circuito_aurora|Placa madre · Aurora|2|ESMERALDA|9|circuito|45FFC8,7C5CFF,071F2B,C8FFF0
+placa|circuito_galaxia|Placa madre · Galaxia|2|ORO|15|circuito|7B5CFF,FF7AE0,0D0A2B,54D6FF
+placa|circuito_sakura|Placa madre · Sakura|2|ESMERALDA|9|circuito|FFB7D5,FF6FA8,2B1020,FFF3F8
+placa|circuito_zafiro|Placa madre · Zafiro|2|ORO|15|circuito|4D7CFF,1230B8,060E33,BBD0FF
+placa|circuito_holograma|Placa madre · Holograma|3|DIAMANTE|12|circuito|8FFFE0,C49BFF,101830,FFFFFF
+placa|estrellas_fresa|Placa estelar · Fresa|2|ORO|15|estrellas|FF6B8B,C2185B,33101C,FFD6DF
+placa|estrellas_arena|Placa estelar · Arena|2|ESMERALDA|9|estrellas|E9C46A,B08968,2B2116,FFF1D0
+placa|estrellas_cereza|Placa estelar · Cereza|2|ORO|15|estrellas|E0224E,7A0C2E,25060F,FF9DB2
+placa|estrellas_durazno|Placa estelar · Durazno|2|ESMERALDA|9|estrellas|FFAD85,F2709C,33161D,FFE7DA
+placa|estrellas_hielo|Placa estelar · Hielo|3|ESMERALDA|15|estrellas|A8E9FF,4FA3E0,0A2233,FFFFFF
+placa|estrellas_oro|Placa estelar · Oro|3|DIAMANTE|12|estrellas|FFD24A,B8860B,241A05,FFF6CF
+placa|estrellas_prisma|Placa estelar · Prisma|3|ESMERALDA|15|estrellas|FF9BE8,9BE8FF,1A1535,FFF7B0
+placa|estrellas_supernova|Placa estelar · Supernova|3|DIAMANTE|12|estrellas|FFF27A,FF3D7F,1A0833,7CF0FF
+placa|llamas_bosque|Placa ardiente · Bosque|2|ESMERALDA|9|llamas|2ECC71,0B6B3A,08281A,B9F6A5
+placa|llamas_menta|Placa ardiente · Menta|2|ORO|15|llamas|5EE6B5,1B9C85,0B2A26,E0FFF4
+placa|llamas_atardecer|Placa ardiente · Atardecer|3|DIAMANTE|12|llamas|FFB24B,FF5E62,2E1230,FFE3A8
+placa|llamas_limon|Placa ardiente · Limón|3|ESMERALDA|15|llamas|E6FF4B,7BC10C,1B2A08,FBFFD0
+placa|llamas_aurora|Placa ardiente · Aurora|3|DIAMANTE|12|llamas|45FFC8,7C5CFF,071F2B,C8FFF0
+placa|llamas_galaxia|Placa ardiente · Galaxia|3|ESMERALDA|15|llamas|7B5CFF,FF7AE0,0D0A2B,54D6FF
+placa|llamas_sakura|Placa ardiente · Sakura|4|NETHERITA|15|llamas|FFB7D5,FF6FA8,2B1020,FFF3F8
+placa|llamas_eclipse|Placa ardiente · Eclipse|4|DIAMANTE|20|llamas|FF7A18,AF002D,0A0508,FFD9A0
+nombre|degradado_bosque|Nombre en dos tonos · Bosque|0|CARBON|26|degradado|2ECC71,0B6B3A,08281A,B9F6A5
+nombre|degradado_oceano|Nombre en dos tonos · Océano|0|HIERRO|9|degradado|00A8C6,0A3D91,071A33,7CF5FF
+nombre|degradado_menta|Nombre en dos tonos · Menta|0|HIERRO|9|degradado|5EE6B5,1B9C85,0B2A26,E0FFF4
+nombre|degradado_lavanda|Nombre en dos tonos · Lavanda|0|CARBON|26|degradado|B79CFF,7E5BEF,1D1538,F1E9FF
+nombre|degradado_atardecer|Nombre en dos tonos · Atardecer|0|CARBON|26|degradado|FFB24B,FF5E62,2E1230,FFE3A8
+nombre|degradado_cielo|Nombre en dos tonos · Cielo|0|HIERRO|9|degradado|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+nombre|degradado_limon|Nombre en dos tonos · Limón|0|HIERRO|9|degradado|E6FF4B,7BC10C,1B2A08,FBFFD0
+nombre|degradado_aurora|Nombre en dos tonos · Aurora|1|HIERRO|14|degradado|45FFC8,7C5CFF,071F2B,C8FFF0
+nombre|degradado_galaxia|Nombre en dos tonos · Galaxia|1|ORO|9|degradado|7B5CFF,FF7AE0,0D0A2B,54D6FF
+nombre|degradado_sakura|Nombre en dos tonos · Sakura|1|HIERRO|14|degradado|FFB7D5,FF6FA8,2B1020,FFF3F8
+nombre|degradado_zafiro|Nombre en dos tonos · Zafiro|1|ORO|9|degradado|4D7CFF,1230B8,060E33,BBD0FF
+nombre|degradado_holograma|Nombre en dos tonos · Holograma|2|ORO|15|degradado|8FFFE0,C49BFF,101830,FFFFFF
+nombre|brillo_fresa|Nombre con brillo · Fresa|1|ORO|9|brillo|FF6B8B,C2185B,33101C,FFD6DF
+nombre|brillo_arena|Nombre con brillo · Arena|1|HIERRO|14|brillo|E9C46A,B08968,2B2116,FFF1D0
+nombre|brillo_cielo|Nombre con brillo · Cielo|1|HIERRO|14|brillo|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+nombre|brillo_cereza|Nombre con brillo · Cereza|1|ORO|9|brillo|E0224E,7A0C2E,25060F,FF9DB2
+nombre|brillo_grafito|Nombre con brillo · Grafito|1|ORO|9|brillo|AEB8C4,4A5560,12161B,FFFFFF
+nombre|brillo_durazno|Nombre con brillo · Durazno|1|HIERRO|14|brillo|FFAD85,F2709C,33161D,FFE7DA
+nombre|brillo_neon|Nombre con brillo · Neón|1|HIERRO|14|brillo|FF2BD6,24F0FF,160A2B,FFFFFF
+nombre|brillo_lava|Nombre con brillo · Lava|1|ORO|9|brillo|FF3D00,FFC400,260804,FFE9A0
+nombre|brillo_hielo|Nombre con brillo · Hielo|1|ORO|9|brillo|A8E9FF,4FA3E0,0A2233,FFFFFF
+nombre|brillo_oro|Nombre con brillo · Oro|2|ORO|15|brillo|FFD24A,B8860B,241A05,FFF6CF
+nombre|brillo_prisma|Nombre con brillo · Prisma|2|ESMERALDA|9|brillo|FF9BE8,9BE8FF,1A1535,FFF7B0
+nombre|brillo_supernova|Nombre con brillo · Supernova|2|ORO|15|brillo|FFF27A,FF3D7F,1A0833,7CF0FF
+nombre|neon_bosque|Nombre de neón · Bosque|1|HIERRO|14|neon|2ECC71,0B6B3A,08281A,B9F6A5
+nombre|neon_menta|Nombre de neón · Menta|1|ORO|9|neon|5EE6B5,1B9C85,0B2A26,E0FFF4
+nombre|neon_atardecer|Nombre de neón · Atardecer|2|ORO|15|neon|FFB24B,FF5E62,2E1230,FFE3A8
+nombre|neon_limon|Nombre de neón · Limón|2|ESMERALDA|9|neon|E6FF4B,7BC10C,1B2A08,FBFFD0
+nombre|neon_aurora|Nombre de neón · Aurora|2|ORO|15|neon|45FFC8,7C5CFF,071F2B,C8FFF0
+nombre|neon_lava|Nombre de neón · Lava|2|ORO|15|neon|FF3D00,FFC400,260804,FFE9A0
+nombre|neon_galaxia|Nombre de neón · Galaxia|2|ESMERALDA|9|neon|7B5CFF,FF7AE0,0D0A2B,54D6FF
+nombre|neon_toxico|Nombre de neón · Tóxico|2|ESMERALDA|9|neon|A6FF00,00C853,0C1F06,EAFF9E
+nombre|neon_sakura|Nombre de neón · Sakura|2|ORO|15|neon|FFB7D5,FF6FA8,2B1020,FFF3F8
+nombre|neon_amatista|Nombre de neón · Amatista|2|ORO|15|neon|C77DFF,7B2CBF,1B0A2E,F1DBFF
+nombre|neon_zafiro|Nombre de neón · Zafiro|2|ESMERALDA|9|neon|4D7CFF,1230B8,060E33,BBD0FF
+nombre|neon_eclipse|Nombre de neón · Eclipse|3|DIAMANTE|12|neon|FF7A18,AF002D,0A0508,FFD9A0
+nombre|pulso_oceano|Nombre vivo · Océano|2|ORO|15|pulso|00A8C6,0A3D91,071A33,7CF5FF
+nombre|pulso_fresa|Nombre vivo · Fresa|2|ESMERALDA|9|pulso|FF6B8B,C2185B,33101C,FFD6DF
+nombre|pulso_lavanda|Nombre vivo · Lavanda|2|ESMERALDA|9|pulso|B79CFF,7E5BEF,1D1538,F1E9FF
+nombre|pulso_cielo|Nombre vivo · Cielo|2|ORO|15|pulso|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+nombre|pulso_grafito|Nombre vivo · Grafito|2|ESMERALDA|9|pulso|AEB8C4,4A5560,12161B,FFFFFF
+nombre|pulso_neon|Nombre vivo · Neón|3|ESMERALDA|15|pulso|FF2BD6,24F0FF,160A2B,FFFFFF
+nombre|pulso_hielo|Nombre vivo · Hielo|3|DIAMANTE|12|pulso|A8E9FF,4FA3E0,0A2233,FFFFFF
+nombre|pulso_oro|Nombre vivo · Oro|3|ESMERALDA|15|pulso|FFD24A,B8860B,241A05,FFF6CF
+nombre|pulso_zafiro|Nombre vivo · Zafiro|3|ESMERALDA|15|pulso|4D7CFF,1230B8,060E33,BBD0FF
+nombre|pulso_prisma|Nombre vivo · Prisma|3|DIAMANTE|12|pulso|FF9BE8,9BE8FF,1A1535,FFF7B0
+nombre|pulso_holograma|Nombre vivo · Holograma|3|DIAMANTE|12|pulso|8FFFE0,C49BFF,101830,FFFFFF
+nombre|pulso_supernova|Nombre vivo · Supernova|3|ESMERALDA|15|pulso|FFF27A,FF3D7F,1A0833,7CF0FF
+efecto|burbujas_bosque|Burbujas al aire · Bosque|0|CARBON|26|burbujas|2ECC71,0B6B3A,08281A,B9F6A5
+efecto|burbujas_menta|Burbujas al aire · Menta|0|HIERRO|9|burbujas|5EE6B5,1B9C85,0B2A26,E0FFF4
+efecto|burbujas_atardecer|Burbujas al aire · Atardecer|0|CARBON|26|burbujas|FFB24B,FF5E62,2E1230,FFE3A8
+efecto|burbujas_limon|Burbujas al aire · Limón|0|HIERRO|9|burbujas|E6FF4B,7BC10C,1B2A08,FBFFD0
+efecto|hojas_cielo|Hojas al viento · Cielo|0|CARBON|26|hojas|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+efecto|hojas_grafito|Hojas al viento · Grafito|0|HIERRO|9|hojas|AEB8C4,4A5560,12161B,FFFFFF
+efecto|hojas_neon|Hojas al viento · Neón|1|HIERRO|14|hojas|FF2BD6,24F0FF,160A2B,FFFFFF
+efecto|hojas_hielo|Hojas al viento · Hielo|1|ORO|9|hojas|A8E9FF,4FA3E0,0A2233,FFFFFF
+efecto|nieve_lava|Nevada · Lava|1|HIERRO|14|nieve|FF3D00,FFC400,260804,FFE9A0
+efecto|nieve_toxico|Nevada · Tóxico|1|ORO|9|nieve|A6FF00,00C853,0C1F06,EAFF9E
+efecto|nieve_amatista|Nevada · Amatista|1|HIERRO|14|nieve|C77DFF,7B2CBF,1B0A2E,F1DBFF
+efecto|nieve_eclipse|Nevada · Eclipse|2|ESMERALDA|9|nieve|FF7A18,AF002D,0A0508,FFD9A0
+efecto|lluvia_oceano|Llovizna · Océano|0|CARBON|26|lluvia|00A8C6,0A3D91,071A33,7CF5FF
+efecto|lluvia_lavanda|Llovizna · Lavanda|0|HIERRO|9|lluvia|B79CFF,7E5BEF,1D1538,F1E9FF
+efecto|lluvia_zafiro|Llovizna · Zafiro|1|HIERRO|14|lluvia|4D7CFF,1230B8,060E33,BBD0FF
+efecto|lluvia_holograma|Llovizna · Holograma|2|ESMERALDA|9|lluvia|8FFFE0,C49BFF,101830,FFFFFF
+efecto|confeti_fresa|Confeti · Fresa|1|HIERRO|14|confeti|FF6B8B,C2185B,33101C,FFD6DF
+efecto|confeti_arena|Confeti · Arena|1|ORO|9|confeti|E9C46A,B08968,2B2116,FFF1D0
+efecto|confeti_cereza|Confeti · Cereza|1|HIERRO|14|confeti|E0224E,7A0C2E,25060F,FF9DB2
+efecto|confeti_durazno|Confeti · Durazno|1|ORO|9|confeti|FFAD85,F2709C,33161D,FFE7DA
+efecto|notas_limon|Notas musicales · Limón|1|HIERRO|14|notas|E6FF4B,7BC10C,1B2A08,FBFFD0
+efecto|notas_aurora|Notas musicales · Aurora|1|ORO|9|notas|45FFC8,7C5CFF,071F2B,C8FFF0
+efecto|notas_galaxia|Notas musicales · Galaxia|1|HIERRO|14|notas|7B5CFF,FF7AE0,0D0A2B,54D6FF
+efecto|notas_sakura|Notas musicales · Sakura|2|ESMERALDA|9|notas|FFB7D5,FF6FA8,2B1020,FFF3F8
+efecto|corazones_hielo|Corazones · Hielo|1|HIERRO|14|corazones|A8E9FF,4FA3E0,0A2233,FFFFFF
+efecto|corazones_oro|Corazones · Oro|2|ESMERALDA|9|corazones|FFD24A,B8860B,241A05,FFF6CF
+efecto|corazones_prisma|Corazones · Prisma|2|ORO|15|corazones|FF9BE8,9BE8FF,1A1535,FFF7B0
+efecto|corazones_supernova|Corazones · Supernova|2|ESMERALDA|9|corazones|FFF27A,FF3D7F,1A0833,7CF0FF
+efecto|petalos_bosque|Lluvia de pétalos · Bosque|1|ORO|9|petalos|2ECC71,0B6B3A,08281A,B9F6A5
+efecto|petalos_menta|Lluvia de pétalos · Menta|1|HIERRO|14|petalos|5EE6B5,1B9C85,0B2A26,E0FFF4
+efecto|petalos_atardecer|Lluvia de pétalos · Atardecer|1|ORO|9|petalos|FFB24B,FF5E62,2E1230,FFE3A8
+efecto|petalos_eclipse|Lluvia de pétalos · Eclipse|2|ORO|15|petalos|FF7A18,AF002D,0A0508,FFD9A0
+efecto|estrellas_lavanda|Estrellas · Lavanda|1|HIERRO|14|estrellas|B79CFF,7E5BEF,1D1538,F1E9FF
+efecto|estrellas_cielo|Estrellas · Cielo|2|ESMERALDA|9|estrellas|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+efecto|estrellas_grafito|Estrellas · Grafito|2|ORO|15|estrellas|AEB8C4,4A5560,12161B,FFFFFF
+efecto|estrellas_neon|Estrellas · Neón|2|ESMERALDA|9|estrellas|FF2BD6,24F0FF,160A2B,FFFFFF
+efecto|luciernagas_durazno|Luciérnagas · Durazno|2|ORO|15|luciernagas|FFAD85,F2709C,33161D,FFE7DA
+efecto|luciernagas_lava|Luciérnagas · Lava|2|ESMERALDA|9|luciernagas|FF3D00,FFC400,260804,FFE9A0
+efecto|luciernagas_toxico|Luciérnagas · Tóxico|2|ORO|15|luciernagas|A6FF00,00C853,0C1F06,EAFF9E
+efecto|luciernagas_amatista|Luciérnagas · Amatista|2|ESMERALDA|9|luciernagas|C77DFF,7B2CBF,1B0A2E,F1DBFF
+efecto|chispas_oceano|Chispas · Océano|1|ORO|9|chispas|00A8C6,0A3D91,071A33,7CF5FF
+efecto|chispas_sakura|Chispas · Sakura|2|ORO|15|chispas|FFB7D5,FF6FA8,2B1020,FFF3F8
+efecto|chispas_zafiro|Chispas · Zafiro|2|ESMERALDA|9|chispas|4D7CFF,1230B8,060E33,BBD0FF
+efecto|chispas_holograma|Chispas · Holograma|3|ESMERALDA|15|chispas|8FFFE0,C49BFF,101830,FFFFFF
+efecto|gemas_fresa|Lluvia de gemas · Fresa|2|ESMERALDA|9|gemas|FF6B8B,C2185B,33101C,FFD6DF
+efecto|gemas_arena|Lluvia de gemas · Arena|2|ORO|15|gemas|E9C46A,B08968,2B2116,FFF1D0
+efecto|gemas_cereza|Lluvia de gemas · Cereza|2|ESMERALDA|9|gemas|E0224E,7A0C2E,25060F,FF9DB2
+efecto|gemas_supernova|Lluvia de gemas · Supernova|3|ESMERALDA|15|gemas|FFF27A,FF3D7F,1A0833,7CF0FF
+efecto|cometas_atardecer|Cometas · Atardecer|2|ORO|15|cometas|FFB24B,FF5E62,2E1230,FFE3A8
+efecto|cometas_limon|Cometas · Limón|2|ESMERALDA|9|cometas|E6FF4B,7BC10C,1B2A08,FBFFD0
+efecto|cometas_aurora|Cometas · Aurora|3|ESMERALDA|15|cometas|45FFC8,7C5CFF,071F2B,C8FFF0
+efecto|cometas_galaxia|Cometas · Galaxia|3|DIAMANTE|12|cometas|7B5CFF,FF7AE0,0D0A2B,54D6FF
+efecto|rayos_neon|Tormenta · Neón|3|ESMERALDA|15|rayos|FF2BD6,24F0FF,160A2B,FFFFFF
+efecto|rayos_hielo|Tormenta · Hielo|3|DIAMANTE|12|rayos|A8E9FF,4FA3E0,0A2233,FFFFFF
+efecto|rayos_oro|Tormenta · Oro|4|DIAMANTE|20|rayos|FFD24A,B8860B,241A05,FFF6CF
+efecto|rayos_prisma|Tormenta · Prisma|4|NETHERITA|15|rayos|FF9BE8,9BE8FF,1A1535,FFF7B0
+fondo|20|Tarjeta · Bosque|0|CARBON|26|dia|2ECC71,0B6B3A,08281A,B9F6A5
+fondo|21|Tarjeta · Océano|0|HIERRO|9|dia|00A8C6,0A3D91,071A33,7CF5FF
+fondo|22|Tarjeta · Fresa|0|CARBON|26|dia|FF6B8B,C2185B,33101C,FFD6DF
+fondo|23|Tarjeta · Menta|0|HIERRO|9|dia|5EE6B5,1B9C85,0B2A26,E0FFF4
+fondo|24|Tarjeta · Lavanda|0|CARBON|26|dia|B79CFF,7E5BEF,1D1538,F1E9FF
+fondo|25|Tarjeta · Arena|0|HIERRO|9|dia|E9C46A,B08968,2B2116,FFF1D0
+fondo|26|Tarjeta · Atardecer|0|CARBON|26|dia|FFB24B,FF5E62,2E1230,FFE3A8
+fondo|27|Tarjeta · Cielo|0|HIERRO|9|dia|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+fondo|28|Tarjeta · Cereza|0|CARBON|26|dia|E0224E,7A0C2E,25060F,FF9DB2
+fondo|29|Tarjeta · Limón|0|HIERRO|9|dia|E6FF4B,7BC10C,1B2A08,FBFFD0
+fondo|30|Tarjeta · Grafito|0|CARBON|26|dia|AEB8C4,4A5560,12161B,FFFFFF
+fondo|31|Tarjeta · Durazno|0|HIERRO|9|dia|FFAD85,F2709C,33161D,FFE7DA
+fondo|32|Tarjeta · Aurora|1|HIERRO|14|dia|45FFC8,7C5CFF,071F2B,C8FFF0
+fondo|33|Tarjeta · Neón|1|ORO|9|dia|FF2BD6,24F0FF,160A2B,FFFFFF
+fondo|34|Tarjeta · Lava|1|HIERRO|14|dia|FF3D00,FFC400,260804,FFE9A0
+fondo|35|Tarjeta · Galaxia|1|ORO|9|dia|7B5CFF,FF7AE0,0D0A2B,54D6FF
+fondo|36|Tarjeta · Hielo|1|HIERRO|14|dia|A8E9FF,4FA3E0,0A2233,FFFFFF
+fondo|37|Tarjeta · Tóxico|1|ORO|9|dia|A6FF00,00C853,0C1F06,EAFF9E
+fondo|38|Tarjeta · Sakura|2|ORO|15|dia|FFB7D5,FF6FA8,2B1020,FFF3F8
+fondo|39|Tarjeta · Oro|2|ESMERALDA|9|dia|FFD24A,B8860B,241A05,FFF6CF
+fondo|40|Tarjeta · Amatista|2|ORO|15|dia|C77DFF,7B2CBF,1B0A2E,F1DBFF
+fondo|41|Tarjeta · Zafiro|2|ESMERALDA|9|dia|4D7CFF,1230B8,060E33,BBD0FF
+fondo|42|Tarjeta · Prisma|3|ESMERALDA|15|dia|FF9BE8,9BE8FF,1A1535,FFF7B0
+fondo|43|Tarjeta · Eclipse|3|DIAMANTE|12|dia|FF7A18,AF002D,0A0508,FFD9A0
+fondo|44|Tarjeta · Holograma|3|ESMERALDA|15|dia|8FFFE0,C49BFF,101830,FFFFFF
+fondo|45|Tarjeta · Supernova|3|DIAMANTE|12|dia|FFF27A,FF3D7F,1A0833,7CF0FF
+fondo|46|Tarjeta de noche · Bosque|0|HIERRO|9|noche|2ECC71,0B6B3A,08281A,B9F6A5
+fondo|47|Tarjeta de noche · Océano|0|CARBON|26|noche|00A8C6,0A3D91,071A33,7CF5FF
+fondo|48|Tarjeta de noche · Fresa|0|HIERRO|9|noche|FF6B8B,C2185B,33101C,FFD6DF
+fondo|49|Tarjeta de noche · Menta|0|CARBON|26|noche|5EE6B5,1B9C85,0B2A26,E0FFF4
+fondo|50|Tarjeta de noche · Lavanda|0|HIERRO|9|noche|B79CFF,7E5BEF,1D1538,F1E9FF
+fondo|51|Tarjeta de noche · Arena|0|CARBON|26|noche|E9C46A,B08968,2B2116,FFF1D0
+fondo|52|Tarjeta de noche · Atardecer|0|HIERRO|9|noche|FFB24B,FF5E62,2E1230,FFE3A8
+fondo|53|Tarjeta de noche · Cielo|0|CARBON|26|noche|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+fondo|54|Tarjeta de noche · Cereza|0|HIERRO|9|noche|E0224E,7A0C2E,25060F,FF9DB2
+fondo|55|Tarjeta de noche · Limón|0|CARBON|26|noche|E6FF4B,7BC10C,1B2A08,FBFFD0
+fondo|56|Tarjeta de noche · Grafito|0|HIERRO|9|noche|AEB8C4,4A5560,12161B,FFFFFF
+fondo|57|Tarjeta de noche · Durazno|0|CARBON|26|noche|FFAD85,F2709C,33161D,FFE7DA
+fondo|58|Tarjeta de noche · Aurora|1|ORO|9|noche|45FFC8,7C5CFF,071F2B,C8FFF0
+fondo|59|Tarjeta de noche · Neón|1|HIERRO|14|noche|FF2BD6,24F0FF,160A2B,FFFFFF
+fondo|60|Tarjeta de noche · Lava|1|ORO|9|noche|FF3D00,FFC400,260804,FFE9A0
+fondo|61|Tarjeta de noche · Galaxia|1|HIERRO|14|noche|7B5CFF,FF7AE0,0D0A2B,54D6FF
+fondo|62|Tarjeta de noche · Hielo|1|ORO|9|noche|A8E9FF,4FA3E0,0A2233,FFFFFF
+fondo|63|Tarjeta de noche · Tóxico|1|HIERRO|14|noche|A6FF00,00C853,0C1F06,EAFF9E
+fondo|64|Tarjeta de noche · Sakura|2|ESMERALDA|9|noche|FFB7D5,FF6FA8,2B1020,FFF3F8
+fondo|65|Tarjeta de noche · Oro|2|ORO|15|noche|FFD24A,B8860B,241A05,FFF6CF
+fondo|66|Tarjeta de noche · Amatista|2|ESMERALDA|9|noche|C77DFF,7B2CBF,1B0A2E,F1DBFF
+fondo|67|Tarjeta de noche · Zafiro|2|ORO|15|noche|4D7CFF,1230B8,060E33,BBD0FF
+fondo|68|Tarjeta de noche · Prisma|3|DIAMANTE|12|noche|FF9BE8,9BE8FF,1A1535,FFF7B0
+fondo|69|Tarjeta de noche · Eclipse|3|ESMERALDA|15|noche|FF7A18,AF002D,0A0508,FFD9A0
+fondo|70|Tarjeta de noche · Holograma|3|DIAMANTE|12|noche|8FFFE0,C49BFF,101830,FFFFFF
+fondo|71|Tarjeta de noche · Supernova|3|ESMERALDA|15|noche|FFF27A,FF3D7F,1A0833,7CF0FF
+tema|noche_bosque|Noche · Bosque|0|CARBON|26|noche|2ECC71,0B6B3A,08281A,B9F6A5
+tema|noche_oceano|Noche · Océano|0|HIERRO|9|noche|00A8C6,0A3D91,071A33,7CF5FF
+tema|noche_fresa|Noche · Fresa|0|CARBON|26|noche|FF6B8B,C2185B,33101C,FFD6DF
+tema|noche_menta|Noche · Menta|0|HIERRO|9|noche|5EE6B5,1B9C85,0B2A26,E0FFF4
+tema|noche_lavanda|Noche · Lavanda|0|CARBON|26|noche|B79CFF,7E5BEF,1D1538,F1E9FF
+tema|noche_arena|Noche · Arena|0|HIERRO|9|noche|E9C46A,B08968,2B2116,FFF1D0
+tema|noche_atardecer|Noche · Atardecer|1|HIERRO|14|noche|FFB24B,FF5E62,2E1230,FFE3A8
+tema|noche_cielo|Noche · Cielo|1|ORO|9|noche|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+tema|noche_cereza|Noche · Cereza|1|HIERRO|14|noche|E0224E,7A0C2E,25060F,FF9DB2
+tema|noche_limon|Noche · Limón|1|ORO|9|noche|E6FF4B,7BC10C,1B2A08,FBFFD0
+tema|noche_grafito|Noche · Grafito|1|HIERRO|14|noche|AEB8C4,4A5560,12161B,FFFFFF
+tema|noche_durazno|Noche · Durazno|1|ORO|9|noche|FFAD85,F2709C,33161D,FFE7DA
+tema|noche_aurora|Noche · Aurora|2|ORO|15|noche|45FFC8,7C5CFF,071F2B,C8FFF0
+tema|noche_neon|Noche · Neón|2|ESMERALDA|9|noche|FF2BD6,24F0FF,160A2B,FFFFFF
+tema|noche_lava|Noche · Lava|2|ORO|15|noche|FF3D00,FFC400,260804,FFE9A0
+tema|noche_galaxia|Noche · Galaxia|2|ESMERALDA|9|noche|7B5CFF,FF7AE0,0D0A2B,54D6FF
+tema|noche_hielo|Noche · Hielo|2|ORO|15|noche|A8E9FF,4FA3E0,0A2233,FFFFFF
+tema|noche_toxico|Noche · Tóxico|2|ESMERALDA|9|noche|A6FF00,00C853,0C1F06,EAFF9E
+tema|noche_sakura|Noche · Sakura|3|ESMERALDA|15|noche|FFB7D5,FF6FA8,2B1020,FFF3F8
+tema|noche_oro|Noche · Oro|3|DIAMANTE|12|noche|FFD24A,B8860B,241A05,FFF6CF
+tema|noche_amatista|Noche · Amatista|3|ESMERALDA|15|noche|C77DFF,7B2CBF,1B0A2E,F1DBFF
+tema|noche_zafiro|Noche · Zafiro|3|DIAMANTE|12|noche|4D7CFF,1230B8,060E33,BBD0FF
+tema|noche_prisma|Noche · Prisma|4|DIAMANTE|20|noche|FF9BE8,9BE8FF,1A1535,FFF7B0
+tema|noche_eclipse|Noche · Eclipse|4|NETHERITA|15|noche|FF7A18,AF002D,0A0508,FFD9A0
+tema|noche_holograma|Noche · Holograma|4|DIAMANTE|20|noche|8FFFE0,C49BFF,101830,FFFFFF
+tema|noche_supernova|Noche · Supernova|4|NETHERITA|15|noche|FFF27A,FF3D7F,1A0833,7CF0FF
+tema|dia_bosque|Día · Bosque|0|CARBON|26|dia|2ECC71,0B6B3A,08281A,B9F6A5
+tema|dia_oceano|Día · Océano|0|HIERRO|9|dia|00A8C6,0A3D91,071A33,7CF5FF
+tema|dia_fresa|Día · Fresa|0|CARBON|26|dia|FF6B8B,C2185B,33101C,FFD6DF
+tema|dia_menta|Día · Menta|0|HIERRO|9|dia|5EE6B5,1B9C85,0B2A26,E0FFF4
+tema|dia_lavanda|Día · Lavanda|0|CARBON|26|dia|B79CFF,7E5BEF,1D1538,F1E9FF
+tema|dia_arena|Día · Arena|0|HIERRO|9|dia|E9C46A,B08968,2B2116,FFF1D0
+tema|dia_atardecer|Día · Atardecer|1|HIERRO|14|dia|FFB24B,FF5E62,2E1230,FFE3A8
+tema|dia_cielo|Día · Cielo|1|ORO|9|dia|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+tema|dia_cereza|Día · Cereza|1|HIERRO|14|dia|E0224E,7A0C2E,25060F,FF9DB2
+tema|dia_limon|Día · Limón|1|ORO|9|dia|E6FF4B,7BC10C,1B2A08,FBFFD0
+tema|dia_grafito|Día · Grafito|1|HIERRO|14|dia|AEB8C4,4A5560,12161B,FFFFFF
+tema|dia_durazno|Día · Durazno|1|ORO|9|dia|FFAD85,F2709C,33161D,FFE7DA
+tema|dia_aurora|Día · Aurora|2|ORO|15|dia|45FFC8,7C5CFF,071F2B,C8FFF0
+tema|dia_neon|Día · Neón|2|ESMERALDA|9|dia|FF2BD6,24F0FF,160A2B,FFFFFF
+tema|dia_lava|Día · Lava|2|ORO|15|dia|FF3D00,FFC400,260804,FFE9A0
+tema|dia_galaxia|Día · Galaxia|2|ESMERALDA|9|dia|7B5CFF,FF7AE0,0D0A2B,54D6FF
+tema|dia_hielo|Día · Hielo|2|ORO|15|dia|A8E9FF,4FA3E0,0A2233,FFFFFF
+tema|dia_toxico|Día · Tóxico|2|ESMERALDA|9|dia|A6FF00,00C853,0C1F06,EAFF9E
+tema|dia_sakura|Día · Sakura|3|ESMERALDA|15|dia|FFB7D5,FF6FA8,2B1020,FFF3F8
+tema|dia_oro|Día · Oro|3|DIAMANTE|12|dia|FFD24A,B8860B,241A05,FFF6CF
+tema|dia_amatista|Día · Amatista|3|ESMERALDA|15|dia|C77DFF,7B2CBF,1B0A2E,F1DBFF
+tema|dia_zafiro|Día · Zafiro|3|DIAMANTE|12|dia|4D7CFF,1230B8,060E33,BBD0FF
+tema|dia_prisma|Día · Prisma|4|DIAMANTE|20|dia|FF9BE8,9BE8FF,1A1535,FFF7B0
+tema|dia_eclipse|Día · Eclipse|4|NETHERITA|15|dia|FF7A18,AF002D,0A0508,FFD9A0
+tema|dia_holograma|Día · Holograma|4|DIAMANTE|20|dia|8FFFE0,C49BFF,101830,FFFFFF
+tema|dia_supernova|Día · Supernova|4|NETHERITA|15|dia|FFF27A,FF3D7F,1A0833,7CF0FF
+cuerpo|bosque|Cuerpo · Bosque|0|HIERRO|9|cuerpo|2ECC71,0B6B3A,08281A,B9F6A5
+cuerpo|oceano|Cuerpo · Océano|0|CARBON|26|cuerpo|00A8C6,0A3D91,071A33,7CF5FF
+cuerpo|fresa|Cuerpo · Fresa|0|HIERRO|9|cuerpo|FF6B8B,C2185B,33101C,FFD6DF
+cuerpo|menta|Cuerpo · Menta|0|CARBON|26|cuerpo|5EE6B5,1B9C85,0B2A26,E0FFF4
+cuerpo|lavanda|Cuerpo · Lavanda|0|HIERRO|9|cuerpo|B79CFF,7E5BEF,1D1538,F1E9FF
+cuerpo|arena|Cuerpo · Arena|0|CARBON|26|cuerpo|E9C46A,B08968,2B2116,FFF1D0
+cuerpo|atardecer|Cuerpo · Atardecer|1|ORO|9|cuerpo|FFB24B,FF5E62,2E1230,FFE3A8
+cuerpo|cielo|Cuerpo · Cielo|1|HIERRO|14|cuerpo|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+cuerpo|cereza|Cuerpo · Cereza|1|ORO|9|cuerpo|E0224E,7A0C2E,25060F,FF9DB2
+cuerpo|limon|Cuerpo · Limón|1|HIERRO|14|cuerpo|E6FF4B,7BC10C,1B2A08,FBFFD0
+cuerpo|grafito|Cuerpo · Grafito|1|ORO|9|cuerpo|AEB8C4,4A5560,12161B,FFFFFF
+cuerpo|durazno|Cuerpo · Durazno|1|HIERRO|14|cuerpo|FFAD85,F2709C,33161D,FFE7DA
+cuerpo|aurora|Cuerpo · Aurora|2|ESMERALDA|9|cuerpo|45FFC8,7C5CFF,071F2B,C8FFF0
+cuerpo|neon|Cuerpo · Neón|2|ORO|15|cuerpo|FF2BD6,24F0FF,160A2B,FFFFFF
+cuerpo|lava|Cuerpo · Lava|2|ESMERALDA|9|cuerpo|FF3D00,FFC400,260804,FFE9A0
+cuerpo|galaxia|Cuerpo · Galaxia|2|ORO|15|cuerpo|7B5CFF,FF7AE0,0D0A2B,54D6FF
+cuerpo|hielo|Cuerpo · Hielo|2|ESMERALDA|9|cuerpo|A8E9FF,4FA3E0,0A2233,FFFFFF
+cuerpo|toxico|Cuerpo · Tóxico|2|ORO|15|cuerpo|A6FF00,00C853,0C1F06,EAFF9E
+cuerpo|sakura|Cuerpo · Sakura|3|DIAMANTE|12|cuerpo|FFB7D5,FF6FA8,2B1020,FFF3F8
+cuerpo|oro|Cuerpo · Oro|3|ESMERALDA|15|cuerpo|FFD24A,B8860B,241A05,FFF6CF
+cuerpo|amatista|Cuerpo · Amatista|3|DIAMANTE|12|cuerpo|C77DFF,7B2CBF,1B0A2E,F1DBFF
+cuerpo|zafiro|Cuerpo · Zafiro|3|ESMERALDA|15|cuerpo|4D7CFF,1230B8,060E33,BBD0FF
+cuerpo|prisma|Cuerpo · Prisma|4|NETHERITA|15|cuerpo|FF9BE8,9BE8FF,1A1535,FFF7B0
+cuerpo|eclipse|Cuerpo · Eclipse|4|DIAMANTE|20|cuerpo|FF7A18,AF002D,0A0508,FFD9A0
+cuerpo|holograma|Cuerpo · Holograma|4|NETHERITA|15|cuerpo|8FFFE0,C49BFF,101830,FFFFFF
+cuerpo|supernova|Cuerpo · Supernova|4|DIAMANTE|20|cuerpo|FFF27A,FF3D7F,1A0833,7CF0FF
+titulo|tranqui|A mi ritmo|0|CARBON|26|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|curioso|Siempre con curiosidad|0|HIERRO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|cafe|Primero café|0|CARBON|26|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|lunes|Sobrevive a los lunes|0|HIERRO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|siesta|Experto en siestas|0|CARBON|26|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|playlist|Tengo una playlist para eso|0|HIERRO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|agua|Ya tomé agua|0|CARBON|26|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|paso|Paso a paso|0|HIERRO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|casero|Comida casera|0|CARBON|26|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|estira|Hoy sí estiré|0|HIERRO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|madruga5|Club de las 5 a. m.|0|CARBON|26|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|orden|Todo en su sitio|0|HIERRO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|uno_mas|Una serie más|0|CARBON|26|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|repite|Canción en bucle|0|HIERRO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|zen2|Respira hondo|0|CARBON|26|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|sonrie|Buena vibra|0|HIERRO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|hierro2|Corazón de hierro|1|HIERRO|14|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|melodia|Vive con banda sonora|1|ORO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|chef2|Mano en la cocina|1|HIERRO|14|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|foco2|Modo concentración|1|ORO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|sueno8|Ocho horas exactas|1|HIERRO|14|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|racha|No rompe la racha|1|ORO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|pierna|No se salta pierna|1|HIERRO|14|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|proteina|Proteína primero|1|ORO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|disciplina|Disciplina pura|1|HIERRO|14|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|silencio|Teléfono en silencio|1|ORO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|ruta|Camino propio|1|HIERRO|14|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|vinilo|Alma de vinilo|1|ORO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|noche2|Turno de noche|1|HIERRO|14|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|sol|Amigos del sol|1|ORO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|meta|Meta a la vista|1|HIERRO|14|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|constancia|Constancia gana|1|ORO|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|bestia|Modo bestia|2|ORO|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|acero|Voluntad de acero|2|ESMERALDA|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|maestria|Camino a la maestría|2|ORO|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|dj|DJ del grupo|2|ESMERALDA|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|gravedad|Contra la gravedad|2|ORO|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|calist|Barra y suelo|2|ESMERALDA|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|fuerza|Fuerza tranquila|2|ORO|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|lucido|Sueños lúcidos|2|ESMERALDA|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|ritmo|El ritmo manda|2|ORO|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|alfa|Cabeza fría|2|ESMERALDA|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|volcan|Volcán dormido|2|ORO|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|tormenta2|Ojo de la tormenta|2|ESMERALDA|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|norte|Siempre al norte|2|ORO|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|hilo|Hila días perfectos|2|ESMERALDA|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|eco|Deja eco|2|ORO|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|reloj|Puntual como reloj|2|ESMERALDA|9|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|dragon|Domador de dragones|3|ESMERALDA|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|samurai|Vía del samurái|3|DIAMANTE|12|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|nebula|Hecho de nebulosas|3|ESMERALDA|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|tita2|Hombros de titán|3|DIAMANTE|12|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|oraculo|Oráculo|3|ESMERALDA|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|leyenda2|Leyenda del barrio|3|DIAMANTE|12|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|campeon|Mentalidad campeona|3|ESMERALDA|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|sinfonia|Sinfonía completa|3|DIAMANTE|12|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|abismo|Miró al abismo|3|ESMERALDA|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|halcon|Vista de halcón|3|DIAMANTE|12|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|cien|Cien días|3|ESMERALDA|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|reino|Reino propio|3|DIAMANTE|12|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|infinito|Infinito|4|DIAMANTE|20|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|inmortal|Inmortal|4|NETHERITA|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|universo|Universo aparte|4|DIAMANTE|20|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|mito|Mito viviente|4|NETHERITA|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|singular|Singularidad|4|DIAMANTE|20|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|apex|Cima absoluta|4|NETHERITA|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|omega|Omega|4|DIAMANTE|20|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|astral|Forma astral|4|NETHERITA|15|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+tema|mz_grafito_neon|Asfalto neón|2|ORO|15|noche|FF2BD6,AEB8C4,12161B,FFFFFF
+tema|mzd_grafito_neon|Asfalto neón de día|2|ESMERALDA|9|dia|24F0FF,AEB8C4,12161B,FFFFFF
+tema|mz_oceano_oro|Tesoro hundido|2|ESMERALDA|9|noche|FFD24A,00A8C6,071A33,FFF6CF
+tema|mzd_oceano_oro|Tesoro hundido de día|2|ORO|15|dia|B8860B,00A8C6,071A33,7CF5FF
+tema|mz_bosque_limon|Selva eléctrica|1|HIERRO|14|noche|E6FF4B,2ECC71,08281A,FBFFD0
+tema|mz_galaxia_sakura|Pétalo espacial|3|DIAMANTE|12|noche|FFB7D5,7B5CFF,0D0A2B,FFF3F8
+tema|mzd_galaxia_sakura|Pétalo espacial de día|3|ESMERALDA|15|dia|FF6FA8,7B5CFF,0D0A2B,54D6FF
+tema|mz_hielo_lava|Fuego y hielo|2|ORO|15|noche|FF3D00,A8E9FF,0A2233,FFE9A0
+tema|mzd_hielo_lava|Fuego y hielo de día|2|ESMERALDA|9|dia|FFC400,A8E9FF,0A2233,FFFFFF
+tema|mz_amatista_menta|Menta mística|2|ESMERALDA|9|noche|5EE6B5,C77DFF,1B0A2E,E0FFF4
+tema|mz_zafiro_durazno|Playa de noche|2|ORO|15|noche|FFAD85,4D7CFF,060E33,FFE7DA
+tema|mzd_zafiro_durazno|Playa de noche de día|2|ESMERALDA|9|dia|F2709C,4D7CFF,060E33,BBD0FF
+tema|mz_lava_cielo|Cielo ardiente|2|ESMERALDA|9|noche|6EC6FF,FF3D00,260804,FFFFFF
+tema|mzd_lava_cielo|Cielo ardiente de día|2|ORO|15|dia|3D8BFF,FF3D00,260804,FFE9A0
+tema|mz_cereza_oro|Gala roja|2|ORO|15|noche|FFD24A,E0224E,25060F,FFF6CF
+tema|mz_eclipse_hielo|Luna fría|3|DIAMANTE|12|noche|A8E9FF,FF7A18,0A0508,FFFFFF
+tema|mzd_eclipse_hielo|Luna fría de día|3|ESMERALDA|15|dia|4FA3E0,FF7A18,0A0508,FFD9A0
+tema|mz_supernova_limon|Estallido|3|ESMERALDA|15|noche|E6FF4B,FFF27A,1A0833,FBFFD0
+tema|mzd_supernova_limon|Estallido de día|3|DIAMANTE|12|dia|7BC10C,FFF27A,1A0833,7CF0FF
+tema|mz_aurora_fresa|Rosa boreal|1|ORO|9|noche|FF6B8B,45FFC8,071F2B,FFD6DF
+tema|mz_neon_toxico|Reactor|2|ORO|15|noche|A6FF00,FF2BD6,160A2B,EAFF9E
+tema|mzd_neon_toxico|Reactor de día|2|ESMERALDA|9|dia|00C853,FF2BD6,160A2B,FFFFFF
+tema|mz_arena_cereza|Desierto rojo|1|ORO|9|noche|E0224E,E9C46A,2B2116,FF9DB2
+tema|mzd_arena_cereza|Desierto rojo de día|1|HIERRO|14|dia|7A0C2E,E9C46A,2B2116,FFF1D0
+tema|mz_grafito_oro|Lujo discreto|2|ORO|15|noche|FFD24A,AEB8C4,12161B,FFF6CF
+tema|mz_oceano_fresa|Medusa|1|ORO|9|noche|FF6B8B,00A8C6,071A33,FFD6DF
+tema|mzd_oceano_fresa|Medusa de día|1|HIERRO|14|dia|C2185B,00A8C6,071A33,7CF5FF
+tema|mz_galaxia_aurora|Nebulosa verde|2|ORO|15|noche|45FFC8,7B5CFF,0D0A2B,C8FFF0
+tema|mzd_galaxia_aurora|Nebulosa verde de día|2|ESMERALDA|9|dia|7C5CFF,7B5CFF,0D0A2B,54D6FF
+tema|mz_lavanda_limon|Limonada violeta|1|ORO|9|noche|E6FF4B,B79CFF,1D1538,FBFFD0
+tema|mz_sakura_cielo|Primavera|2|ORO|15|noche|6EC6FF,FFB7D5,2B1020,FFFFFF
+tema|mzd_sakura_cielo|Primavera de día|2|ESMERALDA|9|dia|3D8BFF,FFB7D5,2B1020,FFF3F8
+tema|mz_toxico_amatista|Poción|3|DIAMANTE|12|noche|C77DFF,A6FF00,0C1F06,F1DBFF
+tema|mzd_toxico_amatista|Poción de día|3|ESMERALDA|15|dia|7B2CBF,A6FF00,0C1F06,EAFF9E
+tema|mz_zafiro_lava|Motor azul|3|ESMERALDA|15|noche|FF3D00,4D7CFF,060E33,FFE9A0
+tema|mz_hielo_sakura|Nieve rosa|3|DIAMANTE|12|noche|FFB7D5,A8E9FF,0A2233,FFF3F8
+tema|mzd_hielo_sakura|Nieve rosa de día|3|ESMERALDA|15|dia|FF6FA8,A8E9FF,0A2233,FFFFFF
+tema|mz_prisma_grafito|Cromo|3|ESMERALDA|15|noche|AEB8C4,FF9BE8,1A1535,FFFFFF
+tema|mzd_prisma_grafito|Cromo de día|3|DIAMANTE|12|dia|4A5560,FF9BE8,1A1535,FFF7B0
+tema|mz_holograma_neon|Interfaz futura|3|DIAMANTE|12|noche|FF2BD6,8FFFE0,101830,FFFFFF
+tema|mz_bosque_oro|Templo perdido|2|ORO|15|noche|FFD24A,2ECC71,08281A,FFF6CF
+tema|mzd_bosque_oro|Templo perdido de día|2|ESMERALDA|9|dia|B8860B,2ECC71,08281A,B9F6A5
+tema|mz_cereza_hielo|Rubí helado|2|ESMERALDA|9|noche|A8E9FF,E0224E,25060F,FFFFFF
+tema|mzd_cereza_hielo|Rubí helado de día|2|ORO|15|dia|4FA3E0,E0224E,25060F,FF9DB2
+tema|mz_oro_amatista|Realeza|3|ESMERALDA|15|noche|C77DFF,FFD24A,241A05,F1DBFF
+tema|mz_eclipse_aurora|Eclipse boreal|3|DIAMANTE|12|noche|45FFC8,FF7A18,0A0508,C8FFF0
+tema|mzd_eclipse_aurora|Eclipse boreal de día|3|ESMERALDA|15|dia|7C5CFF,FF7A18,0A0508,FFD9A0
+tema|mz_durazno_menta|Sorbete|1|HIERRO|14|noche|5EE6B5,FFAD85,33161D,E0FFF4
+tema|mzd_durazno_menta|Sorbete de día|1|ORO|9|dia|1B9C85,FFAD85,33161D,FFE7DA
+tema|mz_atardecer_zafiro|Hora azul|2|ESMERALDA|9|noche|4D7CFF,FFB24B,2E1230,BBD0FF
+repro|ecualizador_bosque|Ecualizador gigante · Bosque|1|HIERRO|14|ecualizador|2ECC71,0B6B3A,08281A,B9F6A5
+repro|ecualizador_cielo|Ecualizador gigante · Cielo|1|ORO|9|ecualizador|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+repro|ecualizador_lava|Ecualizador gigante · Lava|1|HIERRO|14|ecualizador|FF3D00,FFC400,260804,FFE9A0
+repro|ecualizador_zafiro|Ecualizador gigante · Zafiro|2|ESMERALDA|9|ecualizador|4D7CFF,1230B8,060E33,BBD0FF
+repro|plasma_bosque|Lámpara de lava · Bosque|1|ORO|9|plasma|2ECC71,0B6B3A,08281A,B9F6A5
+repro|plasma_arena|Lámpara de lava · Arena|1|HIERRO|14|plasma|E9C46A,B08968,2B2116,FFF1D0
+repro|plasma_aurora|Lámpara de lava · Aurora|2|ESMERALDA|9|plasma|45FFC8,7C5CFF,071F2B,C8FFF0
+repro|plasma_oro|Lámpara de lava · Oro|2|ORO|15|plasma|FFD24A,B8860B,241A05,FFF6CF
+repro|aurora_arena|Concierto bajo la aurora · Arena|1|ORO|9|aurora|E9C46A,B08968,2B2116,FFF1D0
+repro|aurora_grafito|Concierto bajo la aurora · Grafito|2|ORO|15|aurora|AEB8C4,4A5560,12161B,FFFFFF
+repro|aurora_toxico|Concierto bajo la aurora · Tóxico|2|ESMERALDA|9|aurora|A6FF00,00C853,0C1F06,EAFF9E
+repro|aurora_holograma|Concierto bajo la aurora · Holograma|3|ESMERALDA|15|aurora|8FFFE0,C49BFF,101830,FFFFFF
+repro|ciudad_menta|Azotea · Menta|1|HIERRO|14|ciudad|5EE6B5,1B9C85,0B2A26,E0FFF4
+repro|ciudad_grafito|Azotea · Grafito|1|ORO|9|ciudad|AEB8C4,4A5560,12161B,FFFFFF
+repro|ciudad_galaxia|Azotea · Galaxia|1|HIERRO|14|ciudad|7B5CFF,FF7AE0,0D0A2B,54D6FF
+repro|ciudad_prisma|Azotea · Prisma|2|ESMERALDA|9|ciudad|FF9BE8,9BE8FF,1A1535,FFF7B0
+repro|estrellas_oceano|Planetario · Océano|1|ORO|9|estrellas|00A8C6,0A3D91,071A33,7CF5FF
+repro|estrellas_cereza|Planetario · Cereza|1|HIERRO|14|estrellas|E0224E,7A0C2E,25060F,FF9DB2
+repro|estrellas_galaxia|Planetario · Galaxia|1|ORO|9|estrellas|7B5CFF,FF7AE0,0D0A2B,54D6FF
+repro|estrellas_amatista|Planetario · Amatista|2|ORO|15|estrellas|C77DFF,7B2CBF,1B0A2E,F1DBFF
+repro|rejilla_atardecer|Pista retro · Atardecer|1|ORO|9|rejilla|FFB24B,FF5E62,2E1230,FFE3A8
+repro|rejilla_neon|Pista retro · Neón|1|HIERRO|14|rejilla|FF2BD6,24F0FF,160A2B,FFFFFF
+repro|rejilla_amatista|Pista retro · Amatista|2|ESMERALDA|9|rejilla|C77DFF,7B2CBF,1B0A2E,F1DBFF
+repro|rejilla_supernova|Pista retro · Supernova|2|ORO|15|rejilla|FFF27A,FF3D7F,1A0833,7CF0FF
+repro|ondas_lavanda|Marea sonora · Lavanda|0|CARBON|26|ondas|B79CFF,7E5BEF,1D1538,F1E9FF
+repro|ondas_durazno|Marea sonora · Durazno|0|HIERRO|9|ondas|FFAD85,F2709C,33161D,FFE7DA
+repro|ondas_sakura|Marea sonora · Sakura|1|HIERRO|14|ondas|FFB7D5,FF6FA8,2B1020,FFF3F8
+repro|ondas_supernova|Marea sonora · Supernova|2|ESMERALDA|9|ondas|FFF27A,FF3D7F,1A0833,7CF0FF
+repro|burbujas_lavanda|Pecera · Lavanda|0|HIERRO|9|burbujas|B79CFF,7E5BEF,1D1538,F1E9FF
+repro|burbujas_limon|Pecera · Limón|0|CARBON|26|burbujas|E6FF4B,7BC10C,1B2A08,FBFFD0
+repro|burbujas_hielo|Pecera · Hielo|1|ORO|9|burbujas|A8E9FF,4FA3E0,0A2233,FFFFFF
+repro|burbujas_eclipse|Pecera · Eclipse|2|ORO|15|burbujas|FF7A18,AF002D,0A0508,FFD9A0
+repro|circulos_fresa|Altavoz · Fresa|0|CARBON|26|circulos|FF6B8B,C2185B,33101C,FFD6DF
+repro|circulos_limon|Altavoz · Limón|0|HIERRO|9|circulos|E6FF4B,7BC10C,1B2A08,FBFFD0
+repro|circulos_lava|Altavoz · Lava|1|HIERRO|14|circulos|FF3D00,FFC400,260804,FFE9A0
+repro|circulos_zafiro|Altavoz · Zafiro|1|ORO|9|circulos|4D7CFF,1230B8,060E33,BBD0FF
+repro|lluvia_bosque|Cascada digital · Bosque|2|ESMERALDA|9|lluvia|2ECC71,0B6B3A,08281A,B9F6A5
+repro|lluvia_cielo|Cascada digital · Cielo|2|ORO|15|lluvia|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+repro|lluvia_lava|Cascada digital · Lava|3|DIAMANTE|12|lluvia|FF3D00,FFC400,260804,FFE9A0
+repro|lluvia_oro|Cascada digital · Oro|3|ESMERALDA|15|lluvia|FFD24A,B8860B,241A05,FFF6CF
+repro|rayos_arena|Festival eléctrico · Arena|2|ESMERALDA|9|rayos|E9C46A,B08968,2B2116,FFF1D0
+repro|rayos_aurora|Festival eléctrico · Aurora|3|ESMERALDA|15|rayos|45FFC8,7C5CFF,071F2B,C8FFF0
+repro|rayos_oro|Festival eléctrico · Oro|3|DIAMANTE|12|rayos|FFD24A,B8860B,241A05,FFF6CF
+repro|rayos_holograma|Festival eléctrico · Holograma|3|ESMERALDA|15|rayos|8FFFE0,C49BFF,101830,FFFFFF
+repro|montanas_menta|Mirador · Menta|0|CARBON|26|montanas|5EE6B5,1B9C85,0B2A26,E0FFF4
+repro|montanas_grafito|Mirador · Grafito|0|HIERRO|9|montanas|AEB8C4,4A5560,12161B,FFFFFF
+repro|montanas_toxico|Mirador · Tóxico|1|HIERRO|14|montanas|A6FF00,00C853,0C1F06,EAFF9E
+repro|montanas_holograma|Mirador · Holograma|2|ESMERALDA|9|montanas|8FFFE0,C49BFF,101830,FFFFFF
+repro|hexagonos_menta|Colmena de sonido · Menta|1|ORO|9|hexagonos|5EE6B5,1B9C85,0B2A26,E0FFF4
+repro|hexagonos_cereza|Colmena de sonido · Cereza|2|ORO|15|hexagonos|E0224E,7A0C2E,25060F,FF9DB2
+repro|hexagonos_galaxia|Colmena de sonido · Galaxia|2|ESMERALDA|9|hexagonos|7B5CFF,FF7AE0,0D0A2B,54D6FF
+repro|hexagonos_prisma|Colmena de sonido · Prisma|3|ESMERALDA|15|hexagonos|FF9BE8,9BE8FF,1A1535,FFF7B0
+repro|circuito_oceano|Tarjeta de sonido · Océano|2|ORO|15|circuito|00A8C6,0A3D91,071A33,7CF5FF
+repro|circuito_cereza|Tarjeta de sonido · Cereza|2|ESMERALDA|9|circuito|E0224E,7A0C2E,25060F,FF9DB2
+repro|circuito_neon|Tarjeta de sonido · Neón|3|ESMERALDA|15|circuito|FF2BD6,24F0FF,160A2B,FFFFFF
+repro|circuito_amatista|Tarjeta de sonido · Amatista|3|DIAMANTE|12|circuito|C77DFF,7B2CBF,1B0A2E,F1DBFF
+paquete|kalimba|Kalimba|0|CARBON|26|paquete|8FFFE0,C49BFF,101830,FFFFFF
+paquete|marimba|Marimba|0|HIERRO|9|paquete|5EE6B5,1B9C85,0B2A26,E0FFF4
+paquete|xilofono|Xilófono|0|CARBON|26|paquete|E0224E,7A0C2E,25060F,FF9DB2
+paquete|ukelele|Ukelele|0|HIERRO|9|paquete|FF2BD6,24F0FF,160A2B,FFFFFF
+paquete|papel|Papel|0|CARBON|26|paquete|FFB7D5,FF6FA8,2B1020,FFF3F8
+paquete|burbujas|Burbujas|0|HIERRO|9|paquete|FF7A18,AF002D,0A0508,FFD9A0
+paquete|claves|Claves|0|CARBON|26|paquete|FF6B8B,C2185B,33101C,FFD6DF
+paquete|maquina|Máquina de escribir|0|HIERRO|9|paquete|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+paquete|guitarra|Guitarra acústica|1|HIERRO|14|paquete|45FFC8,7C5CFF,071F2B,C8FFF0
+paquete|piano|Piano de cola|1|ORO|9|paquete|A6FF00,00C853,0C1F06,EAFF9E
+paquete|vibrafono|Vibráfono|1|HIERRO|14|paquete|FF9BE8,9BE8FF,1A1535,FFF7B0
+paquete|cajita|Caja de música|1|ORO|9|paquete|00A8C6,0A3D91,071A33,7CF5FF
+paquete|flauta|Flauta|1|HIERRO|14|paquete|FFB24B,FF5E62,2E1230,FFE3A8
+paquete|ocarina|Ocarina|1|ORO|9|paquete|FFAD85,F2709C,33161D,FFE7DA
+paquete|tambor|Tambor de mano|1|HIERRO|14|paquete|A8E9FF,4FA3E0,0A2233,FFFFFF
+paquete|bongo|Bongós|1|ORO|9|paquete|4D7CFF,1230B8,060E33,BBD0FF
+paquete|cencerro|Cencerro|1|HIERRO|14|paquete|2ECC71,0B6B3A,08281A,B9F6A5
+paquete|steel|Tambor metálico|1|ORO|9|paquete|E9C46A,B08968,2B2116,FFF1D0
+paquete|dulcimer|Salterio|1|HIERRO|14|paquete|AEB8C4,4A5560,12161B,FFFFFF
+paquete|pizzicato|Pizzicato|1|ORO|9|paquete|7B5CFF,FF7AE0,0D0A2B,54D6FF
+paquete|acordeon|Acordeón|1|HIERRO|14|paquete|C77DFF,7B2CBF,1B0A2E,F1DBFF
+paquete|reloj|Relojería|1|ORO|9|paquete|FFF27A,FF3D7F,1A0833,7CF0FF
+paquete|camara|Cámara clásica|1|HIERRO|14|paquete|B79CFF,7E5BEF,1D1538,F1E9FF
+paquete|grillo|Noche de verano|1|ORO|9|paquete|E6FF4B,7BC10C,1B2A08,FBFFD0
+paquete|pajaro|Pajaritos|1|HIERRO|14|paquete|FF3D00,FFC400,260804,FFE9A0
+paquete|neon|Neón|2|ESMERALDA|9|paquete|FFD24A,B8860B,241A05,FFF6CF
+paquete|ochentas|Sintetizador 80|2|ORO|15|paquete|8FFFE0,C49BFF,101830,FFFFFF
+paquete|arpa|Arpa|2|ESMERALDA|9|paquete|5EE6B5,1B9C85,0B2A26,E0FFF4
+paquete|koto|Koto|2|ORO|15|paquete|E0224E,7A0C2E,25060F,FF9DB2
+paquete|celesta|Celesta|2|ESMERALDA|9|paquete|FF2BD6,24F0FF,160A2B,FFFFFF
+paquete|coro|Coro|2|ORO|15|paquete|FFB7D5,FF6FA8,2B1020,FFF3F8
+paquete|organo|Órgano|2|ESMERALDA|9|paquete|FF7A18,AF002D,0A0508,FFD9A0
+paquete|laser|Láser|2|ORO|15|paquete|FF6B8B,C2185B,33101C,FFD6DF
+paquete|robot|Robot|2|ESMERALDA|9|paquete|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+paquete|glitch|Glitch|2|ORO|15|paquete|45FFC8,7C5CFF,071F2B,C8FFF0
+paquete|sonar|Sonar|2|ESMERALDA|9|paquete|A6FF00,00C853,0C1F06,EAFF9E
+paquete|moneda|Moneda|2|ORO|15|paquete|FF9BE8,9BE8FF,1A1535,FFF7B0
+paquete|taiko|Taiko|2|ESMERALDA|9|paquete|00A8C6,0A3D91,071A33,7CF5FF
+paquete|cuenco|Cuenco tibetano|2|ORO|15|paquete|FFB24B,FF5E62,2E1230,FFE3A8
+paquete|delfin|Delfín|2|ESMERALDA|9|paquete|FFAD85,F2709C,33161D,FFE7DA
+paquete|trap|Trap 808|2|ORO|15|paquete|A8E9FF,4FA3E0,0A2233,FFFFFF
+paquete|dragon|Dragón|3|DIAMANTE|12|paquete|4D7CFF,1230B8,060E33,BBD0FF
+paquete|portal|Portal|3|ESMERALDA|15|paquete|2ECC71,0B6B3A,08281A,B9F6A5
+paquete|nave|Nave nodriza|3|DIAMANTE|12|paquete|E9C46A,B08968,2B2116,FFF1D0
+paquete|tesla|Bobina Tesla|3|ESMERALDA|15|paquete|AEB8C4,4A5560,12161B,FFFFFF
+paquete|gong|Gong imperial|3|DIAMANTE|12|paquete|7B5CFF,FF7AE0,0D0A2B,54D6FF
+paquete|katana|Katana|3|ESMERALDA|15|paquete|C77DFF,7B2CBF,1B0A2E,F1DBFF
+paquete|orquesta|Orquesta|3|DIAMANTE|12|paquete|FFF27A,FF3D7F,1A0833,7CF0FF
+paquete|catedral|Catedral|3|ESMERALDA|15|paquete|B79CFF,7E5BEF,1D1538,F1E9FF
+paquete|supernova|Supernova|4|NETHERITA|15|paquete|E6FF4B,7BC10C,1B2A08,FBFFD0
+paquete|olimpo|Olimpo|4|DIAMANTE|20|paquete|FF3D00,FFC400,260804,FFE9A0
+paquete|matriz|Matriz|4|NETHERITA|15|paquete|FFD24A,B8860B,241A05,FFF6CF
+paquete|eternidad|Eternidad|4|DIAMANTE|20|paquete|8FFFE0,C49BFF,101830,FFFFFF
+sonido|avion|Cabina de avión|1|HIERRO|14|sonido|2ECC71,0B6B3A,08281A,B9F6A5
+sonido|cascada|Cascada|0|HIERRO|9|sonido|5EE6B5,1B9C85,0B2A26,E0FFF4
+sonido|ranas|Laguna con ranas|0|CARBON|26|sonido|FFB24B,FF5E62,2E1230,FFE3A8
+sonido|bosque|Bosque despierto|1|ORO|9|sonido|E6FF4B,7BC10C,1B2A08,FBFFD0
+sonido|costa|Playa de noche|1|HIERRO|14|sonido|45FFC8,7C5CFF,071F2B,C8FFF0
+sonido|ronroneo|Ronroneo|2|ESMERALDA|9|sonido|7B5CFF,FF7AE0,0D0A2B,54D6FF
+sonido|submarino|Submarino|3|ESMERALDA|15|sonido|FFB7D5,FF6FA8,2B1020,FFF3F8
+sonido|nave|Nave espacial|3|DIAMANTE|12|sonido|4D7CFF,1230B8,060E33,BBD0FF
+sonido|volcan|Volcán|2|ORO|15|sonido|8FFFE0,C49BFF,101830,FFFFFF
+sonido|reloj|Reloj de pared|0|HIERRO|9|sonido|00A8C6,0A3D91,071A33,7CF5FF
+sonido|ducha|Ducha tibia|0|CARBON|26|sonido|B79CFF,7E5BEF,1D1538,F1E9FF
+sonido|carpa|Lluvia en la carpa|1|ORO|9|sonido|6EC6FF,3D8BFF,0C1E3E,FFFFFF
+sonido|verde|Ruido verde|0|CARBON|26|sonido|AEB8C4,4A5560,12161B,FFFFFF
+sonido|nana|Canción de cuna|2|ESMERALDA|9|sonido|FF2BD6,24F0FF,160A2B,FFFFFF
+sonido|nebulosa|Nebulosa|4|DIAMANTE|20|sonido|A8E9FF,4FA3E0,0A2233,FFFFFF
+sonido|templo|Templo|3|DIAMANTE|12|sonido|FFD24A,B8860B,241A05,FFF6CF
+sonido|lavadora|Lavadora|0|CARBON|26|sonido|FF9BE8,9BE8FF,1A1535,FFF7B0

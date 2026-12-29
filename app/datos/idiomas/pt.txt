@@ -896,6 +896,1128 @@ No pude conectar tu cuenta. Inténtalo otra vez.	Não consegui conectar sua cont
 Sin conexión	Sem conexão
 Listo, eres @{}	Pronto, você é @{}
 Todavía no publica su perfil. Aparecerá cuando abra Mendofy en su celular.	Ainda não publicou o perfil. Vai aparecer quando abrir o Mendofy no celular.
+Todo en un vistazo	Tudo num relance
+Cada tarjeta resume una app. Tócala para entrar.	Cada cartão resume um app. Toque para abrir.
+Desliza para cambiar	Deslize para trocar
+Pasa el dedo hacia los lados y vas de una app a otra.	Passe o dedo para os lados e vá de um app a outro.
+Cumple misiones	Cumpra missões
+Tres al día. Cada una te da un carbón y completar las tres, un oro.	Três por dia. Cada uma dá um carvão e completar as três, um ouro.
+Busca lo que sea	Busque o que quiser
+Escribe canción, artista o pega un enlace.	Digite música, artista ou cole um link.
+Desliza para saltar	Deslize para pular
+Sobre la barra, a la izquierda pasa a la siguiente y a la derecha regresa.	Na barra, para a esquerda avança e para a direita volta.
+Arma tus listas	Monte suas listas
+Abre los tres puntos de una canción para guardarla o ponerla en la cola.	Abra os três pontos de uma música para salvá-la ou pôr na fila.
+Escuchen juntos	Ouçam juntos
+Abre una jam y todos oyen lo mismo a la vez.	Abra uma jam e todos ouvem o mesmo ao mesmo tempo.
+Anota en segundos	Anote em segundos
+Busca el plato, escanea el código o repite lo de ayer.	Busque o prato, leia o código ou repita o de ontem.
+Ajusta la porción	Ajuste a porção
+Mueve la cantidad y las calorías cambian al momento.	Mude a quantidade e as calorias mudam na hora.
+Mira tus aros	Veja seus anéis
+Se llenan con calorías, proteína, carbohidratos y grasa.	Enchem com calorias, proteína, carboidratos e gordura.
+Suma tu agua	Some sua água
+Un toque por vaso.	Um toque por copo.
+Elige qué entrenar	Escolha o que treinar
+Sigue tu plan o cambia al entreno que quieras.	Siga seu plano ou troque pelo treino que quiser.
+Marca cada serie	Marque cada série
+Anota peso y repeticiones, y el descanso corre solo.	Anote peso e repetições, e o descanso corre sozinho.
+Gira tu cuerpo	Gire seu corpo
+Desliza sobre el modelo para ver el rango de cada músculo.	Deslize no modelo para ver o nível de cada músculo.
+Sube de rango	Suba de nível
+Tus mejores marcas deciden el mineral de cada parte.	Suas melhores marcas decidem o mineral de cada parte.
+Toca «A dormir»	Toque em «Dormir»
+Al despertar tocas otra vez y la noche queda anotada.	Ao acordar toque de novo e a noite fica anotada.
+Pon tu despertador	Programe o despertador
+Elige días, tono y cuánto quieres dormir.	Escolha dias, toque e quanto quer dormir.
+Duerme con sonidos	Durma com sons
+Lluvia, mar, tren y muchos más. Se apagan solos.	Chuva, mar, trem e muito mais. Desligam sozinhos.
+Mira tu semana	Veja sua semana
+Verás si te acuestas a la misma hora y cuánto te falta.	Veja se deita na mesma hora e quanto falta.
+Gira el aro	Gire o anel
+Elige los minutos con el dedo.	Escolha os minutos com o dedo.
+Empieza y suelta el celular	Comece e largue o celular
+Puedes silenciarlo mientras te concentras.	Você pode silenciá-lo enquanto se concentra.
+Gana un mineral	Ganhe um mineral
+Más minutos, mejor mineral. Hasta {} al día.	Mais minutos, melhor mineral. Até {} por dia.
+Gástalo en la tienda	Gaste na loja
+Hay marcos, fondos, temas, sonidos y más.	Há molduras, fundos, temas, sons e mais.
+Pon tu foto y tu portada	Ponha sua foto e capa
+Toca la foto o el lápiz para cambiarlas.	Toque na foto ou no lápis para mudar.
+Diséñalo a tu manera	Desenhe do seu jeito
+Elige qué se ve, en qué orden y de qué tamaño.	Escolha o que aparece, em que ordem e tamanho.
+Decide quién lo ve	Decida quem vê
+Al empezar es público. En Ajustes lo cambias a solo amigos.	No início é público. Em Ajustes você muda para só amigos.
+Diseñar tu perfil	Desenhar seu perfil
+Mantén y arrastra	Segure e arraste
+Deja el dedo sobre un bloque y muévelo a donde quieras.	Segure um bloco e mova para onde quiser.
+Cambia el tamaño	Mude o tamanho
+Medio o entero, con tarjeta, vidrio, luz o sin fondo.	Meio ou inteiro, com cartão, vidro, luz ou sem fundo.
+Vístelo	Enfeite
+En Adornos eliges marco, fondo, efecto, placa y nombre.	Em Enfeites você escolhe moldura, fundo, efeito, placa e nome.
+¿Sin ideas?	Sem ideias?
+Empieza con una plantilla y cámbiala después.	Comece com um modelo e mude depois.
+La tienda	A loja
+Junta minerales	Junte minerais
+Salen de Enfoque y de tus misiones. No se compran con dinero.	Vêm do Foco e das missões. Não se compram com dinheiro.
+Pruébalo antes	Experimente antes
+Toca algo y míralo puesto en tu perfil.	Toque em algo e veja no seu perfil.
+Ofertas del día	Ofertas do dia
+Cuatro cosas a mitad de precio que cambian cada medianoche.	Quatro coisas pela metade do preço que mudam à meia-noite.
+Regala	Presenteie
+Manda un artículo o minerales a un amigo. Le llega en una caja.	Mande um item ou minerais a um amigo. Chega numa caixa.
+Busca por @	Busque por @
+Escribe su @, mira su perfil y añádelo.	Digite o @, veja o perfil e adicione.
+Mira quién está	Veja quem está
+Arriba salen los conectados y qué hacen, si lo comparten.	No topo aparecem os conectados e o que fazem, se compartilham.
+Manda un regalo	Mande um presente
+Entra a su perfil o usa el botón de la caja.	Entre no perfil ou use o botão da caixa.
+Compitan	Compitam
+La Liga cuenta los puntos de la semana y vuelve a cero el lunes.	A Liga conta os pontos da semana e zera na segunda.
+Centro de control	Centro de controle
+Encuentra a alguien	Encontre alguém
+Por su @ o en la lista de recientes.	Pelo @ ou na lista de recentes.
+Da lo que quieras	Dê o que quiser
+Adornos, minerales, sellos, etiquetas o la completa. Le llega en una caja.	Enfeites, minerais, selos, etiquetas ou a completa. Chega numa caixa.
+Quita cuando quieras	Tire quando quiser
+Con el retiro silencioso no se entera por un aviso.	Com a retirada silenciosa não recebe aviso.
+Sin ver lo privado	Sem ver o privado
+Aquí solo sale su nombre, su @ y lo que tú le diste.	Aqui só aparecem o nome, o @ e o que você deu.
+Se calculan con tu fuerza	Calculados com sua força
+Comparan lo que levantas con tu peso y tu sexo.	Comparam o que você levanta com seu peso e sexo.
+Gira y toca un músculo	Gire e toque num músculo
+Verás qué ejercicio lo mejora y cuánto te falta.	Veja qual exercício melhora e quanto falta.
+De carbón a netherita	De carvão a netherita
+Cada mineral dice a qué parte de la población superas.	Cada mineral diz que parte da população você supera.
+Toca un tema	Toque num tema
+Toda la app cambia al momento.	Todo o app muda na hora.
+Afina el detalle	Ajuste os detalhes
+Color de cada app, letra, esquinas y espacio.	Cor de cada app, letra, cantos e espaço.
+Escucha los sonidos	Ouça os sons
+Cada paquete cambia todo lo que suena.	Cada pacote muda tudo o que toca.
+Un tema nuevo para toda la app: tarjetas, botones y barras de vidrio sobre luces de color.	Um tema novo para todo o app: cartões, botões e barras de vidro sobre luzes coloridas.
+Un perfil hecho a tu manera	Um perfil do seu jeito
+Banner, escenas animadas, marcos, placas y bloques que mueves de sitio. Cada visita lo ve tal como lo armaste.	Banner, cenas animadas, molduras, placas e blocos que você move. Cada visita vê como você montou.
+Una tienda enorme	Uma loja enorme
+Más de 800 cosas: temas, marcos, escenas del reproductor, sonidos de la app, ambientes y títulos. Las ofertas cambian cada día.	Mais de 800 itens: temas, molduras, cenas do player, sons do app, ambientes e títulos. As ofertas mudam todo dia.
+Regalos entre amigos	Presentes entre amigos
+Compra algo o manda minerales. A tu amigo le llega una caja que se abre en su pantalla.	Compre algo ou mande minerais. Seu amigo recebe uma caixa que abre na tela.
+Lista de amigos de verdad	Uma lista de amigos de verdade
+Quién está en línea, qué escucha y su adorno. La liga ahora tiene su propia pestaña.	Quem está online, o que ouve e seu enfeite. A liga agora tem sua aba.
+Desliza para cambiar de app	Deslize para trocar de app
+Pasa el dedo de lado y la pantalla te sigue. Hay cuatro transiciones para elegir.	Passe o dedo de lado e a tela acompanha. Há quatro transições.
+Todos los sonidos son nuevos	Todos os sons são novos
+{} paquetes de sonidos para los toques, logros y avisos. Los oyes antes de elegir.	{} pacotes de sons para toques, conquistas e avisos. Ouça antes de escolher.
+Guías con animación	Guias animados
+El botón de información de cada pantalla te muestra cómo se usa.	O botão de informação de cada tela mostra como usar.
+Wrapped rehecho	Wrapped refeito
+Solo cuenta las apps que usas y termina en un cartel con cinco colores para compartir.	Só conta os apps que você usa e termina num cartaz com cinco cores.
+Widgets con más datos	Widgets com mais dados
+Un tamaño grande nuevo y más información en la barra de notificaciones.	Um tamanho grande novo e mais informação nas notificações.
+Más sobre ti	Mais sobre você
+Género, país y estado de ánimo. Tú decides qué se ve y puedes hacer privado tu perfil.	Gênero, país e humor. Você decide o que aparece e pode deixar o perfil privado.
+Completa tu perfil	Complete seu perfil
+Tu perfil ahora puede ser público. Revisa qué quieres mostrar antes de seguir.	Seu perfil agora pode ser público. Veja o que quer mostrar antes de seguir.
+Regalos, verificados y etiquetas	Presentes, verificados e etiquetas
+Más tarjetas, marcos y banners	Mais cartões, molduras e banners
+General	Geral
+Más temas	Mais temas
+{} para canjear con tus minerales	{} para trocar com seus minerais
+Más escenas	Mais cenas
+Se mueven detrás de la carátula	Movem-se atrás da capa
+Más paquetes	Mais pacotes
+{} instrumentos para oír antes de elegir	{} instrumentos para ouvir antes de escolher
+En silencio	Em silêncio
+Al cambiar de app	Ao trocar de app
+Deslizar para cambiar	Deslizar para trocar
+Pasa el dedo de lado y la pantalla te sigue.	Passe o dedo de lado e a tela acompanha.
+Lo nuevo de la {}	Novidades da {}
+Todo lo que cambió	Tudo o que mudou
+Más ambientes	Mais ambientes
+Hoy a mitad de precio	Hoje pela metade do preço
+Ver toda la tienda	Ver toda a loja
+Entrar a la tienda	Entrar na loja
+Abrir en el centro de control	Abrir no centro de controle
+Liga	Liga
+Desconectados	Desconectados
+Búscalo por su @. Podrán escuchar juntos, comparar rangos y mandarse regalos. Tu peso y tus cargas no se envían.	Busque pelo @. Poderão ouvir juntos, comparar níveis e trocar presentes. Seu peso e cargas não são enviados.
+Buscar personas	Buscar pessoas
+Los puntos de la semana vuelven a cero cada lunes.	Os pontos da semana zeram toda segunda.
+La liga empieza con un amigo	A liga começa com um amigo
+Agrega a alguien y compitan por la semana.	Adicione alguém e compitam pela semana.
+Hombre	Homem
+Mujer	Mulher
+No binario	Não binário
+Prefiero no decirlo	Prefiro não dizer
+Sobre mí	Sobre mim
+Nivel	Nível
+Mis números	Meus números
+Actividad	Atividade
+Cuerpo 3D	Corpo 3D
+Mis cosméticos	Meus cosméticos
+Escuchando ahora	Ouvindo agora
+Lo que hago	O que faço
+Equilibrado	Equilibrado
+Atleta	Atleta
+Melómano	Melômano
+Coleccionista	Colecionador
+Mínimo	Mínimo
+Cuenta algo de ti en «Diseñar».	Conte algo sobre você em «Desenhar».
+Diseñar	Desenhar
+Vidrio	Vidro
+Sin fondo	Sem fundo
+Borde de luz	Borda de luz
+Diseña tu perfil	Desenhe seu perfil
+Ver cómo queda	Ver como fica
+Empieza con uno	Comece com um
+Tus bloques	Seus blocos
+Arrastra desde las líneas o usa las flechas.	Arraste pelas linhas ou use as setas.
+Cabecera	Cabeçalho
+Dónde va tu foto	Onde fica sua foto
+Izquierda	Esquerda
+Derecha	Direita
+Tamaño de la foto	Tamanho da foto
+Mediana	Média
+Alto del banner	Altura do banner
+Bajo	Baixo
+Medio	Médio
+Alto	Alto
+Color de tu perfil	Cor do seu perfil
+Cosméticos	Cosméticos
+Género	Gênero
+Mostrar mi país	Mostrar meu país
+Mostrar mi género	Mostrar meu gênero
+Mostrar mi actividad	Mostrar minha atividade
+Qué días usaste Mendofy, sin decir qué hiciste.	Em que dias você usou o Mendofy, sem dizer o que fez.
+Verificado	Verificado
+Creador de contenido	Criador de conteúdo
+Atleta verificado	Atleta verificado
+Artista verificado	Artista verificado
+De la casa	Da casa
+{} cosas para tu perfil	{} coisas para seu perfil
+Variado	Variado
+Más raros	Mais raros
+Más baratos	Mais baratos
+Elige un regalo para	Escolha um presente para
+Nada por aquí	Nada por aqui
+Prueba con otro filtro o con otra palabra.	Tente outro filtro ou outra palavra.
+Escuchar	Ouvir
+Poner ahora	Usar agora
+Regalar a un amigo	Presentear um amigo
+Regalar	Presentear
+Para mandar regalos necesitas tu @. Créalo en Amigos.	Para mandar presentes você precisa do seu @. Crie em Amigos.
+Aún no tienes a quién regalar	Ainda não tem a quem presentear
+Agrega a tus amigos por su @ y vuelve.	Adicione seus amigos pelo @ e volte.
+Buscar amigos	Buscar amigos
+Regalar minerales	Presentear minerais
+Para	Para
+Enviar regalo	Enviar presente
+Te faltan minerales	Faltam minerais
+Regalo enviado a {}	Presente enviado a {}
+No se pudo dejar: puede que aún no abra los cinco regalos que ya le mandaste.	Não deu para entregar: talvez ainda não abriu os cinco presentes que você mandou.
+Hay un cambio en tu cuenta	Há uma mudança na sua conta
+Ya no está en tu cuenta.	Já não está na sua conta.
+Un regalo para todos	Um presente para todos
+Recibiste un regalo	Você recebeu um presente
+te mandó un regalo	te mandou um presente
+{} te mandó un regalo	{} te mandou um presente
+Toca la caja para abrirla	Toque na caixa para abrir
+Abrir el regalo	Abrir o presente
+Usar ahora	Usar agora
+Ya lo tenías: te llevas la mitad de su precio en minerales.	Você já tinha: leva metade do preço em minerais.
+Un mensaje para ti	Uma mensagem para você
+Esto no es para ti	Isto não é para você
+Solo lo abre la cuenta que hizo Mendofy.	Só abre com a conta que fez o Mendofy.
+Personas	Pessoas
+Para todos	Para todos
+Revisar	Revisar
+Entraron hace poco	Entraram há pouco
+Nadie por ahora.	Ninguém por enquanto.
+Activo ahora	Ativo agora
+Nuevo anuncio	Novo anúncio
+Le sale a cada persona una sola vez, durante catorce días.	Aparece uma vez para cada pessoa, por catorze dias.
+Solo mensaje	Só mensagem
+Con un regalo	Com um presente
+Nada por revisar	Nada para revisar
+Aquí llegan las denuncias.	As denúncias chegam aqui.
+Cuentas suspendidas	Contas suspensas
+Control	Controle
+Buscando su cuenta…	Buscando a conta…
+Retiro silencioso	Retirada silenciosa
+No verá ningún aviso.	Não verá nenhum aviso.
+Le aparecerá qué le retiraste.	Aparecerá o que você retirou.
+Retirar la completa	Retirar a completa
+Ya la tiene	Já tem
+Dar la completa	Dar a completa
+Etiquetas	Etiquetas
+Minerales	Minerais
+Cosas de la tienda	Coisas da loja
+Suspender esta cuenta	Suspender esta conta
+Retirar	Retirar
+Retirado de {}	Retirado de {}
+Enviado a {}	Enviado a {}
+«{}» puesto	«{}» em uso
+Algo de la tienda	Algo da loja
+Anuncio retirado	Anúncio retirado
+¿Suspender a {}? Pierde su @, su perfil público y sus fotos.	Suspender {}? Perde o @, o perfil público e as fotos.
+Suspender	Suspender
+Cuenta suspendida	Conta suspensa
+Escribe algo o elige un regalo	Escreva algo ou escolha um presente
+¿Mandar esto a todas las personas que usan Mendofy?	Mandar isto a todos que usam o Mendofy?
+Mandar	Mandar
+Te concentraste	Você se concentrou
+Tu año recién empieza	Seu ano está começando
+Usa Mendofy unos días y aquí saldrá tu historia.	Use o Mendofy uns dias e sua história aparecerá aqui.
+Días de comida	Dias de comida
+Botones	Botões
+Interruptores	Interruptores
+Al anotar algo	Ao anotar algo
+Logros y rangos	Conquistas e níveis
+Mensajes	Mensagens
+Regalos y minerales	Presentes e minerais
+Amigos {}	Amigos {}
+Solicitudes {}	Pedidos {}
+Solicitudes	Pedidos
+Búscalo por su nombre o su @, o pásale tu código. Podrán escuchar juntos y mandarse regalos. Tu peso y tus cargas no se envían.	Busque pelo nome ou @, ou passe seu código. Poderão ouvir juntos e trocar presentes. Seu peso e cargas não são enviados.
+En línea · {}	Online · {}
+Los puntos vuelven a cero cada lunes.	Os pontos zeram toda segunda.
+Estás al día	Você está em dia
+Aquí salen las solicitudes que recibes y las que mandas.	Aqui aparecem os pedidos que você recebe e envia.
+Mandar un regalo	Mandar um presente
+De la tienda o tus minerales	Da loja ou seus minerais
+Abre su perfil para invitarle	Abra o perfil para convidar
+Regalar, retirar y revisar denuncias	Presentear, retirar e revisar denúncias
+Agregado con código	Adicionado por código
+Mandar un regalo a {}	Mandar um presente a {}
+Hace {} min	Há {} min
+Hace {} h	Há {} h
+Hace más de un mes	Há mais de um mês
+Un regalo para {}	Um presente para {}
+Marcos, fondos, temas, sonidos y más	Molduras, fundos, temas, sons e mais
+De carbón a netherita, los que quieras	De carvão a netherita, quantos quiser
+Entreno hecho	Treino feito
+Elige tu primer plan	Escolha seu primeiro plano
+Dormiste	Você dormiu
+Anota cómo dormiste	Anote como dormiu
+Cambiar de pantalla deslizando	Trocar de tela deslizando
+Aquí mandas tú	Aqui quem manda é você
+Toca para reintentar	Toque para tentar de novo
+Revisar {}	Revisar {}
+@ o nombre	@ ou nome
+Nadie usa ese @ o nombre.	Ninguém usa esse @ ou nome.
+Con la completa que diste	Com a completa que você deu
+Cuando alguien denuncie un perfil saldrá aquí.	Quando alguém denunciar um perfil aparecerá aqui.
+Denuncia descartada	Denúncia descartada
+Levantar	Suspender o bloqueio
+Puede volver a crear su @	Pode criar o @ de novo
+¿Suspender a {}?	Suspender {}?
+Sale de las búsquedas, pierde su @ y su perfil público, y no podrá mandar solicitudes. Puedes levantarlo después, pero tendrá que elegir su @ otra vez.	Sai das buscas, perde o @ e o perfil público e não poderá enviar pedidos. Você pode reverter depois, mas terá que escolher o @ de novo.
+Retirar el anuncio	Retirar o anúncio
+Tu mensaje	Sua mensagem
+Con regalo	Com presente
+Sin regalo	Sem presente
+De la tienda	Da loja
+por persona	por pessoa
+Enviar a todos	Enviar a todos
+Elegir regalo	Escolher presente
+¿Enviarlo a todos?	Enviar a todos?
+Reemplaza al anuncio que esté activo. Quien ya abrió su regalo se lo queda aunque lo retires.	Substitui o anúncio ativo. Quem já abriu o presente fica com ele mesmo que você retire.
+Anuncio enviado	Anúncio enviado
+Buscar entre {} cosas	Buscar entre {} coisas
+Soltar estos	Desmarcar estes
+Marcar estos {}	Marcar estes {}
+Todo lo que existe	Tudo o que existe
+Limpiar	Limpar
+Ya se lo diste	Você já deu
+Ver su perfil	Ver o perfil
+Le diste {} y le retiraste {}. Lo que compró, come, pesa o escucha no se ve desde aquí.	Você deu {} e retirou {}. O que comprou, come, pesa ou ouve não se vê daqui.
+Motivo (opcional)	Motivo (opcional)
+Nota para el regalo (opcional)	Nota do presente (opcional)
+Nota (opcional)	Nota (opcional)
+Lo tiene	Tem
+La tiene por ti	Tem por você
+No se la diste	Você não deu
+No tiene ninguna.	Não tem nenhuma.
+Texto de la etiqueta	Texto da etiqueta
+Así se verá	Assim ficará
+Si tiene menos, se queda en cero.	Se tiver menos, fica em zero.
+Adornos, temas y sonidos	Enfeites, temas e sons
+Marca algo	Marque algo
+{} cosas	{} coisas
+¿Retirar {}?	Retirar {}?
+¿Dar {} cosas?	Dar {} coisas?
+No recibirá aviso, pero verá que ya no lo tiene.	Não receberá aviso, mas verá que não tem mais.
+Dejará de tenerlo aunque lo haya comprado con sus minerales. Puedes devolvérselo desde «Dar».	Perderá mesmo que tenha comprado com minerais. Você pode devolver em «Dar».
+Le llegarán juntas en una sola caja.	Chegarão juntas numa caixa só.
+Sale de las búsquedas y pierde su @ y su perfil público. Lo levantas desde Revisar.	Sai das buscas e perde o @ e o perfil público. Reverta em Revisar.
+Común	Comum
+Raro	Raro
+Épico	Épico
+Legendario	Lendário
+Mítico	Mítico
+Fondo en movimiento de tu perfil.	Fundo em movimento do seu perfil.
+Va detrás de tu nombre en las listas de amigos.	Fica atrás do seu nome nas listas de amigos.
+Cambia cómo brilla tu nombre.	Muda como seu nome brilha.
+Flota sobre tu perfil cuando lo abren.	Flutua sobre seu perfil quando o abrem.
+Se mueve detrás de la carátula mientras suena tu música.	Move-se atrás da capa enquanto toca sua música.
+Cambia todos los sonidos de la app.	Muda todos os sons do app.
+Llena toda la pantalla detrás de tu perfil.	Preenche a tela atrás do seu perfil.
+Material de tu cuerpo 3D.	Material do seu corpo 3D.
+Creador	Criador
+El creador	O criador
+Fundador	Fundador
+Modo Dios	Modo Deus
+Aquí todavía no hay nada.	Aqui ainda não há nada.
+Sube con cada misión, entreno y noche anotada	Sobe com cada missão, treino e noite anotada
+entrenos esta semana	treinos esta semana
+días de racha	dias seguidos
+puntos en la liga	pontos na liga
+Sobre esta persona	Sobre esta pessoa
+Sus números	Seus números
+Sus cosméticos	Seus cosméticos
+Sus datos	Seus dados
+Escribe tu frase en la pestaña Texto.	Escreva sua frase na aba Texto.
+Se llena con los días que uses Mendofy.	Enche com os dias em que usar o Mendofy.
+Sale con tu primer entreno.	Aparece com seu primeiro treino.
+Aquí van tus logros.	Aqui vão suas conquistas.
+Sale mientras escuchas música.	Aparece enquanto você ouve música.
+Ponte algo de la tienda y se luce aquí.	Use algo da loja e aparece aqui.
+Tu país y desde cuándo usas Mendofy.	Seu país e desde quando usa o Mendofy.
+Entrena esta semana y aparecen.	Treine esta semana e aparecem.
+Desde	Desde
+{} días activos	{} dias ativos
+{} días activos en {} semanas	{} dias ativos em {} semanas
+Portada	Capa
+Adornos	Enfeites
+Texto	Texto
+Mantén pulsado un bloque y muévelo. Tócalo para cambiar su tamaño y su estilo.	Segure um bloco e mova. Toque para mudar tamanho e estilo.
+Cambiar bloque	Mudar bloco
+Añadir bloque	Adicionar bloco
+Ancho	Largura
+Fila completa	Linha inteira
+Fila entera	Linha inteira
+Media fila	Meia linha
+Dos bloques de media fila seguidos quedan lado a lado.	Dois blocos de meia linha seguidos ficam lado a lado.
+Estilo	Estilo
+Quitar del perfil	Tirar do perfil
+Tamaño de tu foto	Tamanho da sua foto
+Tu banner	Seu banner
+Usar una foto	Usar uma foto
+O ponte uno animado en Adornos.	Ou use um animado em Enfeites.
+Abrir la tienda	Abrir a loja
+Cientos de adornos para canjear con tus minerales	Centenas de enfeites para trocar por minerais
+Todavía no tienes ninguno.	Você ainda não tem nenhum.
+Ninguno	Nenhum
+Cómo estás hoy	Como você está hoje
+Tu frase	Sua frase
+Cuenta algo de ti	Conte algo sobre você
+Medallas que van primero (hasta tres)	Medalhas que vêm primeiro (até três)
+En qué gastarlos	Em que gastar
+Ver la tienda	Ver a loja
+Tus datos	Seus dados
+Volver a mi tema	Voltar ao meu tema
+Probar Liquid Glass ahora	Testar Liquid Glass agora
+Ajusta tu banner	Ajuste seu banner
+Diseñar mi perfil	Desenhar meu perfil
+Regala, verifica y modera	Presenteie, verifique e modere
+Tu perfil como lo ve otra persona	Seu perfil como outros veem
+Más de cien, se canjean con tus minerales	Mais de cem, troque por seus minerais
+{} fondos que se mueven con tu música	{} fundos que se movem com sua música
+{} instrumentos, de la kalimba al dragón	{} instrumentos, da kalimba ao dragão
+Pasa el dedo de lado para ir de una app a otra.	Passe o dedo de lado para ir de um app a outro.
+Carrusel	Carrossel
+Cubo 3D	Cubo 3D
+Con fondo	Com profundidade
+Fundido	Esmaecer
+Entra para verlo	Entre para ver
+Retiró esto de tu cuenta	Retirou isto da sua conta
+Tiene un mensaje para todos	Tem uma mensagem para todos
+Te regaló	Te deu
+Ya lo tenías: recibes {} de {}	Você já tinha: recebe {} de {}
+Usarlo ahora	Usar agora
+Guardarlo	Guardar
+{} más por abrir	Mais {} para abrir
+Ir a Amigos	Ir para Amigos
+Elegir {}	Escolher {}
+Para ti no cuesta nada	Para você não custa nada
+Usas {} de {}	Você usa {} de {}
+Enviar a {}	Enviar a {}
+Elige a quién	Escolha quem
+Los minerales salen de tu cuenta al enviarlo y no se devuelven.	Os minerais saem da sua conta ao enviar e não voltam.
+Decide qué música, radios y podcasts se te recomiendan. Tu bandera sale en tu perfil si tú quieres.	Define que músicas, rádios e podcasts são sugeridos. Sua bandeira aparece no perfil se quiser.
+Tu bandera sale en tu perfil si tú quieres.	Sua bandeira aparece no perfil se quiser.
+Liquid Glass claro	Liquid Glass claro
+Banners	Banners
+Fondos	Fundos
+Efectos	Efeitos
+Placas	Placas
+Nombres	Nomes
+Ambientes	Ambientes
+Marco de honor	Moldura de honra
+Marco leyenda	Moldura lenda
+Elegido por Siphonyx	Escolhido por Siphonyx
+De los primeros	Dos primeiros
+Invitado de honor	Convidado de honra
+Solo se consigue como regalo.	Só se consegue como presente.
+Banner del creador	Banner do criador
+Fondo del creador	Fundo do criador
+Aura del creador	Aura do criador
+Placa del creador	Placa do criador
+Nombre del creador	Nome do criador
+Así sales en la lista de tus amigos	Assim você aparece na lista dos amigos
+Tu día va bien	Seu dia vai bem
+Así se ve toda la app	Assim fica todo o app
+Botón	Botão
+Mitad de precio hoy	Metade do preço hoje
+Te faltan {}	Faltam {}
+Puesto	Em uso
+Tuyo	Seu
+Es tuyo	É seu
+Míos	Meus
+Canjear	Trocar
+Elige algo para {}	Escolha algo para {}
+Dejar de elegir regalo	Parar de escolher presente
+Todo	Tudo
+Me alcanza	Posso pagar
+Termina un bloque de Enfoque o cumple misiones para juntar minerales.	Termine um bloco de Foco ou cumpra missões para juntar minerais.
+Prueba con otro filtro o palabra.	Tente outro filtro ou palavra.
+Figura de hombre	Figura de homem
+Figura de mujer	Figura de mulher
+También se usa para calcular tus calorías y tu rango.	Também serve para calcular suas calorias e nível.
+Pon tu perfil al día	Atualize seu perfil
+La versión 6 estrena perfiles y un cuerpo 3D que cambia contigo. Revisa esto y listo.	A versão 6 estreia perfis e um corpo 3D que muda com você. Confira isto e pronto.
+Elige tu género para seguir	Escolha seu gênero para seguir
+Seguir con perfil público	Seguir com perfil público
+Seguir con perfil privado	Seguir com perfil privado
+mi artista	meu artista
+Mi artista	Meu artista
+Mi canción	Minha música
+día cuidando mi comida	dia cuidando da comida
+días cuidando mi comida	dias cuidando da comida
+de concentración	de concentração
+una noche registrada	uma noite registrada
+{} noches registradas	{} noites registradas
+con el celular a un lado.	com o celular de lado.
+Tu año empieza aquí	Seu ano começa aqui
+Pon música, registra un entreno o una comida, y esto se llena solo.	Ponha música, registre um treino ou refeição e isto enche sozinho.
+Preparando tu imagen…	Preparando sua imagem…
+Tu año en una imagen	Seu ano numa imagem
+También sonaron	Também tocaram
+¿Dar {} cosas a {}?	Dar {} coisas a {}?
+¿Canjear «{}» por {} de {}?	Trocar «{}» por {} de {}?
+Quien hizo Mendofy	Quem fez o Mendofy
+Calidad de los efectos	Qualidade dos efeitos
+Automática	Automática
+Completa	Completa
+Equilibrada	Equilibrada
+Ligera	Leve
+Este celular usa la calidad ligera: los adornos quedan quietos para que todo responda rápido.	Este celular usa a qualidade leve: os enfeites ficam parados para tudo responder rápido.
+Este celular usa la calidad equilibrada: menos partículas y adornos a 30 fps.	Este celular usa a qualidade equilibrada: menos partículas e enfeites a 30 fps.
+Este celular usa la calidad completa. Si nota tirones, baja sola.	Este celular usa a qualidade completa. Se notar engasgos, ela baixa sozinha.
+Vale solo para este celular.	Vale só para este celular.
+Entra con tu cuenta para seguir.	Entre com sua conta para continuar.
+completas	completas
+{} dados	{} dados
+Ver cómo llega un regalo	Ver como chega um presente
+Así se ve lo que mandas.	É assim que a pessoa vê.
+Fluida en cualquier celular	Fluida em qualquer celular
+Mide cómo responde tu celular y quita adornos si hace falta. Lo cambias en Personalizar.	Mede como seu celular responde e tira enfeites se precisar. Mude em Personalizar.
+{} de {} series · {}	{} de {} séries · {}
+Cabina de avión	Cabine de avião
+Cascada	Cachoeira
+Laguna con ranas	Lagoa com sapos
+Bosque despierto	Bosque desperto
+Playa de noche	Praia à noite
+Ronroneo	Ronronar
+Submarino	Submarino
+Nave espacial	Nave espacial
+Reloj de pared	Relógio de parede
+Ducha tibia	Chuveiro morno
+Lluvia en la carpa	Chuva na barraca
+Ruido verde	Ruído verde
+Canción de cuna	Canção de ninar
+Nebulosa	Nebulosa
+Templo	Templo
+Lavadora	Máquina de lavar
+A mi ritmo	No meu ritmo
+Acordeón	Acordeão
+Alma de vinilo	Alma de vinil
+Altavoz	Alto-falante
+Amatista	Ametista
+Amigos del sol	Amigos do sol
+Arpa	Harpa
+Asfalto neón	Asfalto neon
+Aurora viva	Aurora viva
+Azotea	Terraço
+Barra y suelo	Barra e chão
+Bobina Tesla	Bobina de Tesla
+Bongós	Bongôs
+Buena vibra	Boa vibe
+Burbujas	Bolhas
+Burbujas al aire	Bolhas no ar
+Cabeza fría	Cabeça fria
+Caja de música	Caixa de música
+Camino a la maestría	Rumo à maestria
+Camino propio	Caminho próprio
+Canción en bucle	Música em loop
+Cascada digital	Cascata digital
+Catedral	Catedral
+Celesta	Celesta
+Cencerro	Cincerro
+Cereza	Cereja
+Chispas	Faíscas
+Cielo ardiente	Céu ardente
+Cien días	Cem dias
+Cima absoluta	Topo absoluto
+Circuito	Circuito
+Ciudad	Cidade
+Ciudad de noche	Cidade à noite
+Claves	Claves
+Club de las 5 a. m.	Clube das 5h
+Collar	Colar
+Colmena	Colmeia
+Colmena de sonido	Colmeia de som
+Cometas	Cometas
+Comida casera	Comida caseira
+Concierto bajo la aurora	Show sob a aurora
+Confeti	Confete
+Constancia gana	Constância vence
+Contra la gravedad	Contra a gravidade
+Corazones	Corações
+Corazón de hierro	Coração de ferro
+Cordillera	Cordilheira
+Coro	Coro
+Corona	Coroa
+Cortina de luz	Cortina de luz
+Cristales	Cristais
+Cromo	Cromo
+Cuenco tibetano	Tigela tibetana
+Cuerpo	Corpo
+Cámara clásica	Câmera clássica
+DJ del grupo	DJ do grupo
+Deja eco	Deixa eco
+Delfín	Golfinho
+Desierto rojo	Deserto vermelho
+Destellos	Brilhos
+Disciplina pura	Pura disciplina
+Doble aro	Anel duplo
+Domador de dragones	Domador de dragões
+Dragón	Dragão
+Eclipse boreal	Eclipse boreal
+Ecos	Ecos
+Ecualizador gigante	Equalizador gigante
+El ritmo manda	O ritmo manda
+Engranaje	Engrenagem
+Estallido	Explosão
+Estrellas	Estrelas
+Experto en siestas	Especialista em sonecas
+Festival eléctrico	Festival elétrico
+Flauta	Flauta
+Forma astral	Forma astral
+Fresa	Morango
+Fuego y hielo	Fogo e gelo
+Fuerza tranquila	Força tranquila
+Gala roja	Gala vermelha
+Gong imperial	Gongo imperial
+Guitarra acústica	Violão
+Hecho de nebulosas	Feito de nebulosas
+Hila días perfectos	Emenda dias perfeitos
+Hojas al viento	Folhas ao vento
+Hombros de titán	Ombros de titã
+Hora azul	Hora azul
+Horizonte	Horizonte
+Hoy sí estiré	Hoje eu alonguei
+Infinito	Infinito
+Inmortal	Imortal
+Interfaz futura	Interface futura
+Leyenda del barrio	Lenda do bairro
+Limonada violeta	Limonada violeta
+Llamas	Chamas
+Llovizna	Garoa
+Lluvia de datos	Chuva de dados
+Lluvia de gemas	Chuva de gemas
+Lluvia de pétalos	Chuva de pétalas
+Luciérnagas	Vaga-lumes
+Lujo discreto	Luxo discreto
+Luna fría	Lua fria
+Lámpara de lava	Luminária de lava
+Láser	Laser
+Mano en la cocina	Mão na cozinha
+Mar de burbujas	Mar de bolhas
+Marea sonora	Maré sonora
+Mareas	Marés
+Matriz	Matriz
+Medusa	Água-viva
+Menta mística	Menta mística
+Mentalidad campeona	Mentalidade campeã
+Meta a la vista	Meta à vista
+Mirador	Mirante
+Miró al abismo	Olhou para o abismo
+Mito viviente	Mito vivo
+Modo bestia	Modo fera
+Modo concentración	Modo concentração
+Moneda	Moeda
+Motor azul	Motor azul
+Mundo digital	Mundo digital
+Máquina de escribir	Máquina de escrever
+Nave nodriza	Nave-mãe
+Nebulosa verde	Nebulosa verde
+Nevada	Nevasca
+Neón	Neon
+Nieve rosa	Neve rosa
+No rompe la racha	Não quebra a sequência
+No se salta pierna	Não pula perna
+Noche de verano	Noite de verão
+Nombre con brillo	Nome com brilho
+Nombre de neón	Nome de neon
+Nombre en dos tonos	Nome em dois tons
+Nombre vivo	Nome vivo
+Notas musicales	Notas musicais
+Núcleo de plasma	Núcleo de plasma
+Ocho horas exactas	Oito horas exatas
+Ojo de la tormenta	Olho da tempestade
+Olimpo	Olimpo
+Ondas	Ondas
+Orquesta	Orquestra
+Oráculo	Oráculo
+Pajaritos	Passarinhos
+Panal	Favo
+Papel	Papel
+Pecera	Aquário
+Piano de cola	Piano de cauda
+Pista retro	Pista retrô
+Placa ardiente	Placa ardente
+Placa de carrera	Placa de corrida
+Placa de olas	Placa de ondas
+Placa de puntos	Placa de pontos
+Placa estelar	Placa estelar
+Placa lisa	Placa lisa
+Placa madre	Placa-mãe
+Placa pulida	Placa polida
+Planetario	Planetário
+Poción	Poção
+Primavera	Primavera
+Primero café	Café primeiro
+Proteína primero	Proteína primeiro
+Puntual como reloj	Pontual como relógio
+Pétalo espacial	Pétala espacial
+Pétalos	Pétalas
+Rayos	Raios
+Reactor	Reator
+Realeza	Realeza
+Red de luz	Rede de luz
+Reino propio	Reino próprio
+Rejilla	Grade
+Relojería	Relojoaria
+Resonancia	Ressonância
+Respira hondo	Respire fundo
+Rosa boreal	Rosa boreal
+Rubí helado	Rubi gelado
+Salterio	Saltério
+Selva eléctrica	Selva elétrica
+Siempre al norte	Sempre ao norte
+Siempre con curiosidad	Sempre curioso
+Sinfonía completa	Sinfonia completa
+Singularidad	Singularidade
+Sintetizador 80	Sintetizador 80
+Sobrevive a los lunes	Sobrevive às segundas
+Sorbete	Sorvete
+Sueños lúcidos	Sonhos lúcidos
+Tambor de mano	Tambor de mão
+Tambor metálico	Tambor de aço
+Tarjeta	Cartão
+Tarjeta de noche	Cartão noturno
+Tarjeta de sonido	Cartão de som
+Teléfono en silencio	Telefone no silencioso
+Tempestad	Tempestade
+Templo perdido	Templo perdido
+Tengo una playlist para eso	Tenho uma playlist para isso
+Tesoro hundido	Tesouro afundado
+Todo en su sitio	Tudo no lugar
+Tormenta	Tempestade
+Trenza	Trança
+Turno de noche	Turno da noite
+Tóxico	Tóxico
+Una serie más	Mais uma série
+Universo aparte	Universo à parte
+Vibráfono	Vibrafone
+Vista de halcón	Olho de falcão
+Vive con banda sonora	Vive com trilha sonora
+Volcán dormido	Vulcão adormecido
+Voluntad de acero	Vontade de aço
+Vía del samurái	Caminho do samurai
+Xilófono	Xilofone
+Ya tomé agua	Já bebi água
+Zafiro	Safira
+Órbita	Órbita
+Órgano	Órgão
+{} de día	{} de dia
+Planes	Planos
+Los planes	Os planos
+Tiene {} por ti	Tem {} graças a você
+No le diste ninguno	Você não deu nenhum
+Ya tienes Mendofy {}	Agora você tem Mendofy {}
+Ver lo que tengo	Ver o que tenho
+Pagas una sola vez	Você paga só uma vez
+No hay cuotas. El plan queda en tu cuenta para siempre.	Sem mensalidades. O plano fica na sua conta para sempre.
+Mejora cuando quieras	Melhore quando quiser
+De Pro a Max o a Ultra pagas solo lo que falta.	De Pro para Max ou Ultra você paga só a diferença.
+Hazlo tuyo	Deixe com a sua cara
+Prueba tus colores antes de comprar: abajo, en Hazlo tuyo.	Teste suas cores antes de comprar: abaixo, em Deixe com a sua cara.
+Salen de Enfoque y de tus misiones. Los planes suman algunos cada día.	Vêm do Foco e das suas missões. Os planos somam alguns todo dia.
+Simple, Normal o Completo	Simples, Normal ou Completo
+Simple	Simples
+Tu perfil con estilo propio	Seu perfil com estilo próprio
+Crea tus propios colores	Crie suas próprias cores
+Todo lo que se puede tener	Tudo o que se pode ter
+Tus colores	Suas cores
+Hecho por ti.	Feito por você.
+Tu propia etiqueta	Sua própria etiqueta
+Escribe lo que quieras y elige su color.	Escreva o que quiser e escolha a cor.
+Tu nombre en el color que quieras	Seu nome na cor que quiser
+Tu nombre en dos colores	Seu nome em duas cores
+Tu nombre en tres colores que se mueven	Seu nome em três cores que se movem
+Lo ven tus amigos en toda la app.	Seus amigos veem em todo o app.
+Crea tu propio tema	Crie seu próprio tema
+Tres colores tuyos para toda la app.	Três cores suas para todo o app.
+Tres colores tuyos para toda la app	Três cores suas para todo o app
+Tres colores para toda la app	Três cores para todo o app
+{} adornos que no se venden	{} enfeites que não são vendidos
+Marcos, banners, fondos, temas y más, con dibujos solo de los planes.	Molduras, banners, fundos, temas e mais, com desenhos só dos planos.
+Insignia {}	Insígnia {}
+Al lado de tu nombre.	Ao lado do seu nome.
+{} % menos en la tienda	{} % a menos na loja
+En todo, también en las ofertas del día.	Em tudo, também nas ofertas do dia.
+Minerales al empezar	Minerais para começar
+Minerales cada día que entres	Minerais em cada dia que você entrar
+{} perfiles guardados	{} perfis salvos
+Cambia de aspecto completo de un toque.	Mude todo o visual com um toque.
+Pagas una vez y es tuyo	Pague uma vez e é seu
+Lo que ya usas gratis sigue gratis. Los planes solo suman.	O que você já usa grátis continua grátis. Os planos só somam.
+Oferta de lanzamiento	Oferta de lançamento
+Ya tienes todo	Você já tem tudo
+Es tu plan	É o seu plano
+Ya viene con tu plan	Já vem no seu plano
+Pagas solo lo que falta	Você paga só a diferença
+Un solo pago	Um único pagamento
+Ver su estreno	Ver a estreia
+Mejorar a {}	Melhorar para {}
+Conseguir {}	Obter {}
+Se podrá comprar cuando Mendofy esté en la Play Store.	Será possível comprar quando o Mendofy estiver na Play Store.
+Conectando con Google Play…	Conectando ao Google Play…
+Qué trae	O que vem
+Colección Pro	Coleção Pro
+Lo que {} suma	O que {} soma
+Color de tu nombre	Cor do seu nome
+Hasta {} colores	Até {} cores
+Desde Pro	A partir do Pro
+Desde Max	A partir do Max
+Con Ultra	Com Ultra
+Perfiles guardados	Perfis salvos
+Tu propio tema	Seu próprio tema
+Tu tema	Seu tema
+Tu etiqueta	Sua etiqueta
+Texto y color a tu gusto	Texto e cor do seu jeito
+Recuperar mis compras	Recuperar minhas compras
+El plan queda en tu cuenta y también vale en la web y en la PC.	O plano fica na sua conta e também vale na web e no PC.
+Se guarda con {}	Salva com {}
+Un color	Uma cor
+Dos colores	Duas cores
+Dos	Duas
+Tres que se mueven	Três que se movem
+Segundo color	Segunda cor
+Color del fondo	Cor do fundo
+Usar este tema	Usar este tema
+Tu texto	Seu texto
+Hasta {} letras	Até {} letras
+La ven todos en tu perfil. Si alguien la denuncia, se revisa como el resto del perfil.	Todos veem no seu perfil. Se alguém denunciar, é revisada como o resto do perfil.
+Quitar etiqueta	Remover etiqueta
+Guarda el tema, el marco, el banner, los colores y el orden de tu perfil.	Salva o tema, a moldura, o banner, as cores e a ordem do seu perfil.
+Borrar {}	Apagar {}
+Nombre para el de ahora	Nome para o atual
+Guardar el de ahora	Salvar o atual
+Llegaste a {}. Borra uno para guardar otro.	Você chegou a {}. Apague um para salvar outro.
+Llegaste a	Você chegou a
+Borra uno para guardar otro.	Apague um para salvar outro.
+Mendofy Pro, Max y Ultra	Mendofy Pro, Max e Ultra
+Pro, Max y Ultra	Pro, Max e Ultra
+Tu plan {}	Seu plano {}
+Tu plan	Seu plano
+Un solo pago, tuyo para siempre	Um pagamento, seu para sempre
+Mejora pagando solo lo que falta	Melhore pagando só a diferença
+Tus colores, tu tema y tu etiqueta	Suas cores, seu tema e sua etiqueta
+Lo tienes	Você tem
+Dar	Dar
+Un solo pago: 200 adornos que no se venden, tu nombre a color, tu propio tema y más. Lo gratis sigue gratis.	Um pagamento: 200 enfeites que não são vendidos, seu nome colorido, seu próprio tema e mais. O grátis continua grátis.
+Tres widgets	Três widgets
+Simple, Normal o Completo, con tu semana, tu racha y tu música. Elige el tuyo en Ajustes.	Simples, Normal ou Completo, com sua semana, sequência e música. Escolha o seu em Ajustes.
+Abrir en el Centro de control	Abrir na Central de controle
+Viene con los planes.	Vem com os planos.
+Con el descuento de tu plan	Com o desconto do seu plano
+Viene con {}	Vem com {}
+Tu puntaje del día. Ocupa 2 × 2.	Sua pontuação do dia. Ocupa 2 × 2.
+Tus apps y lo que te falta. Ocupa 4 × 2 y crece.	Seus apps e o que falta. Ocupa 4 × 2 e cresce.
+Cada app con su detalle, tu racha, tu semana, tu música y tres accesos. Ocupa 4 × 5.	Cada app com detalhes, sua sequência, semana, música e três atalhos. Ocupa 4 × 5.
+1 día	1 dia
+Semana	Semana
+Pon algo de música	Coloque uma música
+Elige tu widget	Escolha seu widget
+Agregar el {}	Adicionar o {}
+También los encuentras manteniendo el dedo en la pantalla de inicio, en Widgets.	Você também os encontra segurando o dedo na tela inicial, em Widgets.
+Se compra en la app de Android con Google Play. Entra aquí con la misma cuenta y lo tendrás también en la web y en la PC.	Compre no app Android com o Google Play. Entre aqui com a mesma conta e terá também na web e no PC.
+Marco del creador	Moldura do criador
+Eléctrico	Elétrico
+Menta viva	Menta viva
+Mandarina	Tangerina
+Violeta líquido	Violeta líquido
+Titanio	Titânio
+Eclipse solar	Eclipse solar
+Abismo	Abismo
+Rubí real	Rubi real
+Hielo negro	Gelo negro
+Holograma vivo	Holograma vivo
+Oro imperial	Ouro imperial
+Aurora infinita	Aurora infinita
+Estrella naciente	Estrela nascente
+Agujero negro	Buraco negro
+Galaxia madre	Galáxia mãe
+Trono	Trono
+Cristal polar	Cristal polar
+Medianoche real	Meia-noite real
+Miembro {}	Membro {}
+Con estilo propio	Com estilo próprio
+Un paso más	Um passo a mais
+Brilla en silencio	Brilha em silêncio
+Sin límites	Sem limites
+Energía total	Energia total
+Nivel superior	Nível superior
+Fuera de serie	Fora de série
+A toda potencia	A toda potência
+Más allá del límite	Além do limite
+De otra galaxia	De outra galáxia
+Único en su clase	Único na sua classe
+Grandeza eterna	Grandeza eterna
+La cumbre	O topo
+Imposible de copiar	Impossível de copiar
+Leyenda viva	Lenda viva
+Hecho de estrellas	Feito de estrelas
+Marco Pro	Moldura Pro
+Marco Max	Moldura Max
+Marco Ultra	Moldura Ultra
+Banner Pro	Banner Pro
+Banner Max	Banner Max
+Banner Ultra	Banner Ultra
+Fondo Pro	Fundo Pro
+Fondo Max	Fundo Max
+Fondo Ultra	Fundo Ultra
+Reproductor Pro	Player Pro
+Reproductor Max	Player Max
+Reproductor Ultra	Player Ultra
+Placa Pro	Placa Pro
+Placa Max	Placa Max
+Placa Ultra	Placa Ultra
+Nombre Pro	Nome Pro
+Nombre Max	Nome Max
+Nombre Ultra	Nome Ultra
+Tema Pro	Tema Pro
+Tema Max	Tema Max
+Tema Ultra	Tema Ultra
+Efecto Pro	Efeito Pro
+Efecto Max	Efeito Max
+Efecto Ultra	Efeito Ultra
+Cuerpo Pro	Corpo Pro
+Cuerpo Max	Corpo Max
+Cuerpo Ultra	Corpo Ultra
+Busca un marco, un tema, un sonido…	Busque moldura, tema, som…
+con plan	com plano
+Compara los planes	Compare os planos
+Tu plan actual	Seu plano atual
+Gratis	Grátis
+Qué incluye	O que inclui
+Qué trae {}	O que vem no {}
+Tienes todo lo que existe.	Você tem tudo o que existe.
+Lo que te falta está marcado con una equis.	O que falta está marcado com um X.
+Tienes las cinco apps completas. Lo marcado con una equis llega con un plan.	Você tem os cinco apps completos. O que tem um X vem com um plano.
+Las cinco apps completas	Os cinco apps completos
+Amigos, jams y nube	Amigos, jams e nuvem
+Tienda y logros	Loja e conquistas
+Adornos exclusivos	Enfeites exclusivos
+Colores en tu nombre	Cores no seu nome
+Insignia en tu nombre	Insígnia no seu nome
+Descuento en la tienda	Desconto na loja
+Minerales cada día	Minerais por dia
+Incluido	Incluído
+No incluido	Não incluído
+Adornos gratis cada mes	Enfeites grátis por mês
+Aquí verás tu actividad	Aqui você verá sua atividade
+Aún no hay publicaciones	Ainda não há publicações
+Bloquear a esta persona	Bloquear esta pessoa
+Bloqueaste a esta persona	Você bloqueou esta pessoa
+No ves lo suyo ni puede escribirte.	Você não vê o que ela publica e ela não pode escrever para você.
+Borde de color en lo que publicas	Borda colorida nas suas publicações
+Borrar comentario	Apagar comentário
+Borrar publicación	Apagar publicação
+Busca a alguien por su nombre o su @ y toca Seguir.	Procure alguém pelo nome ou @ e toque em Seguir.
+Buscando publicaciones…	Buscando publicações…
+Cada mes tiene su propio Wrapped: míralo cuando quieras.	Cada mês tem seu próprio Wrapped: veja quando quiser.
+Cada mes tiene sus historias y su cartel, y en diciembre llega el del año. Los ves todos en Perfil.	Cada mês tem suas histórias e seu cartaz, e em dezembro chega o do ano. Veja todos em Perfil.
+Comentar	Comentar
+Comentarios	Comentários
+Con una frase de hasta {} letras.	Com uma frase de até {} letras.
+Crea tu @ para publicar, seguir a otras personas y comentar.	Crie seu @ para publicar, seguir pessoas e comentar.
+De hasta {} letras, con {} fondos y el borde de tu plan.	De até {} letras, com {} fundos e a borda do seu plano.
+Descubrir	Descobrir
+Elige cualquiera de la tienda, sin gastar minerales.	Escolha qualquer um da loja, sem gastar minerais.
+En Muro ves lo de quien sigues. Seguir no pide permiso; ser amigos, sí.	No Mural você vê quem segue. Seguir não pede permissão; ser amigo, sim.
+En tus publicaciones	Nas suas publicações
+Enviar comentario	Enviar comentário
+Escribe algo amable	Escreva algo gentil
+Escribe algo, o añade una foto	Escreva algo ou adicione uma foto
+Escribe la primera y la verá todo Mendofy.	Escreva a primeira e todo o Mendofy verá.
+Este mes está en blanco	Este mês está em branco
+Fondo {}	Fundo {}
+Fondo	Fundo
+Fondos para publicar	Fundos para publicar
+Foto de la publicación	Foto da publicação
+Foto	Foto
+Fotos de entrenos en tu perfil	Fotos de treinos no seu perfil
+{} fotos de entrenos en tu perfil	{} fotos de treinos no seu perfil
+Frente al mes anterior	Em relação ao mês anterior
+Gratis con tu plan · te quedan {}	Grátis com seu plano · restam {}
+Gratis con tu plan	Grátis com seu plano
+te quedan {}	restam {}
+Hasta {} amigos	Até {} amigos
+Y puedes seguir a {} personas.	E pode seguir {} pessoas.
+Instagram, TikTok, YouTube y más.	Instagram, TikTok, YouTube e mais.
+Jams y copia en la nube	Jams e cópia na nuvem
+Seguir, publicar y comentar	Seguir, publicar e comentar
+La quitas como dueño de la app	Você remove como dono do app
+La ve cualquiera que use Mendofy. Hoy te quedan {}.	Qualquer pessoa no Mendofy pode ver. Hoje restam {}.
+Ya usaste tus {} publicaciones de hoy.	Você já usou suas {} publicações de hoje.
+Letras en tu frase	Letras na sua frase
+Letras por publicación	Letras por publicação
+Llegaste a {} amigos.	Você chegou a {} amigos.
+Llegaste a {} amigos. Con otro plan caben más.	Você chegou a {} amigos. Outro plano comporta mais.
+Ya sigues a {} personas, el tope de tu plan	Você já segue {} pessoas, o limite do seu plano
+Tu plan permite {}	Seu plano permite {}
+Lo que escucho	O que estou ouvindo
+Me gusta	Curtir
+{} me gusta	{} curtidas
+Medallas que van primero	Medalhas que vão primeiro
+Medallas que van primero (hasta {})	Medalhas que vão primeiro (até {})
+{} medallas primero	{} medalhas primeiro
+Tus mejores logros, a la vista.	Suas melhores conquistas à vista.
+Mi mejor medalla	Minha melhor medalha
+Mi último entreno	Meu último treino
+Muro	Mural
+Más cosas a mitad de precio en la tienda.	Mais coisas pela metade do preço na loja.
+Ofertas del día en la tienda	Ofertas do dia na loja
+{} ofertas del día	{} ofertas do dia
+No puedes comentar aquí	Você não pode comentar aqui
+No pude usar esa imagen	Não consegui usar essa imagem
+No se pudo leer la foto	Não foi possível ler a foto
+No tienes permiso para eso	Você não tem permissão para isso
+No se puede seguir a {}: su perfil es privado	Não dá para seguir {}: o perfil é privado
+Solo se puede seguir a perfiles públicos	Só é possível seguir perfis públicos
+No verás lo suyo ni podrá escribirte.	Você não verá o que ela publica e ela não poderá escrever.
+Listo, ya no verás a esta persona	Pronto, você não verá mais esta pessoa
+¿Bloquear a esta persona? No verás lo suyo, ni podrá escribirte ni mandarte solicitudes.	Bloquear esta pessoa? Você não verá o que ela publica e ela não poderá escrever nem enviar pedidos.
+¿Borrar el comentario?	Apagar o comentário?
+¿Borrar la publicación?	Apagar a publicação?
+Se borra con sus comentarios y no se puede recuperar.	Será apagada com os comentários e não dá para recuperar.
+¿Borrar la publicación? Se borra con sus comentarios y no se puede recuperar.	Apagar a publicação? Será apagada com os comentários e não dá para recuperar.
+¿Quitar a este seguidor? No recibe ningún aviso.	Remover este seguidor? A pessoa não recebe aviso.
+¿Qué quieres contar?	O que você quer contar?
+Nueva publicación	Nova publicação
+Opciones de la publicación	Opções da publicação
+Para publicar, tu perfil tiene que ser público. Ahora lo ven solo tus amigos.	Para publicar, seu perfil precisa ser público. Agora só seus amigos veem.
+Ponerlo en público	Tornar público
+Tu perfil ya es público	Seu perfil agora é público
+Personas que puedes seguir	Pessoas que você pode seguir
+Playlist «{}» creada	Playlist “{}” criada
+Publicaciones	Publicações
+Publicaciones al día	Publicações por dia
+{} publicaciones al día	{} publicações por dia
+Publicación borrada	Publicação apagada
+Publicado	Publicado
+Publicando…	Publicando…
+Publicar	Publicar
+Publicar algo es la forma más rápida de que lleguen.	Publicar algo é a forma mais rápida de eles chegarem.
+Quitar la foto	Remover a foto
+Quitar seguidor	Remover seguidor
+Quién te sigue, a quién le gustó lo tuyo y qué te comentaron.	Quem segue você, quem curtiu e o que comentaram.
+Redes en tu perfil	Redes no seu perfil
+{} redes en tu perfil	{} redes no seu perfil
+Seguidor	Seguidor
+Seguidores	Seguidores
+Sigue a alguien desde el buscador o mira en Descubrir. Lo que publiquen sale aquí.	Siga alguém pela busca ou veja em Descobrir. O que publicarem aparece aqui.
+Sigue a quien quieras, publica en el muro, da me gusta y comenta. Los amigos siguen igual que antes.	Siga quem quiser, publique no mural, curta e comente. Os amigos continuam como antes.
+Sigue y publica	Siga e publique
+Te siguen	Seguem você
+Texto o foto que rompe las normas.	Texto ou foto que quebra as regras.
+Tienes las cinco apps completas. Un plan sube los números y quita las equis.	Você tem os cinco apps completos. Um plano aumenta os números e tira os X.
+Todavía no hay comentarios. Escribe el primero.	Ainda não há comentários. Escreva o primeiro.
+Todavía no hay seguidores	Ainda não há seguidores
+Todavía no sigue a nadie	Ainda não segue ninguém
+Tu artista del mes	Seu artista do mês
+Tu comunidad	Sua comunidade
+Tu historia de cada mes y la del año. Ábrela, compártela o guárdala como playlist.	Sua história de cada mês e a do ano. Abra, compartilhe ou salve como playlist.
+Tu historia de cada mes y la del año. Ábrela y compártela.	Sua história de cada mês e a do ano. Abra e compartilhe.
+Tu historia empieza hoy	Sua história começa hoje
+Tu mes con más música fue	Seu mês com mais música foi
+Tu muro está vacío	Seu mural está vazio
+Tu muro te espera	Seu mural espera você
+Tus amigos · {} de {}	Seus amigos · {} de {}
+Tus canciones, tus entrenos y tu descanso del mes, en historias.	Suas músicas, treinos e descanso do mês, em histórias.
+Tus otras redes	Suas outras redes
+Usas {} de {}. Las ve quien pueda ver tu perfil.	Usando {} de {}. Quem vê seu perfil pode ver.
+Usuario de	Usuário do
+Usuario de {}	Usuário do {}
+Ver más	Ver mais
+Un artista se llevó casi todo	Um artista levou quase tudo
+Un Wrapped cada mes	Um Wrapped por mês
+Uno de cada mes y uno del año, para compartir	Um de cada mês e um do ano, para compartilhar
+Odio o acoso	Ódio ou assédio
+Violencia o peligro	Violência ou perigo
+Publicidad o engaño	Publicidade ou golpe
+Quedármelo	Ficar com ele
+¿Quedarte con «{}» gratis? Usas uno de los {} de este mes.	Ficar com “{}” grátis? Usa um dos {} deste mês.
+Tu	Seu
+Mi	Meu
+está listo	está pronto
+enero	janeiro
+febrero	fevereiro
+marzo	março
+abril	abril
+mayo	maio
+junio	junho
+julio	julho
+agosto	agosto
+septiembre	setembro
+octubre	outubro
+noviembre	novembro
+diciembre	dezembro
+minuto de música	minuto de música
+minutos de música	minutos de música
+entreno	treino
+entrenos	treinos
+kilo	quilo
+kilos	quilos
+día de comida	dia de comida
+días de comida	dias de comida
+noche anotada	noite registrada
+noches anotadas	noites registradas
+minuto de enfoque	minuto de foco
+minutos de enfoque	minutos de foco
+{} adorno gratis cada mes	{} enfeite grátis por mês
+{} adornos gratis cada mes	{} enfeites grátis por mês
+{} comentario	{} comentário
+{} comentarios	{} comentários
+¿Llevarte «{}» gratis?	Levar “{}” grátis?
+Usa uno de los adornos gratis de este mes. No gasta minerales.	Usa um dos enfeites grátis deste mês. Não gasta minerais.
+Ya sigues a {} personas, el tope de tu plan.	Você já segue {} pessoas, o limite do seu plano.
+la publicación	a publicação
+de	de
 60 kg en banca	60 kg no supino
 La barra con un disco grande a cada lado.	A barra com um disco grande de cada lado.
 100 kg en banca	100 kg no supino
@@ -1163,8 +2285,6 @@ Grasa (g)	Gordura (g)
 Tu porción (g)	Sua porção (g)
 Tus metas	Suas metas
 Mis datos	Meus dados
-Hombre	Homem
-Mujer	Mulher
 Edad	Idade
 Altura (cm)	Altura (cm)
 Peso (kg)	Peso (kg)
@@ -1290,7 +2410,6 @@ Títulos para tu perfil	Títulos para seu perfil
 Ya es tuyo	Já é seu
 Poner	Aplicar
 Usar	Usar
-Canjear	Trocar
 {} de {} de {}	{} de {} de {}
 ¿Canjear «{}»?	Trocar “{}”?
 Cuesta {} de {} y te quedarán {}. No se puede devolver.	Custa {} de {} e sobrarão {}. Não dá para devolver.
@@ -1304,7 +2423,6 @@ Meditar	Meditar
 Ordenar el cuarto	Arrumar o quarto
 Acostarme temprano	Dormir cedo
 Nuevo hábito	Novo hábito
-Empieza con uno	Comece com um
 Los hábitos chicos son los que duran. Toca una idea o escribe el tuyo.	Os hábitos pequenos são os que duram. Toque numa ideia ou escreva o seu.
 día seguido	dia seguido
 días seguidos	dias seguidos
@@ -2431,7 +3549,6 @@ Nota (agarre, asiento, tempo…)	Nota (pegada, assento, tempo…)
 Ver técnica y marcas	Ver técnica e marcas
 Bajar un puesto	Descer uma posição
 Quitar de la rutina	Remover da rotina
-Míos	Meus
 Usados	Usados
 Crear ejercicio	Criar exercício
 Busca por nombre, músculo o equipo	Busque por nome, músculo ou equipamento
@@ -2470,7 +3587,6 @@ Mi {} en Mendofy	Meu {} no Mendofy
 7 días	7 dias
 Este mes	Este mês
 Este año	Este ano
-minutos de música	minutos de música
 1 día con música	1 dia com música
 {} días con música	{} dias com música
 Tu artista de siempre: {}	Seu artista de sempre: {}
@@ -2839,8 +3955,6 @@ La canción que más pusiste	A música que você mais ouviu
 Mezclas lo de siempre con cosas nuevas	Você mistura o de sempre com novidades
 Mis artistas	Meus artistas
 Mis canciones	Minhas músicas
-Mi artista	Meu artista
-Mi canción	Minha música
 Mi {}	Meu {}
 Minutos de música	Minutos de música
 Kilos levantados	Quilos levantados
@@ -2851,7 +3965,6 @@ Oído inquieto	Ouvido inquieto
 Playlist «Mi {}» creada	Playlist “Meu {}” criada
 Este archivo está en otro equipo	Este arquivo está em outro aparelho
 Escena	Cena
-kilos	quilos
 minutos	minutos
 minuto	minuto
 Escribe el nombre o pega un enlace.	Escreva o nome ou cole um link.

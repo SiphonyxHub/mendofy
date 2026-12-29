@@ -33,7 +33,7 @@ async function sube(id, t) {
     const l = 'mendofy' + nuevoId(); return (await pide(`upload/drive/v3/files?uploadType=multipart&${q}`, { method: 'POST', headers: { 'Content-Type': `multipart/related; boundary=${l}` }, body: `--${l}\r\nContent-Type: ${J}\r\n\r\n${JSON.stringify({ name: ARCHIVO, parents: ['appDataFolder'] })}\r\n--${l}\r\nContent-Type: ${J}\r\n\r\n${t}\r\n--${l}--` })).json();
 }
 /** Lo que viaja: sin la foto de este equipo, y con el número de jam del celular (dos equipos con el mismo no se oirían). */
-export const aNube = (s, yo) => { const { fotoWeb, ...a } = s.ajustes; return { ajustes: { ...a, yo }, musica: s.musica, comida: s.comida, gym: s.gym, vida: s.vida }; };
+export const aNube = (s, yo) => { const { fotoWeb, bannerWeb, ...a } = s.ajustes; return { ajustes: { ...a, yo }, musica: s.musica, comida: s.comida, gym: s.gym, vida: s.vida }; };
 /** Qué hacer con lo de aquí y lo de la cuenta. Devuelve {pon} si hay que cambiar este equipo y {sube} si hay que subir. */
 export function decide(aqui, alla, base, listo) {
     if (!alla) return listo ? { sube: aqui } : {}; if (!listo) return { pon: alla };
@@ -53,7 +53,7 @@ export async function sincroniza() {
         else {
             const alla = r && leerCopia(await (await pide(`drive/v3/files/${r.id}?alt=media`)).text()); if (alla?.ajustes.yo) anota({ yo: alla.ajustes.yo });
             const d = decide(T(), alla, mem.texto ? JSON.parse(mem.texto) : null, S.ajustes.listo);
-            if (d.pon) await poner({ ...d.pon, ajustes: { ...d.pon.ajustes, yo: S.ajustes.yo, listo: true, ...(S.ajustes.fotoWeb && { fotoWeb: S.ajustes.fotoWeb }) } });
+            if (d.pon) await poner({ ...d.pon, ajustes: { ...d.pon.ajustes, yo: S.ajustes.yo, listo: true, ...(S.ajustes.fotoWeb && { fotoWeb: S.ajustes.fotoWeb }), ...(S.ajustes.bannerWeb && { bannerWeb: S.ajustes.bannerWeb }) } });
             aqui = JSON.stringify(T()); if (d.sube) await guarda(r, aqui); else if (r) anota({ md5: r.md5Checksum, texto: aqui });
         }
         C.mal = ''; anota({ vez: Date.now() }); return true;

@@ -896,6 +896,1128 @@ No pude conectar tu cuenta. Inténtalo otra vez.	Couldn't connect your account. 
 Sin conexión	You're offline
 Listo, eres @{}	Done, you're @{}
 Todavía no publica su perfil. Aparecerá cuando abra Mendofy en su celular.	They haven't published their profile yet. It'll show once they open Mendofy on their phone.
+Todo en un vistazo	Everything at a glance
+Cada tarjeta resume una app. Tócala para entrar.	Each card sums up one app. Tap it to open.
+Desliza para cambiar	Swipe to switch
+Pasa el dedo hacia los lados y vas de una app a otra.	Swipe sideways to move from one app to another.
+Cumple misiones	Complete missions
+Tres al día. Cada una te da un carbón y completar las tres, un oro.	Three a day. Each one gives you a coal, and finishing all three gives you a gold.
+Busca lo que sea	Search for anything
+Escribe canción, artista o pega un enlace.	Type a song or artist, or paste a link.
+Desliza para saltar	Swipe to skip
+Sobre la barra, a la izquierda pasa a la siguiente y a la derecha regresa.	On the bar, swipe left for the next song and right to go back.
+Arma tus listas	Build your playlists
+Abre los tres puntos de una canción para guardarla o ponerla en la cola.	Open a song's three dots to save it or add it to the queue.
+Escuchen juntos	Listen together
+Abre una jam y todos oyen lo mismo a la vez.	Open a jam and everyone hears the same thing at once.
+Anota en segundos	Log it in seconds
+Busca el plato, escanea el código o repite lo de ayer.	Search the dish, scan the code or repeat yesterday's.
+Ajusta la porción	Adjust the portion
+Mueve la cantidad y las calorías cambian al momento.	Change the amount and the calories update right away.
+Mira tus aros	Watch your rings
+Se llenan con calorías, proteína, carbohidratos y grasa.	They fill up with calories, protein, carbs and fat.
+Suma tu agua	Add your water
+Un toque por vaso.	One tap per glass.
+Elige qué entrenar	Choose what to train
+Sigue tu plan o cambia al entreno que quieras.	Follow your plan or switch to any workout.
+Marca cada serie	Check off each set
+Anota peso y repeticiones, y el descanso corre solo.	Log weight and reps, and the rest timer starts by itself.
+Gira tu cuerpo	Rotate your body
+Desliza sobre el modelo para ver el rango de cada músculo.	Swipe on the model to see each muscle's rank.
+Sube de rango	Rank up
+Tus mejores marcas deciden el mineral de cada parte.	Your best lifts decide the mineral for each body part.
+Toca «A dormir»	Tap "Go to sleep"
+Al despertar tocas otra vez y la noche queda anotada.	Tap again when you wake up and the night is logged.
+Pon tu despertador	Set your alarm
+Elige días, tono y cuánto quieres dormir.	Choose the days, the sound and how long to sleep.
+Duerme con sonidos	Sleep with sounds
+Lluvia, mar, tren y muchos más. Se apagan solos.	Rain, sea, train and many more. They turn off by themselves.
+Mira tu semana	See your week
+Verás si te acuestas a la misma hora y cuánto te falta.	See if you go to bed at the same time and how much sleep you're missing.
+Gira el aro	Turn the ring
+Elige los minutos con el dedo.	Choose the minutes with your finger.
+Empieza y suelta el celular	Start and put your phone down
+Puedes silenciarlo mientras te concentras.	You can mute it while you focus.
+Gana un mineral	Earn a mineral
+Más minutos, mejor mineral. Hasta {} al día.	More minutes, better mineral. Up to {} a day.
+Gástalo en la tienda	Spend it in the store
+Hay marcos, fondos, temas, sonidos y más.	There are frames, backgrounds, themes, sounds and more.
+Pon tu foto y tu portada	Add your photo and cover
+Toca la foto o el lápiz para cambiarlas.	Tap the photo or the pencil to change them.
+Diséñalo a tu manera	Design it your way
+Elige qué se ve, en qué orden y de qué tamaño.	Choose what shows, in what order and at what size.
+Decide quién lo ve	Decide who sees it
+Al empezar es público. En Ajustes lo cambias a solo amigos.	It starts out public. You can switch it to friends only in Settings.
+Diseñar tu perfil	Design your profile
+Mantén y arrastra	Hold and drag
+Deja el dedo sobre un bloque y muévelo a donde quieras.	Hold a block and move it wherever you want.
+Cambia el tamaño	Change the size
+Medio o entero, con tarjeta, vidrio, luz o sin fondo.	Half or full, with card, glass, glow or no background.
+Vístelo	Dress it up
+En Adornos eliges marco, fondo, efecto, placa y nombre.	In Extras you choose frame, background, effect, plate and name.
+¿Sin ideas?	No ideas?
+Empieza con una plantilla y cámbiala después.	Start with a template and change it later.
+La tienda	The store
+Junta minerales	Collect minerals
+Salen de Enfoque y de tus misiones. No se compran con dinero.	They come from Focus and your missions. They can't be bought with money.
+Pruébalo antes	Try it first
+Toca algo y míralo puesto en tu perfil.	Tap something and see it on your profile.
+Ofertas del día	Today's deals
+Cuatro cosas a mitad de precio que cambian cada medianoche.	Four half-price items that change every midnight.
+Regala	Give a gift
+Manda un artículo o minerales a un amigo. Le llega en una caja.	Send an item or minerals to a friend. It arrives in a box.
+Busca por @	Search by @
+Escribe su @, mira su perfil y añádelo.	Type their @, check their profile and add them.
+Mira quién está	See who's around
+Arriba salen los conectados y qué hacen, si lo comparten.	People online show at the top, with what they're doing if they share it.
+Manda un regalo	Send a gift
+Entra a su perfil o usa el botón de la caja.	Open their profile or use the gift button.
+Compitan	Compete
+La Liga cuenta los puntos de la semana y vuelve a cero el lunes.	The League counts the week's points and resets on Monday.
+Centro de control	Control center
+Encuentra a alguien	Find someone
+Por su @ o en la lista de recientes.	By their @ or in the recent list.
+Da lo que quieras	Give anything
+Adornos, minerales, sellos, etiquetas o la completa. Le llega en una caja.	Extras, minerals, badges, tags or the full version. It arrives in a box.
+Quita cuando quieras	Take back anytime
+Con el retiro silencioso no se entera por un aviso.	With silent removal they get no notice.
+Sin ver lo privado	Private stays private
+Aquí solo sale su nombre, su @ y lo que tú le diste.	Only their name, @ and what you gave them show here.
+Se calculan con tu fuerza	Based on your strength
+Comparan lo que levantas con tu peso y tu sexo.	They compare what you lift with your weight and sex.
+Gira y toca un músculo	Rotate and tap a muscle
+Verás qué ejercicio lo mejora y cuánto te falta.	You'll see which exercise improves it and how far you have to go.
+De carbón a netherita	From coal to netherite
+Cada mineral dice a qué parte de la población superas.	Each mineral tells you what share of people you beat.
+Toca un tema	Tap a theme
+Toda la app cambia al momento.	The whole app changes instantly.
+Afina el detalle	Fine-tune it
+Color de cada app, letra, esquinas y espacio.	Each app's color, font, corners and spacing.
+Escucha los sonidos	Listen to the sounds
+Cada paquete cambia todo lo que suena.	Each pack changes every sound.
+Un tema nuevo para toda la app: tarjetas, botones y barras de vidrio sobre luces de color.	A new theme for the whole app: glass cards, buttons and bars over colored lights.
+Un perfil hecho a tu manera	A profile made your way
+Banner, escenas animadas, marcos, placas y bloques que mueves de sitio. Cada visita lo ve tal como lo armaste.	Banner, animated scenes, frames, plates and blocks you can move around. Visitors see it just as you built it.
+Una tienda enorme	A huge store
+Más de 800 cosas: temas, marcos, escenas del reproductor, sonidos de la app, ambientes y títulos. Las ofertas cambian cada día.	Over 800 items: themes, frames, player scenes, app sounds, ambiences and titles. Deals change every day.
+Regalos entre amigos	Gifts between friends
+Compra algo o manda minerales. A tu amigo le llega una caja que se abre en su pantalla.	Buy something or send minerals. Your friend gets a box that opens on their screen.
+Lista de amigos de verdad	A real friends list
+Quién está en línea, qué escucha y su adorno. La liga ahora tiene su propia pestaña.	Who's online, what they're playing and their look. The league now has its own tab.
+Desliza para cambiar de app	Swipe to switch apps
+Pasa el dedo de lado y la pantalla te sigue. Hay cuatro transiciones para elegir.	Swipe sideways and the screen follows you. Four transitions to choose from.
+Todos los sonidos son nuevos	All the sounds are new
+{} paquetes de sonidos para los toques, logros y avisos. Los oyes antes de elegir.	{} sound packs for taps, achievements and alerts. Hear them before choosing.
+Guías con animación	Animated guides
+El botón de información de cada pantalla te muestra cómo se usa.	The info button on each screen shows you how it works.
+Wrapped rehecho	Wrapped, rebuilt
+Solo cuenta las apps que usas y termina en un cartel con cinco colores para compartir.	It only counts the apps you use and ends with a poster in five colors to share.
+Widgets con más datos	Widgets with more data
+Un tamaño grande nuevo y más información en la barra de notificaciones.	A new large size and more information in the notification bar.
+Más sobre ti	More about you
+Género, país y estado de ánimo. Tú decides qué se ve y puedes hacer privado tu perfil.	Gender, country and mood. You decide what shows and can make your profile private.
+Completa tu perfil	Complete your profile
+Tu perfil ahora puede ser público. Revisa qué quieres mostrar antes de seguir.	Your profile can now be public. Check what you want to show before going on.
+Regalos, verificados y etiquetas	Gifts, badges and tags
+Más tarjetas, marcos y banners	More cards, frames and banners
+General	Overall
+Más temas	More themes
+{} para canjear con tus minerales	{} to redeem with your minerals
+Más escenas	More scenes
+Se mueven detrás de la carátula	They move behind the cover
+Más paquetes	More packs
+{} instrumentos para oír antes de elegir	{} instruments to hear before choosing
+En silencio	Silent
+Al cambiar de app	When switching apps
+Deslizar para cambiar	Swipe to switch
+Pasa el dedo de lado y la pantalla te sigue.	Swipe sideways and the screen follows.
+Lo nuevo de la {}	What's new in {}
+Todo lo que cambió	Everything that changed
+Más ambientes	More ambiences
+Hoy a mitad de precio	Half price today
+Ver toda la tienda	See the whole store
+Entrar a la tienda	Enter the store
+Abrir en el centro de control	Open in the control center
+Liga	League
+Desconectados	Offline
+Búscalo por su @. Podrán escuchar juntos, comparar rangos y mandarse regalos. Tu peso y tus cargas no se envían.	Search by their @. You can listen together, compare ranks and send gifts. Your weight and lifts are never sent.
+Buscar personas	Find people
+Los puntos de la semana vuelven a cero cada lunes.	The week's points reset every Monday.
+La liga empieza con un amigo	The league starts with one friend
+Agrega a alguien y compitan por la semana.	Add someone and compete for the week.
+Hombre	Man
+Mujer	Woman
+No binario	Non-binary
+Prefiero no decirlo	Prefer not to say
+Sobre mí	About me
+Nivel	Level
+Mis números	My numbers
+Actividad	Activity
+Cuerpo 3D	3D body
+Mis cosméticos	My cosmetics
+Escuchando ahora	Listening now
+Lo que hago	What I do
+Equilibrado	Balanced
+Atleta	Athlete
+Melómano	Music lover
+Coleccionista	Collector
+Mínimo	Minimal
+Cuenta algo de ti en «Diseñar».	Say something about yourself in "Design".
+Diseñar	Design
+Vidrio	Glass
+Sin fondo	No background
+Borde de luz	Glowing edge
+Diseña tu perfil	Design your profile
+Ver cómo queda	See how it looks
+Empieza con uno	Start from one
+Tus bloques	Your blocks
+Arrastra desde las líneas o usa las flechas.	Drag from the lines or use the arrows.
+Cabecera	Header
+Dónde va tu foto	Where your photo goes
+Izquierda	Left
+Derecha	Right
+Tamaño de la foto	Photo size
+Mediana	Medium
+Alto del banner	Banner height
+Bajo	Low
+Medio	Medium
+Alto	High
+Color de tu perfil	Your profile color
+Cosméticos	Cosmetics
+Género	Gender
+Mostrar mi país	Show my country
+Mostrar mi género	Show my gender
+Mostrar mi actividad	Show my activity
+Qué días usaste Mendofy, sin decir qué hiciste.	Which days you used Mendofy, without saying what you did.
+Verificado	Verified
+Creador de contenido	Content creator
+Atleta verificado	Verified athlete
+Artista verificado	Verified artist
+De la casa	From the team
+{} cosas para tu perfil	{} things for your profile
+Variado	Mixed
+Más raros	Rarest
+Más baratos	Cheapest
+Elige un regalo para	Choose a gift for
+Nada por aquí	Nothing here
+Prueba con otro filtro o con otra palabra.	Try another filter or word.
+Escuchar	Listen
+Poner ahora	Use now
+Regalar a un amigo	Gift to a friend
+Regalar	Gift
+Para mandar regalos necesitas tu @. Créalo en Amigos.	To send gifts you need your @. Create it in Friends.
+Aún no tienes a quién regalar	No one to gift yet
+Agrega a tus amigos por su @ y vuelve.	Add your friends by their @ and come back.
+Buscar amigos	Find friends
+Regalar minerales	Gift minerals
+Para	For
+Enviar regalo	Send gift
+Te faltan minerales	You don't have enough minerals
+Regalo enviado a {}	Gift sent to {}
+No se pudo dejar: puede que aún no abra los cinco regalos que ya le mandaste.	Couldn't deliver it: they may not have opened the five gifts you already sent.
+Hay un cambio en tu cuenta	There's a change in your account
+Ya no está en tu cuenta.	It's no longer in your account.
+Un regalo para todos	A gift for everyone
+Recibiste un regalo	You got a gift
+te mandó un regalo	sent you a gift
+{} te mandó un regalo	{} sent you a gift
+Toca la caja para abrirla	Tap the box to open it
+Abrir el regalo	Open the gift
+Usar ahora	Use now
+Ya lo tenías: te llevas la mitad de su precio en minerales.	You already had it: you get half its price in minerals.
+Un mensaje para ti	A message for you
+Esto no es para ti	This isn't for you
+Solo lo abre la cuenta que hizo Mendofy.	Only the account that made Mendofy can open it.
+Personas	People
+Para todos	For everyone
+Revisar	Review
+Entraron hace poco	Recently active
+Nadie por ahora.	No one for now.
+Activo ahora	Active now
+Nuevo anuncio	New announcement
+Le sale a cada persona una sola vez, durante catorce días.	Each person sees it once, for fourteen days.
+Solo mensaje	Message only
+Con un regalo	With a gift
+Nada por revisar	Nothing to review
+Aquí llegan las denuncias.	Reports arrive here.
+Cuentas suspendidas	Suspended accounts
+Control	Control
+Buscando su cuenta…	Finding their account…
+Retiro silencioso	Silent removal
+No verá ningún aviso.	They won't see any notice.
+Le aparecerá qué le retiraste.	They'll see what you removed.
+Retirar la completa	Remove full version
+Ya la tiene	Already has it
+Dar la completa	Give full version
+Etiquetas	Tags
+Minerales	Minerals
+Cosas de la tienda	Store items
+Suspender esta cuenta	Suspend this account
+Retirar	Remove
+Retirado de {}	Removed from {}
+Enviado a {}	Sent to {}
+«{}» puesto	"{}" is on
+Algo de la tienda	Something from the store
+Anuncio retirado	Announcement removed
+¿Suspender a {}? Pierde su @, su perfil público y sus fotos.	Suspend {}? They lose their @, public profile and photos.
+Suspender	Suspend
+Cuenta suspendida	Account suspended
+Escribe algo o elige un regalo	Write something or choose a gift
+¿Mandar esto a todas las personas que usan Mendofy?	Send this to everyone who uses Mendofy?
+Mandar	Send
+Te concentraste	You focused for
+Tu año recién empieza	Your year is just starting
+Usa Mendofy unos días y aquí saldrá tu historia.	Use Mendofy for a few days and your story will show here.
+Días de comida	Days of meals
+Botones	Buttons
+Interruptores	Switches
+Al anotar algo	When logging something
+Logros y rangos	Achievements and ranks
+Mensajes	Messages
+Regalos y minerales	Gifts and minerals
+Amigos {}	Friends {}
+Solicitudes {}	Requests {}
+Solicitudes	Requests
+Búscalo por su nombre o su @, o pásale tu código. Podrán escuchar juntos y mandarse regalos. Tu peso y tus cargas no se envían.	Search by name or @, or share your code. You can listen together and send gifts. Your weight and lifts are never sent.
+En línea · {}	Online · {}
+Los puntos vuelven a cero cada lunes.	Points reset every Monday.
+Estás al día	You're all caught up
+Aquí salen las solicitudes que recibes y las que mandas.	Requests you receive and send show up here.
+Mandar un regalo	Send a gift
+De la tienda o tus minerales	From the store or your minerals
+Abre su perfil para invitarle	Open their profile to invite them
+Regalar, retirar y revisar denuncias	Give, remove and review reports
+Agregado con código	Added by code
+Mandar un regalo a {}	Send {} a gift
+Hace {} min	{} min ago
+Hace {} h	{} h ago
+Hace más de un mes	Over a month ago
+Un regalo para {}	A gift for {}
+Marcos, fondos, temas, sonidos y más	Frames, backgrounds, themes, sounds and more
+De carbón a netherita, los que quieras	From coal to netherite, as many as you like
+Entreno hecho	Workout done
+Elige tu primer plan	Choose your first plan
+Dormiste	You slept
+Anota cómo dormiste	Log how you slept
+Cambiar de pantalla deslizando	Switch screens by swiping
+Aquí mandas tú	You're in charge here
+Toca para reintentar	Tap to retry
+Revisar {}	Review {}
+@ o nombre	@ or name
+Nadie usa ese @ o nombre.	No one uses that @ or name.
+Con la completa que diste	With the full version you gave
+Cuando alguien denuncie un perfil saldrá aquí.	When someone reports a profile it shows up here.
+Denuncia descartada	Report dismissed
+Levantar	Lift
+Puede volver a crear su @	They can create their @ again
+¿Suspender a {}?	Suspend {}?
+Sale de las búsquedas, pierde su @ y su perfil público, y no podrá mandar solicitudes. Puedes levantarlo después, pero tendrá que elegir su @ otra vez.	They leave search, lose their @ and public profile, and can't send requests. You can lift it later, but they'll have to choose an @ again.
+Retirar el anuncio	Remove the announcement
+Tu mensaje	Your message
+Con regalo	With gift
+Sin regalo	No gift
+De la tienda	From the store
+por persona	per person
+Enviar a todos	Send to everyone
+Elegir regalo	Choose gift
+¿Enviarlo a todos?	Send it to everyone?
+Reemplaza al anuncio que esté activo. Quien ya abrió su regalo se lo queda aunque lo retires.	It replaces the active announcement. Anyone who opened the gift keeps it even if you remove it.
+Anuncio enviado	Announcement sent
+Buscar entre {} cosas	Search {} items
+Soltar estos	Unselect these
+Marcar estos {}	Select these {}
+Todo lo que existe	Everything there is
+Limpiar	Clear
+Ya se lo diste	You already gave it
+Ver su perfil	See their profile
+Le diste {} y le retiraste {}. Lo que compró, come, pesa o escucha no se ve desde aquí.	You gave {} and removed {}. What they bought, eat, weigh or play can't be seen here.
+Motivo (opcional)	Reason (optional)
+Nota para el regalo (opcional)	Gift note (optional)
+Nota (opcional)	Note (optional)
+Lo tiene	Has it
+La tiene por ti	Has it thanks to you
+No se la diste	You didn't give it
+No tiene ninguna.	They have none.
+Texto de la etiqueta	Tag text
+Así se verá	This is how it will look
+Si tiene menos, se queda en cero.	If they have fewer, it stays at zero.
+Adornos, temas y sonidos	Extras, themes and sounds
+Marca algo	Select something
+{} cosas	{} items
+¿Retirar {}?	Remove {}?
+¿Dar {} cosas?	Give {} items?
+No recibirá aviso, pero verá que ya no lo tiene.	They get no notice, but will see it's gone.
+Dejará de tenerlo aunque lo haya comprado con sus minerales. Puedes devolvérselo desde «Dar».	They lose it even if they bought it with minerals. You can return it from "Give".
+Le llegarán juntas en una sola caja.	They'll arrive together in one box.
+Sale de las búsquedas y pierde su @ y su perfil público. Lo levantas desde Revisar.	They leave search and lose their @ and public profile. Lift it from Review.
+Común	Common
+Raro	Rare
+Épico	Epic
+Legendario	Legendary
+Mítico	Mythic
+Fondo en movimiento de tu perfil.	Moving background for your profile.
+Va detrás de tu nombre en las listas de amigos.	Sits behind your name in friends lists.
+Cambia cómo brilla tu nombre.	Changes how your name shines.
+Flota sobre tu perfil cuando lo abren.	Floats over your profile when opened.
+Se mueve detrás de la carátula mientras suena tu música.	Moves behind the cover while your music plays.
+Cambia todos los sonidos de la app.	Changes all the app's sounds.
+Llena toda la pantalla detrás de tu perfil.	Fills the whole screen behind your profile.
+Material de tu cuerpo 3D.	Material of your 3D body.
+Creador	Creator
+El creador	The creator
+Fundador	Founder
+Modo Dios	God mode
+Aquí todavía no hay nada.	Nothing here yet.
+Sube con cada misión, entreno y noche anotada	Grows with every mission, workout and logged night
+entrenos esta semana	workouts this week
+días de racha	day streak
+puntos en la liga	league points
+Sobre esta persona	About this person
+Sus números	Their numbers
+Sus cosméticos	Their cosmetics
+Sus datos	Their details
+Escribe tu frase en la pestaña Texto.	Write your line in the Text tab.
+Se llena con los días que uses Mendofy.	Fills up with the days you use Mendofy.
+Sale con tu primer entreno.	Appears with your first workout.
+Aquí van tus logros.	Your achievements go here.
+Sale mientras escuchas música.	Shows while you listen to music.
+Ponte algo de la tienda y se luce aquí.	Wear something from the store and it shows here.
+Tu país y desde cuándo usas Mendofy.	Your country and since when you use Mendofy.
+Entrena esta semana y aparecen.	Train this week and they'll show.
+Desde	Since
+{} días activos	{} active days
+{} días activos en {} semanas	{} active days in {} weeks
+Portada	Cover
+Adornos	Extras
+Texto	Text
+Mantén pulsado un bloque y muévelo. Tócalo para cambiar su tamaño y su estilo.	Hold a block and move it. Tap it to change its size and style.
+Cambiar bloque	Edit block
+Añadir bloque	Add block
+Ancho	Width
+Fila completa	Full row
+Fila entera	Full row
+Media fila	Half row
+Dos bloques de media fila seguidos quedan lado a lado.	Two half-row blocks in a row sit side by side.
+Estilo	Style
+Quitar del perfil	Remove from profile
+Tamaño de tu foto	Your photo size
+Tu banner	Your banner
+Usar una foto	Use a photo
+O ponte uno animado en Adornos.	Or choose an animated one in Extras.
+Abrir la tienda	Open the store
+Cientos de adornos para canjear con tus minerales	Hundreds of extras to redeem with your minerals
+Todavía no tienes ninguno.	You don't have any yet.
+Ninguno	None
+Cómo estás hoy	How you're feeling today
+Tu frase	Your line
+Cuenta algo de ti	Say something about you
+Medallas que van primero (hasta tres)	Medals that go first (up to three)
+En qué gastarlos	What to spend them on
+Ver la tienda	See the store
+Tus datos	Your details
+Volver a mi tema	Back to my theme
+Probar Liquid Glass ahora	Try Liquid Glass now
+Ajusta tu banner	Adjust your banner
+Diseñar mi perfil	Design my profile
+Regala, verifica y modera	Give, verify and moderate
+Tu perfil como lo ve otra persona	Your profile as others see it
+Más de cien, se canjean con tus minerales	Over a hundred, redeem with your minerals
+{} fondos que se mueven con tu música	{} backgrounds that move with your music
+{} instrumentos, de la kalimba al dragón	{} instruments, from kalimba to dragon
+Pasa el dedo de lado para ir de una app a otra.	Swipe sideways to go from one app to another.
+Carrusel	Carousel
+Cubo 3D	3D cube
+Con fondo	With depth
+Fundido	Fade
+Entra para verlo	Open to see it
+Retiró esto de tu cuenta	Removed this from your account
+Tiene un mensaje para todos	Has a message for everyone
+Te regaló	Gave you
+Ya lo tenías: recibes {} de {}	You already had it: you get {} {}
+Usarlo ahora	Use it now
+Guardarlo	Keep it
+{} más por abrir	{} more to open
+Ir a Amigos	Go to Friends
+Elegir {}	Choose {}
+Para ti no cuesta nada	Free for you
+Usas {} de {}	You use {} {}
+Enviar a {}	Send to {}
+Elige a quién	Choose who
+Los minerales salen de tu cuenta al enviarlo y no se devuelven.	Minerals leave your account when you send it and aren't refunded.
+Decide qué música, radios y podcasts se te recomiendan. Tu bandera sale en tu perfil si tú quieres.	Decides which music, radio and podcasts we suggest. Your flag shows on your profile if you want.
+Tu bandera sale en tu perfil si tú quieres.	Your flag shows on your profile if you want.
+Liquid Glass claro	Light Liquid Glass
+Banners	Banners
+Fondos	Backgrounds
+Efectos	Effects
+Placas	Plates
+Nombres	Names
+Ambientes	Ambiences
+Marco de honor	Frame of honor
+Marco leyenda	Legend frame
+Elegido por Siphonyx	Chosen by Siphonyx
+De los primeros	One of the first
+Invitado de honor	Guest of honor
+Solo se consigue como regalo.	Only available as a gift.
+Banner del creador	Creator's banner
+Fondo del creador	Creator's background
+Aura del creador	Creator's aura
+Placa del creador	Creator's plate
+Nombre del creador	Creator's name
+Así sales en la lista de tus amigos	This is how friends see you in their list
+Tu día va bien	Your day is going well
+Así se ve toda la app	This is how the whole app looks
+Botón	Button
+Mitad de precio hoy	Half price today
+Te faltan {}	You need {} more
+Puesto	In use
+Tuyo	Yours
+Es tuyo	Yours
+Míos	Mine
+Canjear	Redeem
+Elige algo para {}	Choose something for {}
+Dejar de elegir regalo	Stop choosing a gift
+Todo	All
+Me alcanza	I can afford
+Termina un bloque de Enfoque o cumple misiones para juntar minerales.	Finish a Focus block or complete missions to collect minerals.
+Prueba con otro filtro o palabra.	Try another filter or word.
+Figura de hombre	Male figure
+Figura de mujer	Female figure
+También se usa para calcular tus calorías y tu rango.	It's also used to calculate your calories and rank.
+Pon tu perfil al día	Update your profile
+La versión 6 estrena perfiles y un cuerpo 3D que cambia contigo. Revisa esto y listo.	Version 6 brings new profiles and a 3D body that changes with you. Check this and you're set.
+Elige tu género para seguir	Choose your gender to continue
+Seguir con perfil público	Continue with a public profile
+Seguir con perfil privado	Continue with a private profile
+mi artista	my artist
+Mi artista	My artist
+Mi canción	My song
+día cuidando mi comida	day watching my food
+días cuidando mi comida	days watching my food
+de concentración	of focus
+una noche registrada	one night logged
+{} noches registradas	{} nights logged
+con el celular a un lado.	with your phone aside.
+Tu año empieza aquí	Your year starts here
+Pon música, registra un entreno o una comida, y esto se llena solo.	Play music, log a workout or a meal, and this fills up by itself.
+Preparando tu imagen…	Preparing your image…
+Tu año en una imagen	Your year in one picture
+También sonaron	Also played
+¿Dar {} cosas a {}?	Give {} items to {}?
+¿Canjear «{}» por {} de {}?	Redeem "{}" for {} {}?
+Quien hizo Mendofy	The maker of Mendofy
+Calidad de los efectos	Effects quality
+Automática	Automatic
+Completa	Full
+Equilibrada	Balanced
+Ligera	Light
+Este celular usa la calidad ligera: los adornos quedan quietos para que todo responda rápido.	This phone uses light quality: decorations stay still so everything responds fast.
+Este celular usa la calidad equilibrada: menos partículas y adornos a 30 fps.	This phone uses balanced quality: fewer particles and decorations at 30 fps.
+Este celular usa la calidad completa. Si nota tirones, baja sola.	This phone uses full quality. If it stutters, quality drops on its own.
+Vale solo para este celular.	Applies to this phone only.
+Entra con tu cuenta para seguir.	Sign in to continue.
+completas	full
+{} dados	{} given
+Ver cómo llega un regalo	See how a gift arrives
+Así se ve lo que mandas.	This is what they see.
+Fluida en cualquier celular	Smooth on any phone
+Mide cómo responde tu celular y quita adornos si hace falta. Lo cambias en Personalizar.	It checks how your phone responds and drops decorations if needed. Change it in Customize.
+{} de {} series · {}	{} of {} sets · {}
+Cabina de avión	Airplane cabin
+Cascada	Waterfall
+Laguna con ranas	Frog pond
+Bosque despierto	Waking forest
+Playa de noche	Beach at night
+Ronroneo	Purring
+Submarino	Submarine
+Nave espacial	Spaceship
+Reloj de pared	Wall clock
+Ducha tibia	Warm shower
+Lluvia en la carpa	Rain on the tent
+Ruido verde	Green noise
+Canción de cuna	Lullaby
+Nebulosa	Nebula
+Templo	Temple
+Lavadora	Washing machine
+A mi ritmo	At my own pace
+Acordeón	Accordion
+Alma de vinilo	Vinyl soul
+Altavoz	Speaker
+Amatista	Amethyst
+Amigos del sol	Friends of the sun
+Arpa	Harp
+Asfalto neón	Neon asphalt
+Aurora viva	Living aurora
+Azotea	Rooftop
+Barra y suelo	Bar and floor
+Bobina Tesla	Tesla coil
+Bongós	Bongos
+Buena vibra	Good vibes
+Burbujas	Bubbles
+Burbujas al aire	Bubbles in the air
+Cabeza fría	Cool head
+Caja de música	Music box
+Camino a la maestría	Road to mastery
+Camino propio	My own path
+Canción en bucle	Song on repeat
+Cascada digital	Digital cascade
+Catedral	Cathedral
+Celesta	Celesta
+Cencerro	Cowbell
+Cereza	Cherry
+Chispas	Sparks
+Cielo ardiente	Burning sky
+Cien días	One hundred days
+Cima absoluta	Absolute peak
+Circuito	Circuit
+Ciudad	City
+Ciudad de noche	City at night
+Claves	Claves
+Club de las 5 a. m.	5 a.m. club
+Collar	Necklace
+Colmena	Beehive
+Colmena de sonido	Sound hive
+Cometas	Comets
+Comida casera	Homemade food
+Concierto bajo la aurora	Concert under the aurora
+Confeti	Confetti
+Constancia gana	Consistency wins
+Contra la gravedad	Against gravity
+Corazones	Hearts
+Corazón de hierro	Iron heart
+Cordillera	Mountain range
+Coro	Choir
+Corona	Crown
+Cortina de luz	Curtain of light
+Cristales	Crystals
+Cromo	Chrome
+Cuenco tibetano	Singing bowl
+Cuerpo	Body
+Cámara clásica	Classic camera
+DJ del grupo	Group DJ
+Deja eco	Leaves an echo
+Delfín	Dolphin
+Desierto rojo	Red desert
+Destellos	Glints
+Disciplina pura	Pure discipline
+Doble aro	Double ring
+Domador de dragones	Dragon tamer
+Dragón	Dragon
+Eclipse boreal	Boreal eclipse
+Ecos	Echoes
+Ecualizador gigante	Giant equalizer
+El ritmo manda	Rhythm rules
+Engranaje	Gear
+Estallido	Burst
+Estrellas	Stars
+Experto en siestas	Nap expert
+Festival eléctrico	Electric festival
+Flauta	Flute
+Forma astral	Astral form
+Fresa	Strawberry
+Fuego y hielo	Fire and ice
+Fuerza tranquila	Quiet strength
+Gala roja	Red gala
+Gong imperial	Imperial gong
+Guitarra acústica	Acoustic guitar
+Hecho de nebulosas	Made of nebulae
+Hila días perfectos	Strings perfect days
+Hojas al viento	Leaves in the wind
+Hombros de titán	Titan shoulders
+Hora azul	Blue hour
+Horizonte	Horizon
+Hoy sí estiré	I did stretch today
+Infinito	Infinity
+Inmortal	Immortal
+Interfaz futura	Future interface
+Leyenda del barrio	Neighborhood legend
+Limonada violeta	Violet lemonade
+Llamas	Flames
+Llovizna	Drizzle
+Lluvia de datos	Data rain
+Lluvia de gemas	Gem rain
+Lluvia de pétalos	Petal rain
+Luciérnagas	Fireflies
+Lujo discreto	Quiet luxury
+Luna fría	Cold moon
+Lámpara de lava	Lava lamp
+Láser	Laser
+Mano en la cocina	Hand in the kitchen
+Mar de burbujas	Sea of bubbles
+Marea sonora	Sound tide
+Mareas	Tides
+Matriz	Matrix
+Medusa	Jellyfish
+Menta mística	Mystic mint
+Mentalidad campeona	Champion mindset
+Meta a la vista	Goal in sight
+Mirador	Lookout
+Miró al abismo	Looked into the abyss
+Mito viviente	Living myth
+Modo bestia	Beast mode
+Modo concentración	Focus mode
+Moneda	Coin
+Motor azul	Blue engine
+Mundo digital	Digital world
+Máquina de escribir	Typewriter
+Nave nodriza	Mothership
+Nebulosa verde	Green nebula
+Nevada	Snowfall
+Neón	Neon
+Nieve rosa	Pink snow
+No rompe la racha	Never breaks the streak
+No se salta pierna	Never skips leg day
+Noche de verano	Summer night
+Nombre con brillo	Shiny name
+Nombre de neón	Neon name
+Nombre en dos tonos	Two-tone name
+Nombre vivo	Living name
+Notas musicales	Musical notes
+Núcleo de plasma	Plasma core
+Ocho horas exactas	Exactly eight hours
+Ojo de la tormenta	Eye of the storm
+Olimpo	Olympus
+Ondas	Waves
+Orquesta	Orchestra
+Oráculo	Oracle
+Pajaritos	Little birds
+Panal	Honeycomb
+Papel	Paper
+Pecera	Fish tank
+Piano de cola	Grand piano
+Pista retro	Retro track
+Placa ardiente	Burning plate
+Placa de carrera	Racing plate
+Placa de olas	Wave plate
+Placa de puntos	Dotted plate
+Placa estelar	Star plate
+Placa lisa	Plain plate
+Placa madre	Motherboard
+Placa pulida	Polished plate
+Planetario	Planetarium
+Poción	Potion
+Primavera	Spring
+Primero café	Coffee first
+Proteína primero	Protein first
+Puntual como reloj	Right on time
+Pétalo espacial	Space petal
+Pétalos	Petals
+Rayos	Lightning
+Reactor	Reactor
+Realeza	Royalty
+Red de luz	Web of light
+Reino propio	My own kingdom
+Rejilla	Grid
+Relojería	Clockwork
+Resonancia	Resonance
+Respira hondo	Breathe deep
+Rosa boreal	Boreal pink
+Rubí helado	Frozen ruby
+Salterio	Dulcimer
+Selva eléctrica	Electric jungle
+Siempre al norte	Always north
+Siempre con curiosidad	Always curious
+Sinfonía completa	Full symphony
+Singularidad	Singularity
+Sintetizador 80	80s synth
+Sobrevive a los lunes	Survives Mondays
+Sorbete	Sherbet
+Sueños lúcidos	Lucid dreams
+Tambor de mano	Hand drum
+Tambor metálico	Steel drum
+Tarjeta	Card
+Tarjeta de noche	Night card
+Tarjeta de sonido	Sound card
+Teléfono en silencio	Phone on silent
+Tempestad	Tempest
+Templo perdido	Lost temple
+Tengo una playlist para eso	I have a playlist for that
+Tesoro hundido	Sunken treasure
+Todo en su sitio	Everything in place
+Tormenta	Storm
+Trenza	Braid
+Turno de noche	Night shift
+Tóxico	Toxic
+Una serie más	One more set
+Universo aparte	A universe apart
+Vibráfono	Vibraphone
+Vista de halcón	Hawk eye
+Vive con banda sonora	Lives with a soundtrack
+Volcán dormido	Sleeping volcano
+Voluntad de acero	Will of steel
+Vía del samurái	Way of the samurai
+Xilófono	Xylophone
+Ya tomé agua	Already drank water
+Zafiro	Sapphire
+Órbita	Orbit
+Órgano	Organ
+{} de día	{} by day
+Planes	Plans
+Los planes	The plans
+Tiene {} por ti	Has {} thanks to you
+No le diste ninguno	You haven't given one
+Ya tienes Mendofy {}	You now have Mendofy {}
+Ver lo que tengo	See what I have
+Pagas una sola vez	You pay only once
+No hay cuotas. El plan queda en tu cuenta para siempre.	No recurring fees. The plan stays on your account forever.
+Mejora cuando quieras	Upgrade whenever you like
+De Pro a Max o a Ultra pagas solo lo que falta.	From Pro to Max or Ultra you pay only the difference.
+Hazlo tuyo	Make it yours
+Prueba tus colores antes de comprar: abajo, en Hazlo tuyo.	Try your colors before buying: below, in Make it yours.
+Salen de Enfoque y de tus misiones. Los planes suman algunos cada día.	They come from Focus and your missions. Plans add a few every day.
+Simple, Normal o Completo	Simple, Normal or Full
+Simple	Simple
+Tu perfil con estilo propio	Your profile, your own style
+Crea tus propios colores	Create your own colors
+Todo lo que se puede tener	Everything there is to have
+Tus colores	Your colors
+Hecho por ti.	Made by you.
+Tu propia etiqueta	Your own tag
+Escribe lo que quieras y elige su color.	Write what you like and pick its color.
+Tu nombre en el color que quieras	Your name in any color
+Tu nombre en dos colores	Your name in two colors
+Tu nombre en tres colores que se mueven	Your name in three moving colors
+Lo ven tus amigos en toda la app.	Your friends see it across the app.
+Crea tu propio tema	Create your own theme
+Tres colores tuyos para toda la app.	Three colors of yours for the whole app.
+Tres colores tuyos para toda la app	Three colors of yours for the whole app
+Tres colores para toda la app	Three colors for the whole app
+{} adornos que no se venden	{} decorations that aren't sold
+Marcos, banners, fondos, temas y más, con dibujos solo de los planes.	Frames, banners, backgrounds, themes and more, with art made only for the plans.
+Insignia {}	{} badge
+Al lado de tu nombre.	Next to your name.
+{} % menos en la tienda	{}% off in the store
+En todo, también en las ofertas del día.	On everything, daily deals too.
+Minerales al empezar	Minerals to start with
+Minerales cada día que entres	Minerals every day you open the app
+{} perfiles guardados	{} saved profiles
+Cambia de aspecto completo de un toque.	Change your whole look with one tap.
+Pagas una vez y es tuyo	Pay once and it's yours
+Lo que ya usas gratis sigue gratis. Los planes solo suman.	What you use for free stays free. Plans only add.
+Oferta de lanzamiento	Launch offer
+Ya tienes todo	You already have everything
+Es tu plan	It's your plan
+Ya viene con tu plan	Included in your plan
+Pagas solo lo que falta	You pay only the difference
+Un solo pago	One single payment
+Ver su estreno	Watch its premiere
+Mejorar a {}	Upgrade to {}
+Conseguir {}	Get {}
+Se podrá comprar cuando Mendofy esté en la Play Store.	You'll be able to buy it once Mendofy is on the Play Store.
+Conectando con Google Play…	Connecting to Google Play…
+Qué trae	What's included
+Colección Pro	Pro collection
+Lo que {} suma	What {} adds
+Color de tu nombre	Your name color
+Hasta {} colores	Up to {} colors
+Desde Pro	From Pro
+Desde Max	From Max
+Con Ultra	With Ultra
+Perfiles guardados	Saved profiles
+Tu propio tema	Your own theme
+Tu tema	Your theme
+Tu etiqueta	Your tag
+Texto y color a tu gusto	Text and color your way
+Recuperar mis compras	Restore my purchases
+El plan queda en tu cuenta y también vale en la web y en la PC.	The plan stays on your account and also works on the web and PC.
+Se guarda con {}	Saved with {}
+Un color	One color
+Dos colores	Two colors
+Dos	Two
+Tres que se mueven	Three that move
+Segundo color	Second color
+Color del fondo	Background color
+Usar este tema	Use this theme
+Tu texto	Your text
+Hasta {} letras	Up to {} letters
+La ven todos en tu perfil. Si alguien la denuncia, se revisa como el resto del perfil.	Everyone sees it on your profile. If someone reports it, it's reviewed like the rest of the profile.
+Quitar etiqueta	Remove tag
+Guarda el tema, el marco, el banner, los colores y el orden de tu perfil.	Saves your theme, frame, banner, colors and profile layout.
+Borrar {}	Delete {}
+Nombre para el de ahora	Name for the current one
+Guardar el de ahora	Save the current one
+Llegaste a {}. Borra uno para guardar otro.	You've reached {}. Delete one to save another.
+Llegaste a	You've reached
+Borra uno para guardar otro.	Delete one to save another.
+Mendofy Pro, Max y Ultra	Mendofy Pro, Max and Ultra
+Pro, Max y Ultra	Pro, Max and Ultra
+Tu plan {}	Your {} plan
+Tu plan	Your plan
+Un solo pago, tuyo para siempre	One payment, yours forever
+Mejora pagando solo lo que falta	Upgrade by paying only the difference
+Tus colores, tu tema y tu etiqueta	Your colors, your theme and your tag
+Lo tienes	You have it
+Dar	Give
+Un solo pago: 200 adornos que no se venden, tu nombre a color, tu propio tema y más. Lo gratis sigue gratis.	One payment: 200 decorations that aren't sold, your name in color, your own theme and more. Free stays free.
+Tres widgets	Three widgets
+Simple, Normal o Completo, con tu semana, tu racha y tu música. Elige el tuyo en Ajustes.	Simple, Normal or Full, with your week, streak and music. Pick yours in Settings.
+Abrir en el Centro de control	Open in Control center
+Viene con los planes.	Comes with the plans.
+Con el descuento de tu plan	With your plan's discount
+Viene con {}	Comes with {}
+Tu puntaje del día. Ocupa 2 × 2.	Your score for the day. Takes 2 × 2.
+Tus apps y lo que te falta. Ocupa 4 × 2 y crece.	Your apps and what's left. Takes 4 × 2 and grows.
+Cada app con su detalle, tu racha, tu semana, tu música y tres accesos. Ocupa 4 × 5.	Every app in detail, your streak, week, music and three shortcuts. Takes 4 × 5.
+1 día	1 day
+Semana	Week
+Pon algo de música	Play some music
+Elige tu widget	Pick your widget
+Agregar el {}	Add {}
+También los encuentras manteniendo el dedo en la pantalla de inicio, en Widgets.	You'll also find them by long-pressing your home screen, under Widgets.
+Se compra en la app de Android con Google Play. Entra aquí con la misma cuenta y lo tendrás también en la web y en la PC.	Buy it in the Android app with Google Play. Sign in here with the same account and you'll have it on the web and PC too.
+Marco del creador	Creator's frame
+Eléctrico	Electric
+Menta viva	Vivid mint
+Mandarina	Tangerine
+Violeta líquido	Liquid violet
+Titanio	Titanium
+Eclipse solar	Solar eclipse
+Abismo	Abyss
+Rubí real	Royal ruby
+Hielo negro	Black ice
+Holograma vivo	Living hologram
+Oro imperial	Imperial gold
+Aurora infinita	Endless aurora
+Estrella naciente	Rising star
+Agujero negro	Black hole
+Galaxia madre	Mother galaxy
+Trono	Throne
+Cristal polar	Polar crystal
+Medianoche real	Royal midnight
+Miembro {}	{} member
+Con estilo propio	With style
+Un paso más	One step further
+Brilla en silencio	Shines quietly
+Sin límites	No limits
+Energía total	Full energy
+Nivel superior	Next level
+Fuera de serie	One of a kind
+A toda potencia	Full power
+Más allá del límite	Beyond the limit
+De otra galaxia	From another galaxy
+Único en su clase	One in its class
+Grandeza eterna	Eternal greatness
+La cumbre	The summit
+Imposible de copiar	Impossible to copy
+Leyenda viva	Living legend
+Hecho de estrellas	Made of stars
+Marco Pro	Pro frame
+Marco Max	Max frame
+Marco Ultra	Ultra frame
+Banner Pro	Pro banner
+Banner Max	Max banner
+Banner Ultra	Ultra banner
+Fondo Pro	Pro background
+Fondo Max	Max background
+Fondo Ultra	Ultra background
+Reproductor Pro	Pro player
+Reproductor Max	Max player
+Reproductor Ultra	Ultra player
+Placa Pro	Pro nameplate
+Placa Max	Max nameplate
+Placa Ultra	Ultra nameplate
+Nombre Pro	Pro name
+Nombre Max	Max name
+Nombre Ultra	Ultra name
+Tema Pro	Pro theme
+Tema Max	Max theme
+Tema Ultra	Ultra theme
+Efecto Pro	Pro effect
+Efecto Max	Max effect
+Efecto Ultra	Ultra effect
+Cuerpo Pro	Pro body
+Cuerpo Max	Max body
+Cuerpo Ultra	Ultra body
+Busca un marco, un tema, un sonido…	Search a frame, theme, sound…
+con plan	with a plan
+Compara los planes	Compare the plans
+Tu plan actual	Your current plan
+Gratis	Free
+Qué incluye	What's included
+Qué trae {}	What {} includes
+Tienes todo lo que existe.	You have everything there is.
+Lo que te falta está marcado con una equis.	What you're missing is marked with an X.
+Tienes las cinco apps completas. Lo marcado con una equis llega con un plan.	You have all five apps in full. Anything marked with an X comes with a plan.
+Las cinco apps completas	All five apps in full
+Amigos, jams y nube	Friends, jams and cloud
+Tienda y logros	Store and achievements
+Adornos exclusivos	Exclusive decorations
+Colores en tu nombre	Colors in your name
+Insignia en tu nombre	Badge by your name
+Descuento en la tienda	Store discount
+Minerales cada día	Minerals every day
+Incluido	Included
+No incluido	Not included
+Adornos gratis cada mes	Free decorations each month
+Aquí verás tu actividad	Your activity will show here
+Aún no hay publicaciones	No posts yet
+Bloquear a esta persona	Block this person
+Bloqueaste a esta persona	You blocked this person
+No ves lo suyo ni puede escribirte.	You don't see their posts and they can't write to you.
+Borde de color en lo que publicas	Colored border on your posts
+Borrar comentario	Delete comment
+Borrar publicación	Delete post
+Busca a alguien por su nombre o su @ y toca Seguir.	Search for someone by name or @ and tap Follow.
+Buscando publicaciones…	Loading posts…
+Cada mes tiene su propio Wrapped: míralo cuando quieras.	Every month has its own Wrapped: watch it anytime.
+Cada mes tiene sus historias y su cartel, y en diciembre llega el del año. Los ves todos en Perfil.	Each month has its stories and poster, and the yearly one arrives in December. See them all in Profile.
+Comentar	Comment
+Comentarios	Comments
+Con una frase de hasta {} letras.	With a bio of up to {} characters.
+Crea tu @ para publicar, seguir a otras personas y comentar.	Create your @ to post, follow people and comment.
+De hasta {} letras, con {} fondos y el borde de tu plan.	Up to {} characters, with {} backgrounds and your plan's border.
+Descubrir	Discover
+Elige cualquiera de la tienda, sin gastar minerales.	Pick any from the shop without spending minerals.
+En Muro ves lo de quien sigues. Seguir no pide permiso; ser amigos, sí.	Wall shows posts from people you follow. Following needs no approval; being friends does.
+En tus publicaciones	On your posts
+Enviar comentario	Send comment
+Escribe algo amable	Write something kind
+Escribe algo, o añade una foto	Write something, or add a photo
+Escribe la primera y la verá todo Mendofy.	Write the first one and all of Mendofy will see it.
+Este mes está en blanco	This month is blank
+Fondo {}	Background {}
+Fondo	Background
+Fondos para publicar	Post backgrounds
+Foto de la publicación	Post photo
+Foto	Photo
+Fotos de entrenos en tu perfil	Workout photos on your profile
+{} fotos de entrenos en tu perfil	{} workout photos on your profile
+Frente al mes anterior	Compared with the month before
+Gratis con tu plan · te quedan {}	Free with your plan · {} left
+Gratis con tu plan	Free with your plan
+te quedan {}	{} left
+Hasta {} amigos	Up to {} friends
+Y puedes seguir a {} personas.	And you can follow {} people.
+Instagram, TikTok, YouTube y más.	Instagram, TikTok, YouTube and more.
+Jams y copia en la nube	Jams and cloud backup
+Seguir, publicar y comentar	Follow, post and comment
+La quitas como dueño de la app	You're removing it as the app owner
+La ve cualquiera que use Mendofy. Hoy te quedan {}.	Anyone on Mendofy can see it. {} left today.
+Ya usaste tus {} publicaciones de hoy.	You've used today's {} posts.
+Letras en tu frase	Characters in your bio
+Letras por publicación	Characters per post
+Llegaste a {} amigos.	You've reached {} friends.
+Llegaste a {} amigos. Con otro plan caben más.	You've reached {} friends. Another plan fits more.
+Ya sigues a {} personas, el tope de tu plan	You already follow {} people, your plan's limit
+Tu plan permite {}	Your plan allows {}
+Lo que escucho	What I'm playing
+Me gusta	Like
+{} me gusta	{} likes
+Medallas que van primero	Medals shown first
+Medallas que van primero (hasta {})	Medals shown first (up to {})
+{} medallas primero	{} medals first
+Tus mejores logros, a la vista.	Your best achievements on display.
+Mi mejor medalla	My best medal
+Mi último entreno	My last workout
+Muro	Wall
+Más cosas a mitad de precio en la tienda.	More half-price items in the shop.
+Ofertas del día en la tienda	Daily deals in the shop
+{} ofertas del día	{} daily deals
+No puedes comentar aquí	You can't comment here
+No pude usar esa imagen	Couldn't use that image
+No se pudo leer la foto	Couldn't read the photo
+No tienes permiso para eso	You don't have permission for that
+No se puede seguir a {}: su perfil es privado	Can't follow {}: their profile is private
+Solo se puede seguir a perfiles públicos	You can only follow public profiles
+No verás lo suyo ni podrá escribirte.	You won't see their posts and they can't write to you.
+Listo, ya no verás a esta persona	Done, you won't see this person anymore
+¿Bloquear a esta persona? No verás lo suyo, ni podrá escribirte ni mandarte solicitudes.	Block this person? You won't see their posts, and they can't write to you or send requests.
+¿Borrar el comentario?	Delete the comment?
+¿Borrar la publicación?	Delete the post?
+Se borra con sus comentarios y no se puede recuperar.	It's deleted with its comments and can't be recovered.
+¿Borrar la publicación? Se borra con sus comentarios y no se puede recuperar.	Delete the post? It's deleted with its comments and can't be recovered.
+¿Quitar a este seguidor? No recibe ningún aviso.	Remove this follower? They won't be notified.
+¿Qué quieres contar?	What do you want to share?
+Nueva publicación	New post
+Opciones de la publicación	Post options
+Para publicar, tu perfil tiene que ser público. Ahora lo ven solo tus amigos.	To post, your profile must be public. Right now only friends see it.
+Ponerlo en público	Make it public
+Tu perfil ya es público	Your profile is now public
+Personas que puedes seguir	People you can follow
+Playlist «{}» creada	Playlist “{}” created
+Publicaciones	Posts
+Publicaciones al día	Posts per day
+{} publicaciones al día	{} posts per day
+Publicación borrada	Post deleted
+Publicado	Posted
+Publicando…	Posting…
+Publicar	Post
+Publicar algo es la forma más rápida de que lleguen.	Posting is the fastest way to get them.
+Quitar la foto	Remove photo
+Quitar seguidor	Remove follower
+Quién te sigue, a quién le gustó lo tuyo y qué te comentaron.	Who follows you, who liked your posts and what they said.
+Redes en tu perfil	Social links on your profile
+{} redes en tu perfil	{} social links on your profile
+Seguidor	Follower
+Seguidores	Followers
+Sigue a alguien desde el buscador o mira en Descubrir. Lo que publiquen sale aquí.	Follow someone from search or look in Discover. Their posts show up here.
+Sigue a quien quieras, publica en el muro, da me gusta y comenta. Los amigos siguen igual que antes.	Follow anyone, post on the wall, like and comment. Friends work as before.
+Sigue y publica	Follow and post
+Te siguen	Following you
+Texto o foto que rompe las normas.	Text or photo that breaks the rules.
+Tienes las cinco apps completas. Un plan sube los números y quita las equis.	You have all five apps in full. A plan raises the numbers and removes the crosses.
+Todavía no hay comentarios. Escribe el primero.	No comments yet. Write the first one.
+Todavía no hay seguidores	No followers yet
+Todavía no sigue a nadie	Not following anyone yet
+Tu artista del mes	Your artist of the month
+Tu comunidad	Your community
+Tu historia de cada mes y la del año. Ábrela, compártela o guárdala como playlist.	Your story of each month and of the year. Open it, share it or save it as a playlist.
+Tu historia de cada mes y la del año. Ábrela y compártela.	Your story of each month and of the year. Open it and share it.
+Tu historia empieza hoy	Your story starts today
+Tu mes con más música fue	Your month with the most music was
+Tu muro está vacío	Your wall is empty
+Tu muro te espera	Your wall is waiting
+Tus amigos · {} de {}	Your friends · {} of {}
+Tus canciones, tus entrenos y tu descanso del mes, en historias.	Your songs, workouts and rest of the month, in stories.
+Tus otras redes	Your other networks
+Usas {} de {}. Las ve quien pueda ver tu perfil.	Using {} of {}. Visible to anyone who can see your profile.
+Usuario de	Username on
+Usuario de {}	{} username
+Ver más	See more
+Un artista se llevó casi todo	One artist took almost everything
+Un Wrapped cada mes	A Wrapped every month
+Uno de cada mes y uno del año, para compartir	One each month and one for the year, to share
+Odio o acoso	Hate or harassment
+Violencia o peligro	Violence or danger
+Publicidad o engaño	Spam or scam
+Quedármelo	Keep it
+¿Quedarte con «{}» gratis? Usas uno de los {} de este mes.	Keep “{}” for free? It uses one of this month's {}.
+Tu	Your
+Mi	My
+está listo	is ready
+enero	January
+febrero	February
+marzo	March
+abril	April
+mayo	May
+junio	June
+julio	July
+agosto	August
+septiembre	September
+octubre	October
+noviembre	November
+diciembre	December
+minuto de música	minute of music
+minutos de música	minutes of music
+entreno	workout
+entrenos	workouts
+kilo	kilo
+kilos	kilos
+día de comida	day of meals logged
+días de comida	days of meals logged
+noche anotada	night logged
+noches anotadas	nights logged
+minuto de enfoque	minute of focus
+minutos de enfoque	minutes of focus
+{} adorno gratis cada mes	{} free decoration each month
+{} adornos gratis cada mes	{} free decorations each month
+{} comentario	{} comment
+{} comentarios	{} comments
+¿Llevarte «{}» gratis?	Take “{}” for free?
+Usa uno de los adornos gratis de este mes. No gasta minerales.	Uses one of this month's free decorations. No minerals spent.
+Ya sigues a {} personas, el tope de tu plan.	You already follow {} people, your plan's limit.
+la publicación	the post
+de	of
 60 kg en banca	60 kg bench press
 La barra con un disco grande a cada lado.	The bar with one big plate per side.
 100 kg en banca	100 kg bench press
@@ -1163,8 +2285,6 @@ Grasa (g)	Fat (g)
 Tu porción (g)	Your serving (g)
 Tus metas	Your goals
 Mis datos	My details
-Hombre	Male
-Mujer	Female
 Edad	Age
 Altura (cm)	Height (cm)
 Peso (kg)	Weight (kg)
@@ -1290,7 +2410,6 @@ Títulos para tu perfil	Titles for your profile
 Ya es tuyo	It's yours now
 Poner	Apply
 Usar	Use
-Canjear	Redeem
 {} de {} de {}	{} of {} {}
 ¿Canjear «{}»?	Redeem “{}”?
 Cuesta {} de {} y te quedarán {}. No se puede devolver.	It costs {} {} and you'll have {} left. It can't be returned.
@@ -1304,7 +2423,6 @@ Meditar	Meditate
 Ordenar el cuarto	Tidy my room
 Acostarme temprano	Go to bed early
 Nuevo hábito	New habit
-Empieza con uno	Start with one
 Los hábitos chicos son los que duran. Toca una idea o escribe el tuyo.	Small habits are the ones that last. Tap an idea or write your own.
 día seguido	day in a row
 días seguidos	days in a row
@@ -2431,7 +3549,6 @@ Nota (agarre, asiento, tempo…)	Note (grip, seat, tempo…)
 Ver técnica y marcas	See technique and marks
 Bajar un puesto	Move down
 Quitar de la rutina	Remove from routine
-Míos	Mine
 Usados	Used
 Crear ejercicio	Create exercise
 Busca por nombre, músculo o equipo	Search by name, muscle or equipment
@@ -2470,7 +3587,6 @@ Mi {} en Mendofy	My {} on Mendofy
 7 días	7 days
 Este mes	This month
 Este año	This year
-minutos de música	minutes of music
 1 día con música	1 day with music
 {} días con música	{} days with music
 Tu artista de siempre: {}	Your all-time artist: {}
@@ -2839,8 +3955,6 @@ La canción que más pusiste	Your most played song
 Mezclas lo de siempre con cosas nuevas	You mix old favorites with new things
 Mis artistas	My artists
 Mis canciones	My songs
-Mi artista	My artist
-Mi canción	My song
 Mi {}	My {}
 Minutos de música	Minutes of music
 Kilos levantados	Kilos lifted
@@ -2851,7 +3965,6 @@ Oído inquieto	Restless ear
 Playlist «Mi {}» creada	Playlist “My {}” created
 Este archivo está en otro equipo	This file is on another device
 Escena	Scene
-kilos	kilos
 minutos	minutes
 minuto	minute
 Escribe el nombre o pega un enlace.	Type the name or paste a link.

@@ -13,11 +13,11 @@ export const suma = (l, f = x => x) => l.reduce((a, x) => a + (f(x) || 0), 0);
 const acota = (x, a, b) => Math.min(b, Math.max(a, x));
 
 export const VACIO = {
-    ajustes: () => ({ nombre: '', yo: nuevoId(), listo: false, tema: 'cristal', acento: 0, idioma: '', sonidos: true, paquete: 'suave', efectos: {}, volSonidos: .55, escenario: '', frase: '', fundido: 5, metaAgua: 2500, vaso: 250, metaMusica: 20, descanso: 90, series: 3, reps: 10, partes: [...PARTES], turnos: ['Desayuno', 'Almuerzo', 'Cena', 'Snacks'] }),
+    ajustes: () => ({ nombre: '', yo: nuevoId(), listo: false, tema: 'cristal', acento: 0, idioma: '', sonidos: true, paquete: 'suave', efectos: {}, volSonidos: .55, escenario: '', genero: '', pais: '', animo: '', publico: true, alDia: false, verPais: true, verGenero: false, verActividad: true, verAmigos: ['musica', 'gym', 'enfoque'], diseno: {}, deslizar: true, paso: 'carrusel', visto: '', frase: '', fundido: 5, metaAgua: 2500, vaso: 250, metaMusica: 20, descanso: 90, series: 2, reps: 10, partes: [...PARTES], turnos: ['Desayuno', 'Almuerzo', 'Cena', 'Snacks'] }),
     musica: () => ({ buscados: [], pistas: {}, biblioteca: [], favoritas: [], listas: [], recientes: [], segundos: {}, veces: {}, porAno: {}, ocultas: [], programas: [], avances: {} }),
     comida: () => ({ perfil: {}, dias: {}, agua: {}, pesos: {}, propios: [], recientes: [], recetas: [] }),
     gym: () => ({ rutinas: [], sesiones: [], activa: null, propios: [] }),
-    vida: () => ({ noches: [], durmiendo: null, metaSueno: 480, levantar: 420, habitos: [], pendientes: [], focos: [], foco: null, metaFoco: 50, misiones: {}, logros: {}, gastos: {}, compras: [], salvados: [], marco: '', titulo: '' }),
+    vida: () => ({ noches: [], durmiendo: null, metaSueno: 480, levantar: 420, habitos: [], pendientes: [], focos: [], foco: null, metaFoco: 50, misiones: {}, logros: {}, gastos: {}, compras: [], salvados: [], marco: '', titulo: '', puesto: {}, recibidos: [], guias: [] }),
 };
 export const completa = (k, x) => ({ ...VACIO[k](), ...(x || {}) });
 /** Comprueba toda la copia antes de tocar nada. */

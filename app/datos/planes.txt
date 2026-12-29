@@ -1,0 +1,200 @@
+marco|pro_electrico|Marco Pro · Eléctrico|2|DIAMANTE|0|pulsar|2F6BFF,00D4FF,050B1F,E6F4FF
+marco|pro_menta|Marco Pro · Menta viva|2|DIAMANTE|0|pulsar|19E6A7,0B8F6A,04140F,E3FFF5
+marco|pro_mandarina|Marco Pro · Mandarina|2|DIAMANTE|0|pulsar|FF8A2B,FF3D3D,1A0A05,FFF0DC
+marco|pro_violeta|Marco Pro · Violeta líquido|2|DIAMANTE|0|pulsar|9A5CFF,4B2BFF,0C0620,F1E6FF
+marco|pro_titanio|Marco Pro · Titanio|2|DIAMANTE|0|pulsar|C7D0DB,6D7886,0B0E12,FFFFFF
+banner|pro_electrico|Banner Pro · Eléctrico|2|DIAMANTE|0|seda|2F6BFF,00D4FF,050B1F,E6F4FF
+banner|pro_menta|Banner Pro · Menta viva|2|DIAMANTE|0|seda|19E6A7,0B8F6A,04140F,E3FFF5
+banner|pro_mandarina|Banner Pro · Mandarina|2|DIAMANTE|0|seda|FF8A2B,FF3D3D,1A0A05,FFF0DC
+banner|pro_violeta|Banner Pro · Violeta líquido|2|DIAMANTE|0|seda|9A5CFF,4B2BFF,0C0620,F1E6FF
+banner|pro_titanio|Banner Pro · Titanio|2|DIAMANTE|0|seda|C7D0DB,6D7886,0B0E12,FFFFFF
+escena|pro_electrico|Fondo Pro · Eléctrico|2|DIAMANTE|0|seda|2F6BFF,00D4FF,050B1F,E6F4FF
+escena|pro_menta|Fondo Pro · Menta viva|2|DIAMANTE|0|seda|19E6A7,0B8F6A,04140F,E3FFF5
+escena|pro_mandarina|Fondo Pro · Mandarina|2|DIAMANTE|0|seda|FF8A2B,FF3D3D,1A0A05,FFF0DC
+escena|pro_violeta|Fondo Pro · Violeta líquido|2|DIAMANTE|0|seda|9A5CFF,4B2BFF,0C0620,F1E6FF
+escena|pro_titanio|Fondo Pro · Titanio|2|DIAMANTE|0|seda|C7D0DB,6D7886,0B0E12,FFFFFF
+repro|pro_electrico|Reproductor Pro · Eléctrico|2|DIAMANTE|0|seda|2F6BFF,00D4FF,050B1F,E6F4FF
+repro|pro_menta|Reproductor Pro · Menta viva|2|DIAMANTE|0|seda|19E6A7,0B8F6A,04140F,E3FFF5
+repro|pro_mandarina|Reproductor Pro · Mandarina|2|DIAMANTE|0|seda|FF8A2B,FF3D3D,1A0A05,FFF0DC
+repro|pro_violeta|Reproductor Pro · Violeta líquido|2|DIAMANTE|0|seda|9A5CFF,4B2BFF,0C0620,F1E6FF
+repro|pro_titanio|Reproductor Pro · Titanio|2|DIAMANTE|0|seda|C7D0DB,6D7886,0B0E12,FFFFFF
+placa|pro_electrico|Placa Pro · Eléctrico|2|DIAMANTE|0|seda|2F6BFF,00D4FF,050B1F,E6F4FF
+placa|pro_menta|Placa Pro · Menta viva|2|DIAMANTE|0|seda|19E6A7,0B8F6A,04140F,E3FFF5
+placa|pro_mandarina|Placa Pro · Mandarina|2|DIAMANTE|0|seda|FF8A2B,FF3D3D,1A0A05,FFF0DC
+placa|pro_violeta|Placa Pro · Violeta líquido|2|DIAMANTE|0|seda|9A5CFF,4B2BFF,0C0620,F1E6FF
+placa|pro_titanio|Placa Pro · Titanio|2|DIAMANTE|0|seda|C7D0DB,6D7886,0B0E12,FFFFFF
+nombre|pro_electrico|Nombre Pro · Eléctrico|2|DIAMANTE|0|brillo|2F6BFF,00D4FF,050B1F,E6F4FF
+nombre|pro_menta|Nombre Pro · Menta viva|2|DIAMANTE|0|brillo|19E6A7,0B8F6A,04140F,E3FFF5
+nombre|pro_mandarina|Nombre Pro · Mandarina|2|DIAMANTE|0|brillo|FF8A2B,FF3D3D,1A0A05,FFF0DC
+nombre|pro_violeta|Nombre Pro · Violeta líquido|2|DIAMANTE|0|brillo|9A5CFF,4B2BFF,0C0620,F1E6FF
+nombre|pro_titanio|Nombre Pro · Titanio|2|DIAMANTE|0|brillo|C7D0DB,6D7886,0B0E12,FFFFFF
+tema|pro_electrico|Tema Pro · Eléctrico|2|DIAMANTE|0|noche|2F6BFF,00D4FF,050B1F,E6F4FF
+tema|pro_menta|Tema Pro · Menta viva|2|DIAMANTE|0|noche|19E6A7,0B8F6A,04140F,E3FFF5
+tema|pro_mandarina|Tema Pro · Mandarina|2|DIAMANTE|0|noche|FF8A2B,FF3D3D,1A0A05,FFF0DC
+tema|pro_violeta|Tema Pro · Violeta líquido|2|DIAMANTE|0|noche|9A5CFF,4B2BFF,0C0620,F1E6FF
+tema|pro_titanio|Tema Pro · Titanio|2|DIAMANTE|0|noche|C7D0DB,6D7886,0B0E12,FFFFFF
+titulo|pro_0|Miembro Pro|2|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|pro_1|Con estilo propio|2|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|pro_2|Un paso más|2|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|pro_3|Brilla en silencio|2|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|pro_4|Buen gusto|2|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+marco|max_nebulosa|Marco Max · Nebulosa|3|DIAMANTE|0|eclipse|FF5CC8,6A3DFF,0E0520,FFE3F6
+marco|max_reactor|Marco Max · Reactor|3|DIAMANTE|0|eclipse|7CFF4B,00B894,04140B,F2FFDF
+marco|max_solar|Marco Max · Eclipse solar|3|DIAMANTE|0|eclipse|FFB52E,FF4B1F,140502,FFF3C7
+marco|max_abismo|Marco Max · Abismo|3|DIAMANTE|0|eclipse|00C2FF,0026A6,010612,D8F6FF
+marco|max_rubi|Marco Max · Rubí real|3|DIAMANTE|0|eclipse|FF2D55,8A0030,140006,FFE0E6
+marco|max_hielo|Marco Max · Hielo negro|3|DIAMANTE|0|eclipse|9BE8FF,2B3A67,05070F,FFFFFF
+banner|max_nebulosa|Banner Max · Nebulosa|3|DIAMANTE|0|tunel|FF5CC8,6A3DFF,0E0520,FFE3F6
+banner|max_reactor|Banner Max · Reactor|3|DIAMANTE|0|tunel|7CFF4B,00B894,04140B,F2FFDF
+banner|max_solar|Banner Max · Eclipse solar|3|DIAMANTE|0|tunel|FFB52E,FF4B1F,140502,FFF3C7
+banner|max_abismo|Banner Max · Abismo|3|DIAMANTE|0|tunel|00C2FF,0026A6,010612,D8F6FF
+banner|max_rubi|Banner Max · Rubí real|3|DIAMANTE|0|tunel|FF2D55,8A0030,140006,FFE0E6
+banner|max_hielo|Banner Max · Hielo negro|3|DIAMANTE|0|tunel|9BE8FF,2B3A67,05070F,FFFFFF
+escena|max_nebulosa|Fondo Max · Nebulosa|3|DIAMANTE|0|tunel|FF5CC8,6A3DFF,0E0520,FFE3F6
+escena|max_reactor|Fondo Max · Reactor|3|DIAMANTE|0|tunel|7CFF4B,00B894,04140B,F2FFDF
+escena|max_solar|Fondo Max · Eclipse solar|3|DIAMANTE|0|tunel|FFB52E,FF4B1F,140502,FFF3C7
+escena|max_abismo|Fondo Max · Abismo|3|DIAMANTE|0|tunel|00C2FF,0026A6,010612,D8F6FF
+escena|max_rubi|Fondo Max · Rubí real|3|DIAMANTE|0|tunel|FF2D55,8A0030,140006,FFE0E6
+escena|max_hielo|Fondo Max · Hielo negro|3|DIAMANTE|0|tunel|9BE8FF,2B3A67,05070F,FFFFFF
+repro|max_nebulosa|Reproductor Max · Nebulosa|3|DIAMANTE|0|tunel|FF5CC8,6A3DFF,0E0520,FFE3F6
+repro|max_reactor|Reproductor Max · Reactor|3|DIAMANTE|0|tunel|7CFF4B,00B894,04140B,F2FFDF
+repro|max_solar|Reproductor Max · Eclipse solar|3|DIAMANTE|0|tunel|FFB52E,FF4B1F,140502,FFF3C7
+repro|max_abismo|Reproductor Max · Abismo|3|DIAMANTE|0|tunel|00C2FF,0026A6,010612,D8F6FF
+repro|max_rubi|Reproductor Max · Rubí real|3|DIAMANTE|0|tunel|FF2D55,8A0030,140006,FFE0E6
+repro|max_hielo|Reproductor Max · Hielo negro|3|DIAMANTE|0|tunel|9BE8FF,2B3A67,05070F,FFFFFF
+placa|max_nebulosa|Placa Max · Nebulosa|3|DIAMANTE|0|tunel|FF5CC8,6A3DFF,0E0520,FFE3F6
+placa|max_reactor|Placa Max · Reactor|3|DIAMANTE|0|tunel|7CFF4B,00B894,04140B,F2FFDF
+placa|max_solar|Placa Max · Eclipse solar|3|DIAMANTE|0|tunel|FFB52E,FF4B1F,140502,FFF3C7
+placa|max_abismo|Placa Max · Abismo|3|DIAMANTE|0|tunel|00C2FF,0026A6,010612,D8F6FF
+placa|max_rubi|Placa Max · Rubí real|3|DIAMANTE|0|tunel|FF2D55,8A0030,140006,FFE0E6
+placa|max_hielo|Placa Max · Hielo negro|3|DIAMANTE|0|tunel|9BE8FF,2B3A67,05070F,FFFFFF
+nombre|max_nebulosa|Nombre Max · Nebulosa|3|DIAMANTE|0|fluido|FF5CC8,6A3DFF,0E0520,FFE3F6
+nombre|max_reactor|Nombre Max · Reactor|3|DIAMANTE|0|fluido|7CFF4B,00B894,04140B,F2FFDF
+nombre|max_solar|Nombre Max · Eclipse solar|3|DIAMANTE|0|fluido|FFB52E,FF4B1F,140502,FFF3C7
+nombre|max_abismo|Nombre Max · Abismo|3|DIAMANTE|0|fluido|00C2FF,0026A6,010612,D8F6FF
+nombre|max_rubi|Nombre Max · Rubí real|3|DIAMANTE|0|fluido|FF2D55,8A0030,140006,FFE0E6
+nombre|max_hielo|Nombre Max · Hielo negro|3|DIAMANTE|0|fluido|9BE8FF,2B3A67,05070F,FFFFFF
+tema|max_nebulosa|Tema Max · Nebulosa|3|DIAMANTE|0|noche|FF5CC8,6A3DFF,0E0520,FFE3F6
+tema|max_reactor|Tema Max · Reactor|3|DIAMANTE|0|noche|7CFF4B,00B894,04140B,F2FFDF
+tema|max_solar|Tema Max · Eclipse solar|3|DIAMANTE|0|noche|FFB52E,FF4B1F,140502,FFF3C7
+tema|max_abismo|Tema Max · Abismo|3|DIAMANTE|0|noche|00C2FF,0026A6,010612,D8F6FF
+tema|max_rubi|Tema Max · Rubí real|3|DIAMANTE|0|noche|FF2D55,8A0030,140006,FFE0E6
+tema|max_hielo|Tema Max · Hielo negro|3|DIAMANTE|0|noche|9BE8FF,2B3A67,05070F,FFFFFF
+efecto|max_nebulosa|Efecto Max · Nebulosa|3|DIAMANTE|0|bokeh|FF5CC8,6A3DFF,0E0520,FFE3F6
+efecto|max_reactor|Efecto Max · Reactor|3|DIAMANTE|0|bokeh|7CFF4B,00B894,04140B,F2FFDF
+efecto|max_solar|Efecto Max · Eclipse solar|3|DIAMANTE|0|bokeh|FFB52E,FF4B1F,140502,FFF3C7
+efecto|max_abismo|Efecto Max · Abismo|3|DIAMANTE|0|bokeh|00C2FF,0026A6,010612,D8F6FF
+efecto|max_rubi|Efecto Max · Rubí real|3|DIAMANTE|0|bokeh|FF2D55,8A0030,140006,FFE0E6
+efecto|max_hielo|Efecto Max · Hielo negro|3|DIAMANTE|0|bokeh|9BE8FF,2B3A67,05070F,FFFFFF
+cuerpo|max_nebulosa|Cuerpo Max · Nebulosa|3|DIAMANTE|0|cuerpo|FF5CC8,6A3DFF,0E0520,FFE3F6
+cuerpo|max_reactor|Cuerpo Max · Reactor|3|DIAMANTE|0|cuerpo|7CFF4B,00B894,04140B,F2FFDF
+cuerpo|max_solar|Cuerpo Max · Eclipse solar|3|DIAMANTE|0|cuerpo|FFB52E,FF4B1F,140502,FFF3C7
+cuerpo|max_abismo|Cuerpo Max · Abismo|3|DIAMANTE|0|cuerpo|00C2FF,0026A6,010612,D8F6FF
+cuerpo|max_rubi|Cuerpo Max · Rubí real|3|DIAMANTE|0|cuerpo|FF2D55,8A0030,140006,FFE0E6
+cuerpo|max_hielo|Cuerpo Max · Hielo negro|3|DIAMANTE|0|cuerpo|9BE8FF,2B3A67,05070F,FFFFFF
+titulo|max_0|Miembro Max|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|max_1|Sin límites|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|max_2|Energía total|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|max_3|Nivel superior|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|max_4|Fuera de serie|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|max_5|A toda potencia|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+marco|ultra_holograma|Marco Ultra · Holograma vivo|4|DIAMANTE|0|supernova|FF9BE8,7CE7FF,0A0714,FFF7C2
+marco|ultra_oro|Marco Ultra · Oro imperial|4|DIAMANTE|0|supernova|FFD36B,B8740B,0F0A02,FFFBE6
+marco|ultra_aurora|Marco Ultra · Aurora infinita|4|DIAMANTE|0|supernova|3BE8B0,7C5CFF,030A16,E9FFF7
+marco|ultra_supernova|Marco Ultra · Estrella naciente|4|DIAMANTE|0|supernova|FF6B2C,FFD36B,120206,FFFFFF
+marco|ultra_agujero|Marco Ultra · Agujero negro|4|DIAMANTE|0|supernova|8A2BE2,FF2E93,020104,FFE9FB
+marco|ultra_madre|Marco Ultra · Galaxia madre|4|DIAMANTE|0|supernova|5B8CFF,C86BFF,04051A,FFFFFF
+marco|ultra_dragon|Marco Ultra · Dragón|4|DIAMANTE|0|supernova|FF3D00,19C37D,0D0403,FFE9A8
+marco|ultra_trono|Marco Ultra · Trono|4|DIAMANTE|0|supernova|F2D16B,6B1E8A,0B0312,FFF6D6
+marco|ultra_polar|Marco Ultra · Cristal polar|4|DIAMANTE|0|supernova|B8F3FF,5AA9FF,04101C,FFFFFF
+marco|ultra_medianoche|Marco Ultra · Medianoche real|4|DIAMANTE|0|supernova|4F5DFF,0B1B6B,01020A,D9E0FF
+banner|ultra_holograma|Banner Ultra · Holograma vivo|4|DIAMANTE|0|galaxia|FF9BE8,7CE7FF,0A0714,FFF7C2
+banner|ultra_oro|Banner Ultra · Oro imperial|4|DIAMANTE|0|galaxia|FFD36B,B8740B,0F0A02,FFFBE6
+banner|ultra_aurora|Banner Ultra · Aurora infinita|4|DIAMANTE|0|galaxia|3BE8B0,7C5CFF,030A16,E9FFF7
+banner|ultra_supernova|Banner Ultra · Estrella naciente|4|DIAMANTE|0|galaxia|FF6B2C,FFD36B,120206,FFFFFF
+banner|ultra_agujero|Banner Ultra · Agujero negro|4|DIAMANTE|0|galaxia|8A2BE2,FF2E93,020104,FFE9FB
+banner|ultra_madre|Banner Ultra · Galaxia madre|4|DIAMANTE|0|galaxia|5B8CFF,C86BFF,04051A,FFFFFF
+banner|ultra_dragon|Banner Ultra · Dragón|4|DIAMANTE|0|galaxia|FF3D00,19C37D,0D0403,FFE9A8
+banner|ultra_trono|Banner Ultra · Trono|4|DIAMANTE|0|galaxia|F2D16B,6B1E8A,0B0312,FFF6D6
+banner|ultra_polar|Banner Ultra · Cristal polar|4|DIAMANTE|0|galaxia|B8F3FF,5AA9FF,04101C,FFFFFF
+banner|ultra_medianoche|Banner Ultra · Medianoche real|4|DIAMANTE|0|galaxia|4F5DFF,0B1B6B,01020A,D9E0FF
+escena|ultra_holograma|Fondo Ultra · Holograma vivo|4|DIAMANTE|0|galaxia|FF9BE8,7CE7FF,0A0714,FFF7C2
+escena|ultra_oro|Fondo Ultra · Oro imperial|4|DIAMANTE|0|galaxia|FFD36B,B8740B,0F0A02,FFFBE6
+escena|ultra_aurora|Fondo Ultra · Aurora infinita|4|DIAMANTE|0|galaxia|3BE8B0,7C5CFF,030A16,E9FFF7
+escena|ultra_supernova|Fondo Ultra · Estrella naciente|4|DIAMANTE|0|galaxia|FF6B2C,FFD36B,120206,FFFFFF
+escena|ultra_agujero|Fondo Ultra · Agujero negro|4|DIAMANTE|0|galaxia|8A2BE2,FF2E93,020104,FFE9FB
+escena|ultra_madre|Fondo Ultra · Galaxia madre|4|DIAMANTE|0|galaxia|5B8CFF,C86BFF,04051A,FFFFFF
+escena|ultra_dragon|Fondo Ultra · Dragón|4|DIAMANTE|0|galaxia|FF3D00,19C37D,0D0403,FFE9A8
+escena|ultra_trono|Fondo Ultra · Trono|4|DIAMANTE|0|galaxia|F2D16B,6B1E8A,0B0312,FFF6D6
+escena|ultra_polar|Fondo Ultra · Cristal polar|4|DIAMANTE|0|galaxia|B8F3FF,5AA9FF,04101C,FFFFFF
+escena|ultra_medianoche|Fondo Ultra · Medianoche real|4|DIAMANTE|0|galaxia|4F5DFF,0B1B6B,01020A,D9E0FF
+repro|ultra_holograma|Reproductor Ultra · Holograma vivo|4|DIAMANTE|0|galaxia|FF9BE8,7CE7FF,0A0714,FFF7C2
+repro|ultra_oro|Reproductor Ultra · Oro imperial|4|DIAMANTE|0|galaxia|FFD36B,B8740B,0F0A02,FFFBE6
+repro|ultra_aurora|Reproductor Ultra · Aurora infinita|4|DIAMANTE|0|galaxia|3BE8B0,7C5CFF,030A16,E9FFF7
+repro|ultra_supernova|Reproductor Ultra · Estrella naciente|4|DIAMANTE|0|galaxia|FF6B2C,FFD36B,120206,FFFFFF
+repro|ultra_agujero|Reproductor Ultra · Agujero negro|4|DIAMANTE|0|galaxia|8A2BE2,FF2E93,020104,FFE9FB
+repro|ultra_madre|Reproductor Ultra · Galaxia madre|4|DIAMANTE|0|galaxia|5B8CFF,C86BFF,04051A,FFFFFF
+repro|ultra_dragon|Reproductor Ultra · Dragón|4|DIAMANTE|0|galaxia|FF3D00,19C37D,0D0403,FFE9A8
+repro|ultra_trono|Reproductor Ultra · Trono|4|DIAMANTE|0|galaxia|F2D16B,6B1E8A,0B0312,FFF6D6
+repro|ultra_polar|Reproductor Ultra · Cristal polar|4|DIAMANTE|0|galaxia|B8F3FF,5AA9FF,04101C,FFFFFF
+repro|ultra_medianoche|Reproductor Ultra · Medianoche real|4|DIAMANTE|0|galaxia|4F5DFF,0B1B6B,01020A,D9E0FF
+placa|ultra_holograma|Placa Ultra · Holograma vivo|4|DIAMANTE|0|galaxia|FF9BE8,7CE7FF,0A0714,FFF7C2
+placa|ultra_oro|Placa Ultra · Oro imperial|4|DIAMANTE|0|galaxia|FFD36B,B8740B,0F0A02,FFFBE6
+placa|ultra_aurora|Placa Ultra · Aurora infinita|4|DIAMANTE|0|galaxia|3BE8B0,7C5CFF,030A16,E9FFF7
+placa|ultra_supernova|Placa Ultra · Estrella naciente|4|DIAMANTE|0|galaxia|FF6B2C,FFD36B,120206,FFFFFF
+placa|ultra_agujero|Placa Ultra · Agujero negro|4|DIAMANTE|0|galaxia|8A2BE2,FF2E93,020104,FFE9FB
+placa|ultra_madre|Placa Ultra · Galaxia madre|4|DIAMANTE|0|galaxia|5B8CFF,C86BFF,04051A,FFFFFF
+placa|ultra_dragon|Placa Ultra · Dragón|4|DIAMANTE|0|galaxia|FF3D00,19C37D,0D0403,FFE9A8
+placa|ultra_trono|Placa Ultra · Trono|4|DIAMANTE|0|galaxia|F2D16B,6B1E8A,0B0312,FFF6D6
+placa|ultra_polar|Placa Ultra · Cristal polar|4|DIAMANTE|0|galaxia|B8F3FF,5AA9FF,04101C,FFFFFF
+placa|ultra_medianoche|Placa Ultra · Medianoche real|4|DIAMANTE|0|galaxia|4F5DFF,0B1B6B,01020A,D9E0FF
+nombre|ultra_holograma|Nombre Ultra · Holograma vivo|4|DIAMANTE|0|fluido|FF9BE8,7CE7FF,0A0714,FFF7C2
+nombre|ultra_oro|Nombre Ultra · Oro imperial|4|DIAMANTE|0|fluido|FFD36B,B8740B,0F0A02,FFFBE6
+nombre|ultra_aurora|Nombre Ultra · Aurora infinita|4|DIAMANTE|0|fluido|3BE8B0,7C5CFF,030A16,E9FFF7
+nombre|ultra_supernova|Nombre Ultra · Estrella naciente|4|DIAMANTE|0|fluido|FF6B2C,FFD36B,120206,FFFFFF
+nombre|ultra_agujero|Nombre Ultra · Agujero negro|4|DIAMANTE|0|fluido|8A2BE2,FF2E93,020104,FFE9FB
+nombre|ultra_madre|Nombre Ultra · Galaxia madre|4|DIAMANTE|0|fluido|5B8CFF,C86BFF,04051A,FFFFFF
+nombre|ultra_dragon|Nombre Ultra · Dragón|4|DIAMANTE|0|fluido|FF3D00,19C37D,0D0403,FFE9A8
+nombre|ultra_trono|Nombre Ultra · Trono|4|DIAMANTE|0|fluido|F2D16B,6B1E8A,0B0312,FFF6D6
+nombre|ultra_polar|Nombre Ultra · Cristal polar|4|DIAMANTE|0|fluido|B8F3FF,5AA9FF,04101C,FFFFFF
+nombre|ultra_medianoche|Nombre Ultra · Medianoche real|4|DIAMANTE|0|fluido|4F5DFF,0B1B6B,01020A,D9E0FF
+tema|ultra_holograma|Tema Ultra · Holograma vivo|4|DIAMANTE|0|noche|FF9BE8,7CE7FF,0A0714,FFF7C2
+tema|ultra_oro|Tema Ultra · Oro imperial|4|DIAMANTE|0|noche|FFD36B,B8740B,0F0A02,FFFBE6
+tema|ultra_aurora|Tema Ultra · Aurora infinita|4|DIAMANTE|0|noche|3BE8B0,7C5CFF,030A16,E9FFF7
+tema|ultra_supernova|Tema Ultra · Estrella naciente|4|DIAMANTE|0|noche|FF6B2C,FFD36B,120206,FFFFFF
+tema|ultra_agujero|Tema Ultra · Agujero negro|4|DIAMANTE|0|noche|8A2BE2,FF2E93,020104,FFE9FB
+tema|ultra_madre|Tema Ultra · Galaxia madre|4|DIAMANTE|0|noche|5B8CFF,C86BFF,04051A,FFFFFF
+tema|ultra_dragon|Tema Ultra · Dragón|4|DIAMANTE|0|noche|FF3D00,19C37D,0D0403,FFE9A8
+tema|ultra_trono|Tema Ultra · Trono|4|DIAMANTE|0|noche|F2D16B,6B1E8A,0B0312,FFF6D6
+tema|ultra_polar|Tema Ultra · Cristal polar|4|DIAMANTE|0|noche|B8F3FF,5AA9FF,04101C,FFFFFF
+tema|ultra_medianoche|Tema Ultra · Medianoche real|4|DIAMANTE|0|noche|4F5DFF,0B1B6B,01020A,D9E0FF
+efecto|ultra_holograma|Efecto Ultra · Holograma vivo|4|DIAMANTE|0|prismas|FF9BE8,7CE7FF,0A0714,FFF7C2
+efecto|ultra_oro|Efecto Ultra · Oro imperial|4|DIAMANTE|0|prismas|FFD36B,B8740B,0F0A02,FFFBE6
+efecto|ultra_aurora|Efecto Ultra · Aurora infinita|4|DIAMANTE|0|prismas|3BE8B0,7C5CFF,030A16,E9FFF7
+efecto|ultra_supernova|Efecto Ultra · Estrella naciente|4|DIAMANTE|0|prismas|FF6B2C,FFD36B,120206,FFFFFF
+efecto|ultra_agujero|Efecto Ultra · Agujero negro|4|DIAMANTE|0|prismas|8A2BE2,FF2E93,020104,FFE9FB
+efecto|ultra_madre|Efecto Ultra · Galaxia madre|4|DIAMANTE|0|prismas|5B8CFF,C86BFF,04051A,FFFFFF
+efecto|ultra_dragon|Efecto Ultra · Dragón|4|DIAMANTE|0|prismas|FF3D00,19C37D,0D0403,FFE9A8
+efecto|ultra_trono|Efecto Ultra · Trono|4|DIAMANTE|0|prismas|F2D16B,6B1E8A,0B0312,FFF6D6
+efecto|ultra_polar|Efecto Ultra · Cristal polar|4|DIAMANTE|0|prismas|B8F3FF,5AA9FF,04101C,FFFFFF
+efecto|ultra_medianoche|Efecto Ultra · Medianoche real|4|DIAMANTE|0|prismas|4F5DFF,0B1B6B,01020A,D9E0FF
+cuerpo|ultra_holograma|Cuerpo Ultra · Holograma vivo|4|DIAMANTE|0|cuerpo|FF9BE8,7CE7FF,0A0714,FFF7C2
+cuerpo|ultra_oro|Cuerpo Ultra · Oro imperial|4|DIAMANTE|0|cuerpo|FFD36B,B8740B,0F0A02,FFFBE6
+cuerpo|ultra_aurora|Cuerpo Ultra · Aurora infinita|4|DIAMANTE|0|cuerpo|3BE8B0,7C5CFF,030A16,E9FFF7
+cuerpo|ultra_supernova|Cuerpo Ultra · Estrella naciente|4|DIAMANTE|0|cuerpo|FF6B2C,FFD36B,120206,FFFFFF
+cuerpo|ultra_agujero|Cuerpo Ultra · Agujero negro|4|DIAMANTE|0|cuerpo|8A2BE2,FF2E93,020104,FFE9FB
+cuerpo|ultra_madre|Cuerpo Ultra · Galaxia madre|4|DIAMANTE|0|cuerpo|5B8CFF,C86BFF,04051A,FFFFFF
+cuerpo|ultra_dragon|Cuerpo Ultra · Dragón|4|DIAMANTE|0|cuerpo|FF3D00,19C37D,0D0403,FFE9A8
+cuerpo|ultra_trono|Cuerpo Ultra · Trono|4|DIAMANTE|0|cuerpo|F2D16B,6B1E8A,0B0312,FFF6D6
+cuerpo|ultra_polar|Cuerpo Ultra · Cristal polar|4|DIAMANTE|0|cuerpo|B8F3FF,5AA9FF,04101C,FFFFFF
+cuerpo|ultra_medianoche|Cuerpo Ultra · Medianoche real|4|DIAMANTE|0|cuerpo|4F5DFF,0B1B6B,01020A,D9E0FF
+titulo|ultra_0|Miembro Ultra|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|ultra_1|Más allá del límite|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|ultra_2|Realeza|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|ultra_3|De otra galaxia|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|ultra_4|Único en su clase|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|ultra_5|Grandeza eterna|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|ultra_6|La cumbre|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|ultra_7|Imposible de copiar|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|ultra_8|Leyenda viva|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+titulo|ultra_9|Hecho de estrellas|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
