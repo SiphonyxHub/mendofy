@@ -2018,6 +2018,260 @@ Usa uno de los adornos gratis de este mes. No gasta minerales.	Uses one of this 
 Ya sigues a {} personas, el tope de tu plan.	You already follow {} people, your plan's limit.
 la publicación	the post
 de	of
+Comparar alimentos	Compare foods
+Dos alimentos lado a lado, por 100 g	Two foods side by side, per 100 g
+Grasa corporal	Body fat
+Una estimación con cinta métrica	An estimate using a tape measure
+Guarda un día completo y repítelo cuando quieras	Save a full day and repeat it whenever you like
+Qué comer en su lugar y cuántos gramos	What to eat instead and how many grams
+Tu semana en PDF	Your week as a PDF
+El plan y las compras, listos para imprimir	Your plan and shopping list, ready to print
+Metas que aprenden de ti	Goals that learn from you
+Calcula lo que gastas de verdad con tu peso y tus comidas	Works out what you really burn from your weight and meals
+Cuándo llegas	When you'll get there
+La fecha en que alcanzarías tu peso, a tu ritmo actual	The date you'd reach your weight at your current pace
+Informe del mes	Monthly report
+Tus cinco apps en una hoja PDF	Your five apps on one PDF page
+Qué te funciona	What works for you
+Lo que coincide con tus mejores días	What goes along with your best days
+Fuerza en 8 semanas	Strength in 8 weeks
+Pesos y repeticiones calculados desde tu máximo	Weights and reps worked out from your max
+Tus datos en Excel	Your data in Excel
+Día por día, para abrir en una hoja de cálculo	Day by day, to open in a spreadsheet
+Más proteína	More protein
+Pocos carbohidratos	Low carb
+Más carbohidratos	More carbs
+Los días que duermes 7 horas o más	Days you sleep 7 hours or more
+Los días que entrenas	Days you work out
+Los días que llegas a tu proteína	Days you hit your protein
+Los días que escuchas más de una hora de música	Days you listen to over an hour of music
+Los días que te enfocas 25 minutos o más	Days you focus for 25 minutes or more
+min de enfoque	min of focus
+min de sueño	min of sleep
+g de proteína	g of protein
+ml de agua	ml of water
+min de entreno	min of training
+más	more
+menos	less
+{}: {} {} {} que los demás días.	{}: {} {} {} than on other days.
+Sueño (min)	Sleep (min)
+Entreno (min)	Workout (min)
+Kilos movidos	Kilos lifted
+Agua (ml)	Water (ml)
+Enfoque (min)	Focus (min)
+Música (min)	Music (min)
+{} a {} · Meta: {} kcal al día	{} to {} · Goal: {} kcal a day
+Sin datos	No data
+Informe de {}	{} report
+Hecho con lo que anotaste en Mendofy.	Made from what you logged in Mendofy.
+Tiempo escuchado	Listening time
+Días con música	Days with music
+Días anotados	Days logged
+Calorías al día	Calories a day
+Proteína al día	Protein a day
+{} a {} kg	{} to {} kg
+Días entrenados	Days trained
+Tiempo entrenando	Time training
+Tiempo total	Total time
+Días con enfoque	Days with focus
+Con {}	With {}
+Guardado	Saved
+los últimos 30 días	the last 30 days
+Ver los planes	See the plans
+{} kcal por 100 g	{} kcal per 100 g
+Elige el primero	Choose the first one
+Elige el segundo	Choose the second one
+No dice	Not listed
+Guardar lo de hoy	Save today's meals
+Ya tienes {} menús guardados	You already have {} saved menus
+Todavía no guardas menús	No saved menus yet
+Anota un día que te guste y guárdalo aquí.	Log a day you like and save it here.
+Usar hoy	Use today
+Usar mañana	Use tomorrow
+¿Qué quieres cambiar?	What do you want to swap?
+No encontré algo parecido. Prueba con otra cantidad.	Nothing similar found. Try another amount.
+Guardar PDF	Save PDF
+Primero arma tu semana en Comida → Plan.	First set up your week in Food → Plan.
+Guardar tabla	Save table
+Faltan datos	Not enough data
+Anota tus comidas 10 días y tu peso 4 veces, a lo largo de dos semanas.	Log your meals for 10 days and your weight 4 times, over two weeks.
+Gastas cerca de	You burn about
+{} kcal al día	{} kcal a day
+Para tu objetivo te irían {} kcal, {} g de proteína, {} g de carbohidratos y {} g de grasa. Hoy tu meta es {} kcal.	For your goal, aim for {} kcal, {} g of protein, {} g of carbs and {} g of fat. Your goal today is {} kcal.
+Usar estas metas	Use these goals
+Metas actualizadas	Goals updated
+Peso al que quieres llegar (kg)	Weight you want to reach (kg)
+Anota tu peso 4 veces, a lo largo de diez días o más.	Log your weight 4 times, over ten days or more.
+Tu peso está estable	Your weight is stable
+Bajas	You're losing
+Subes	You're gaining
+{} {} kg por semana	{} {} kg a week
+Ese peso queda por debajo de lo saludable para tu altura. Conversa con un profesional antes de buscarlo.	That weight is below the healthy range for your height. Talk to a professional before aiming for it.
+A este ritmo llegarías cerca del {} de {} de {}.	At this pace you'd get there around {} {} {}.
+Con el ritmo de ahora no llegarías a ese peso en los próximos dos años.	At the current pace you wouldn't reach that weight in the next two years.
+Vas rápido: más del 1 % de tu peso por semana puede costarte músculo.	You're going fast: more than 1% of your weight a week can cost you muscle.
+Aún no hay nada claro	Nothing clear yet
+Hacen falta al menos seis días de cada tipo. Sigue anotando y vuelve en un par de semanas.	It takes at least six days of each kind. Keep logging and come back in a couple of weeks.
+Son coincidencias en tus últimos 90 días. Que dos cosas pasen juntas no prueba que una cause la otra.	These are coincidences in your last 90 days. Two things happening together doesn't prove one causes the other.
+Primero entrena con peso	Train with weights first
+Anota una serie de 12 repeticiones o menos y aquí sale tu plan.	Log a set of 12 reps or fewer and your plan shows up here.
+Tu máximo estimado: {} kg	Your estimated max: {} kg
+Semana {}	Week {}
+Descarga: llegas fresco a la segunda mitad	Deload: you start the second half fresh
+{} % de tu máximo	{}% of your max
+Crear las 8 rutinas	Create the 8 workouts
+Semana {}: {}	Week {}: {}
+Están en Gym, en la carpeta «Fuerza en 8 semanas»	They're in Gym, in the "Strength in 8 weeks" folder
+Calienta antes y ten a alguien cerca en las series pesadas. Si algo duele, para.	Warm up first and have someone nearby for heavy sets. If something hurts, stop.
+Nombre del menú	Menu name
+Por ejemplo: día de pierna	For example: leg day
+Los días donde ya lo usaste no cambian.	Days where you already used it don't change.
+Es una estimación con tus anotaciones. No reemplaza a un nutricionista.	This is an estimate from your entries. It doesn't replace a dietitian.
+Elige un alimento	Choose a food
+{} % de grasa	{}% fat
+Unos {} kg de grasa y {} kg de lo demás.	About {} kg of fat and {} kg of everything else.
+Guardar medidas	Save measurements
+Medidas guardadas	Measurements saved
+Mide el cuello bajo la nuez y la cintura a la altura del ombligo, sin apretar. Puede fallar unos 3 o 4 puntos.	Measure your neck below the Adam's apple and your waist at the navel, without squeezing. It can be off by 3 or 4 points.
+Dictar	Dictate
+Este celular no trae dictado	This phone has no dictation
+Alarma de las {} enviada al reloj del celular	{} alarm sent to your phone's clock
+No encontré la app Reloj en tu celular	I couldn't find a Clock app on your phone
+Pasa tu alarma al reloj del celular	Move your alarm to your phone's clock
+La de las {} ya no suena desde Mendofy. Toca para ponerla en el reloj.	Your {} alarm no longer rings from Mendofy. Tap to set it in the clock.
+Tu alarma de las {} ya no suena desde Mendofy. Ponla en el reloj del celular.	Your {} alarm no longer rings from Mendofy. Set it in your phone's clock.
+Una sola vez	Just once
+Cada semana, los días marcados	Every week, on the selected days
+Poner en el reloj	Set in the clock
+Ver mis alarmas	See my alarms
+Suena la del celular, con su tono y su volumen. Para cambiarla o borrarla, ábrela en el reloj.	Your phone's own alarm rings, with its tone and volume. To change or delete it, open it in the clock.
+Pasa tu alarma al reloj	Move your alarm to the clock
+La de las {} ya no suena desde Mendofy.	Your {} alarm no longer rings from Mendofy.
+La próxima de tu celular. Toca para poner otra.	The next one on your phone. Tap to add another.
+Se pone en el reloj de tu celular.	It's set in your phone's clock.
+Actividad {}	Activity {}
+Herramientas	Tools
+Comparar, grasa corporal, menús guardados y más	Compare, body fat, saved menus and more
+Tipo de dieta	Diet type
+Solo tuyo.	Yours only.
+Bajar	Move down
+Borde de luz en tu portada	Light border on your cover
+Volver a las originales	Restore the originals
+Anota algo hoy y tus rachas siguen.	Log something today to keep your streaks.
+Buscar versión nueva	Check for updates
+Compartir errores	Share errors
+Sin errores anotados	No errors logged
+Autores de las fotos	Photo authors
+Fotos de Wikimedia Commons, recortadas para la app.	Photos from Wikimedia Commons, cropped for the app.
+Planifica tus comidas con menos trabajo	Plan your meals with less work
+Metas que se ajustan a tu cuerpo	Goals that adjust to your body
+Descubre qué te funciona	Find out what works for you
+Pro y Max	Pro and Max
+Todas las herramientas de {}	All the tools in {}
+{} gratis cada mes	{} free every month
+Tipo de dieta, comparador y dictado	Diet type, food comparison and dictation
+Hasta 20 letras	Up to 20 letters
+Se actualiza sola	Updates itself
+Cuando salga otra versión te avisa aquí y la instalas con un toque.	When a new version is out, it tells you here and you install it with a tap.
+Más limpia	Cleaner
+Pantallas con menos ruido, colores planos y números que se leen de un vistazo.	Quieter screens, flat colors and numbers you can read at a glance.
+Once ayudas nuevas: qué te funciona, cambios de comida, subida de fuerza y más. Varias vienen con los planes.	Eleven new tools: what works for you, food swaps, strength plans and more. Several come with the plans.
+Comidas con foto	Food with photos
+Los platos y alimentos más usados se reconocen de una mirada.	Spot the most used dishes and foods at a glance.
+Cuerpo 3D nuevo	New 3D body
+Un maniquí claro que muestra qué músculo trabajas.	A clear mannequin that shows which muscle you're working.
+La alarma es la del celular	The alarm is your phone's
+Mendofy la pone en tu reloj, con tu tono y tu volumen. Si tenías una aquí, vuelve a ponerla.	Mendofy sets it in your clock, with your tone and volume. If you had one here, set it again.
+63 paquetes de sonidos para los toques, logros y avisos. Los oyes antes de elegir.	63 sound packs for taps, achievements and alerts. Hear them before you choose.
+Tu alarma, en el reloj	Your alarm, in the clock
+Mendofy la pone en el reloj de tu celular.	Mendofy sets it in your phone's clock.
+56 fondos que se mueven con tu música	56 backgrounds that move to your music
+53 instrumentos, de la kalimba al dragón	53 instruments, from kalimba to dragon
+Menús guardados	Saved menus
+Publicación	Post
+esta persona	this person
+Es mío	It's mine
+falta de memoria	out of memory
+levantados	lifted
+Animados	Animated
+Adornos que se mueven	Moving decorations
+Banners, marcos y fondos animados: un tren, una fogata, medusas y más. Están en «Animados», en la tienda.	Animated banners, frames and backgrounds: a train, a campfire, jellyfish and more. Find them under “Animated” in the shop.
+Tres series como máximo	Three sets at most
+Las rutinas que arma la app ya no pasan de tres series por ejercicio.	Routines built by the app no longer go over three sets per exercise.
+Velocidad y sonido	Speed and sound
+En una jam todos van a 1×, para que suene igual en cada celular.	In a jam everyone plays at 1× so it sounds the same on every phone.
+Más lento	Slower
+Más rápido	Faster
+Termina en	Ends in
+Termina en {}	Ends in {}
+Se aplica a	Applies to
+Este episodio	This episode
+Esta canción	This song
+Todos los podcasts	All podcasts
+Toda la música	All music
+Estilos	Styles
+Lenta y grave	Slow and deep
+Rápida y aguda	Fast and high
+Mantener el tono	Keep the pitch
+La voz suena igual aunque cambies la velocidad.	Voices sound the same even if you change the speed.
+Tono en semitonos	Pitch in semitones
+Volver a lo normal	Back to normal
+Velocidad a tu gusto	Speed your way
+Cambia velocidad y tono por canción o para toda tu música, y guárdalo.	Change speed and pitch per song or for all your music, and it stays saved.
+Doce escenas para el reproductor	Twelve player scenes
+El reproductor cambia de aspecto y eliges el que más te guste.	The player changes its look and you pick your favourite.
+Seis idiomas	Six languages
+Español, inglés, portugués, francés, italiano y alemán.	Spanish, English, Portuguese, French, Italian and German.
+El primer Wrapped	The first Wrapped
+Tu año resumido, listo para compartir.	Your year summed up, ready to share.
+Tienda de minerales	Mineral shop
+Gasta lo que ganas en temas y adornos.	Spend what you earn on themes and decorations.
+Setenta habilidades	Seventy skills
+Calistenia paso a paso, repartida en cuatro pestañas.	Step-by-step calisthenics, split into four tabs.
+Alarma y recordatorios	Alarm and reminders
+Avisos espaciados para que no molesten.	Spaced-out alerts that don’t get in the way.
+Todo en 3D	Everything in 3D
+El cuerpo, los minerales, la luna y el vinilo cobran volumen.	The body, minerals, moon and vinyl gain depth.
+Descargadas a la mano	Downloads at hand
+Tu música guardada aparece arriba, en Música.	Your saved music shows at the top of Music.
+Buscador que perdona errores	A search that forgives typos
+Encuentra la canción aunque la escribas mal.	It finds the song even if you misspell it.
+Logros y récords	Achievements and records
+Medallas por tu constancia y tu máximo en cada ejercicio.	Medals for consistency and your max on each exercise.
+Perfil con foto	Profile with photo
+Pon tu foto y edita tus datos cuando quieras.	Add your photo and edit your details anytime.
+Sueño y Enfoque	Sleep and Focus
+Mendofy pasa de tres apps a cinco en una.	Mendofy goes from three apps to five in one.
+Entrena sin máquinas y avanza por niveles.	Train without machines and move up level by level.
+Más de cien mil productos	Over a hundred thousand products
+Busca o escanea comida envasada de muchos países.	Search or scan packaged food from many countries.
+Liga semanal	Weekly league
+Compite cada semana con tus amigos.	Compete with your friends every week.
+Tus datos se respaldan en tu Drive privado.	Your data is backed up in your private Drive.
+Podcasts	Podcasts
+Busca programas y sigue sus episodios.	Find shows and follow their episodes.
+Videos en la jam	Videos in the jam
+Miren lo mismo a la vez, con chat y reacciones.	Watch the same thing together, with chat and reactions.
+Usa solo lo que quieras	Use only what you want
+Apaga las apps que no uses. Tus datos se quedan.	Turn off the apps you don’t use. Your data stays.
+Trae tu música	Bring your music
+Importa listas de Spotify, YouTube y Deezer.	Import playlists from Spotify, YouTube and Deezer.
+810 ejercicios	810 exercises
+También llegaron las recetas y las listas de música ya hechas.	Recipes and ready-made music lists arrived too.
+Escuchen juntos cuando están en el mismo lugar.	Listen together when you’re in the same place.
+Todo a tu gusto	Everything your way
+Colores, orden y sonidos, desde Personalizar.	Colours, order and sounds, from Customize.
+Busca canciones, arma listas y escúchalas sin salir de la app.	Find songs, build playlists and listen without leaving the app.
+Tus macros	Your macros
+Anota lo que comes y mira tus calorías y proteínas.	Log what you eat and see your calories and protein.
+Tus cargas	Your lifts
+Registra series y pesos, y sube de rango por músculo.	Log sets and weights, and rank up by muscle.
+Agrega amigos y escuchen lo mismo a la vez.	Add friends and listen to the same thing together.
+Versiones de Mendofy	Mendofy versions
+Toca una versión para ver lo que trajo.	Tap a version to see what it brought.
+La que tienes	The one you have
+Lo que trajo cada una, desde la 1.0	What each one brought, since 1.0
+Algunas novedades son solo del celular.	Some features are phone only.
 60 kg en banca	60 kg bench press
 La barra con un disco grande a cada lado.	The bar with one big plate per side.
 100 kg en banca	100 kg bench press
@@ -2315,6 +2569,319 @@ Sin ese permiso no se pueden guardar tus datos.	Your data can't be saved without
 No elegiste ninguna cuenta.	You didn't choose an account.
 Este celular no tiene los servicios de Google.	This phone doesn't have Google services.
 Entra con tu cuenta para proteger tus datos. Lo que ya tienes en este celular se conserva.	Sign in to protect your data. What's already on this phone is kept.
+Veinte ayudas: tu plan de la semana, próximos récords, cuándo bajar el ritmo y más. Dieciocho vienen con los planes.	Twenty helpers: your weekly plan, next records, when to ease off and more. Eighteen come with the plans.
+Tus podcasts siguen	Your podcasts pick up
+Cada episodio vuelve al minuto donde lo dejaste, aunque cambies a una canción o cierres la app.	Every episode returns to the minute you left it, even if you switch to a song or close the app.
+El sueño, en su sitio	Sleep in its place
+Los sonidos para dormir ya no se mezclan con tus canciones descargadas.	Sleep sounds no longer mix with your downloaded songs.
+Lunes	Monday
+Martes	Tuesday
+Miércoles	Wednesday
+Jueves	Thursday
+Viernes	Friday
+Sábado	Saturday
+Domingo	Sunday
+Anota tus comidas al menos tres días.	Log your meals for at least three days.
+Anota siete noches.	Log seven nights.
+Entrena cuatro veces en el último mes.	Train four times in the last month.
+Repite un ejercicio con peso durante dos meses.	Repeat a weighted exercise for two months.
+Hacen falta tres entrenos en dos momentos distintos del día.	It takes three workouts at two different times of day.
+Haz el mismo ejercicio con peso cinco días, a lo largo de tres semanas.	Do the same weighted exercise on five days, over three weeks.
+Usa Mendofy un par de meses.	Use Mendofy for a couple of months.
+Anota tus días durante una semana.	Log your days for a week.
+Casi ningún alimento de los que anotaste trae este dato.	Hardly any food you logged includes this figure.
+Calculado con el {} % de lo que comiste.	Based on {}% of what you ate.
+Se recomiendan 25 g al día o más.	25 g a day or more is recommended.
+Llegas a los 25 g recomendados.	You reach the recommended 25 g.
+Se recomiendan menos de 2000 mg al día.	Less than 2000 mg a day is recommended.
+Estás por debajo de los 2000 mg recomendados.	You are under the recommended 2000 mg.
+Incluye la natural de frutas y lácteos.	Includes natural sugar from fruit and dairy.
+Tu horario varía	Your bedtime varies by
+Te acuestas casi siempre a la misma hora.	You go to bed at nearly the same time.
+Acostarte a una hora parecida cada noche ayuda a dormir mejor.	Going to bed at a similar time each night helps you sleep better.
+Baja un poco	Ease off a little
+Hiciste bastante más que de costumbre. Una semana con la mitad de series te deja recuperar.	You did much more than usual. A week with half the sets lets you recover.
+Tienes margen	You have room
+Esta semana va más ligera que lo normal en ti.	This week is lighter than your usual.
+Vas a tu ritmo	You're on pace
+Lo de esta semana se parece a lo que ya aguantas.	This week looks like what you already handle.
+Últimos 7 días	Last 7 days
+{} series	{} sets
+Tu semana normal	Your usual week
+Nada estancado	Nothing stalled
+Todo lo que repites seguido está subiendo.	Everything you repeat often is going up.
+Antes llegaste a {}. Prueba otras repeticiones o una semana más suave.	You reached {} before. Try other reps or a lighter week.
+Por la mañana	In the morning
+Por la tarde	In the afternoon
+Por la noche	At night
+{} kg por minuto	{} kg per minute
+Aquí rindes más, en {} entrenos.	You perform best here, over {} workouts.
+En {} entrenos.	Over {} workouts.
+Hoy estás cerca de {}. Llegarías en ocho semanas si mantienes el ritmo.	You're near {} today. You'd get there in eight weeks at this pace.
+Igual que el mes anterior.	Same as the month before.
+Antes: {} ({}{} %).	Before: {} ({}{}%).
+Calorías por día	Calories per day
+Proteína por día	Protein per day
+Tiempo enfocado	Focused time
+Duerme un poco más	Sleep a little more
+Tu meta es {} por noche.	Your goal is {} a night.
+Sube la proteína	Raise your protein
+Tu meta es {} g al día.	Your goal is {} g a day.
+Toma más agua	Drink more water
+{} ml	{} ml
+Tu meta es {} ml al día.	Your goal is {} ml a day.
+Recupera tus entrenos	Get back to your workouts
+Lo normal en ti son {} por semana.	Your usual is {} a week.
+Te falta un músculo	You're missing a muscle
+Llevas {} días sin entrenarlo.	You haven't trained it in {} days.
+Vuelve al enfoque	Get back to focus
+La semana anterior hiciste {}.	The week before you did {}.
+Vas muy bien	You're doing great
+Nada urgente esta semana. Sigue igual.	Nothing urgent this week. Keep going.
+Lista del tiempo justo	Just-right playlist
+Canciones tuyas que duran lo que dura tu entreno o tu viaje	Your songs, as long as your workout or your trip
+Fibra, azúcar y sodio	Fiber, sugar and sodium
+Lo que las calorías no te dicen, en 14 días	What calories don't tell you, over 14 days
+Tu sueño, día por día	Your sleep, day by day
+Qué noches duermes menos y qué tan parejo es tu horario	Which nights you sleep less and how steady your schedule is
+Cuándo bajar el ritmo	When to ease off
+Tu semana de gym contra lo que ya aguantas	Your gym week against what you already handle
+Dónde te estancaste	Where you've stalled
+Los ejercicios que no suben hace un mes	Exercises that haven't gone up in a month
+Tu mejor hora	Your best time
+En qué momento del día mueves más peso	The time of day you move the most weight
+Tu plan de la semana	Your plan for the week
+Hasta cinco cosas para mejorar, según tus cinco apps	Up to five things to improve, from your five apps
+Tus próximos récords	Your next records
+Cuánto levantarías en ocho semanas	How much you'd lift in eight weeks
+Este mes contra el anterior	This month against the last
+Todo lo que subió y lo que bajó	Everything that went up and down
+Faltan canciones	Not enough songs
+Guarda o escucha algunas canciones y vuelve.	Save or play some songs and come back.
+{} canciones, {}	{} songs, {}
+Guardar como lista	Save as playlist
+Lista guardada	Playlist saved
+Últimas en unirse	Newest to join
+Primeras en unirse	First to join
+Por nombre	By name
+Se unió el {}	Joined {}
+Deslizar cuesta menos	Easier swiping
+Un movimiento corto basta para pasar de una app a otra.	A short swipe is enough to move from one app to another.
+Nada queda escondido	Nothing stays hidden
+Las listas largas tienen Ver más y Ver menos, y los filtros se acomodan en filas.	Long lists have See more and See less, and filters wrap into rows.
+Grupos	Groups
+Grupo	Group
+Grupos de gym	Gym groups
+Grupos de música	Music groups
+Junten sus rutinas en un solo lugar	Keep everyone’s routines in one place
+Junten sus playlists y podcasts en un solo lugar	Keep everyone’s playlists and podcasts in one place
+Crear grupo	Create group
+Tengo un código	I have a code
+Todavía no tienes grupos	You have no groups yet
+Crea uno para tu gimnasio y cada quien agrega sus rutinas.	Create one for your gym and everyone adds their routines.
+Crea uno y cada quien agrega sus playlists y sus podcasts.	Create one and everyone adds their playlists and podcasts.
+Lo administras tú	You manage it
+Grupos creados	Groups created
+Grupos creados: {} de {}	Groups created: {} of {}
+Grupos que puedes crear	Groups you can create
+Crea {} grupos	Create {} groups
+De música o de gym, con tus amigos.	For music or gym, with your friends.
+Entrar a un grupo	Join a group
+Ya creaste tu grupo	You already created your group
+Ya creaste {} grupos	You already created {} groups
+Ya creaste todos los grupos de tu plan	You’ve created every group in your plan
+Puedes entrar a los de otras personas. Para crear más: Pro {}, Max {}, Ultra {}.	You can still join other people’s groups. To create more: Pro {}, Max {}, Ultra {}.
+Puedes entrar a los de otras personas. Para crear más:	You can still join other people’s groups. To create more:
+Llegaste a {} grupos	You’ve reached {} groups
+Editar grupo	Edit group
+Nuevo grupo de gym	New gym group
+Nuevo grupo de música	New music group
+Nombre del grupo	Group name
+De qué va (opcional)	What it’s about (optional)
+Todos agregan	Everyone adds
+Solo yo agrego	Only I add
+Quitar foto	Remove photo
+Agregar una rutina	Add a routine
+Agregar playlist o podcast	Add playlist or podcast
+Agregar al grupo	Add to the group
+Agregado al grupo	Added to the group
+Solo quien administra puede agregar.	Only the admin can add.
+Todo junto	All together
+Aquí no hay nada todavía	Nothing here yet
+Agrega lo primero y los demás lo ven al entrar.	Add the first thing and others will see it when they come in.
+Ver quiénes están	See who’s in
+Administra	Admin
+Alguien del grupo	Someone in the group
+Sacar del grupo	Remove from group
+Quitar del grupo	Remove from the group
+Cerrar el grupo	Close the group
+Salir del grupo	Leave the group
+Denunciar este grupo	Report this group
+Grupo cerrado	Group closed
+¿Quitar «{}» del grupo?	Remove “{}” from the group?
+¿Sacar a {}? El código cambia para que no vuelva a entrar.	Remove {}? The code changes so they can’t come back.
+¿Cerrar el grupo? Se borra para todos y no se puede recuperar.	Close the group? It’s deleted for everyone and can’t be recovered.
+¿Salir del grupo? Lo que agregaste se queda.	Leave the group? What you added stays.
+¿Cambiar el código? El anterior deja de servir. Quien ya está adentro se queda.	Change the code? The old one stops working. People already in stay.
+Cambiar el código	Change the code
+Código cambiado	Code changed
+Con código	With a code
+Pásale este código a quien quieras. Lo escribe en Grupos, «Tengo un código».	Share this code with anyone. They type it in Groups, “I have a code”.
+Entra a mi grupo de Mendofy	Join my Mendofy group
+No se pudo enviar. Pásale el código.	Couldn’t send it. Share the code instead.
+{} te invita al grupo «{}»	{} invites you to the group “{}”
+{} te invita a un grupo	{} invites you to a group
+Verás sus listas y lo que agreguen los demás.	You’ll see its lists and what others add.
+Entrar al grupo	Join the group
+Ningún grupo usa ese código	No group uses that code
+Puedes estar en 30 grupos a la vez	You can be in 30 groups at once
+Ya no estás en ese grupo, o el código cambió	You’re no longer in that group, or the code changed
+Hay mucha gente conectada. Prueba en unos minutos.	Lots of people are online. Try again in a few minutes.
+Quien lo administraba cerró este grupo	The admin closed this group
+Entra con tu cuenta para usar los grupos.	Sign in to use groups.
+Ves lo último guardado.	You’re seeing the last saved copy.
+Primero crea tu @ en Amigos	Create your @ in Friends first
+Tus playlists	Your playlists
+Podcasts que sigues	Podcasts you follow
+No tienes playlists ni podcasts	You have no playlists or podcasts
+Crea una playlist o sigue un podcast y vuelve.	Create a playlist or follow a podcast and come back.
+No tienes rutinas	You have no routines
+Crea una en Gym y vuelve.	Create one in Gym and come back.
+Este grupo ya tiene 40 listas	This group already has 40 lists
+Van las primeras {} canciones	Sending the first {} songs
+Esa playlist no tiene canciones para compartir	That playlist has no songs to share
+Esa rutina es demasiado grande	That routine is too big
+Guardar en lo mío	Save to mine
+Guardar en mis rutinas	Save to my routines
+Guardada en tus playlists	Saved to your playlists
+Guardada en tus rutinas	Saved to your routines
+Ejercicio propio de quien la hizo	Custom exercise by its author
+Esa rutina solo tiene ejercicios propios de quien la hizo	That routine only has its author’s custom exercises
+Gracias. Lo revisamos.	Thanks. We’ll review it.
+¿Qué pasa?	What’s wrong?
+{} lista	{} list
+{} listas	{} lists
+{} rutina	{} routine
+{} rutinas	{} routines
+lista	list
+listas	lists
+rutina	routine
+rutinas	routines
+1 canción	1 song
+1 ejercicio	1 exercise
+Cambiar foto	Change photo
+Arma un grupo y junta las playlists, los podcasts o las rutinas de todos. Ponle foto, nombre y color.	Start a group and bring everyone’s playlists, podcasts or routines together. Give it a photo, name and color.
+Rutinas	Routines
+ejercicio	exercise
+ejercicios	exercises
+canciones	songs
+Podcast de	Podcast by
+Tu tarjeta de socio	Your member card
+Los planes, los logros y los regalos se estrenan con animaciones nuevas. La tarjeta se mueve con el dedo.	Plans, achievements and gifts now arrive with new animations. Move the card with your finger.
+Tus próximos récords, qué te funciona y más	Your next records, what works for you and more
+Alarma de enfoque	Focus alarm
+Tiempo de enfoque	Focus time
+Sin notificaciones hasta que termines. La alarma del final sí suena.	No notifications until you finish. The final alarm still rings.
+Permisos	Permissions
+Todo en orden	All set
+Falta 1	1 missing
+8 semanas	8 weeks
+Subes la carga poco a poco, con una semana suave a la mitad.	You raise the load little by little, with an easy week halfway.
+Al terminar, repite con tu máximo nuevo.	When you finish, repeat with your new max.
+Una sola serie larga y explosiva, dos veces por semana. Empiezas con la mitad de tu máximo y dejas de 1 a 3 repeticiones sin hacer. Después, 2 series de 8 a 15 con menos peso.	One long, explosive set, twice a week. Start with half your max and leave 1 to 3 reps undone. Then 2 sets of 8 to 15 with less weight.
+Suma peso en cada sesión. Cuando solo salgan 15 repeticiones, vuelve a la primera. Es el método de Jesús Varela.	Add weight every session. When you only get 15 reps, go back to the first one. It is Jesús Varela's method.
+Tres series por día, cada semana más pesadas. Los pesos salen del 90 % de tu máximo. En la última serie haz todas las que puedas con buena técnica.	Three sets per day, heavier each week. Weights come from 90% of your max. On the last set do as many as you can with good form.
+Al acabar las cuatro semanas suma 2.5 kg en press o 5 kg en sentadilla y peso muerto. Es el método de Jim Wendler.	After the four weeks add 2.5 kg on presses or 5 kg on squat and deadlift. It is Jim Wendler's method.
+Pirámide inversa	Reverse pyramid
+La serie más pesada va primero, cuando estás fresco. Luego bajas 10 % en cada una.	The heaviest set goes first, while you are fresh. Then drop 10% on each one.
+Cuando llegues al tope de repeticiones de una serie, súbele 2.5 kg.	When you reach the top reps of a set, add 2.5 kg to it.
+Doble progresión	Double progression
+El mismo peso hasta que completes 12 repeticiones en las tres series.	The same weight until you complete 12 reps in all three sets.
+Al lograrlo, sube el peso más chico que tengas y vuelve a 8.	Once you do, add the smallest weight you have and go back to 8.
+Engrasar la ranura	Grease the groove
+Series fáciles repartidas en el día, con la mitad de las que podrías hacer. Nunca llegues al fallo.	Easy sets spread through the day, with half of what you could do. Never go to failure.
+Cinco días por semana. Al final de la semana prueba tu máximo y recalcula. Lo hizo conocido Pavel Tsatsouline.	Five days a week. At the end of the week test your max and recalculate. Pavel Tsatsouline made it popular.
+Sesión {}	Session {}
+Sesión	Session
+Semana suave	Easy week
+Cada sesión	Every session
+Cada vez	Each time
+Repítela 5 veces en el día, con una hora o más entre cada una	Repeat it 5 times a day, an hour or more apart
+Enfoque suena al terminar	Focus rings when it ends
+Ves el tiempo que falta en tus notificaciones y al acabar suena la alarma del celular, también en No molestar.	See the time left in your notifications; when it ends your phone's alarm rings, even in Do Not Disturb.
+El audio de tus TikTok	The audio from your TikToks
+Comparte un TikTok con Mendofy y se guarda su propio audio. Lo de YouTube también se descarga al compartirlo.	Share a TikTok with Mendofy and its own audio is saved. YouTube links are downloaded too when you share them.
+Planes de fuerza	Strength plans
+Bilbo, 5/3/1, pirámide inversa y más, con los pesos sacados de tu máximo.	Bilbo, 5/3/1, reverse pyramid and more, with weights taken from your max.
+Bilbo, 5/3/1 y más, con tus pesos	Bilbo, 5/3/1 and more, with your weights
+Permisos en un solo lugar	Permissions in one place
+Antes de entrar te pide lo que hace falta para que todo suene y avise.	Before you enter, it asks for what it needs so everything rings and notifies.
+Para el tiempo de enfoque, tus descansos y tus recordatorios.	For focus time, your rests and your reminders.
+Alarmas a la hora exacta	Alarms on the dot
+Para que suene justo cuando acaba el tiempo.	So it rings right when time is up.
+No molestar	Do Not Disturb
+Para silenciar el celular mientras te concentras y devolverle el sonido al terminar.	To silence your phone while you focus and bring the sound back when you finish.
+Batería sin límites	Unrestricted battery
+Para que la música y las alarmas no se corten con la pantalla apagada.	So music and alarms don't stop with the screen off.
+Dispositivos cercanos	Nearby devices
+Para las jams sin internet y tu banda de pulso.	For offline jams and your heart-rate band.
+Actualizarse sola	Update itself
+Para instalar cada versión nueva sin que nadie te mande el archivo.	To install each new version without anyone sending you the file.
+Antes de entrar	Before you enter
+Con estos permisos todo suena y avisa a tiempo. Solo se usan para lo que dice cada uno.	With these permissions everything rings and notifies on time. Each is used only for what it says.
+Permitir	Allow
+Dar permisos	Give permissions
+Entrar a Mendofy	Enter Mendofy
+Informe del mes, qué te funciona y todas las demás	Monthly report, what works for you and all the rest
+TikTok no entregó el audio. Revisa tu internet y vuelve a probar; si el video es privado no se puede.	TikTok didn't hand over the audio. Check your internet and try again; private videos can't be saved.
+Probar otra vez	Try again
+Guardando el audio del TikTok…	Saving the TikTok audio…
+Primero entrena	Train first
+Anota tus series y aquí sale tu plan.	Log your sets and your plan shows up here.
+Tu máximo seguido: {} repeticiones	Your most in a row: {} reps
+Método	Method
+El que mejor le va a este ejercicio	The best fit for this exercise
+Crear la rutina	Create the routine
+Crear las {} rutinas	Create the {} routines
+Están en Gym, en la carpeta «{}»	They are in Gym, in the “{}” folder
+Ese día no entrenaste.	You did not train that day.
+Ese día descansas	Rest day
+Editar pesos y series	Edit weights and sets
+Ver todas las fechas	See all dates
+Elige una fecha	Choose a date
+Ese entreno ya no está	That workout is gone
+Quizá lo eliminaste.	You may have deleted it.
+Se guarda solo al cambiar un número.	It saves by itself when you change a number.
+Tus días de gym	Your gym days
+Toca una fecha y mira qué hiciste, con cuánto peso, y corrígelo si hace falta.	Tap a date to see what you did and how much you lifted, and fix it if needed.
+Cada pestaña te espera	Every tab waits for you
+Vuelves a la pantalla donde te quedaste. Música abre siempre en su inicio.	You return to the screen where you left off. Music always opens at its start.
+Búsquedas	Searches
+Eliminar historial de búsqueda	Delete search history
+¿Eliminar todo tu historial de búsqueda?	Delete all your search history?
+Tus canciones y playlists se quedan.	Your songs and playlists stay.
+Eliminar esta búsqueda	Delete this search
+Quitar de Sigue escuchando	Remove from Keep listening
+Ya no sale en Sigue escuchando	It no longer shows in Keep listening
+Quitar de recomendaciones	Remove from recommendations
+Volver a recomendarla	Recommend it again
+No se te vuelve a recomendar	It will not be recommended again
+Ponerle un apodo	Add a nickname
+Cambiar su apodo	Change nickname
+Quitar el apodo	Remove nickname
+Solo lo ves tú.	Only you can see it.
+Vuelves a ver su nombre.	You see their name again.
+Apodo	Nickname
+Apodo. Solo lo ves tú.	Nickname. Only you can see it.
+Apodo para {}	Nickname for {}
+{} está escribiendo	{} is typing
+{} están escribiendo	{} are typing
+Apodos para tus amigos	Nicknames for your friends
+Ponle a cada uno el nombre que quieras. Solo lo ves tú.	Give each one any name you like. Only you can see it.
+Limpia tu música	Tidy up your music
+Borra una búsqueda o todas, y mantén presionada una canción para que deje de aparecer.	Delete one search or all of them, and press and hold a song to stop seeing it.
+Alguien está escribiendo	Someone is typing
+En la jam ves cuando un amigo te está escribiendo.	In a jam you can see when a friend is typing.
 Entra con tu cuenta y tus listas, comidas, rutinas y rachas te siguen a cualquier celular.	Sign in and your playlists, meals, routines and streaks follow you to any phone.
 Entrando…	Signing in…
 Entrar con Google	Sign in with Google
@@ -2687,7 +3254,6 @@ Tiempo	Time
 Armar entreno	Build workout
 No hay ejercicios para eso con ese equipo. Marca más equipo u otros músculos.	No exercises for that with this equipment. Mark more equipment or other muscles.
 {} × {}{} · descanso {}	{} × {}{} · rest {}
-Guardada en tus rutinas	Saved to your routines
 Ejercicio nuevo	New exercise
 Editar ejercicio	Edit exercise
 Músculos (el primero que marques es el principal)	Muscles (the first one you mark is the main one)
@@ -2885,7 +3451,6 @@ Editar perfil	Edit profile
 Tu perfil	Your profile
 Nivel {}	Level {}
 Poner mi foto	Set my photo
-Cambiar foto	Change photo
 La foto se queda en este celular. Tus amigos ven solo tu nombre.	The photo stays on this phone. Friends only see your name.
 Tu nombre	Your name
 Tu frase (opcional)	Your motto (optional)
@@ -3094,7 +3659,7 @@ Calentamiento antes de {} kg	Warm-up before {} kg
 Aquí el máximo se mide en {}, no en kilos. Haz una serie hasta que ya no salga otra con buena forma.	Here the max is measured in {}, not kilos. Do a set until no more come with good form.
 Aquí el máximo es el tiempo que aguantas con buena forma.	Here the max is how long you hold with good form.
 Para subir tu marca	To raise your mark
-Haz 4 series de {} a {} {}, con dos minutos de descanso.	Do 4 sets of {} to {} {}, with two minutes of rest.
+Haz 3 series de {} a {} {}, con dos minutos de descanso.	Do 3 sets of {} to {} {}, with two minutes of rest.
 Próxima meta: {} {}.	Next goal: {} {}.
 De dónde sale	Where it comes from
 Tabla de {}. Estudio de 2024 con 7289 personas, en PubMed.	Table for {}. 2024 study with 7,289 people, on PubMed.
@@ -3185,7 +3750,6 @@ Código	Code
 Nueva playlist	New playlist
  · compartida	 · shared
 Reproducir {}	Play {}
-Con código	With a code
 Escanear QR	Scan QR
 ¿Para qué te dieron el código?	What's the code for?
 Es una jam	It's a jam
@@ -3232,7 +3796,6 @@ Cambiar portada	Change cover
 Artista	Artist
 {} no eran audio	{} weren't audio
 Compartir playlist	Share playlist
-Aquí no hay nada todavía	Nothing here yet
 Toca la flecha hacia abajo junto a una canción para guardarla en el celular.	Tap the down arrow next to a song to keep it on your phone.
 Busca una canción, mantenla presionada y agrégala.	Search a song, press and hold it, and add it.
 Reproducir	Play
@@ -3266,7 +3829,6 @@ Puede ser privada, o no hay conexión.	It may be private, or there's no connecti
 Sin temas	No tracks
 Revisa que la playlist sea pública o que haya un tema por línea.	Check that the playlist is public or that there's one track per line.
 . Spotify solo muestra los primeros; para el resto usa un CSV.	. Spotify only shows the first ones; use a CSV for the rest.
-Guardada en tus playlists	Saved to your playlists
 Escuchen o vean lo mismo a la vez. Todos pueden pausar, cambiar y agregar.	Listen or watch the same thing at once. Everyone can pause, change and add.
 A distancia	Remote
 Por internet, cada uno donde esté.	Over the internet, wherever each one is.
@@ -3357,7 +3919,6 @@ Se descargan cuando haya wifi	They'll download on Wi-Fi
 Descargando {}	Downloading {}
 Buscando temas parecidos…	Looking for similar tracks…
 Sin sugerencias por ahora: van tus temas mezclados	No suggestions for now: here are your tracks shuffled
-1 canción	1 song
 {} canciones	{} songs
 Mensaje	Message
 Se llegó al límite de mensajes de hoy. La jam puede fallar hasta mañana.	Today's message limit was reached. The jam may fail until tomorrow.
@@ -3959,7 +4520,6 @@ Mi {}	My {}
 Minutos de música	Minutes of music
 Kilos levantados	Kilos lifted
 Sueño por noche	Sleep per night
-Tiempo de enfoque	Focus time
 No se pudo guardar la imagen. Toma una captura de pantalla.	Couldn't save the image. Take a screenshot.
 Oído inquieto	Restless ear
 Playlist «Mi {}» creada	Playlist “My {}” created
@@ -4226,7 +4786,6 @@ Tu alarma ya sonó	Your alarm already rang
 Sonó {} y se apagó sola.	It rang {} and turned itself off.
 ¿Encender la pantalla al sonar?	Turn the screen on when it rings?
 Android pide que lo permitas una vez. Así la alarma ocupa toda la pantalla aunque el celular esté bloqueado.	Android asks you to allow it once. Then the alarm fills the screen even when the phone is locked.
-Permitir	Allow
 Cuántas veces suena	How many times it rings
 Permitir que suene a la hora exacta	Allow it to ring at the exact time
 Primero crea tu @ para que sepan quién eres	Create your @ first so they know who you are

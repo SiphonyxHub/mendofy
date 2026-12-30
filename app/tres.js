@@ -1,12 +1,12 @@
 // Hecho por herramientas/tres.py: los mismos shaders y minerales de la app. No editar aquí.
 const VERT = `#version 300 es
 layout(location=0) in vec3 p; layout(location=1) in vec3 n; layout(location=2) in vec2 d;
-uniform mat3 rot; uniform mat4 proy; uniform float lejos, cy; uniform vec4 pal[17];
-out vec3 N; out vec3 V; out vec4 col; out float ao; out vec3 O; flat out int tono;
-void main(){ vec3 q = rot*(p-vec3(0.,cy,0.)); N = rot*n; O = p; V = vec3(0.,0.,lejos)-q; tono = int(d.x+.5); col = pal[tono]; ao = d.y; gl_Position = proy*vec4(q.x,q.y,q.z-lejos,1.); }`;
+uniform mat3 rot; uniform mat4 proy; uniform float lejos, cy; uniform vec4 pal[18];
+out vec3 N; out vec3 V; out vec4 col; out float ao, tela, peso; out vec3 O, piel; flat out int tono;
+void main(){ vec3 q = rot*(p-vec3(0.,cy,0.)); N = rot*n; O = p; V = vec3(0.,0.,lejos)-q; tono = int(d.x+.5); col = pal[tono]; float k = floor(d.y); ao = (d.y-k)/.99; float b = floor(k/16.); tela = (k-b*16.)/15.; peso = 1.-b/15.; piel = pal[0].rgb; gl_Position = proy*vec4(q.x,q.y,q.z-lejos,1.); }`;
 const FRAG = `#version 300 es
 precision highp float;
-in vec3 N; in vec3 V; in vec4 col; in float ao; in vec3 O; flat in int tono; out vec4 sale;
+in vec3 N; in vec3 V; in vec4 col; in float ao, tela, peso; in vec3 O, piel; flat in int tono; out vec4 sale;
 uniform int tipo; uniform float aspero, fuerza, vuelta, sol; uniform mat3 rot; uniform sampler2D foto; uniform int hayFoto;
 float caja(vec3 r, vec3 c, vec3 u, vec2 m, float b){ // panel de luz de estudio visto en la dirección r
   vec3 w = normalize(c); vec3 x = normalize(cross(u,w)); vec3 y = cross(w,x); float z = dot(r,w); if(z<=0.) return 0.;
@@ -36,7 +36,8 @@ void main(){
     float mar = smoothstep(.40,.54,nubes(p*1.7+2.)); vec3 al = mix(vec3(.46,.45,.43),vec3(.15,.155,.17),mar)*(.82+.36*nubes(p*22.));
     vec3 S = vec3(sin(sol),.12,cos(sol)); float d = max(dot(n,normalize(S)),0.); c = al*(pow(d,.8)*1.25*vec3(1.,.97,.91)+vec3(.012,.015,.024)) + vec3(.10,.13,.22)*pow(1.-max(dot(normalize(N),v),0.),4.)*.25;
     sale = vec4(pow(aces(c),vec3(1./2.2)),1.); return; }
-  float ru = aspero, me = 0.; vec3 base = col.rgb; vec3 f0 = vec3(.045);
+  float ru = aspero, me = 0.; vec3 base = mix(piel*.72,col.rgb,smoothstep(.10,.26,peso)); float te = smoothstep(.36,.64,tela); base = mix(base, base*.20+vec3(.012,.013,.018), te); ru = mix(ru,.62,te); // la ropa deja ver apenas el color del músculo
+  vec3 f0 = vec3(.045);
   if(tipo==1){ me=1.; f0=base; }
   if(tipo==4){ float q=length(O.xy); float an=vuelta; mat2 G=mat2(cos(an),-sin(an),sin(an),cos(an));
     if(q<.345){ if(hayFoto==1){ vec2 uv=G*(O.xy/.345); base=pow(texture(foto,vec2(uv.x*.5+.5,.5-uv.y*.5)).rgb,vec3(2.2)); } ru=.55; if(q<.03) base=vec3(.01); }
@@ -103,7 +104,7 @@ const { sin, cos, abs, sqrt, PI, min, max, round } = Math;
 const malla = (v, i) => ({ v: new Float32Array(v), i: new Uint32Array(i) });
 function cuerpo(b) {
     const d = new DataView(b), n = d.getInt32(0, true), k = d.getInt32(4, true), v = new Float32Array(n * 16); let o = 8;
-    for (let i = 0; i < n; i++, o += 12) { const s = j => d.getInt16(o + j, true) / 16000, c = j => d.getInt8(o + j) / 127, p = [s(0), s(2), s(4), c(8), c(9), c(10), d.getInt8(o + 6), d.getUint8(o + 7) / 255]; v.set(p, i * 8); p[0] = -p[0]; p[3] = -p[3]; v.set(p, (n + i) * 8); }
+    for (let i = 0; i < n; i++, o += 12) { const s = j => d.getInt16(o + j, true) / 16000, c = j => d.getInt8(o + j) / 127, p = [s(0), s(2), s(4), c(8), c(9), c(10), d.getInt8(o + 6), d.getUint8(o + 7) / 255 * .99 + d.getUint8(o + 11)]; v.set(p, i * 8); p[0] = -p[0]; p[3] = -p[3]; v.set(p, (n + i) * 8); }
     const r = new Uint32Array(k * 2); for (let i = 0; i < k; i += 3) { const t = [0, 2, 4].map(j => d.getUint16(o + i * 2 + j, true)); r.set(t, i); r.set([t[0] + n, t[2] + n, t[1] + n], k + i); }
     const m = { v, i: r }, s = {}; // dónde se apoya la línea de cada músculo, de frente y de espaldas
     for (let j = 0; j < n; j++) { const q = j * 8, w = abs(v[q + 5]); if (w < .45) continue; const a = s[v[q + 6] + (v[q + 5] > 0 ? 'F' : 'B')] ||= [0, 0, 0, 0]; for (let x = 0; x < 3; x++) a[x] += v[q + x] * w; a[3] += w; }
@@ -204,8 +205,8 @@ const HACE = {
         // La carátula viene de otro sitio y no puede ser textura: se dibuja encima con la misma inclinación.
         x.encima = (c, cam) => { if (!x.foto?.naturalWidth) return; const R = .345, q = (a, b) => cam.pantalla(a, b, .017), o = q(0, 0), X = q(R, 0), Y = q(0, R), i = x.foto, l = min(i.naturalWidth, i.naturalHeight); c.save(); c.setTransform(X[0] - o[0], X[1] - o[1], o[0] - Y[0], o[1] - Y[1], o[0], o[1]); c.beginPath(); c.arc(0, 0, 1, 0, 7); c.clip(); c.rotate(x.v); c.drawImage(i, (i.naturalWidth - l) / 2, (i.naturalHeight - l) / 2, l, l, -1, -1, 2, 2); c.restore(); c.fillStyle = '#050505'; c.beginPath(); c.arc(o[0], o[1], (X[0] - o[0]) * .09, 0, 7); c.fill(); }; },
     cuerpo(x, d) {
-        const caja = x.cv.parentElement, cols = d.c.split(','), claro = d.claro === '1', piel = d.mat || (claro ? '#b9c1cc' : '#59606a'), sin_ = d.mat ? mezcla(piel, '#8a4b3c', .1) : claro ? '#9aa5b4' : '#747c87'; x.entra ??= 0; x.pulso = 0; x.g ??= 0; if (x.nuevo) { x.g = -.9; va(x, 'g', 0, 1400); va(x, 'entra', 1, 1300); }
-        x.vista = () => ({ giro: x.g, alza: .04, paleta: [piel, ...cols].flatMap((c, i) => tinta(i === 0 ? piel : c ? mezcla(sin_, c, x.entra) : sin_, i && i === x.m ? x.pulso : 0)), tipo: SATEN, aspero: .42, centroY: .9, alto: 1.98, luz: 1.1, suelo: -.002 });
+        const caja = x.cv.parentElement, cols = d.c.split(','), claro = d.claro === '1', piel = claro ? '#b9c1cc' : '#59606a', sin_ = claro ? '#9aa5b4' : '#747c87'; x.entra ??= 0; x.pulso = 0; x.g ??= 0; if (x.nuevo) { x.g = -.9; va(x, 'g', 0, 1400); va(x, 'entra', 1, 1300); }
+        x.vista = () => ({ giro: x.g, alza: .04, paleta: [piel, ...cols].flatMap((c, i) => tinta(i === 0 ? piel : c ? mezcla(sin_, c, x.entra) : sin_, i && i === x.m ? x.pulso : 0)), tipo: SATEN, aspero: .6, centroY: .9, alto: 1.98, luz: 1.1, suelo: -.002 });
         x.encima = (c, cam, w, h, e) => { const frente = cos(x.g) >= 0; if (x.frente !== frente) { x.frente = frente; caja.classList.toggle('atras', !frente); }
             for (const b of caja.querySelectorAll(frente ? '.deF [data-m]' : '.deB [data-m]')) { const p = x.malla?.puntos[+b.dataset.m + (frente ? 'F' : 'B')]; if (!p) continue; const izq = b.dataset.l === 'i', a = [1, -1].map(s => cam.pantalla(p[0] * s, p[1], p[2])).sort((m, n) => m[0] - n[0])[izq ? 0 : 1], y = (b.offsetTop + b.offsetHeight / 2) * e, x0 = izq ? 78 * e : w - 78 * e; c.strokeStyle = c.fillStyle = b.dataset.c; c.globalAlpha = .75; c.lineWidth = 1.2 * e; c.beginPath(); c.moveTo(x0, y); c.lineTo(x0 + (a[0] - x0) * .35, y); c.lineTo(a[0], a[1]); c.stroke(); c.globalAlpha = 1; c.beginPath(); c.arc(a[0], a[1], 3 * e, 0, 7); c.fill(); } };
         x.toque = e => { if (!x.malla) return; const r = x.cv.getBoundingClientRect(), k = tocado(x.malla, camara(x.vista(), r.width, r.height), e.clientX - r.left, e.clientY - r.top); if (k > 0) { x.m = k; x.pulso = .9; va(x, 'pulso', 0, 900); mueve(x); setTimeout(() => x.cv.dispatchEvent(new CustomEvent('musculo', { bubbles: true, detail: k - 1 })), 200); } };

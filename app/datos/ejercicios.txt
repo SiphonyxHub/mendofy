@@ -1,13 +1,13 @@
 press_banca|Press de banca|chest,triceps|Barra|peso|1.9|Barbell_Bench_Press_-_Medium_Grip
 press_inclinado|Press inclinado con barra|chest,deltoids|Barra|peso|1.6|Barbell_Incline_Bench_Press_-_Medium_Grip
 press_declinado|Press declinado con barra|chest|Barra|peso|2.0|Decline_Barbell_Bench_Press
-press_mancuernas|Press de banca con mancuernas|chest|Mancuernas|peso|0.75|Dumbbell_Bench_Press
+press_mancuernas|Press de banca con mancuernas|chest,triceps|Mancuernas|peso|0.75|Dumbbell_Bench_Press
 press_inc_mancuernas|Press inclinado con mancuernas|chest,deltoids|Mancuernas|peso|0.68|Incline_Dumbbell_Press
 aperturas|Aperturas con mancuernas|chest|Mancuernas|peso|0.45|Dumbbell_Flyes
 cruce_poleas|Cruce de poleas|chest|Polea|peso|0.6|Cable_Crossover
 contractora|Contractora de pecho (pec deck)|chest|Máquina|peso|1.6|Butterfly
 press_maquina|Press de pecho en máquina|chest|Máquina|peso|2.0|Leverage_Chest_Press
-press_smith|Press de banca en Smith|chest|Smith|peso|1.9|Smith_Machine_Bench_Press
+press_smith|Press de banca en Smith|chest,triceps|Smith|peso|1.9|Smith_Machine_Bench_Press
 flexiones|Flexiones|chest,triceps|Peso corporal|corporal|70|Pushups
 flexiones_inclinadas|Flexiones inclinadas|chest|Peso corporal|corporal|90|Incline_Push-Up
 fondos_pecho|Fondos para pecho|chest,triceps|Peso corporal|corporal|45|Dips_-_Chest_Version
@@ -56,19 +56,19 @@ curl_muneca|Curl de muñeca|forearm|Barra|peso|0.8|Palms-Up_Barbell_Wrist_Curl_O
 curl_inverso|Curl inverso|forearm,biceps|Barra|peso|0.65|Reverse_Barbell_Curl
 paseo_granjero|Paseo del granjero|forearm,trapezius|Mancuernas|peso|1.0|Farmers_Walk
 sentadilla|Sentadilla|quadriceps,gluteal|Barra|peso|2.5|Barbell_Squat
-sentadilla_frontal|Sentadilla frontal|quadriceps|Barra|peso|2.0|Front_Barbell_Squat
+sentadilla_frontal|Sentadilla frontal|quadriceps,gluteal|Barra|peso|2.0|Front_Barbell_Squat
 sentadilla_goblet|Sentadilla goblet|quadriceps,gluteal|Mancuernas|peso|0.85|Goblet_Squat
-sentadilla_libre|Sentadilla sin peso|quadriceps|Peso corporal|corporal|110|Bodyweight_Squat
+sentadilla_libre|Sentadilla sin peso|quadriceps,gluteal|Peso corporal|corporal|110|Bodyweight_Squat
 sentadilla_smith|Sentadilla en Smith|quadriceps,gluteal|Smith|peso|2.5|Smith_Machine_Squat
-hack|Sentadilla hack|quadriceps|Máquina|peso|3.0|Hack_Squat
+hack|Sentadilla hack|quadriceps,gluteal|Máquina|peso|3.0|Hack_Squat
 prensa|Prensa de piernas|quadriceps,gluteal|Máquina|peso|4.6|Leg_Press
 extension_pierna|Extensión de cuádriceps|quadriceps|Máquina|peso|1.5|Leg_Extensions
 zancadas|Zancadas con mancuernas|quadriceps,gluteal|Mancuernas|peso|0.6|Dumbbell_Lunges
 bulgara|Zancada dividida con mancuernas|quadriceps,gluteal|Mancuernas|peso|0.6|Split_Squat_with_Dumbbells
 subida_cajon|Subidas al cajón|quadriceps,gluteal|Mancuernas|peso|0.55|Dumbbell_Step_Ups
 peso_muerto|Peso muerto|lower-back,gluteal,hamstring|Barra|peso|2.9|Barbell_Deadlift
-peso_muerto_rumano|Peso muerto rumano|hamstring,gluteal|Barra|peso|2.3|Romanian_Deadlift
-peso_muerto_sumo|Peso muerto sumo|gluteal,adductors,hamstring|Barra|peso|2.9|Sumo_Deadlift
+peso_muerto_rumano|Peso muerto rumano|hamstring,gluteal,lower-back|Barra|peso|2.3|Romanian_Deadlift
+peso_muerto_sumo|Peso muerto sumo|gluteal,adductors,hamstring,lower-back|Barra|peso|2.9|Sumo_Deadlift
 buenos_dias|Buenos días|hamstring,lower-back|Barra|peso|1.4|Good_Morning
 curl_femoral|Curl femoral tumbado|hamstring|Máquina|peso|1.1|Lying_Leg_Curls
 curl_femoral_sentado|Curl femoral sentado|hamstring|Máquina|peso|1.3|Seated_Leg_Curl
@@ -111,13 +111,13 @@ remo_renegado_con_pesa_rusa|Remo renegado con pesa rusa|upper-back|Pesa rusa|pes
 press_antigravedad_boca_abajo|Press antigravedad boca abajo|deltoids|Barra|peso|0|Anti-Gravity_Press
 vuelta_al_mundo_con_mancuernas|Vuelta al mundo con mancuernas|chest|Mancuernas|peso|0|Around_The_Worlds
 piedras_de_atlas|Piedras de atlas|lower-back|Otro|peso|0|Atlas_Stones
-peso_muerto_con_barra_gruesa|Peso muerto con barra gruesa|lower-back|Otro|peso|0|Axle_Deadlift
+peso_muerto_con_barra_gruesa|Peso muerto con barra gruesa|lower-back,gluteal,hamstring|Otro|peso|0|Axle_Deadlift
 pajaros_con_banda|Pájaros con banda|deltoids|Banda|peso|0|Back_Flyes_-_With_Bands
 arrastre_de_trineo_hacia_atras|Arrastre de trineo hacia atrás|quadriceps|Otro|peso|0|Backward_Drag
 lanzamiento_de_balon_hacia_atras|Lanzamiento de balón hacia atrás|deltoids|Balón|corporal|0|Backward_Medicine_Ball_Throw
 equilibrio_en_tabla|Equilibrio en tabla|calves|Otro|peso|0|Balance_Board
 curl_femoral_en_pelota|Curl femoral en pelota|hamstring|Pelota|corporal|0|Ball_Leg_Curl
-dominadas_asistidas_con_banda|Dominadas asistidas con banda|upper-back|Otro|peso|0|Band_Assisted_Pull-Up
+dominadas_asistidas_con_banda|Dominadas asistidas con banda|upper-back,biceps|Otro|peso|0|Band_Assisted_Pull-Up
 buenos_dias_con_banda|Buenos días con banda|hamstring|Banda|peso|0|Band_Good_Morning
 tiron_entre_piernas_con_banda|Tirón entre piernas con banda|hamstring|Banda|peso|0|Band_Good_Morning_Pull_Through
 aduccion_de_cadera_con_banda|Aducción de cadera con banda|adductors|Banda|peso|0|Band_Hip_Adductions
@@ -129,7 +129,7 @@ curl_con_barra_recostado_en_banco_inclinado|Curl con barra recostado en banco in
 sentadilla_profunda_con_barra|Sentadilla profunda con barra|quadriceps,gluteal|Barra|peso|2.5|Barbell_Full_Squat
 puente_de_gluteo_con_barra|Puente de glúteo con barra|gluteal|Barra|peso|3.2|Barbell_Glute_Bridge
 press_al_cuello_en_banco|Press al cuello en banco|chest|Barra|peso|0|Barbell_Guillotine_Bench_Press
-sentadilla_hack_con_barra|Sentadilla hack con barra|quadriceps|Barra|peso|0|Barbell_Hack_Squat
+sentadilla_hack_con_barra|Sentadilla hack con barra|quadriceps,gluteal|Barra|peso|0|Barbell_Hack_Squat
 zancada_con_barra|Zancada con barra|quadriceps|Barra|peso|0|Barbell_Lunge
 remo_con_barra_para_deltoide_posterior|Remo con barra para deltoide posterior|deltoids|Barra|peso|0|Barbell_Rear_Delt_Row
 rueda_con_barra_desde_banco|Rueda con barra desde banco|abs|Barra|peso|0|Barbell_Rollout_from_Bench
@@ -137,16 +137,16 @@ pantorrilla_sentado_con_barra|Pantorrilla sentado con barra|calves|Barra|peso|0|
 press_de_hombro_con_barra|Press de hombro con barra|deltoids,triceps|Barra|peso|1.2|Barbell_Shoulder_Press
 encogimientos_con_barra_por_detras|Encogimientos con barra por detrás|trapezius|Barra|peso|0|Barbell_Shrug_Behind_The_Back
 inclinacion_lateral_con_barra|Inclinación lateral con barra|abs|Barra|peso|0|Barbell_Side_Bend
-sentadilla_lateral_con_barra|Sentadilla lateral con barra|quadriceps|Barra|peso|0|Barbell_Side_Split_Squat
-sentadilla_al_banco_con_barra|Sentadilla al banco con barra|quadriceps|Barra|peso|0|Barbell_Squat_To_A_Bench
+sentadilla_lateral_con_barra|Sentadilla lateral con barra|quadriceps,gluteal|Barra|peso|0|Barbell_Side_Split_Squat
+sentadilla_al_banco_con_barra|Sentadilla al banco con barra|quadriceps,gluteal|Barra|peso|0|Barbell_Squat_To_A_Bench
 subida_al_cajon_con_barra|Subida al cajón con barra|quadriceps|Barra|peso|0|Barbell_Step_Ups
 zancadas_caminando_con_barra|Zancadas caminando con barra|quadriceps|Barra|peso|0|Barbell_Walking_Lunge
 cuerdas_de_batalla|Cuerdas de batalla|deltoids|Otro|tiempo|0|Battling_Ropes
 arrastre_de_trineo_a_gatas|Arrastre de trineo a gatas|quadriceps|Otro|peso|0|Bear_Crawl_Sled_Drags
 salto_sobre_banco|Salto sobre banco|quadriceps|Peso corporal|corporal|0|Bench_Jump
 press_de_banca_de_potencia|Press de banca de potencia|chest,triceps|Barra|peso|1.9|Bench_Press_-_Powerlifting
-press_de_banca_con_bandas|Press de banca con bandas|chest|Banda|peso|0|Bench_Press_-_With_Bands
-press_de_banca_con_cadenas|Press de banca con cadenas|triceps|Barra|peso|0|Bench_Press_with_Chains
+press_de_banca_con_bandas|Press de banca con bandas|chest,triceps|Banda|peso|0|Bench_Press_-_With_Bands
+press_de_banca_con_cadenas|Press de banca con cadenas|triceps,chest|Barra|peso|0|Bench_Press_with_Chains
 pullover_con_barra_brazos_doblados|Pullover con barra, brazos doblados|upper-back|Barra|peso|0|Bent-Arm_Barbell_Pullover
 pullover_con_mancuerna_brazos_doblados|Pullover con mancuerna, brazos doblados|chest|Mancuernas|peso|0|Bent-Arm_Dumbbell_Pullover
 elevacion_de_cadera_con_rodillas_dobladas|Elevación de cadera con rodillas dobladas|abs|Peso corporal|corporal|0|Bent-Knee_Hip_Raise
@@ -169,12 +169,12 @@ elevacion_de_cadera_piernas_arriba|Elevación de cadera, piernas arriba|abs|Peso
 saltos_repetidos_al_cajon|Saltos repetidos al cajón|hamstring|Peso corporal|corporal|0|Box_Jump_Multiple_Response
 saltos_alternos_al_cajon|Saltos alternos al cajón|hamstring|Peso corporal|corporal|0|Box_Skip
 sentadilla_al_cajon|Sentadilla al cajón|quadriceps,gluteal|Barra|peso|2.5|Box_Squat
-sentadilla_al_cajon_con_bandas|Sentadilla al cajón con bandas|quadriceps|Barra|peso|0|Box_Squat_with_Bands
-sentadilla_al_cajon_con_cadenas|Sentadilla al cajón con cadenas|quadriceps|Barra|peso|0|Box_Squat_with_Chains
+sentadilla_al_cajon_con_bandas|Sentadilla al cajón con bandas|quadriceps,gluteal|Barra|peso|0|Box_Squat_with_Bands
+sentadilla_al_cajon_con_cadenas|Sentadilla al cajón con cadenas|quadriceps,gluteal|Barra|peso|0|Box_Squat_with_Chains
 press_bradford|Press Bradford|deltoids|Barra|peso|0|Bradford_Rocky_Presses
 elevacion_de_gluteo_en_plancha|Elevación de glúteo en plancha|abs|Peso corporal|corporal|0|Butt-Ups
 press_de_pecho_en_polea|Press de pecho en polea|chest|Polea|peso|0|Cable_Chest_Press
-peso_muerto_en_polea|Peso muerto en polea|quadriceps|Polea|peso|0|Cable_Deadlifts
+peso_muerto_en_polea|Peso muerto en polea|quadriceps,gluteal,hamstring,lower-back|Polea|peso|0|Cable_Deadlifts
 curl_martillo_con_cuerda|Curl martillo con cuerda|biceps|Polea|peso|0.85|Cable_Hammer_Curls_-_Rope_Attachment
 aduccion_de_cadera_en_polea|Aducción de cadera en polea|adductors|Polea|peso|0|Cable_Hip_Adduction
 jalon_con_brazos_rectos_en_banco_inclinado|Jalón con brazos rectos en banco inclinado|upper-back|Polea|peso|0|Cable_Incline_Pushdown
@@ -199,18 +199,18 @@ encogimientos_en_maquina_de_pantorrilla|Encogimientos en máquina de pantorrilla
 prensa_de_pantorrilla_en_maquina|Prensa de pantorrilla en máquina|calves|Máquina|peso|4.0|Calf_Press
 pantorrilla_sobre_mancuerna|Pantorrilla sobre mancuerna|calves|Mancuernas|peso|0|Calf_Raise_On_A_Dumbbell
 pantorrilla_con_banda|Pantorrilla con banda|calves|Banda|peso|0|Calf_Raises_-_With_Bands
-peso_muerto_de_auto|Peso muerto de auto|quadriceps|Otro|peso|0|Car_Deadlift
+peso_muerto_de_auto|Peso muerto de auto|quadriceps,gluteal,hamstring,lower-back|Otro|peso|0|Car_Deadlift
 volante_con_disco|Volante con disco|deltoids|Barra|peso|0|Car_Drivers
 pasos_cruzados_laterales|Pasos cruzados laterales|adductors|Peso corporal|tiempo|0|Carioca_Quick_Step
 atrapar_y_lanzar_balon_por_encima|Atrapar y lanzar balón por encima|upper-back|Balón|corporal|0|Catch_and_Overhead_Throw
 extension_de_triceps_con_cadena|Extensión de tríceps con cadena|triceps|Otro|peso|0|Chain_Handle_Extension
 press_con_cadenas|Press con cadenas|chest|Barra|peso|0|Chain_Press
-sentadilla_en_silla_con_smith|Sentadilla en silla con Smith|quadriceps|Smith|peso|0|Chair_Squat
+sentadilla_en_silla_con_smith|Sentadilla en silla con Smith|quadriceps,gluteal|Smith|peso|0|Chair_Squat
 pases_de_pecho_repetidos_con_balon|Pases de pecho repetidos con balón|chest|Balón|corporal|0|Chest_Push_multiple_response
 pase_de_pecho_con_balon|Pase de pecho con balón|chest|Balón|corporal|0|Chest_Push_single_response
 press_de_mancuerna_gigante|Press de mancuerna gigante|deltoids|Otro|peso|0|Circus_Bell
 cargada_clean|Cargada (clean)|hamstring|Barra|peso|0|Clean
-peso_muerto_de_cargada|Peso muerto de cargada|hamstring|Barra|peso|0|Clean_Deadlift
+peso_muerto_de_cargada|Peso muerto de cargada|hamstring,gluteal,lower-back|Barra|peso|0|Clean_Deadlift
 tiron_de_cargada|Tirón de cargada|quadriceps|Barra|peso|0|Clean_Pull
 encogimiento_de_cargada|Encogimiento de cargada|trapezius|Barra|peso|0|Clean_Shrug
 cargada_y_envion|Cargada y envión|deltoids|Barra|peso|0|Clean_and_Jerk
@@ -234,8 +234,8 @@ crunch_con_brazos_sobre_la_cabeza|Crunch con brazos sobre la cabeza|abs|Peso cor
 crunch_con_piernas_en_pelota|Crunch con piernas en pelota|abs|Pelota|corporal|0|Crunch_-_Legs_On_Exercise_Ball
 press_cubano|Press cubano|deltoids|Mancuernas|peso|0|Cuban_Press
 bicho_muerto|Bicho muerto|abs|Peso corporal|corporal|0|Dead_Bug
-peso_muerto_con_bandas|Peso muerto con bandas|lower-back|Barra|peso|0|Deadlift_with_Bands
-peso_muerto_con_cadenas|Peso muerto con cadenas|lower-back|Barra|peso|0|Deadlift_with_Chains
+peso_muerto_con_bandas|Peso muerto con bandas|lower-back,gluteal,hamstring|Barra|peso|0|Deadlift_with_Bands
+peso_muerto_con_cadenas|Peso muerto con cadenas|lower-back,gluteal,hamstring|Barra|peso|0|Deadlift_with_Chains
 press_cerrado_declinado_a_rompecraneos|Press cerrado declinado a rompecráneos|triceps|Barra|peso|0|Decline_Close-Grip_Bench_To_Skull_Crusher
 crunch_declinado|Crunch declinado|abs|Peso corporal|corporal|0|Decline_Crunch
 press_declinado_con_mancuernas|Press declinado con mancuernas|chest|Mancuernas|peso|0.75|Decline_Dumbbell_Bench_Press
@@ -260,7 +260,7 @@ equilibrio_boca_abajo_en_pelota|Equilibrio boca abajo en pelota|gluteal|Pelota|c
 curl_de_arrastre|Curl de arrastre|biceps|Barra|peso|0|Drag_Curl
 flexiones_con_caida|Flexiones con caída|chest|Otro|peso|0|Drop_Push
 curl_alterno_con_mancuernas|Curl alterno con mancuernas|biceps|Mancuernas|peso|0.38|Dumbbell_Alternate_Bicep_Curl
-press_de_banca_con_agarre_neutro|Press de banca con agarre neutro|chest|Mancuernas|peso|0.75|Dumbbell_Bench_Press_with_Neutral_Grip
+press_de_banca_con_agarre_neutro|Press de banca con agarre neutro|chest,triceps|Mancuernas|peso|0.75|Dumbbell_Bench_Press_with_Neutral_Grip
 cargada_con_mancuernas|Cargada con mancuernas|hamstring|Mancuernas|peso|0|Dumbbell_Clean
 press_de_suelo_con_mancuernas|Press de suelo con mancuernas|triceps|Mancuernas|peso|0|Dumbbell_Floor_Press
 remo_inclinado_apoyado_en_banco|Remo inclinado apoyado en banco|upper-back|Mancuernas|peso|0|Dumbbell_Incline_Row
@@ -279,8 +279,8 @@ elevacion_en_plano_escapular|Elevación en plano escapular|deltoids|Mancuernas|p
 salto_al_cajon_sentado_con_mancuernas|Salto al cajón sentado con mancuernas|quadriceps|Mancuernas|peso|0|Dumbbell_Seated_Box_Jump
 pantorrilla_sentado_a_una_pierna|Pantorrilla sentado a una pierna|calves|Mancuernas|peso|0|Dumbbell_Seated_One-Leg_Calf_Raise
 inclinacion_lateral_con_mancuerna|Inclinación lateral con mancuerna|abs|Mancuernas|peso|0|Dumbbell_Side_Bend
-sentadilla_con_mancuernas|Sentadilla con mancuernas|quadriceps|Mancuernas|peso|0|Dumbbell_Squat
-sentadilla_al_banco_con_mancuernas|Sentadilla al banco con mancuernas|quadriceps|Mancuernas|peso|0|Dumbbell_Squat_To_A_Bench
+sentadilla_con_mancuernas|Sentadilla con mancuernas|quadriceps,gluteal|Mancuernas|peso|0|Dumbbell_Squat
+sentadilla_al_banco_con_mancuernas|Sentadilla al banco con mancuernas|quadriceps,gluteal|Mancuernas|peso|0|Dumbbell_Squat_To_A_Bench
 extension_de_triceps_agarre_prono|Extensión de tríceps agarre prono|triceps|Mancuernas|peso|0|Dumbbell_Tricep_Extension_-Pronated_Grip
 codo_a_rodilla|Codo a rodilla|abs|Peso corporal|corporal|0|Elbow_to_Knee
 zancada_atras_elevada|Zancada atrás elevada|quadriceps|Barra|peso|0|Elevated_Back_Lunge
@@ -302,26 +302,26 @@ press_de_suelo_con_barra|Press de suelo con barra|triceps|Barra|peso|0|Floor_Pre
 press_de_suelo_con_cadenas|Press de suelo con cadenas|triceps|Barra|peso|0|Floor_Press_with_Chains
 patadas_de_aleteo|Patadas de aleteo|gluteal|Peso corporal|tiempo|0|Flutter_Kicks
 arrastre_de_trineo_con_press|Arrastre de trineo con press|chest|Otro|peso|0|Forward_Drag_with_Press
-sentadilla_frankenstein|Sentadilla Frankenstein|quadriceps|Barra|peso|0|Frankenstein_Squat
-sentadilla_con_salto|Sentadilla con salto|quadriceps|Peso corporal|corporal|0|Freehand_Jump_Squat
+sentadilla_frankenstein|Sentadilla Frankenstein|quadriceps,gluteal|Barra|peso|0|Frankenstein_Squat
+sentadilla_con_salto|Sentadilla con salto|quadriceps,gluteal|Peso corporal|corporal|0|Freehand_Jump_Squat
 saltos_de_rana|Saltos de rana|quadriceps|Peso corporal|corporal|0|Frog_Hops
 abdominal_de_rana|Abdominal de rana|abs|Peso corporal|corporal|0|Frog_Sit-Ups
-sentadilla_frontal_al_banco|Sentadilla frontal al banco|quadriceps|Barra|peso|2.0|Front_Barbell_Squat_To_A_Bench
+sentadilla_frontal_al_banco|Sentadilla frontal al banco|quadriceps,gluteal|Barra|peso|2.0|Front_Barbell_Squat_To_A_Bench
 salto_al_cajon_de_frente|Salto al cajón de frente|hamstring|Peso corporal|corporal|0|Front_Box_Jump
 elevacion_frontal_en_polea|Elevación frontal en polea|deltoids|Polea|peso|0|Front_Cable_Raise
 saltos_sobre_conos|Saltos sobre conos|quadriceps|Peso corporal|corporal|0|Front_Cone_Hops_or_hurdle_hops
 elevacion_frontal_en_banco_inclinado|Elevación frontal en banco inclinado|deltoids|Mancuernas|peso|0|Front_Incline_Dumbbell_Raise
 elevacion_frontal_con_disco|Elevación frontal con disco|deltoids|Otro|peso|0|Front_Plate_Raise
 elevacion_frontal_y_pullover|Elevación frontal y pullover|chest|Barra|peso|0|Front_Raise_And_Pullover
-sentadilla_frontal_agarre_de_cargada|Sentadilla frontal, agarre de cargada|quadriceps|Barra|peso|2.0|Front_Squat_Clean_Grip
-sentadilla_frontal_con_dos_pesas_rusas|Sentadilla frontal con dos pesas rusas|quadriceps|Pesa rusa|peso|0|Front_Squats_With_Two_Kettlebells
+sentadilla_frontal_agarre_de_cargada|Sentadilla frontal, agarre de cargada|quadriceps,gluteal|Barra|peso|2.0|Front_Squat_Clean_Grip
+sentadilla_frontal_con_dos_pesas_rusas|Sentadilla frontal con dos pesas rusas|quadriceps,gluteal|Pesa rusa|peso|0|Front_Squats_With_Two_Kettlebells
 elevacion_frontal_con_dos_mancuernas|Elevación frontal con dos mancuernas|deltoids|Mancuernas|peso|0|Front_Two-Dumbbell_Raise
 jalon_de_recorrido_completo|Jalón de recorrido completo|upper-back|Polea|peso|0|Full_Range-Of-Motion_Lat_Pulldown
-dominadas_al_esternon|Dominadas al esternón|upper-back|Otro|peso|0|Gironda_Sternum_Chins
+dominadas_al_esternon|Dominadas al esternón|upper-back,biceps|Otro|peso|0|Gironda_Sternum_Chins
 elevacion_gluteo_femoral|Elevación glúteo-femoral|hamstring|Máquina|peso|0|Glute_Ham_Raise
 patada_de_gluteo_sin_peso|Patada de glúteo sin peso|gluteal|Peso corporal|corporal|0|Glute_Kickback
 buenos_dias_desde_soportes|Buenos días desde soportes|hamstring|Barra|peso|0|Good_Morning_off_Pins
-dominada_con_encogimiento_abdominal|Dominada con encogimiento abdominal|abs|Peso corporal|corporal|0|Gorilla_Chin_Crunch
+dominada_con_encogimiento_abdominal|Dominada con encogimiento abdominal|abs,upper-back,biceps|Peso corporal|corporal|0|Gorilla_Chin_Crunch
 press_inclinado_con_agarre_martillo|Press inclinado con agarre martillo|chest,deltoids|Mancuernas|peso|0.68|Hammer_Grip_Incline_DB_Bench_Press
 flexiones_haciendo_el_pino|Flexiones haciendo el pino|deltoids|Peso corporal|corporal|0|Handstand_Push-Ups
 cargada_colgante|Cargada colgante|quadriceps|Barra|peso|0|Hang_Clean
@@ -362,7 +362,7 @@ flexiones_con_desplazamiento_lateral|Flexiones con desplazamiento lateral|chest|
 press_jm|Press JM|triceps|Barra|peso|0|JM_Press
 navaja|Navaja|abs|Peso corporal|corporal|0|Jackknife_Sit-Up
 abdominal_janda|Abdominal Janda|abs|Peso corporal|corporal|0|Janda_Sit-Up
-sentadilla_jefferson|Sentadilla Jefferson|quadriceps|Barra|peso|0|Jefferson_Squats
+sentadilla_jefferson|Sentadilla Jefferson|quadriceps,gluteal|Barra|peso|0|Jefferson_Squats
 balance_de_envion|Balance de envión|deltoids|Barra|peso|0|Jerk_Balance
 flexion_de_envion|Flexión de envión|quadriceps|Barra|peso|0|Jerk_Dip_Squat
 trote_en_cinta|Trote en cinta|cardio|Cardio|cardio|0|Jogging_Treadmill
@@ -371,15 +371,15 @@ press_arnold_con_pesa_rusa|Press Arnold con pesa rusa|deltoids|Pesa rusa|peso|0|
 cargada_desde_el_suelo_con_pesa_rusa|Cargada desde el suelo con pesa rusa|hamstring|Pesa rusa|peso|0|Kettlebell_Dead_Clean
 ocho_entre_piernas_con_pesa_rusa|Ocho entre piernas con pesa rusa|abs|Pesa rusa|peso|0|Kettlebell_Figure_8
 cargada_colgante_con_pesa_rusa|Cargada colgante con pesa rusa|hamstring|Pesa rusa|peso|0|Kettlebell_Hang_Clean
-peso_muerto_a_una_pierna_con_pesa_rusa|Peso muerto a una pierna con pesa rusa|hamstring|Pesa rusa|peso|0|Kettlebell_One-Legged_Deadlift
+peso_muerto_a_una_pierna_con_pesa_rusa|Peso muerto a una pierna con pesa rusa|hamstring,gluteal,lower-back|Pesa rusa|peso|0|Kettlebell_One-Legged_Deadlift
 pase_entre_piernas_con_pesa_rusa|Pase entre piernas con pesa rusa|abs|Pesa rusa|peso|0|Kettlebell_Pass_Between_The_Legs
-sentadilla_pistol_con_pesa_rusa|Sentadilla pistol con pesa rusa|quadriceps|Pesa rusa|peso|0|Kettlebell_Pistol_Squat
+sentadilla_pistol_con_pesa_rusa|Sentadilla pistol con pesa rusa|quadriceps,gluteal|Pesa rusa|peso|0|Kettlebell_Pistol_Squat
 press_sentado_con_pesa_rusa|Press sentado con pesa rusa|deltoids|Pesa rusa|peso|0|Kettlebell_Seated_Press
 press_en_balancin_con_pesas_rusas|Press en balancín con pesas rusas|deltoids|Pesa rusa|peso|0|Kettlebell_Seesaw_Press
 tiron_alto_sumo_con_pesa_rusa|Tirón alto sumo con pesa rusa|trapezius|Pesa rusa|peso|0|Kettlebell_Sumo_High_Pull
 thruster_con_pesas_rusas|Thruster con pesas rusas|deltoids|Pesa rusa|peso|0|Kettlebell_Thruster
 levantada_turca_con_zancada|Levantada turca con zancada|deltoids|Pesa rusa|peso|0|Kettlebell_Turkish_Get-Up_Lunge_style
-levantada_turca_con_sentadilla|Levantada turca con sentadilla|deltoids|Pesa rusa|peso|0|Kettlebell_Turkish_Get-Up_Squat_style
+levantada_turca_con_sentadilla|Levantada turca con sentadilla|deltoids,quadriceps,gluteal|Pesa rusa|peso|0|Kettlebell_Turkish_Get-Up_Squat_style
 molino_con_pesa_rusa|Molino con pesa rusa|abs|Pesa rusa|peso|0|Kettlebell_Windmill
 muscle_up_con_impulso|Muscle up con impulso|upper-back|Otro|peso|0|Kipping_Muscle_Up
 elevacion_de_rodillas_en_paralelas|Elevación de rodillas en paralelas|abs|Otro|peso|0|Knee_Hip_Raise_On_Parallel_Bars
@@ -387,9 +387,9 @@ salto_con_rodillas_al_pecho|Salto con rodillas al pecho|hamstring|Peso corporal|
 crunch_en_polea_con_giro|Crunch en polea con giro|abs|Polea|peso|0|Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists
 extension_de_triceps_de_rodillas_en_polea|Extensión de tríceps de rodillas en polea|triceps|Polea|peso|0|Kneeling_Cable_Triceps_Extension
 remo_alto_de_rodillas_en_polea|Remo alto de rodillas en polea|upper-back|Polea|peso|0|Kneeling_High_Pulley_Row
-sentadilla_de_rodillas_con_salto|Sentadilla de rodillas con salto|gluteal|Barra|peso|0|Kneeling_Jump_Squat
+sentadilla_de_rodillas_con_salto|Sentadilla de rodillas con salto|gluteal,quadriceps|Barra|peso|0|Kneeling_Jump_Squat
 remo_alto_a_una_mano_de_rodillas|Remo alto a una mano de rodillas|upper-back|Polea|peso|0|Kneeling_Single-Arm_High_Pulley_Row
-sentadilla_de_rodillas_con_barra|Sentadilla de rodillas con barra|gluteal|Barra|peso|0|Kneeling_Squat
+sentadilla_de_rodillas_con_barra|Sentadilla de rodillas con barra|gluteal,quadriceps|Barra|peso|0|Kneeling_Squat
 giro_de_180_con_barra_anclada|Giro de 180° con barra anclada|abs|Barra|peso|0|Landmine_180s
 press_con_barra_anclada_landmine|Press con barra anclada (landmine)|deltoids|Barra|peso|0|Landmine_Linear_Jammer
 salto_lateral|Salto lateral|adductors|Peso corporal|corporal|0|Lateral_Bound
@@ -399,7 +399,7 @@ elevacion_lateral_con_banda|Elevación lateral con banda|deltoids|Banda|peso|0|L
 press_de_suelo_cruzando_la_pierna|Press de suelo cruzando la pierna|chest|Pesa rusa|peso|0|Leg-Over_Floor_Press
 elevacion_de_pierna_atras|Elevación de pierna atrás|gluteal|Peso corporal|corporal|0|Leg_Lift
 rodillas_al_pecho_en_el_suelo|Rodillas al pecho en el suelo|abs|Peso corporal|corporal|0|Leg_Pull-In
-peso_muerto_en_maquina_de_palanca|Peso muerto en máquina de palanca|quadriceps|Máquina|peso|0|Leverage_Deadlift
+peso_muerto_en_maquina_de_palanca|Peso muerto en máquina de palanca|quadriceps,gluteal,hamstring,lower-back|Máquina|peso|0|Leverage_Deadlift
 press_declinado_en_palanca|Press declinado en palanca|chest|Máquina|peso|2.0|Leverage_Decline_Chest_Press
 remo_alto_en_palanca|Remo alto en palanca|upper-back|Máquina|peso|0|Leverage_High_Row
 press_inclinado_en_palanca|Press inclinado en palanca|chest|Máquina|peso|2.0|Leverage_Incline_Chest_Press
@@ -420,7 +420,7 @@ extension_de_triceps_acostado_con_mancuernas|Extensión de tríceps acostado con
 cuello_boca_abajo_con_disco|Cuello boca abajo con disco|trapezius|Otro|peso|0|Lying_Face_Down_Plate_Neck_Resistance
 cuello_boca_arriba_con_disco|Cuello boca arriba con disco|trapezius|Otro|peso|0|Lying_Face_Up_Plate_Neck_Resistance
 curl_acostado_en_banco_alto|Curl acostado en banco alto|biceps|Barra|peso|0|Lying_High_Bench_Barbell_Curl
-sentadilla_acostado_en_maquina|Sentadilla acostado en máquina|quadriceps|Máquina|peso|3.0|Lying_Machine_Squat
+sentadilla_acostado_en_maquina|Sentadilla acostado en máquina|quadriceps,gluteal|Máquina|peso|3.0|Lying_Machine_Squat
 elevacion_lateral_acostado|Elevación lateral acostado|deltoids|Mancuernas|peso|0|Lying_One-Arm_Lateral_Raise
 pajaros_acostado_boca_abajo|Pájaros acostado boca abajo|deltoids|Mancuernas|peso|0|Lying_Rear_Delt_Raise
 curl_acostado_con_mancuernas|Curl acostado con mancuernas|biceps|Mancuernas|peso|0|Lying_Supine_Dumbbell_Curl
@@ -440,7 +440,7 @@ arranque_de_fuerza|Arranque de fuerza|hamstring|Barra|peso|0|Muscle_Snatch
 muscle_up|Muscle up|upper-back|Otro|peso|0|Muscle_Up
 hack_con_pies_juntos|Hack con pies juntos|quadriceps|Máquina|peso|3.0|Narrow_Stance_Hack_Squats
 prensa_con_pies_juntos|Prensa con pies juntos|quadriceps,gluteal|Máquina|peso|4.6|Narrow_Stance_Leg_Press
-sentadilla_con_pies_juntos|Sentadilla con pies juntos|quadriceps|Barra|peso|0|Narrow_Stance_Squats
+sentadilla_con_pies_juntos|Sentadilla con pies juntos|quadriceps,gluteal|Barra|peso|0|Narrow_Stance_Squats
 curl_nordico|Curl nórdico|hamstring|Peso corporal|corporal|0|Natural_Glute_Ham_Raise
 press_al_cuello_con_barra|Press al cuello con barra|chest|Barra|peso|0|Neck_Press
 crunch_oblicuo|Crunch oblicuo|abs|Peso corporal|corporal|0|Oblique_Crunches
@@ -463,21 +463,21 @@ arranque_en_zancada_con_pesa_rusa|Arranque en zancada con pesa rusa|deltoids|Pes
 swing_a_una_mano_con_pesa_rusa|Swing a una mano con pesa rusa|hamstring|Pesa rusa|peso|0|One-Arm_Kettlebell_Swings
 remo_a_una_mano_con_barra_larga|Remo a una mano con barra larga|upper-back|Barra|peso|0|One-Arm_Long_Bar_Row
 golpe_de_balon_a_una_mano|Golpe de balón a una mano|abs|Balón|corporal|0|One-Arm_Medicine_Ball_Slam
-sentadilla_con_pesa_rusa_arriba|Sentadilla con pesa rusa arriba|quadriceps|Pesa rusa|peso|0|One-Arm_Overhead_Kettlebell_Squats
-peso_muerto_lateral_a_una_mano|Peso muerto lateral a una mano|quadriceps|Barra|peso|0|One-Arm_Side_Deadlift
+sentadilla_con_pesa_rusa_arriba|Sentadilla con pesa rusa arriba|quadriceps,gluteal|Pesa rusa|peso|0|One-Arm_Overhead_Kettlebell_Squats
+peso_muerto_lateral_a_una_mano|Peso muerto lateral a una mano|quadriceps,gluteal,hamstring,lower-back|Barra|peso|0|One-Arm_Side_Deadlift
 elevacion_lateral_a_una_mano|Elevación lateral a una mano|deltoids|Mancuernas|peso|0.32|One-Arm_Side_Laterals
-dominada_a_una_mano|Dominada a una mano|upper-back|Otro|peso|0|One_Arm_Chin-Up
-press_de_banca_a_una_mano|Press de banca a una mano|chest|Mancuernas|peso|0.75|One_Arm_Dumbbell_Bench_Press
+dominada_a_una_mano|Dominada a una mano|upper-back,biceps|Otro|peso|0|One_Arm_Chin-Up
+press_de_banca_a_una_mano|Press de banca a una mano|chest,triceps|Mancuernas|peso|0.75|One_Arm_Dumbbell_Bench_Press
 curl_predicador_a_una_mano|Curl predicador a una mano|biceps|Mancuernas|peso|0|One_Arm_Dumbbell_Preacher_Curl
 press_de_suelo_a_una_mano_con_barra|Press de suelo a una mano con barra|triceps|Barra|peso|0|One_Arm_Floor_Press
 jalon_a_una_mano|Jalón a una mano|upper-back|Polea|peso|0|One_Arm_Lat_Pulldown
 extension_a_una_mano_agarre_prono|Extensión a una mano, agarre prono|triceps|Mancuernas|peso|0|One_Arm_Pronated_Dumbbell_Triceps_Extension
 extension_a_una_mano_agarre_supino|Extensión a una mano, agarre supino|triceps|Mancuernas|peso|0|One_Arm_Supinated_Dumbbell_Triceps_Extension
-sentadilla_a_una_pierna_con_barra|Sentadilla a una pierna con barra|quadriceps|Barra|peso|0|One_Leg_Barbell_Squat
+sentadilla_a_una_pierna_con_barra|Sentadilla a una pierna con barra|quadriceps,gluteal|Barra|peso|0|One_Leg_Barbell_Squat
 abdominal_con_disco_arriba|Abdominal con disco arriba|abs|Otro|peso|0|Otis-Up
 curl_doble_en_polea_alta|Curl doble en polea alta|biceps|Polea|peso|0|Overhead_Cable_Curl
 golpe_de_balon_al_suelo|Golpe de balón al suelo|upper-back|Balón|corporal|0|Overhead_Slam
-sentadilla_de_arranque|Sentadilla de arranque|quadriceps|Barra|peso|0|Overhead_Squat
+sentadilla_de_arranque|Sentadilla de arranque|quadriceps,gluteal|Barra|peso|0|Overhead_Squat
 press_pallof|Press Pallof|abs|Polea|peso|0|Pallof_Press
 press_pallof_con_giro|Press Pallof con giro|abs|Polea|peso|0|Pallof_Press_With_Rotation
 curl_de_muneca_inverso_con_mancuernas_en_banco|Curl de muñeca inverso con mancuernas en banco|forearm|Mancuernas|peso|0|Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench
@@ -514,10 +514,10 @@ salto_rapido|Salto rápido|quadriceps|Peso corporal|corporal|0|Quick_Leap
 rack_pull_con_bandas|Rack pull con bandas|lower-back|Barra|peso|0|Rack_Pull_with_Bands
 rack_pull|Rack pull|lower-back|Barra|peso|0|Rack_Pulls
 bicicleta_reclinada|Bicicleta reclinada|cardio|Cardio|cardio|0|Recumbent_Bike
-press_de_banca_con_banda_inversa|Press de banca con banda inversa|triceps|Barra|peso|0|Reverse_Band_Bench_Press
-sentadilla_al_cajon_con_banda_inversa|Sentadilla al cajón con banda inversa|quadriceps|Barra|peso|0|Reverse_Band_Box_Squat
-peso_muerto_con_banda_inversa|Peso muerto con banda inversa|lower-back|Barra|peso|0|Reverse_Band_Deadlift
-peso_muerto_sumo_con_banda_inversa|Peso muerto sumo con banda inversa|hamstring|Barra|peso|0|Reverse_Band_Sumo_Deadlift
+press_de_banca_con_banda_inversa|Press de banca con banda inversa|triceps,chest|Barra|peso|0|Reverse_Band_Bench_Press
+sentadilla_al_cajon_con_banda_inversa|Sentadilla al cajón con banda inversa|quadriceps,gluteal|Barra|peso|0|Reverse_Band_Box_Squat
+peso_muerto_con_banda_inversa|Peso muerto con banda inversa|lower-back,gluteal,hamstring|Barra|peso|0|Reverse_Band_Deadlift
+peso_muerto_sumo_con_banda_inversa|Peso muerto sumo con banda inversa|hamstring,gluteal,lower-back|Barra|peso|0|Reverse_Band_Sumo_Deadlift
 curl_predicador_inverso|Curl predicador inverso|biceps|Barra|peso|0|Reverse_Barbell_Preacher_Curls
 curl_inverso_en_polea|Curl inverso en polea|biceps|Polea|peso|0|Reverse_Cable_Curl
 crunch_inverso|Crunch inverso|abs|Peso corporal|corporal|0|Reverse_Crunch
@@ -527,14 +527,14 @@ remo_con_barra_agarre_supino|Remo con barra, agarre supino|upper-back,lower-back
 extension_en_polea_agarre_inverso|Extensión en polea, agarre inverso|triceps|Polea|peso|0|Reverse_Grip_Triceps_Pushdown
 hiperextension_inversa|Hiperextensión inversa|hamstring|Máquina|peso|0|Reverse_Hyperextension
 curl_inverso_con_disco|Curl inverso con disco|biceps|Otro|peso|0|Reverse_Plate_Curls
-press_de_banca_agarre_inverso|Press de banca, agarre inverso|triceps|Barra|peso|0|Reverse_Triceps_Bench_Press
+press_de_banca_agarre_inverso|Press de banca, agarre inverso|triceps,chest|Barra|peso|0|Reverse_Triceps_Bench_Press
 caminata_con_carga_rickshaw|Caminata con carga (rickshaw)|forearm|Otro|peso|0|Rickshaw_Carry
-peso_muerto_en_marco|Peso muerto en marco|quadriceps|Otro|peso|0|Rickshaw_Deadlift
+peso_muerto_en_marco|Peso muerto en marco|quadriceps,gluteal,hamstring,lower-back|Otro|peso|0|Rickshaw_Deadlift
 fondos_en_anillas|Fondos en anillas|triceps,chest|Peso corporal|corporal|45|Ring_Dips
 salto_cohete|Salto cohete|quadriceps|Peso corporal|corporal|0|Rocket_Jump
 pantorrilla_de_pie_en_balanceo|Pantorrilla de pie en balanceo|calves|Barra|peso|0|Rocking_Standing_Calf_Raise
-dominadas_y_jalones_alternos|Dominadas y jalones alternos|upper-back|Otro|peso|0|Rocky_Pull-Ups_Pulldowns
-peso_muerto_rumano_con_deficit|Peso muerto rumano con déficit|hamstring|Barra|peso|0|Romanian_Deadlift_from_Deficit
+dominadas_y_jalones_alternos|Dominadas y jalones alternos|upper-back,biceps|Otro|peso|0|Rocky_Pull-Ups_Pulldowns
+peso_muerto_rumano_con_deficit|Peso muerto rumano con déficit|hamstring,gluteal,lower-back|Barra|peso|0|Romanian_Deadlift_from_Deficit
 trepar_la_cuerda|Trepar la cuerda|upper-back|Otro|peso|0|Rope_Climb
 crunch_con_cuerda|Crunch con cuerda|abs|Polea|peso|1.3|Rope_Crunch
 jalon_con_brazos_rectos_y_cuerda|Jalón con brazos rectos y cuerda|upper-back|Polea|peso|0.8|Rope_Straight-Arm_Pulldown
@@ -570,12 +570,12 @@ press_de_hombro_con_banda|Press de hombro con banda|deltoids|Banda|peso|0|Should
 navaja_lateral|Navaja lateral|abs|Peso corporal|corporal|0|Side_Jackknife
 elevacion_lateral_a_frontal|Elevación lateral a frontal|deltoids|Mancuernas|peso|0|Side_Laterals_to_Front_Raise
 salto_largo_lateral|Salto largo lateral|quadriceps|Peso corporal|corporal|0|Side_Standing_Long_Jump
-dominadas_de_lado_a_lado|Dominadas de lado a lado|upper-back|Otro|peso|0|Side_To_Side_Chins
+dominadas_de_lado_a_lado|Dominadas de lado a lado|upper-back,biceps|Otro|peso|0|Side_To_Side_Chins
 pasos_laterales_al_cajon|Pasos laterales al cajón|quadriceps|Peso corporal|corporal|0|Side_to_Side_Box_Shuffle
 cruce_de_polea_a_una_mano|Cruce de polea a una mano|chest|Polea|peso|0|Single-Arm_Cable_Crossover
 press_con_barra_anclada_a_una_mano|Press con barra anclada a una mano|deltoids|Barra|peso|0|Single-Arm_Linear_Jammer
 flexion_a_una_mano|Flexión a una mano|chest|Peso corporal|corporal|0|Single-Arm_Push-Up
-sentadilla_al_cajon_a_una_pierna|Sentadilla al cajón a una pierna|quadriceps|Otro|peso|0|Single-Leg_High_Box_Squat
+sentadilla_al_cajon_a_una_pierna|Sentadilla al cajón a una pierna|quadriceps,gluteal|Otro|peso|0|Single-Leg_High_Box_Squat
 saltos_a_una_pierna|Saltos a una pierna|quadriceps|Peso corporal|corporal|0|Single-Leg_Hop_Progression
 saltos_laterales_a_una_pierna|Saltos laterales a una pierna|quadriceps|Peso corporal|corporal|0|Single-Leg_Lateral_Hop
 extension_de_pierna_a_una_pierna|Extensión de pierna a una pierna|quadriceps|Máquina|peso|0|Single-Leg_Leg_Extension
@@ -603,20 +603,20 @@ press_inclinado_en_smith|Press inclinado en Smith|chest,deltoids|Smith|peso|1.6|
 prensa_de_piernas_en_smith|Prensa de piernas en Smith|quadriceps|Smith|peso|0|Smith_Machine_Leg_Press
 remo_al_menton_a_una_mano_en_smith|Remo al mentón a una mano en Smith|deltoids|Smith|peso|0|Smith_Machine_One-Arm_Upright_Row
 press_de_hombro_en_smith|Press de hombro en Smith|deltoids|Smith|peso|1.25|Smith_Machine_Overhead_Shoulder_Press
-sentadilla_pistol_en_smith|Sentadilla pistol en Smith|quadriceps|Smith|peso|0|Smith_Machine_Pistol_Squat
+sentadilla_pistol_en_smith|Sentadilla pistol en Smith|quadriceps,gluteal|Smith|peso|0|Smith_Machine_Pistol_Squat
 tibial_en_smith|Tibial en Smith|calves|Smith|peso|0|Smith_Machine_Reverse_Calf_Raises
-peso_muerto_piernas_rigidas_en_smith|Peso muerto piernas rígidas en Smith|hamstring|Smith|peso|0|Smith_Machine_Stiff-Legged_Deadlift
+peso_muerto_piernas_rigidas_en_smith|Peso muerto piernas rígidas en Smith|hamstring,gluteal,lower-back|Smith|peso|0|Smith_Machine_Stiff-Legged_Deadlift
 remo_al_menton_en_smith|Remo al mentón en Smith|deltoids,trapezius|Smith|peso|1.0|Smith_Machine_Upright_Row
 zancada_fija_en_smith|Zancada fija en Smith|quadriceps|Smith|peso|0|Smith_Single-Leg_Split_Squat
 arranque_snatch|Arranque (snatch)|quadriceps|Barra|peso|0|Snatch
 balance_de_arranque_con_caida|Balance de arranque con caída|quadriceps|Barra|peso|0|Snatch_Balance
-peso_muerto_de_arranque|Peso muerto de arranque|hamstring|Barra|peso|0|Snatch_Deadlift
+peso_muerto_de_arranque|Peso muerto de arranque|hamstring,gluteal,lower-back|Barra|peso|0|Snatch_Deadlift
 tiron_de_arranque|Tirón de arranque|hamstring|Barra|peso|0|Snatch_Pull
 encogimiento_de_arranque|Encogimiento de arranque|trapezius|Barra|peso|0|Snatch_Shrug
 arranque_desde_bloques|Arranque desde bloques|quadriceps|Barra|peso|0|Snatch_from_Blocks
 extension_sobre_la_cabeza_con_banda|Extensión sobre la cabeza con banda|triceps|Banda|peso|0|Speed_Band_Overhead_Triceps
-sentadilla_rapida_al_cajon|Sentadilla rápida al cajón|quadriceps|Barra|peso|0|Speed_Box_Squat
-sentadilla_rapida|Sentadilla rápida|quadriceps|Barra|peso|0|Speed_Squats
+sentadilla_rapida_al_cajon|Sentadilla rápida al cajón|quadriceps,gluteal|Barra|peso|0|Speed_Box_Squat
+sentadilla_rapida|Sentadilla rápida|quadriceps,gluteal|Barra|peso|0|Speed_Squats
 giro_con_mancuernas_de_lado_a_lado|Giro con mancuernas de lado a lado|abs|Mancuernas|peso|0|Spell_Caster
 escalador_arana|Escalador araña|abs|Peso corporal|corporal|0|Spider_Crawl
 curl_arana|Curl araña|biceps|Barra|peso|0|Spider_Curl
@@ -625,10 +625,10 @@ envion_en_zancada|Envión en zancada|quadriceps|Barra|peso|0|Split_Jerk
 zancada_con_salto|Zancada con salto|quadriceps|Peso corporal|corporal|0|Split_Jump
 arranque_en_zancada|Arranque en zancada|hamstring|Barra|peso|0|Split_Snatch
 zancadas_alternas_con_salto|Zancadas alternas con salto|hamstring|Peso corporal|corporal|0|Split_Squats
-envion_con_sentadilla|Envión con sentadilla|quadriceps|Barra|peso|0|Squat_Jerk
-sentadilla_con_bandas_pesadas|Sentadilla con bandas pesadas|quadriceps|Barra|peso|0|Squat_with_Bands
-sentadilla_con_cadenas|Sentadilla con cadenas|quadriceps|Barra|peso|0|Squat_with_Chains
-sentadilla_con_banda|Sentadilla con banda|quadriceps|Banda|peso|0|Squats_-_With_Bands
+envion_con_sentadilla|Envión con sentadilla|quadriceps,gluteal|Barra|peso|0|Squat_Jerk
+sentadilla_con_bandas_pesadas|Sentadilla con bandas pesadas|quadriceps,gluteal|Barra|peso|0|Squat_with_Bands
+sentadilla_con_cadenas|Sentadilla con cadenas|quadriceps,gluteal|Barra|peso|0|Squat_with_Chains
+sentadilla_con_banda|Sentadilla con banda|quadriceps,gluteal|Banda|peso|0|Squats_-_With_Bands
 press_alterno_de_pie_con_mancuernas|Press alterno de pie con mancuernas|deltoids|Mancuernas|peso|0|Standing_Alternating_Dumbbell_Press
 pantorrilla_de_pie_con_barra|Pantorrilla de pie con barra|calves|Barra|peso|0|Standing_Barbell_Calf_Raise
 press_tras_nuca_de_pie|Press tras nuca de pie|deltoids|Barra|peso|0|Standing_Barbell_Press_Behind_Neck
@@ -664,14 +664,14 @@ lanzamiento_de_balon_sobre_la_cabeza|Lanzamiento de balón sobre la cabeza|delto
 salto_de_estrella|Salto de estrella|quadriceps|Peso corporal|corporal|0|Star_Jump
 subida_al_cajon_con_rodilla_arriba|Subida al cajón con rodilla arriba|gluteal|Peso corporal|corporal|0|Step-up_with_Knee_Raise
 escalera_sin_fin|Escalera sin fin|cardio|Cardio|cardio|0|Step_Mill
-peso_muerto_piernas_rigidas_con_barra|Peso muerto piernas rígidas con barra|hamstring|Barra|peso|0|Stiff-Legged_Barbell_Deadlift
-peso_muerto_piernas_rigidas_con_mancuernas|Peso muerto piernas rígidas con mancuernas|hamstring|Mancuernas|peso|0|Stiff-Legged_Dumbbell_Deadlift
+peso_muerto_piernas_rigidas_con_barra|Peso muerto piernas rígidas con barra|hamstring,gluteal,lower-back|Barra|peso|0|Stiff-Legged_Barbell_Deadlift
+peso_muerto_piernas_rigidas_con_mancuernas|Peso muerto piernas rígidas con mancuernas|hamstring,gluteal,lower-back|Mancuernas|peso|0|Stiff-Legged_Dumbbell_Deadlift
 buenos_dias_piernas_rigidas|Buenos días piernas rígidas|hamstring,lower-back|Barra|peso|1.4|Stiff_Leg_Barbell_Good_Morning
 pullover_con_mancuerna|Pullover con mancuerna|chest|Mancuernas|peso|0|Straight-Arm_Dumbbell_Pullover
 remo_tumbado_en_banco_con_barra|Remo tumbado en banco con barra|upper-back|Barra|peso|0|Straight_Bar_Bench_Mid_Rows
 elevacion_en_y_en_banco_inclinado|Elevación en Y en banco inclinado|deltoids|Barra|peso|0|Straight_Raises_on_Incline_Bench
-peso_muerto_sumo_con_bandas|Peso muerto sumo con bandas|hamstring|Barra|peso|0|Sumo_Deadlift_with_Bands
-peso_muerto_sumo_con_cadenas|Peso muerto sumo con cadenas|hamstring|Barra|peso|0|Sumo_Deadlift_with_Chains
+peso_muerto_sumo_con_bandas|Peso muerto sumo con bandas|hamstring,gluteal,lower-back|Barra|peso|0|Sumo_Deadlift_with_Bands
+peso_muerto_sumo_con_cadenas|Peso muerto sumo con cadenas|hamstring,gluteal,lower-back|Barra|peso|0|Sumo_Deadlift_with_Chains
 lanzamiento_acostado_a_una_mano|Lanzamiento acostado a una mano|abs|Balón|corporal|0|Supine_One-Arm_Overhead_Throw
 lanzamiento_acostado_a_dos_manos|Lanzamiento acostado a dos manos|abs|Balón|corporal|0|Supine_Two-Arm_Overhead_Throw
 caida_frontal_en_suspension|Caída frontal en suspensión|abs|Peso corporal|corporal|0|Suspended_Fallout
@@ -702,24 +702,24 @@ hiperextension_en_pelota_con_peso|Hiperextensión en pelota con peso|lower-back|
 inclinacion_lateral_en_pelota_con_peso|Inclinación lateral en pelota con peso|abs|Pelota|corporal|0|Weighted_Ball_Side_Bend
 fondos_en_banco_con_peso|Fondos en banco con peso|triceps|Otro|peso|0|Weighted_Bench_Dip
 crunch_con_peso|Crunch con peso|abs|Balón|corporal|0|Weighted_Crunches
-sentadilla_con_salto_y_peso|Sentadilla con salto y peso|quadriceps|Barra|peso|0|Weighted_Jump_Squat
+sentadilla_con_salto_y_peso|Sentadilla con salto y peso|quadriceps,gluteal|Barra|peso|0|Weighted_Jump_Squat
 dominadas_con_lastre|Dominadas con lastre|upper-back,biceps|Peso corporal|corporal|28|Weighted_Pull_Ups
-sentadilla_sissy_con_peso|Sentadilla sissy con peso|quadriceps|Barra|peso|0|Weighted_Sissy_Squat
+sentadilla_sissy_con_peso|Sentadilla sissy con peso|quadriceps,gluteal|Barra|peso|0|Weighted_Sissy_Squat
 abdominal_con_banda|Abdominal con banda|abs|Otro|peso|0|Weighted_Sit-Ups_-_With_Bands
-sentadilla_con_lastre|Sentadilla con lastre|quadriceps|Otro|peso|0|Weighted_Squat
+sentadilla_con_lastre|Sentadilla con lastre|quadriceps,gluteal|Otro|peso|0|Weighted_Squat
 press_de_banca_agarre_ancho|Press de banca, agarre ancho|chest,triceps|Barra|peso|1.9|Wide-Grip_Barbell_Bench_Press
 press_declinado_agarre_ancho|Press declinado, agarre ancho|chest|Barra|peso|2.0|Wide-Grip_Decline_Barbell_Bench_Press
 pullover_declinado_con_barra|Pullover declinado con barra|chest|Barra|peso|0|Wide-Grip_Decline_Barbell_Pullover
 jalon_tras_nuca|Jalón tras nuca|upper-back|Polea|peso|0|Wide-Grip_Pulldown_Behind_The_Neck
-dominadas_tras_nuca|Dominadas tras nuca|upper-back|Peso corporal|corporal|0|Wide-Grip_Rear_Pull-Up
+dominadas_tras_nuca|Dominadas tras nuca|upper-back,biceps|Peso corporal|corporal|0|Wide-Grip_Rear_Pull-Up
 curl_con_barra_agarre_ancho|Curl con barra, agarre ancho|biceps|Barra|peso|0.85|Wide-Grip_Standing_Barbell_Curl
 sentadilla_con_pies_abiertos|Sentadilla con pies abiertos|quadriceps,gluteal|Barra|peso|2.5|Wide_Stance_Barbell_Squat
-peso_muerto_piernas_abiertas_y_rigidas|Peso muerto piernas abiertas y rígidas|hamstring|Barra|peso|0|Wide_Stance_Stiff_Legs
+peso_muerto_piernas_abiertas_y_rigidas|Peso muerto piernas abiertas y rígidas|hamstring,gluteal,lower-back|Barra|peso|0|Wide_Stance_Stiff_Legs
 elevacion_alterna_de_rodillas_colgado|Elevación alterna de rodillas colgado|abs|Peso corporal|corporal|0|Wind_Sprints
 rodillo_de_muneca|Rodillo de muñeca|forearm|Otro|peso|0|Wrist_Roller
 rotacion_de_muneca_con_barra|Rotación de muñeca con barra|forearm|Barra|peso|0|Wrist_Rotations_with_Straight_Bar
 caminata_con_yugo|Caminata con yugo|quadriceps|Otro|peso|0|Yoke_Walk
-sentadilla_zercher|Sentadilla Zercher|quadriceps|Barra|peso|0|Zercher_Squats
+sentadilla_zercher|Sentadilla Zercher|quadriceps,gluteal|Barra|peso|0|Zercher_Squats
 curl_zottman|Curl Zottman|biceps|Mancuernas|peso|0|Zottman_Curl
 curl_predicador_zottman|Curl predicador Zottman|biceps|Mancuernas|peso|0|Zottman_Preacher_Curl
 femoral_90_90_estiramiento|Femoral 90/90 (estiramiento)|hamstring|Estiramiento|tiempo|0|90_90_Hamstring
@@ -832,7 +832,7 @@ cal_pared|Silla contra la pared|quadriceps|Peso corporal|tiempo|0|figura
 cal_bulgara|Sentadilla búlgara sin peso|quadriceps,gluteal|Peso corporal|corporal|0|figura
 cal_pistola|Sentadilla pistola|quadriceps,gluteal|Peso corporal|corporal|0|figura
 cal_camaron|Sentadilla camarón|quadriceps,gluteal|Peso corporal|corporal|0|figura
-cal_sissy|Sentadilla sissy|quadriceps|Peso corporal|corporal|0|figura
+cal_sissy|Sentadilla sissy|quadriceps,gluteal|Peso corporal|corporal|0|figura
 cal_talones|Elevación de talones sin peso|calves|Peso corporal|corporal|0|figura
 cal_burpee|Burpees|quadriceps,chest,abs|Peso corporal|corporal|0|figura
 cal_rodillas_altas|Carrera con rodillas altas|quadriceps,abs|Peso corporal|tiempo|0|figura

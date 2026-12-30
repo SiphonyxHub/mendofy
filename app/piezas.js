@@ -11,10 +11,14 @@ export const bi = (icono, desc, a, v = '', c = '') => `<button type="button" cla
 export const pa = (txt, si, a, v = '') => `<button type="button" class="pa ${si ? 'on' : ''}" aria-pressed="${!!si}" ${da(a, v)}>${txt}</button>`;
 export const pas = (l, si, a) => `<div class="des">${l.map(([k, n]) => pa(n, si(k), a, k)).join('')}</div>`;
 // Cabeceras como en el celular: franjas del color de la app, su palabra enorme detrás y la loseta con el icono.
-const DE = { 'Música': 'music', 'Comida': 'utensils', 'Gym': 'dumbbell', 'Sueño': 'moon', 'Enfoque': 'target', 'Perfil': 'chart_column' }, fan = t => `<i class="fan" aria-hidden="true">${e(tr(t))}</i>`;
+
 const GU = { Hoy: 'hoy', 'Música': 'musica', Comida: 'comida', Gym: 'gym', Perfil: 'perfil', Amigos: 'amigos', Personalizar: 'personalizar' }, conGuia = t => GU[t] ? bi('info', 'Cómo funciona', 'info', GU[t]) : '';
-export const cab = (t, der = '', tal) => `<header class="cab gran">${fan(t)}<div class="f"><span class="los">${ic(DE[t] || 'house')}</span><span class="crece"></span>${conGuia(t)}${der}</div><h1 class="ds ${tal ? 'tal' : ''}">${e(t)}</h1></header>`;
-export const atras = (t, der = '', tal) => `<header class="cab">${fan(t)}${bi('chevron_left', 'Volver', 'volver', '', 'chev')}<h1 class="hm crece ${tal ? 'tal' : ''}">${e(t)}</h1>${conGuia(t)}${der}</header>`;
+export const cab = (t, der = '', tal) => `<header class="cab"><h1 class="hm crece ${tal ? 'tal' : ''}">${e(t)}</h1>${conGuia(t)}${der}</header>`;
+export const atras = (t, der = '', tal) => `<header class="cab">${bi('chevron_left', 'Volver', 'volver', '', 'chev')}<h1 class="hm crece ${tal ? 'tal' : ''}">${e(t)}</h1>${conGuia(t)}${der}</header>`;
+/* Listas largas: se ven las primeras y un botón abre o cierra el resto. No se corta por uno o dos. */
+export const cortada = (k, l, n = 6) => U.ab?.[k] || l.length <= n + 2 ? l : l.slice(0, n);
+export const verMas = (k, total, n = 6) => total <= n + 2 ? '' : `<button type="button" class="b s todo" style="grid-column:1/-1" id="vm-${k}" aria-expanded="${!!U.ab?.[k]}" ${da('verMas', k)}>${U.ab?.[k] ? tr('Ver menos') : `${tr('Ver más')} (${total - n})`}</button>`;
+export const corta = (k, l, n) => cortada(k, l, n).join('') + verMas(k, l.length, n);
 export const sec = (t, enlace, a, v) => `<div class="sec"><h2 class="tl">${t}</h2>${enlace ? `<button class="lm" ${da(a, v)}>${enlace}</button>` : ''}</div>`;
 export const t = (dentro, a, v, c = '', st = '') => a ? `<button class="t ${c}" ${da(a, v)} style="${st}">${dentro}</button>` : `<div class="t ${c}" style="${st}">${dentro}</div>`;
 export const vistas = (l, act, a) => `<div class="vis${l.length > 4 ? ' larga' : ''}" role="tablist" style="--n:${l.length};--i:${Math.max(0, l.findIndex(x => x[0] === act))}"><i></i>${l.map(([k, n]) => `<button role="tab" class="${k === act ? 'on' : ''}" aria-selected="${k === act}" ${da(a, k)}>${n}</button>`).join('')}</div>`;
@@ -24,12 +28,11 @@ export const chev = '<span class="chv">' + ic('chevron_right', 17) + '</span>';
 const lim = x => Math.min(1, Math.max(0, x || 0));
 export const bar = (x, col, c = '') => `<div class="bar ${c}" ${col ? `style="--k:${col}"` : ''}><i style="width:${lim(x) * 100}%;${lim(x) ? '' : 'min-width:0'}"></i></div>`;
 /** Anillo de tubo: pista con sombra, arco con luz arriba y lomo brillante. */
-let nAro = 0;
 export function aro(x, dentro, w = 54, g = 6, col = 'var(--ac)') {
-    const r = (w - g) / 2, L = 2 * Math.PI * r, k = lim(x), id = 'aro' + nAro++, q = `cx="${w / 2}" cy="${w / 2}" r="${r}" fill="none"`, arco = `stroke-dasharray="${L * k} ${L}" stroke-linecap="round" transform="rotate(-90 ${w / 2} ${w / 2})"`;
-    return `<div class="aro" style="width:${w}px;height:${w}px"><svg class="a" viewBox="0 0 ${w} ${w}" aria-hidden="true"><defs><linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="${w}"><stop style="stop-color:color-mix(in srgb,${col} 72%,#fff)"/><stop offset=".5" style="stop-color:${col}"/><stop offset="1" style="stop-color:color-mix(in srgb,${col} 66%,#000)"/></linearGradient><linearGradient id="${id}s" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="${w}"><stop stop-opacity=".34"/><stop offset=".5" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient></defs><circle ${q} style="stroke:var(--tar2)" stroke-width="${g}"/><circle ${q} stroke="url(#${id}s)" stroke-width="${g}"/>${k > .004 ? `<g transform="rotate(90 ${w / 2} ${w / 2}) rotate(-90 ${w / 2} ${w / 2})"><circle class="v" ${q} stroke="url(#${id})" stroke-width="${g}" ${arco.replace(/transform="[^"]*"/, '')} style="transform:rotate(-90deg);transform-origin:center"/><circle class="v" cx="${w / 2}" cy="${w / 2}" r="${r + g * .14}" fill="none" stroke="#fff" stroke-opacity=".42" stroke-width="${g * .14}" stroke-linecap="round" stroke-dasharray="${2 * Math.PI * (r + g * .14) * k} 9999" style="transform:rotate(-90deg);transform-origin:center"/></g>` : ''}</svg><div>${dentro}</div></div>`;
+    const r = (w - g) / 2, L = 2 * Math.PI * r, k = lim(x), q = `cx="${w / 2}" cy="${w / 2}" r="${r}" fill="none" stroke-width="${g}"`;
+    return `<div class="aro" style="width:${w}px;height:${w}px"><svg class="a" viewBox="0 0 ${w} ${w}" aria-hidden="true"><circle ${q} style="stroke:var(--tar2)"/>${k > .004 ? `<circle class="v" ${q} style="stroke:${col};transform:rotate(-90deg);transform-origin:center" stroke-dasharray="${L * k} 9999" stroke-linecap="round"/>` : ''}</svg><div>${dentro}</div></div>`;
 }
-export const macro = (n, v, m, col) => `<div class="mac"><span class="bs sub">${n}</span>${bar(m > 0 ? v / m : 0, col, 'm')}<span class="ls num tal">${uno(v)} / ${uno(m)} g</span></div>`;
+export const macro = (n, v, m, col) => `<div class="mac"><span class="bs sub">${n}</span>${bar(m > 0 ? v / m : 0, col, 'm')}<span class="ls num tal">${Math.round(v)} / ${Math.round(m)} g</span></div>`;
 export const uno = x => Math.abs(x - Math.round(x)) < .05 ? String(Math.round(x)) : (+x).toFixed(1);
 export const foto = (u, icono = 'music', w = 50) => /^https:\/\//.test(u || '') ? `<img class="car" style="--w:${w}px" src="${e(u)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<div class="car" style="--w:${w}px">${ic(icono)}</div>`;
 export const mosaico = (l, w = 128, icono = 'list_music') => { const f = [...new Set(l.filter(u => /^https:/.test(u || '')))].slice(0, 4); return f.length < 4 ? foto(f[0], icono, w) : `<div class="mos" style="--w:${w}px">${f.map(u => `<img src="${e(u)}" alt="" loading="lazy" referrerpolicy="no-referrer">`).join('')}</div>`; };

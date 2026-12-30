@@ -2018,6 +2018,260 @@ Usa uno de los adornos gratis de este mes. No gasta minerales.	Usa um dos enfeit
 Ya sigues a {} personas, el tope de tu plan.	Você já segue {} pessoas, o limite do seu plano.
 la publicación	a publicação
 de	de
+Comparar alimentos	Comparar alimentos
+Dos alimentos lado a lado, por 100 g	Dois alimentos lado a lado, por 100 g
+Grasa corporal	Gordura corporal
+Una estimación con cinta métrica	Uma estimativa com fita métrica
+Guarda un día completo y repítelo cuando quieras	Salve um dia completo e repita quando quiser
+Qué comer en su lugar y cuántos gramos	O que comer no lugar e quantos gramas
+Tu semana en PDF	Sua semana em PDF
+El plan y las compras, listos para imprimir	O plano e as compras, prontos para imprimir
+Metas que aprenden de ti	Metas que aprendem com você
+Calcula lo que gastas de verdad con tu peso y tus comidas	Calcula o que você realmente gasta com seu peso e suas refeições
+Cuándo llegas	Quando você chega
+La fecha en que alcanzarías tu peso, a tu ritmo actual	A data em que alcançaria seu peso, no ritmo atual
+Informe del mes	Relatório do mês
+Tus cinco apps en una hoja PDF	Seus cinco apps em uma folha PDF
+Qué te funciona	O que funciona para você
+Lo que coincide con tus mejores días	O que coincide com seus melhores dias
+Fuerza en 8 semanas	Força em 8 semanas
+Pesos y repeticiones calculados desde tu máximo	Pesos e repetições calculados a partir do seu máximo
+Tus datos en Excel	Seus dados em Excel
+Día por día, para abrir en una hoja de cálculo	Dia a dia, para abrir em uma planilha
+Más proteína	Mais proteína
+Pocos carbohidratos	Poucos carboidratos
+Más carbohidratos	Mais carboidratos
+Los días que duermes 7 horas o más	Dias em que você dorme 7 horas ou mais
+Los días que entrenas	Dias em que você treina
+Los días que llegas a tu proteína	Dias em que você bate sua proteína
+Los días que escuchas más de una hora de música	Dias em que você ouve mais de uma hora de música
+Los días que te enfocas 25 minutos o más	Dias em que você foca 25 minutos ou mais
+min de enfoque	min de foco
+min de sueño	min de sono
+g de proteína	g de proteína
+ml de agua	ml de água
+min de entreno	min de treino
+más	a mais
+menos	a menos
+{}: {} {} {} que los demás días.	{}: {} {} {} do que nos outros dias.
+Sueño (min)	Sono (min)
+Entreno (min)	Treino (min)
+Kilos movidos	Quilos movidos
+Agua (ml)	Água (ml)
+Enfoque (min)	Foco (min)
+Música (min)	Música (min)
+{} a {} · Meta: {} kcal al día	{} a {} · Meta: {} kcal por dia
+Sin datos	Sem dados
+Informe de {}	Relatório de {}
+Hecho con lo que anotaste en Mendofy.	Feito com o que você anotou no Mendofy.
+Tiempo escuchado	Tempo ouvido
+Días con música	Dias com música
+Días anotados	Dias anotados
+Calorías al día	Calorias por dia
+Proteína al día	Proteína por dia
+{} a {} kg	{} a {} kg
+Días entrenados	Dias treinados
+Tiempo entrenando	Tempo treinando
+Tiempo total	Tempo total
+Días con enfoque	Dias com foco
+Con {}	Com {}
+Guardado	Salvo
+los últimos 30 días	os últimos 30 dias
+Ver los planes	Ver os planos
+{} kcal por 100 g	{} kcal por 100 g
+Elige el primero	Escolha o primeiro
+Elige el segundo	Escolha o segundo
+No dice	Não informado
+Guardar lo de hoy	Salvar o de hoje
+Ya tienes {} menús guardados	Você já tem {} cardápios salvos
+Todavía no guardas menús	Você ainda não salvou cardápios
+Anota un día que te guste y guárdalo aquí.	Anote um dia de que goste e salve aqui.
+Usar hoy	Usar hoje
+Usar mañana	Usar amanhã
+¿Qué quieres cambiar?	O que você quer trocar?
+No encontré algo parecido. Prueba con otra cantidad.	Não encontrei nada parecido. Tente outra quantidade.
+Guardar PDF	Salvar PDF
+Primero arma tu semana en Comida → Plan.	Primeiro monte sua semana em Comida → Plano.
+Guardar tabla	Salvar tabela
+Faltan datos	Faltam dados
+Anota tus comidas 10 días y tu peso 4 veces, a lo largo de dos semanas.	Anote suas refeições por 10 dias e seu peso 4 vezes, ao longo de duas semanas.
+Gastas cerca de	Você gasta cerca de
+{} kcal al día	{} kcal por dia
+Para tu objetivo te irían {} kcal, {} g de proteína, {} g de carbohidratos y {} g de grasa. Hoy tu meta es {} kcal.	Para seu objetivo: {} kcal, {} g de proteína, {} g de carboidratos e {} g de gordura. Hoje sua meta é {} kcal.
+Usar estas metas	Usar estas metas
+Metas actualizadas	Metas atualizadas
+Peso al que quieres llegar (kg)	Peso que você quer alcançar (kg)
+Anota tu peso 4 veces, a lo largo de diez días o más.	Anote seu peso 4 vezes, ao longo de dez dias ou mais.
+Tu peso está estable	Seu peso está estável
+Bajas	Você perde
+Subes	Você ganha
+{} {} kg por semana	{} {} kg por semana
+Ese peso queda por debajo de lo saludable para tu altura. Conversa con un profesional antes de buscarlo.	Esse peso está abaixo do saudável para sua altura. Converse com um profissional antes de buscá-lo.
+A este ritmo llegarías cerca del {} de {} de {}.	Nesse ritmo você chegaria por volta de {} de {} de {}.
+Con el ritmo de ahora no llegarías a ese peso en los próximos dos años.	No ritmo atual você não chegaria a esse peso nos próximos dois anos.
+Vas rápido: más del 1 % de tu peso por semana puede costarte músculo.	Você está indo rápido: mais de 1 % do seu peso por semana pode custar músculo.
+Aún no hay nada claro	Ainda não há nada claro
+Hacen falta al menos seis días de cada tipo. Sigue anotando y vuelve en un par de semanas.	São necessários pelo menos seis dias de cada tipo. Continue anotando e volte em duas semanas.
+Son coincidencias en tus últimos 90 días. Que dos cosas pasen juntas no prueba que una cause la otra.	São coincidências nos seus últimos 90 dias. Duas coisas acontecerem juntas não prova que uma cause a outra.
+Primero entrena con peso	Primeiro treine com peso
+Anota una serie de 12 repeticiones o menos y aquí sale tu plan.	Anote uma série de 12 repetições ou menos e seu plano aparece aqui.
+Tu máximo estimado: {} kg	Seu máximo estimado: {} kg
+Semana {}	Semana {}
+Descarga: llegas fresco a la segunda mitad	Descarga: você chega descansado à segunda metade
+{} % de tu máximo	{} % do seu máximo
+Crear las 8 rutinas	Criar os 8 treinos
+Semana {}: {}	Semana {}: {}
+Están en Gym, en la carpeta «Fuerza en 8 semanas»	Estão em Gym, na pasta «Força em 8 semanas»
+Calienta antes y ten a alguien cerca en las series pesadas. Si algo duele, para.	Aqueça antes e tenha alguém por perto nas séries pesadas. Se algo doer, pare.
+Nombre del menú	Nome do cardápio
+Por ejemplo: día de pierna	Por exemplo: dia de perna
+Los días donde ya lo usaste no cambian.	Os dias em que você já usou não mudam.
+Es una estimación con tus anotaciones. No reemplaza a un nutricionista.	É uma estimativa com suas anotações. Não substitui um nutricionista.
+Elige un alimento	Escolha um alimento
+{} % de grasa	{} % de gordura
+Unos {} kg de grasa y {} kg de lo demás.	Cerca de {} kg de gordura e {} kg do restante.
+Guardar medidas	Salvar medidas
+Medidas guardadas	Medidas salvas
+Mide el cuello bajo la nuez y la cintura a la altura del ombligo, sin apretar. Puede fallar unos 3 o 4 puntos.	Meça o pescoço abaixo do pomo de adão e a cintura na altura do umbigo, sem apertar. Pode errar uns 3 ou 4 pontos.
+Dictar	Ditar
+Este celular no trae dictado	Este celular não tem ditado
+Alarma de las {} enviada al reloj del celular	Alarme das {} enviado ao relógio do celular
+No encontré la app Reloj en tu celular	Não encontrei o app Relógio no seu celular
+Pasa tu alarma al reloj del celular	Passe seu alarme para o relógio do celular
+La de las {} ya no suena desde Mendofy. Toca para ponerla en el reloj.	O das {} não toca mais pelo Mendofy. Toque para colocá-lo no relógio.
+Tu alarma de las {} ya no suena desde Mendofy. Ponla en el reloj del celular.	Seu alarme das {} não toca mais pelo Mendofy. Coloque-o no relógio do celular.
+Una sola vez	Uma só vez
+Cada semana, los días marcados	Toda semana, nos dias marcados
+Poner en el reloj	Colocar no relógio
+Ver mis alarmas	Ver meus alarmes
+Suena la del celular, con su tono y su volumen. Para cambiarla o borrarla, ábrela en el reloj.	Toca o do celular, com seu toque e volume. Para mudar ou apagar, abra no relógio.
+Pasa tu alarma al reloj	Passe seu alarme para o relógio
+La de las {} ya no suena desde Mendofy.	O das {} não toca mais pelo Mendofy.
+La próxima de tu celular. Toca para poner otra.	O próximo do seu celular. Toque para adicionar outro.
+Se pone en el reloj de tu celular.	Fica no relógio do seu celular.
+Actividad {}	Atividade {}
+Herramientas	Ferramentas
+Comparar, grasa corporal, menús guardados y más	Comparar, gordura corporal, cardápios salvos e mais
+Tipo de dieta	Tipo de dieta
+Solo tuyo.	Só seu.
+Bajar	Descer
+Borde de luz en tu portada	Borda de luz na sua capa
+Volver a las originales	Voltar às originais
+Anota algo hoy y tus rachas siguen.	Anote algo hoje e suas sequências continuam.
+Buscar versión nueva	Buscar versão nova
+Compartir errores	Compartilhar erros
+Sin errores anotados	Sem erros anotados
+Autores de las fotos	Autores das fotos
+Fotos de Wikimedia Commons, recortadas para la app.	Fotos do Wikimedia Commons, recortadas para o app.
+Planifica tus comidas con menos trabajo	Planeje suas refeições com menos trabalho
+Metas que se ajustan a tu cuerpo	Metas que se ajustam ao seu corpo
+Descubre qué te funciona	Descubra o que funciona para você
+Pro y Max	Pro e Max
+Todas las herramientas de {}	Todas as ferramentas do {}
+{} gratis cada mes	{} grátis por mês
+Tipo de dieta, comparador y dictado	Tipo de dieta, comparador e ditado
+Hasta 20 letras	Até 20 letras
+Se actualiza sola	Atualiza sozinho
+Cuando salga otra versión te avisa aquí y la instalas con un toque.	Quando sair outra versão, avisa aqui e você instala com um toque.
+Más limpia	Mais limpo
+Pantallas con menos ruido, colores planos y números que se leen de un vistazo.	Telas com menos ruído, cores lisas e números fáceis de ler.
+Once ayudas nuevas: qué te funciona, cambios de comida, subida de fuerza y más. Varias vienen con los planes.	Onze ferramentas novas: o que funciona para você, trocas de comida, ganho de força e mais. Várias vêm com os planos.
+Comidas con foto	Comidas com foto
+Los platos y alimentos más usados se reconocen de una mirada.	Os pratos e alimentos mais usados são reconhecidos num olhar.
+Cuerpo 3D nuevo	Corpo 3D novo
+Un maniquí claro que muestra qué músculo trabajas.	Um manequim claro que mostra qual músculo você trabalha.
+La alarma es la del celular	O alarme é o do celular
+Mendofy la pone en tu reloj, con tu tono y tu volumen. Si tenías una aquí, vuelve a ponerla.	O Mendofy coloca no seu relógio, com seu toque e volume. Se você tinha um aqui, coloque de novo.
+63 paquetes de sonidos para los toques, logros y avisos. Los oyes antes de elegir.	63 pacotes de sons para toques, conquistas e avisos. Você ouve antes de escolher.
+Tu alarma, en el reloj	Seu alarme, no relógio
+Mendofy la pone en el reloj de tu celular.	O Mendofy coloca no relógio do seu celular.
+56 fondos que se mueven con tu música	56 fundos que se movem com sua música
+53 instrumentos, de la kalimba al dragón	53 instrumentos, da kalimba ao dragão
+Menús guardados	Cardápios salvos
+Publicación	Publicação
+esta persona	esta pessoa
+Es mío	É meu
+falta de memoria	falta de memória
+levantados	levantados
+Animados	Animados
+Adornos que se mueven	Enfeites que se mexem
+Banners, marcos y fondos animados: un tren, una fogata, medusas y más. Están en «Animados», en la tienda.	Banners, molduras e fundos animados: um trem, uma fogueira, águas-vivas e mais. Estão em “Animados”, na loja.
+Tres series como máximo	Três séries no máximo
+Las rutinas que arma la app ya no pasan de tres series por ejercicio.	As rotinas que o app monta não passam mais de três séries por exercício.
+Velocidad y sonido	Velocidade e som
+En una jam todos van a 1×, para que suene igual en cada celular.	Numa jam todos vão a 1×, para soar igual em cada celular.
+Más lento	Mais lento
+Más rápido	Mais rápido
+Termina en	Termina em
+Termina en {}	Termina em {}
+Se aplica a	Aplica-se a
+Este episodio	Este episódio
+Esta canción	Esta música
+Todos los podcasts	Todos os podcasts
+Toda la música	Todas as músicas
+Estilos	Estilos
+Lenta y grave	Lenta e grave
+Rápida y aguda	Rápida e aguda
+Mantener el tono	Manter o tom
+La voz suena igual aunque cambies la velocidad.	A voz soa igual mesmo mudando a velocidade.
+Tono en semitonos	Tom em semitons
+Volver a lo normal	Voltar ao normal
+Velocidad a tu gusto	Velocidade do seu jeito
+Cambia velocidad y tono por canción o para toda tu música, y guárdalo.	Mude velocidade e tom por música ou para todas, e fica salvo.
+Doce escenas para el reproductor	Doze cenas para o player
+El reproductor cambia de aspecto y eliges el que más te guste.	O player muda de visual e você escolhe o preferido.
+Seis idiomas	Seis idiomas
+Español, inglés, portugués, francés, italiano y alemán.	Espanhol, inglês, português, francês, italiano e alemão.
+El primer Wrapped	O primeiro Wrapped
+Tu año resumido, listo para compartir.	Seu ano resumido, pronto para compartilhar.
+Tienda de minerales	Loja de minerais
+Gasta lo que ganas en temas y adornos.	Gaste o que ganha em temas e enfeites.
+Setenta habilidades	Setenta habilidades
+Calistenia paso a paso, repartida en cuatro pestañas.	Calistenia passo a passo, dividida em quatro abas.
+Alarma y recordatorios	Alarme e lembretes
+Avisos espaciados para que no molesten.	Avisos espaçados para não incomodar.
+Todo en 3D	Tudo em 3D
+El cuerpo, los minerales, la luna y el vinilo cobran volumen.	O corpo, os minerais, a lua e o vinil ganham volume.
+Descargadas a la mano	Baixadas à mão
+Tu música guardada aparece arriba, en Música.	Sua música salva aparece no topo, em Música.
+Buscador que perdona errores	Busca que perdoa erros
+Encuentra la canción aunque la escribas mal.	Encontra a música mesmo escrita errado.
+Logros y récords	Conquistas e recordes
+Medallas por tu constancia y tu máximo en cada ejercicio.	Medalhas pela constância e seu máximo em cada exercício.
+Perfil con foto	Perfil com foto
+Pon tu foto y edita tus datos cuando quieras.	Coloque sua foto e edite seus dados quando quiser.
+Sueño y Enfoque	Sono e Foco
+Mendofy pasa de tres apps a cinco en una.	O Mendofy passa de três apps a cinco em um.
+Entrena sin máquinas y avanza por niveles.	Treine sem máquinas e avance por níveis.
+Más de cien mil productos	Mais de cem mil produtos
+Busca o escanea comida envasada de muchos países.	Busque ou escaneie alimentos embalados de vários países.
+Liga semanal	Liga semanal
+Compite cada semana con tus amigos.	Compita toda semana com seus amigos.
+Tus datos se respaldan en tu Drive privado.	Seus dados têm backup no seu Drive privado.
+Podcasts	Podcasts
+Busca programas y sigue sus episodios.	Busque programas e siga seus episódios.
+Videos en la jam	Vídeos na jam
+Miren lo mismo a la vez, con chat y reacciones.	Vejam o mesmo juntos, com chat e reações.
+Usa solo lo que quieras	Use só o que quiser
+Apaga las apps que no uses. Tus datos se quedan.	Desligue os apps que não usa. Seus dados ficam.
+Trae tu música	Traga sua música
+Importa listas de Spotify, YouTube y Deezer.	Importe playlists do Spotify, YouTube e Deezer.
+810 ejercicios	810 exercícios
+También llegaron las recetas y las listas de música ya hechas.	Também chegaram as receitas e listas de música prontas.
+Escuchen juntos cuando están en el mismo lugar.	Ouçam juntos quando estão no mesmo lugar.
+Todo a tu gusto	Tudo do seu jeito
+Colores, orden y sonidos, desde Personalizar.	Cores, ordem e sons, em Personalizar.
+Busca canciones, arma listas y escúchalas sin salir de la app.	Busque músicas, monte listas e ouça sem sair do app.
+Tus macros	Seus macros
+Anota lo que comes y mira tus calorías y proteínas.	Anote o que come e veja calorias e proteínas.
+Tus cargas	Suas cargas
+Registra series y pesos, y sube de rango por músculo.	Registre séries e pesos e suba de nível por músculo.
+Agrega amigos y escuchen lo mismo a la vez.	Adicione amigos e ouçam o mesmo ao mesmo tempo.
+Versiones de Mendofy	Versões do Mendofy
+Toca una versión para ver lo que trajo.	Toque numa versão para ver o que trouxe.
+La que tienes	A que você tem
+Lo que trajo cada una, desde la 1.0	O que cada uma trouxe, desde a 1.0
+Algunas novedades son solo del celular.	Algumas novidades são só do celular.
 60 kg en banca	60 kg no supino
 La barra con un disco grande a cada lado.	A barra com um disco grande de cada lado.
 100 kg en banca	100 kg no supino
@@ -2315,6 +2569,319 @@ Sin ese permiso no se pueden guardar tus datos.	Sem essa permissão não dá par
 No elegiste ninguna cuenta.	Você não escolheu nenhuma conta.
 Este celular no tiene los servicios de Google.	Este celular não tem os serviços do Google.
 Entra con tu cuenta para proteger tus datos. Lo que ya tienes en este celular se conserva.	Entre com sua conta para proteger seus dados. O que já está neste celular é mantido.
+Veinte ayudas: tu plan de la semana, próximos récords, cuándo bajar el ritmo y más. Dieciocho vienen con los planes.	Vinte ajudas: seu plano da semana, próximos recordes, quando diminuir o ritmo e mais. Dezoito vêm com os planos.
+Tus podcasts siguen	Seus podcasts continuam
+Cada episodio vuelve al minuto donde lo dejaste, aunque cambies a una canción o cierres la app.	Cada episódio volta ao minuto em que você parou, mesmo se mudar para uma música ou fechar o app.
+El sueño, en su sitio	O sono no seu lugar
+Los sonidos para dormir ya no se mezclan con tus canciones descargadas.	Os sons para dormir não se misturam mais com suas músicas baixadas.
+Lunes	Segunda-feira
+Martes	Terça-feira
+Miércoles	Quarta-feira
+Jueves	Quinta-feira
+Viernes	Sexta-feira
+Sábado	Sábado
+Domingo	Domingo
+Anota tus comidas al menos tres días.	Anote suas refeições por pelo menos três dias.
+Anota siete noches.	Anote sete noites.
+Entrena cuatro veces en el último mes.	Treine quatro vezes no último mês.
+Repite un ejercicio con peso durante dos meses.	Repita um exercício com peso por dois meses.
+Hacen falta tres entrenos en dos momentos distintos del día.	São necessários três treinos em dois momentos diferentes do dia.
+Haz el mismo ejercicio con peso cinco días, a lo largo de tres semanas.	Faça o mesmo exercício com peso em cinco dias, ao longo de três semanas.
+Usa Mendofy un par de meses.	Use o Mendofy por uns dois meses.
+Anota tus días durante una semana.	Anote seus dias por uma semana.
+Casi ningún alimento de los que anotaste trae este dato.	Quase nenhum alimento que você anotou traz esse dado.
+Calculado con el {} % de lo que comiste.	Vem de {} % do que você comeu.
+Se recomiendan 25 g al día o más.	Recomendam-se 25 g por dia ou mais.
+Llegas a los 25 g recomendados.	Você chega aos 25 g recomendados.
+Se recomiendan menos de 2000 mg al día.	Recomendam-se menos de 2000 mg por dia.
+Estás por debajo de los 2000 mg recomendados.	Você está abaixo dos 2000 mg recomendados.
+Incluye la natural de frutas y lácteos.	Inclui o natural de frutas e laticínios.
+Tu horario varía	Seu horário varia
+Te acuestas casi siempre a la misma hora.	Você se deita quase sempre na mesma hora.
+Acostarte a una hora parecida cada noche ayuda a dormir mejor.	Deitar-se em horário parecido toda noite ajuda a dormir melhor.
+Baja un poco	Diminua um pouco
+Hiciste bastante más que de costumbre. Una semana con la mitad de series te deja recuperar.	Você fez bem mais que de costume. Uma semana com metade das séries deixa você se recuperar.
+Tienes margen	Você tem margem
+Esta semana va más ligera que lo normal en ti.	Esta semana está mais leve que o seu normal.
+Vas a tu ritmo	Você está no seu ritmo
+Lo de esta semana se parece a lo que ya aguantas.	Esta semana se parece com o que você já aguenta.
+Últimos 7 días	Últimos 7 dias
+{} series	{} séries
+Tu semana normal	Sua semana normal
+Nada estancado	Nada estagnado
+Todo lo que repites seguido está subiendo.	Tudo o que você repete com frequência está subindo.
+Antes llegaste a {}. Prueba otras repeticiones o una semana más suave.	Antes você chegou a {}. Tente outras repetições ou uma semana mais leve.
+Por la mañana	De manhã
+Por la tarde	À tarde
+Por la noche	À noite
+{} kg por minuto	{} kg por minuto
+Aquí rindes más, en {} entrenos.	Aqui você rende mais, em {} treinos.
+En {} entrenos.	Em {} treinos.
+Hoy estás cerca de {}. Llegarías en ocho semanas si mantienes el ritmo.	Hoje você está perto de {}. Chegaria em oito semanas se mantiver o ritmo.
+Igual que el mes anterior.	Igual ao mês anterior.
+Antes: {} ({}{} %).	Antes: {} ({}{} %).
+Calorías por día	Calorias por dia
+Proteína por día	Proteína por dia
+Tiempo enfocado	Tempo focado
+Duerme un poco más	Durma um pouco mais
+Tu meta es {} por noche.	Sua meta é {} por noite.
+Sube la proteína	Aumente a proteína
+Tu meta es {} g al día.	Sua meta é {} g por dia.
+Toma más agua	Beba mais água
+{} ml	{} ml
+Tu meta es {} ml al día.	Sua meta é {} ml por dia.
+Recupera tus entrenos	Retome seus treinos
+Lo normal en ti son {} por semana.	O normal para você são {} por semana.
+Te falta un músculo	Falta um músculo
+Llevas {} días sin entrenarlo.	Você está há {} dias sem treiná-lo.
+Vuelve al enfoque	Volte ao foco
+La semana anterior hiciste {}.	Na semana anterior você fez {}.
+Vas muy bien	Você está indo muito bem
+Nada urgente esta semana. Sigue igual.	Nada urgente esta semana. Continue assim.
+Lista del tiempo justo	Lista no tempo certo
+Canciones tuyas que duran lo que dura tu entreno o tu viaje	Suas músicas, com a duração do treino ou da viagem
+Fibra, azúcar y sodio	Fibra, açúcar e sódio
+Lo que las calorías no te dicen, en 14 días	O que as calorias não contam, em 14 dias
+Tu sueño, día por día	Seu sono, dia a dia
+Qué noches duermes menos y qué tan parejo es tu horario	Em que noites você dorme menos e quão regular é seu horário
+Cuándo bajar el ritmo	Quando diminuir o ritmo
+Tu semana de gym contra lo que ya aguantas	Sua semana de academia contra o que você já aguenta
+Dónde te estancaste	Onde você estagnou
+Los ejercicios que no suben hace un mes	Os exercícios que não sobem há um mês
+Tu mejor hora	Seu melhor horário
+En qué momento del día mueves más peso	Em que momento do dia você move mais peso
+Tu plan de la semana	Seu plano da semana
+Hasta cinco cosas para mejorar, según tus cinco apps	Até cinco coisas para melhorar, segundo seus cinco apps
+Tus próximos récords	Seus próximos recordes
+Cuánto levantarías en ocho semanas	Quanto você levantaria em oito semanas
+Este mes contra el anterior	Este mês contra o anterior
+Todo lo que subió y lo que bajó	Tudo o que subiu e o que desceu
+Faltan canciones	Faltam músicas
+Guarda o escucha algunas canciones y vuelve.	Salve ou ouça algumas músicas e volte.
+{} canciones, {}	{} músicas, {}
+Guardar como lista	Salvar como lista
+Lista guardada	Lista salva
+Últimas en unirse	Últimas a entrar
+Primeras en unirse	Primeiras a entrar
+Por nombre	Por nome
+Se unió el {}	Entrou em {}
+Deslizar cuesta menos	Deslizar ficou mais fácil
+Un movimiento corto basta para pasar de una app a otra.	Um movimento curto basta para passar de um app a outro.
+Nada queda escondido	Nada fica escondido
+Las listas largas tienen Ver más y Ver menos, y los filtros se acomodan en filas.	As listas longas têm Ver mais e Ver menos, e os filtros se organizam em linhas.
+Grupos	Grupos
+Grupo	Grupo
+Grupos de gym	Grupos de academia
+Grupos de música	Grupos de música
+Junten sus rutinas en un solo lugar	Juntem seus treinos em um só lugar
+Junten sus playlists y podcasts en un solo lugar	Juntem suas playlists e podcasts em um só lugar
+Crear grupo	Criar grupo
+Tengo un código	Tenho um código
+Todavía no tienes grupos	Você ainda não tem grupos
+Crea uno para tu gimnasio y cada quien agrega sus rutinas.	Crie um para sua academia e cada um adiciona seus treinos.
+Crea uno y cada quien agrega sus playlists y sus podcasts.	Crie um e cada um adiciona suas playlists e podcasts.
+Lo administras tú	Você administra
+Grupos creados	Grupos criados
+Grupos creados: {} de {}	Grupos criados: {} de {}
+Grupos que puedes crear	Grupos que você pode criar
+Crea {} grupos	Crie {} grupos
+De música o de gym, con tus amigos.	De música ou academia, com seus amigos.
+Entrar a un grupo	Entrar em um grupo
+Ya creaste tu grupo	Você já criou seu grupo
+Ya creaste {} grupos	Você já criou {} grupos
+Ya creaste todos los grupos de tu plan	Você já criou todos os grupos do seu plano
+Puedes entrar a los de otras personas. Para crear más: Pro {}, Max {}, Ultra {}.	Você pode entrar nos de outras pessoas. Para criar mais: Pro {}, Max {}, Ultra {}.
+Puedes entrar a los de otras personas. Para crear más:	Você pode entrar nos de outras pessoas. Para criar mais:
+Llegaste a {} grupos	Você chegou a {} grupos
+Editar grupo	Editar grupo
+Nuevo grupo de gym	Novo grupo de academia
+Nuevo grupo de música	Novo grupo de música
+Nombre del grupo	Nome do grupo
+De qué va (opcional)	Sobre o que é (opcional)
+Todos agregan	Todos adicionam
+Solo yo agrego	Só eu adiciono
+Quitar foto	Remover foto
+Agregar una rutina	Adicionar um treino
+Agregar playlist o podcast	Adicionar playlist ou podcast
+Agregar al grupo	Adicionar ao grupo
+Agregado al grupo	Adicionado ao grupo
+Solo quien administra puede agregar.	Só quem administra pode adicionar.
+Todo junto	Tudo junto
+Aquí no hay nada todavía	Ainda não há nada aqui
+Agrega lo primero y los demás lo ven al entrar.	Adicione o primeiro e os outros veem ao entrar.
+Ver quiénes están	Ver quem está
+Administra	Administra
+Alguien del grupo	Alguém do grupo
+Sacar del grupo	Tirar do grupo
+Quitar del grupo	Remover do grupo
+Cerrar el grupo	Fechar o grupo
+Salir del grupo	Sair do grupo
+Denunciar este grupo	Denunciar este grupo
+Grupo cerrado	Grupo fechado
+¿Quitar «{}» del grupo?	Remover “{}” do grupo?
+¿Sacar a {}? El código cambia para que no vuelva a entrar.	Tirar {}? O código muda para que não volte a entrar.
+¿Cerrar el grupo? Se borra para todos y no se puede recuperar.	Fechar o grupo? Ele é apagado para todos e não dá para recuperar.
+¿Salir del grupo? Lo que agregaste se queda.	Sair do grupo? O que você adicionou fica.
+¿Cambiar el código? El anterior deja de servir. Quien ya está adentro se queda.	Mudar o código? O anterior deixa de valer. Quem já está dentro fica.
+Cambiar el código	Mudar o código
+Código cambiado	Código alterado
+Con código	Com código
+Pásale este código a quien quieras. Lo escribe en Grupos, «Tengo un código».	Passe este código a quem quiser. A pessoa digita em Grupos, “Tenho um código”.
+Entra a mi grupo de Mendofy	Entre no meu grupo do Mendofy
+No se pudo enviar. Pásale el código.	Não deu para enviar. Passe o código.
+{} te invita al grupo «{}»	{} convida você para o grupo “{}”
+{} te invita a un grupo	{} convida você para um grupo
+Verás sus listas y lo que agreguen los demás.	Você verá as listas e o que os outros adicionarem.
+Entrar al grupo	Entrar no grupo
+Ningún grupo usa ese código	Nenhum grupo usa esse código
+Puedes estar en 30 grupos a la vez	Você pode estar em 30 grupos ao mesmo tempo
+Ya no estás en ese grupo, o el código cambió	Você não está mais nesse grupo, ou o código mudou
+Hay mucha gente conectada. Prueba en unos minutos.	Há muita gente conectada. Tente em alguns minutos.
+Quien lo administraba cerró este grupo	Quem administrava fechou este grupo
+Entra con tu cuenta para usar los grupos.	Entre na sua conta para usar os grupos.
+Ves lo último guardado.	Você está vendo o último salvo.
+Primero crea tu @ en Amigos	Primeiro crie seu @ em Amigos
+Tus playlists	Suas playlists
+Podcasts que sigues	Podcasts que você segue
+No tienes playlists ni podcasts	Você não tem playlists nem podcasts
+Crea una playlist o sigue un podcast y vuelve.	Crie uma playlist ou siga um podcast e volte.
+No tienes rutinas	Você não tem treinos
+Crea una en Gym y vuelve.	Crie um em Academia e volte.
+Este grupo ya tiene 40 listas	Este grupo já tem 40 listas
+Van las primeras {} canciones	Vão as primeiras {} músicas
+Esa playlist no tiene canciones para compartir	Essa playlist não tem músicas para compartilhar
+Esa rutina es demasiado grande	Esse treino é grande demais
+Guardar en lo mío	Salvar no meu
+Guardar en mis rutinas	Salvar nos meus treinos
+Guardada en tus playlists	Salva nas suas playlists
+Guardada en tus rutinas	Salvo nos seus treinos
+Ejercicio propio de quien la hizo	Exercício próprio de quem fez
+Esa rutina solo tiene ejercicios propios de quien la hizo	Esse treino só tem exercícios próprios de quem fez
+Gracias. Lo revisamos.	Obrigado. Vamos revisar.
+¿Qué pasa?	O que houve?
+{} lista	{} lista
+{} listas	{} listas
+{} rutina	{} treino
+{} rutinas	{} treinos
+lista	lista
+listas	listas
+rutina	treino
+rutinas	treinos
+1 canción	1 música
+1 ejercicio	1 exercício
+Cambiar foto	Trocar foto
+Arma un grupo y junta las playlists, los podcasts o las rutinas de todos. Ponle foto, nombre y color.	Monte um grupo e junte as playlists, os podcasts ou os treinos de todos. Coloque foto, nome e cor.
+Rutinas	Treinos
+ejercicio	exercício
+ejercicios	exercícios
+canciones	músicas
+Podcast de	Podcast de
+Tu tarjeta de socio	Seu cartão de sócio
+Los planes, los logros y los regalos se estrenan con animaciones nuevas. La tarjeta se mueve con el dedo.	Planos, conquistas e presentes chegam com novas animações. Mova o cartão com o dedo.
+Tus próximos récords, qué te funciona y más	Seus próximos recordes, o que funciona para você e mais
+Alarma de enfoque	Alarme de foco
+Tiempo de enfoque	Tempo de foco
+Sin notificaciones hasta que termines. La alarma del final sí suena.	Sem notificações até terminar. O alarme do final toca.
+Permisos	Permissões
+Todo en orden	Tudo certo
+Falta 1	Falta 1
+8 semanas	8 semanas
+Subes la carga poco a poco, con una semana suave a la mitad.	Você aumenta a carga aos poucos, com uma semana leve no meio.
+Al terminar, repite con tu máximo nuevo.	Ao terminar, repita com seu novo máximo.
+Una sola serie larga y explosiva, dos veces por semana. Empiezas con la mitad de tu máximo y dejas de 1 a 3 repeticiones sin hacer. Después, 2 series de 8 a 15 con menos peso.	Uma única série longa e explosiva, duas vezes por semana. Comece com metade do seu máximo e deixe de 1 a 3 repetições sem fazer. Depois, 2 séries de 8 a 15 com menos peso.
+Suma peso en cada sesión. Cuando solo salgan 15 repeticiones, vuelve a la primera. Es el método de Jesús Varela.	Aumente o peso a cada sessão. Quando só saírem 15 repetições, volte à primeira. É o método de Jesús Varela.
+Tres series por día, cada semana más pesadas. Los pesos salen del 90 % de tu máximo. En la última serie haz todas las que puedas con buena técnica.	Três séries por dia, mais pesadas a cada semana. Os pesos saem de 90 % do seu máximo. Na última série faça todas as que puder com boa técnica.
+Al acabar las cuatro semanas suma 2.5 kg en press o 5 kg en sentadilla y peso muerto. Es el método de Jim Wendler.	Ao fim das quatro semanas some 2.5 kg no supino e desenvolvimento ou 5 kg no agachamento e levantamento terra. É o método de Jim Wendler.
+Pirámide inversa	Pirâmide inversa
+La serie más pesada va primero, cuando estás fresco. Luego bajas 10 % en cada una.	A série mais pesada vem primeiro, quando você está descansado. Depois baixe 10 % em cada uma.
+Cuando llegues al tope de repeticiones de una serie, súbele 2.5 kg.	Quando chegar ao limite de repetições de uma série, some 2.5 kg.
+Doble progresión	Dupla progressão
+El mismo peso hasta que completes 12 repeticiones en las tres series.	O mesmo peso até completar 12 repetições nas três séries.
+Al lograrlo, sube el peso más chico que tengas y vuelve a 8.	Ao conseguir, some o menor peso que tiver e volte a 8.
+Engrasar la ranura	Grease the groove
+Series fáciles repartidas en el día, con la mitad de las que podrías hacer. Nunca llegues al fallo.	Séries fáceis espalhadas pelo dia, com metade do que você conseguiria. Nunca chegue à falha.
+Cinco días por semana. Al final de la semana prueba tu máximo y recalcula. Lo hizo conocido Pavel Tsatsouline.	Cinco dias por semana. No fim da semana teste seu máximo e recalcule. Ficou conhecido com Pavel Tsatsouline.
+Sesión {}	Sessão {}
+Sesión	Sessão
+Semana suave	Semana leve
+Cada sesión	Cada sessão
+Cada vez	Cada vez
+Repítela 5 veces en el día, con una hora o más entre cada una	Repita 5 vezes no dia, com uma hora ou mais entre cada uma
+Enfoque suena al terminar	Foco toca ao terminar
+Ves el tiempo que falta en tus notificaciones y al acabar suena la alarma del celular, también en No molestar.	Veja o tempo que falta nas notificações; ao acabar toca o alarme do celular, mesmo em Não perturbe.
+El audio de tus TikTok	O áudio dos seus TikToks
+Comparte un TikTok con Mendofy y se guarda su propio audio. Lo de YouTube también se descarga al compartirlo.	Compartilhe um TikTok com o Mendofy e o próprio áudio é salvo. O do YouTube também é baixado ao compartilhar.
+Planes de fuerza	Planos de força
+Bilbo, 5/3/1, pirámide inversa y más, con los pesos sacados de tu máximo.	Bilbo, 5/3/1, pirâmide inversa e mais, com os pesos tirados do seu máximo.
+Bilbo, 5/3/1 y más, con tus pesos	Bilbo, 5/3/1 e mais, com seus pesos
+Permisos en un solo lugar	Permissões em um só lugar
+Antes de entrar te pide lo que hace falta para que todo suene y avise.	Antes de entrar, pede o necessário para tudo tocar e avisar.
+Para el tiempo de enfoque, tus descansos y tus recordatorios.	Para o tempo de foco, seus descansos e lembretes.
+Alarmas a la hora exacta	Alarmes na hora exata
+Para que suene justo cuando acaba el tiempo.	Para tocar assim que o tempo acabar.
+No molestar	Não perturbe
+Para silenciar el celular mientras te concentras y devolverle el sonido al terminar.	Para silenciar o celular enquanto você se concentra e devolver o som ao terminar.
+Batería sin límites	Bateria sem limites
+Para que la música y las alarmas no se corten con la pantalla apagada.	Para a música e os alarmes não pararem com a tela apagada.
+Dispositivos cercanos	Dispositivos próximos
+Para las jams sin internet y tu banda de pulso.	Para as jams sem internet e sua cinta cardíaca.
+Actualizarse sola	Atualizar sozinho
+Para instalar cada versión nueva sin que nadie te mande el archivo.	Para instalar cada versão nova sem ninguém te mandar o arquivo.
+Antes de entrar	Antes de entrar
+Con estos permisos todo suena y avisa a tiempo. Solo se usan para lo que dice cada uno.	Com estas permissões tudo toca e avisa na hora. Cada uma só é usada para o que diz.
+Permitir	Permitir
+Dar permisos	Dar permissões
+Entrar a Mendofy	Entrar no Mendofy
+Informe del mes, qué te funciona y todas las demás	Relatório do mês, o que funciona para você e todas as outras
+TikTok no entregó el audio. Revisa tu internet y vuelve a probar; si el video es privado no se puede.	O TikTok não entregou o áudio. Verifique sua internet e tente de novo; se o vídeo for privado, não dá.
+Probar otra vez	Tentar de novo
+Guardando el audio del TikTok…	Salvando o áudio do TikTok…
+Primero entrena	Treine primeiro
+Anota tus series y aquí sale tu plan.	Anote suas séries e seu plano aparece aqui.
+Tu máximo seguido: {} repeticiones	Seu máximo seguido: {} repetições
+Método	Método
+El que mejor le va a este ejercicio	O que melhor combina com este exercício
+Crear la rutina	Criar a rotina
+Crear las {} rutinas	Criar as {} rotinas
+Están en Gym, en la carpeta «{}»	Estão em Academia, na pasta “{}”
+Ese día no entrenaste.	Você não treinou nesse dia.
+Ese día descansas	Dia de descanso
+Editar pesos y series	Editar pesos e séries
+Ver todas las fechas	Ver todas as datas
+Elige una fecha	Escolha uma data
+Ese entreno ya no está	Esse treino não está mais aqui
+Quizá lo eliminaste.	Talvez você o tenha excluído.
+Se guarda solo al cambiar un número.	Salva sozinho ao mudar um número.
+Tus días de gym	Seus dias de academia
+Toca una fecha y mira qué hiciste, con cuánto peso, y corrígelo si hace falta.	Toque em uma data para ver o que fez e com quanto peso, e corrija se precisar.
+Cada pestaña te espera	Cada aba espera por você
+Vuelves a la pantalla donde te quedaste. Música abre siempre en su inicio.	Você volta à tela onde parou. Música sempre abre no início.
+Búsquedas	Buscas
+Eliminar historial de búsqueda	Excluir histórico de busca
+¿Eliminar todo tu historial de búsqueda?	Excluir todo o seu histórico de busca?
+Tus canciones y playlists se quedan.	Suas músicas e playlists continuam.
+Eliminar esta búsqueda	Excluir esta busca
+Quitar de Sigue escuchando	Remover de Continue ouvindo
+Ya no sale en Sigue escuchando	Não aparece mais em Continue ouvindo
+Quitar de recomendaciones	Remover das recomendações
+Volver a recomendarla	Voltar a recomendar
+No se te vuelve a recomendar	Não será mais recomendada
+Ponerle un apodo	Colocar um apelido
+Cambiar su apodo	Mudar o apelido
+Quitar el apodo	Remover o apelido
+Solo lo ves tú.	Só você vê.
+Vuelves a ver su nombre.	Você volta a ver o nome.
+Apodo	Apelido
+Apodo. Solo lo ves tú.	Apelido. Só você vê.
+Apodo para {}	Apelido para {}
+{} está escribiendo	{} está digitando
+{} están escribiendo	{} estão digitando
+Apodos para tus amigos	Apelidos para seus amigos
+Ponle a cada uno el nombre que quieras. Solo lo ves tú.	Dê a cada um o nome que quiser. Só você vê.
+Limpia tu música	Limpe sua música
+Borra una búsqueda o todas, y mantén presionada una canción para que deje de aparecer.	Apague uma busca ou todas, e segure uma música para ela parar de aparecer.
+Alguien está escribiendo	Alguém está digitando
+En la jam ves cuando un amigo te está escribiendo.	Na jam você vê quando um amigo está digitando.
 Entra con tu cuenta y tus listas, comidas, rutinas y rachas te siguen a cualquier celular.	Entre e suas listas, refeições, rotinas e sequências acompanham você em qualquer celular.
 Entrando…	Entrando…
 Entrar con Google	Entrar com Google
@@ -2687,7 +3254,6 @@ Tiempo	Tempo
 Armar entreno	Montar treino
 No hay ejercicios para eso con ese equipo. Marca más equipo u otros músculos.	Não há exercícios para isso com esse equipamento. Marque mais equipamento ou outros músculos.
 {} × {}{} · descanso {}	{} × {}{} · descanso {}
-Guardada en tus rutinas	Salva nas suas rotinas
 Ejercicio nuevo	Novo exercício
 Editar ejercicio	Editar exercício
 Músculos (el primero que marques es el principal)	Músculos (o primeiro que marcar é o principal)
@@ -2885,7 +3451,6 @@ Editar perfil	Editar perfil
 Tu perfil	Seu perfil
 Nivel {}	Nível {}
 Poner mi foto	Pôr minha foto
-Cambiar foto	Trocar foto
 La foto se queda en este celular. Tus amigos ven solo tu nombre.	A foto fica neste celular. Seus amigos veem só seu nome.
 Tu nombre	Seu nome
 Tu frase (opcional)	Sua frase (opcional)
@@ -3094,7 +3659,7 @@ Calentamiento antes de {} kg	Aquecimento antes de {} kg
 Aquí el máximo se mide en {}, no en kilos. Haz una serie hasta que ya no salga otra con buena forma.	Aqui o máximo se mede em {}, não em quilos. Faça uma série até não sair outra com boa forma.
 Aquí el máximo es el tiempo que aguantas con buena forma.	Aqui o máximo é o tempo que aguenta com boa forma.
 Para subir tu marca	Para subir sua marca
-Haz 4 series de {} a {} {}, con dos minutos de descanso.	Faça 4 séries de {} a {} {}, com dois minutos de descanso.
+Haz 3 series de {} a {} {}, con dos minutos de descanso.	Faça 3 séries de {} a {} {}, com dois minutos de descanso.
 Próxima meta: {} {}.	Próxima meta: {} {}.
 De dónde sale	De onde sai
 Tabla de {}. Estudio de 2024 con 7289 personas, en PubMed.	Tabela de {}. Estudo de 2024 com 7289 pessoas, no PubMed.
@@ -3185,7 +3750,6 @@ Código	Código
 Nueva playlist	Nova playlist
  · compartida	 · compartilhada
 Reproducir {}	Tocar {}
-Con código	Com código
 Escanear QR	Escanear QR
 ¿Para qué te dieron el código?	Para que deram o código?
 Es una jam	É uma jam
@@ -3232,7 +3796,6 @@ Cambiar portada	Trocar capa
 Artista	Artista
 {} no eran audio	{} não eram áudio
 Compartir playlist	Compartilhar playlist
-Aquí no hay nada todavía	Aqui ainda não há nada
 Toca la flecha hacia abajo junto a una canción para guardarla en el celular.	Toque na seta para baixo ao lado de uma música para guardá-la no celular.
 Busca una canción, mantenla presionada y agrégala.	Busque uma música, mantenha pressionada e adicione.
 Reproducir	Tocar
@@ -3266,7 +3829,6 @@ Puede ser privada, o no hay conexión.	Pode ser privada, ou não há conexão.
 Sin temas	Sem faixas
 Revisa que la playlist sea pública o que haya un tema por línea.	Confira se a playlist é pública ou se há uma faixa por linha.
 . Spotify solo muestra los primeros; para el resto usa un CSV.	. O Spotify só mostra as primeiras; para o resto use um CSV.
-Guardada en tus playlists	Salva nas suas playlists
 Escuchen o vean lo mismo a la vez. Todos pueden pausar, cambiar y agregar.	Ouçam ou vejam o mesmo ao mesmo tempo. Todos podem pausar, trocar e adicionar.
 A distancia	À distância
 Por internet, cada uno donde esté.	Pela internet, cada um onde estiver.
@@ -3357,7 +3919,6 @@ Se descargan cuando haya wifi	São baixadas quando houver wifi
 Descargando {}	Baixando {}
 Buscando temas parecidos…	Buscando faixas parecidas…
 Sin sugerencias por ahora: van tus temas mezclados	Sem sugestões por enquanto: vão suas faixas misturadas
-1 canción	1 música
 {} canciones	{} músicas
 Mensaje	Mensagem
 Se llegó al límite de mensajes de hoy. La jam puede fallar hasta mañana.	O limite de mensagens de hoje foi atingido. A jam pode falhar até amanhã.
@@ -3959,7 +4520,6 @@ Mi {}	Meu {}
 Minutos de música	Minutos de música
 Kilos levantados	Quilos levantados
 Sueño por noche	Sono por noite
-Tiempo de enfoque	Tempo de foco
 No se pudo guardar la imagen. Toma una captura de pantalla.	Não deu para salvar a imagem. Tire um print.
 Oído inquieto	Ouvido inquieto
 Playlist «Mi {}» creada	Playlist “Meu {}” criada
@@ -4226,7 +4786,6 @@ Tu alarma ya sonó	Seu alarme já tocou
 Sonó {} y se apagó sola.	Tocou {} e desligou sozinho.
 ¿Encender la pantalla al sonar?	Ligar a tela ao tocar?
 Android pide que lo permitas una vez. Así la alarma ocupa toda la pantalla aunque el celular esté bloqueado.	O Android pede sua permissão uma vez. Assim o alarme ocupa toda a tela mesmo com o celular bloqueado.
-Permitir	Permitir
 Cuántas veces suena	Quantas vezes toca
 Permitir que suene a la hora exacta	Permitir que toque na hora exata
 Primero crea tu @ para que sepan quién eres	Crie seu @ primeiro para saberem quem é você

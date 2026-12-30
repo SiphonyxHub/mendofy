@@ -27,12 +27,16 @@ export function crearJam({ R, yo, avisa, pinta, recordar }) {
         if (!siempre && ref && ref.rev === m.rev && ref.idx === m.idx && ref.suena === m.suena && Math.abs(debe(ref) - m.pos) < 1500) return; ref = m; manda(m);
     }
     async function aplica(m) { aplicando = Date.now() + 1500; const p = R.cola[m.idx]; if (!p) return; const d = debe(m) / 1000; if (R.i !== m.idx || R.cargada !== p.id) { R.i = m.idx; await R.carga(Math.max(.01, d), m.suena); aplicando = Date.now() + 1500; return; } if (Math.abs(R.pos() - d) > .5) R.ir(d); if (R.suena !== m.suena) m.suena ? R.sigue() : R.pausa(); }
+    // Escribir se avisa una vez cada 8 s como mucho: cada aviso gasta un mensaje del día.
+    const caduca = {}; let escribi = 0; const noEscribe = id => { clearTimeout(caduca[id]); const h = id in (J.escribe || {}); if (h) { const { [id]: _, ...x } = J.escribe; J.escribe = x; } return h; };
+    J.teclea = () => { const a = Date.now(); if (!cod || a - escribi < 8000 || Object.keys(J.gente).length < 2) return; escribi = a; manda(base('escribe')); };
     function atiende(m) {
         if (m.de === yo().id) return; const n = m.nombre || 'Alguien';
-        if (m.k === 'chao') { delete J.gente[m.de]; avisa(`${n} salió de la jam`); return pinta(); } if (m.k === 'fin') { avisa(`${n} terminó la jam`); return cierra(); }
+        if (m.k === 'chao') { noEscribe(m.de); delete J.gente[m.de]; avisa(`${n} salió de la jam`); return pinta(); } if (m.k === 'fin') { avisa(`${n} terminó la jam`); return cierra(); }
         if (!J.gente[m.de]) { J.gente[m.de] = n; avisa(`${n} está en la jam`); pinta(); }
         if (m.k === 'hola') dueno ? publica(true) : manda(base('estoy'));
-        else if (m.k === 'chat') { J.chat = [...J.chat, { n, t: String(m.texto || '').slice(0, 300) }].slice(-100); pinta(); }
+        else if (m.k === 'escribe') { J.escribe = { ...J.escribe, [m.de]: n }; clearTimeout(caduca[m.de]); caduca[m.de] = setTimeout(() => noEscribe(m.de) && pinta(), 10000); pinta(); }
+        else if (m.k === 'chat') { noEscribe(m.de); J.chat = [...J.chat, { n, t: String(m.texto || '').slice(0, 300) }].slice(-100); pinta(); }
         else if (m.k === 'cola' && m.rev > rev) { rev = m.rev; aplicando = Date.now() + 1500; const act = R.p?.id; recordar(m.pistas || []); R.cola = [...(m.pistas || [])]; ids = R.cola.map(p => p.id).join(); const i = R.cola.findIndex(p => p.id === act); R.i = i; if (i < 0) R.cargada = null; R.di('cola'); if (espera && espera.rev <= rev) { const e = espera; espera = null; atiende(e); } }
         else if (m.k === 'estado') { m = { idx: 0, pos: 0, suena: false, rev: 0, ...m }; if (m.hora <= (ref?.hora || 0)) return; if (m.rev > rev) { espera = m; setTimeout(() => { if (espera?.rev > rev) manda(base('hola')); }, 6000); return; } ref = m; aplica(m); }
     }
@@ -43,12 +47,12 @@ export function crearJam({ R, yo, avisa, pinta, recordar }) {
     R.oye.add(q => { if (!cod || q === 'tiempo' || q === 'error' || Date.now() < aplicando) return; if (q === 'tema' && ref && !dueno && R.i === ref.idx + 1 && R.suena) { ref = { ...ref, idx: R.i, pos: 0, hora: ahora() }; return; } clearTimeout(junta); junta = setTimeout(() => { junta = 0; publica(false); }, q === 'estado' ? 0 : 400); });
     R.enJam = () => !!cod;
     async function entra(c, d = false) {
-        sal(); antes = R.p ? { cola: [...R.cola], i: R.i, pos: R.pos() } : null; cod = J.codigo = c; dueno = d; ref = espera = null; rev = 0; ids = ''; J.gente = { [yo().id]: yo().nombre || 'Alguien' }; J.chat = []; pinta(); await ponHora(); const k = await canal(c); if (cod !== c) return;
+        sal(); antes = R.p ? { cola: [...R.cola], i: R.i, pos: R.pos() } : null; cod = J.codigo = c; R.marcha(); dueno = d; ref = espera = null; rev = 0; ids = ''; J.gente = { [yo().id]: yo().nombre || 'Alguien' }; J.chat = []; J.escribe = {}; pinta(); await ponHora(); const k = await canal(c); if (cod !== c) return;
         const abre = desde => { es = new EventSource(`${S0}${k}/sse?since=${desde}`); es.onopen = () => { J.conectado = true; manda(base('hola')); if (dueno && !ref && R.p) publica(true); pinta(); }; es.onerror = () => { J.conectado = false; pinta(); if (es.readyState === 2 && cod === c) setTimeout(() => cod === c && abre(Math.floor(Date.now() / 1000) - 20), 4000); };
             es.onmessage = async e => { try { const o = JSON.parse(e.data); if (o.event !== 'message') return; const t = o.attachment?.url ? await (await fetch(o.attachment.url)).text() : o.message, x = await descifrar(c, t); if (x && cod === c) atiende(JSON.parse(x)); } catch { } }; };
         abre(Math.floor(Date.now() / 1000)); reloj = setInterval(corrige, 1000);
     }
-    function cierra() { es?.close(); es = null; clearInterval(reloj); cod = J.codigo = ''; J.conectado = false; pinta(); /* vuelve, en pausa, lo que sonaba antes de entrar */ if (antes) { const a = antes; antes = null; R.toca(a.cola, a.i, a.pos, false); } }
+    function cierra() { es?.close(); es = null; clearInterval(reloj); cod = J.codigo = ''; R.marcha(); J.conectado = false; pinta(); /* vuelve, en pausa, lo que sonaba antes de entrar */ if (antes) { const a = antes; antes = null; R.toca(a.cola, a.i, a.pos, false); } }
     function sal() { if (!cod) return; manda(base(dueno ? 'fin' : 'chao')); avisa(dueno ? 'Terminaste la jam' : 'Saliste de la jam'); cierra(); }
-    return Object.assign(J, { entra, sal, crea: () => { const c = nuevoCodigo(); entra(c, true); return c; }, di: t => { t = t.trim().slice(0, 300); if (!t) return; manda({ ...base('chat'), texto: t }); J.chat = [...J.chat, { n: yo().nombre || 'Tú', t, yo: true }].slice(-100); pinta(); } });
+    return Object.assign(J, { entra, sal, crea: () => { const c = nuevoCodigo(); entra(c, true); return c; }, di: t => { t = t.trim().slice(0, 300); if (!t) return; escribi = 0; manda({ ...base('chat'), texto: t }); J.chat = [...J.chat, { n: yo().nombre || 'Tú', t, yo: true }].slice(-100); pinta(); } });
 }

@@ -1,4 +1,3 @@
-7750670010238|Sporade Tropical Tapa Plana x 500Ml|9|0|0|0|500
 7750243067997|Aceite Vegetal Primor Premium|900|0|0|100|14
 7755019000147|Sal Marina EMSAL|0|0|0|0|1000
 7750670244954|Agua de mesa sin gas (Aje)|0|0|0|0|625
@@ -6,7 +5,6 @@
 7751271034180|Leche Zero Lacto (Gloria)|90|6|3.7|5.5|100
 7751271034135|Leche Light parcialmente descremada Reconstituida (Gloria)|99|6|9.9|3.7|100
 7751271031080|Mantequilla Con Sal (Gloria)|723|0.6|0|80|15
-7750182006088|Inka Cola|21|0|0|0|200
 7750236173896|Inca Kola 500 ml (menos calorías)|19|0|4.3|0|100
 7622201714826|Galleta de Soda field|403|7.8|75|7.8|32
 7751271034081|Leche Reconstituida (Gloria)|131|6|9.9|7.5|100
@@ -37,7 +35,6 @@
 7757388000032|Mantequilla de Maní 100 maní (Spread)|615|27.9|20.6|46.7|33
 7750243072311|Atún en aceite (Primor)|160|26|0|6|100
 7750151008686|Leche Descremada (Sbelt)|32|3|4.8|0|200
-7750182002363|Gaseosa Fanta Kola Inglesa x 500ml|20|0|0|0|200
 7750632006026|Leche de vaca (Vigor)|53|3.1|5|2.4|200
 7750151008099|Vio Leche De Coco (Laive)|27|0.4|1.5|2|200
 7750727003275|Tortillas Rapiditas XXL (Bimbo)|266|7.7|48.1|4.8|52
@@ -79,7 +76,6 @@
 7750632006668|DanLac deslatosada (DanLac (leche des lactosada light ))|43|3.2|4.9|1.8|200
 2200201503289|Trozos de Atún en Aceite Vegetal (Bell's)|133|28.1|0.1|2.3|100
 7759447000533|Puffs De Quinua (Siete Dragones)|430|10|62|15|100
-7751271034593|Mermelada Gloria (Gloria S.A.)|317|0.1|58.2|0.3|100
 7755867000047|Del cielo (Alimentos Cielo S.A.C.)|900|0|0|100|14
 7750727005071|PAN INTEGRAL FAMILIAR PYC 500gr|221|12.5|33.3|4.2|48
 7750151007528|Griego|79|5|9|2.7|200
@@ -208,7 +204,6 @@
 7751271021975|Leche evaporada Gloria|131|6|9.9|7.5|100
 7750151005821|Laive Almond Milk|24|0|0|1.9|100
 7750243052054|Margarina Manty Clásica (Alicorp)|429|0|0|42.9|14
-7750243042949|primor aceite vegetal (alicorp)|929|0|0|100|14
 7750463001412|Café Liofilizado (Altomayo)|355|20.9|67.2|0.3|100
 7613036552806|Ideal Cremosita (Nestlé)|100|6|11|6.2|200
 7613032657062|panetón (Donofrio)|499|8|54|18.7|75
@@ -257,10 +252,8 @@
 7752460000306|Hamburguesa parrillera de pollo de filete de pierna (Oregon Foods)|193|13.3|4|14|150
 7758574002212|Avena Familiar Quaker|380|13|63|8|135
 7702993028483|Trululu|45|1|10|0|100
-7751271017367|Yogurt griego (Gloria)|179|5.6|17.9|4.7|100
 7750727003664|Bimbo Pan Integral|251|16|40|3|100
 7750618001748|Queso Cottage (Delice)|130|13|4|7|100
-7750243052658|Casino (Victoria)|210|2|13|9|100
 7750727012697|artesano pan tipo artesanal (bimbo)|226|10.7|38.5|3.2|94
 77940131|Turrón & Maní (Arcor)|426|8.8|73|7.9|25
 7754487001182|Aji-no-mix Crocante|310|5|71|0.5|10
@@ -315,7 +308,6 @@
 7702133008498|Gelatina sabor a fresa|35|1|7|0|9
 7613032509552|SUBLIME DÚO (Nestlé)|553|9.1|49.9|35.2|28
 7752748005795|Galletas (picaras)|500|0|68|22|40
-8410010800859|Aceite de Oliva Virgen Extra (Carbonell)|867|6.7|6.7|93.3|15
 7759826005135|Life Multigrain (Angel)|409|4.5|77.3|9.1|22
 7751271018814|Pura Vida (Gloria)|127|4.2|11.7|7|100
 7753480000178|Granola con Avena y ajonjoli|450|9.2|68.4|15.6|100
@@ -484,7 +476,6 @@
 7798342150349|not burger (NotCo)|234|16.2|2.8|17.5|100
 77965295|Turrón & maní (Arcor)|320|6.8|56|8|100
 7790070416179|Gallo Oro PACK AHORRO|332|7|76|0|100
-7791564135859|Fontina suave Light (Adler)|192|0|4|13.2|100
 7798159719241|Granola Carrefour|388|6.8|75|6.8|100
 7790380014690|Maní con chocolate Namur|531|12|51|31|100
 7790040117747|Vainitas (Bagley)|446|7.9|73|14|100
@@ -519,10 +510,8 @@
 7798125100554|CHIA Sturla - STURLA - STURLA|400|23|0|32|100
 7794520421300|Bastoncitos Extra Queso (Krachitos)|509|6.8|60|27|100
 7790580106935|Bombones de fruta (Mogul Arcor)|324|0|81|0|100
-8480017046833|Hamburguesas de carne (Dia)|226|0|3.4|16.2|100
 7798373760128|Chucrut (Pepper & Co.)|46|2.1|7.3|0|100
 7791885005206|Alcaparras en vinagre de alcohol|33|2|4|0.7|100
-7792129004504|Endulzante (Chuker)|16|0|0|0|100
 8445290060976|Puré de papas sabor cuatro quesos (Nestle)|348|7.2|80|0|100
 7790150079898|Café instantaneo en sobre - La Virginia|80|0|20|0|100
 7790071070318|Tostadas riera 100 integral|366|11|73|3.6|100
@@ -538,7 +527,6 @@
 7791351003408|Frutos secos (El peoncito)|480|14.7|46.7|28.7|100
 7791249008881|Chocolate con pasas Cadbury|484|6.4|48|28.8|100
 7798121880184|Jurel al natural con aceite agregado (San Remo)|152|23.3|0|6.7|100
-7792180133267|Oblea bañada (9 De Oro)|108|1.4|13|1.4|100
 77971630|Oreo milka (Bon O Bon)|526|3.7|63.2|28.4|100
 0779640960011|Anne's table clam chowder|250|11|20|14|100
 77903792|Alfajor triple (Terrabusi)|387|6.9|57.1|13.6|100
@@ -565,13 +553,11 @@
 77915481|Pepitos|287|2.9|33|16|100
 7622210745620|Milka con almendras|542|8.7|50.9|32.7|100
 7790040137769|criollitas (Bagley)|384|3|90|1.4|100
-7791875000013|Alfajores Mixtos (Havanna)|375|6.4|31|13|100
 7793890258967|Pan Artesano (Bimbo)|260|10|48|3|100
 7790199604587|Avena (Morixe)|373|13|63.3|8.3|100
 7780433000664|Mix Desayuno (Genser)|480|18.7|12|39.3|100
 7622202218729|Terrabusi Duquesa|488|5.9|68.8|20|100
 7891962036915|Wafer Chocolate con Avellana (Bauducco)|497|5.3|65|24|100
-7791875000037|Alfajor Mistos (Havanna)|375|6.4|31|13|100
 7792108020365|Miel 100% Natural (Mundo Abeja)|213|0|53.3|0|100
 7790380015031|Granola Con Semillas (Flow Cereal)|370|4.4|69.6|10.9|100
 7798316161340|Vegan Protein Chocolate (Pharmathlete)|383|76.7|3|9.3|100
@@ -585,7 +571,6 @@
 7790580132224|Mermelada de Durazno (Arcor)|148|0|36|0|100
 7798085681773|Juego de Naranja con pulpa Valencia Tardia (Citric)|41|0.7|9.5|0|100
 7798138555464|Mostachol Rallafo (Santa Isabel)|335|13.8|70|0|100
-77980274|Tri alfajor de chocolate (Guaymallen)|723|11.4|129|18.3|100
 77903754|Guaymallen de Oro|402|5.5|65|14|100
 7798138853317|Barra Proteica Natural De Manzana (Ki-bar)|275|25.8|32|7|100
 0734191232604|Barra De Frutos Secos Con Castañas De Caju (Johnny's Market)|507|19.3|24.3|35.7|100
@@ -726,7 +711,6 @@
 7891000288276|Caldo (Maggi)|17|0|1.6|1.1|100
 7790580127176|postre sabor a limón a la crema (BC)|363|1|90|0|100
 7798105510083|Super Rotisera criollas (Delicias Doradas)|357|7|50|13.7|100
-7795513047835|conitos|580|12|104|12.8|100
 7791337003194|Flan Caramelo (Ser)|104|3.7|18.9|1.5|100
 7790080040920|Shimy Dulce de Leche (SanCor)|136|3.3|24.2|3.1|100
 7798182892096|Junior Blanco (La Recova)|402|6|60|15.5|100
@@ -763,8 +747,6 @@
 7790236001263|Masa de tarta (La Salteña)|303|6.7|46.7|9.7|100
 7798132921180|Mermelada de Durazo (Alco)|285|0|70|0|100
 77974709|Flan con caramelo (Danette)|120|3.3|18.9|3.5|100
-7792684000782|Mini alfajor chocolate (Solitas)|507|6|80|18|100
-7622210745224|Chocolate Milka|525|7.5|40|17.5|100
 7790036001333|Leche descremada (Latte)|45|3|4.8|0|100
 7790040126275|Cereal Mix (Yoghurt Frutilla) (Arcor)|423|5.7|71|13|100
 7791720024041|Galletas de chocolate (Carrefour)|176|2.8|26|6.9|100
@@ -951,7 +933,6 @@
 7790895009846|Cepita del Valle durazno delicioso|47|6|12|0|100
 7792280000360|Menta|0|0.3|1|0|100
 7790150611104|Mix Panes y Masas|427|23.3|0|36.7|100
-7794000005723|Caldo de verduras (Knorr)|15|0|0|0|100
 7798157300014|Pochoclo acaramelados (Biggys)|99|1.9|17|2.5|100
 7792052179942|Medallones de lentejas y arroz yamaní (Cuisine & co)|110|5.2|21|0.6|100
 7797470000977|Tirabuzon (Marolio)|340|11.3|71.3|1.1|100
@@ -974,7 +955,6 @@
 7798001270432|Dulce de Cayote (El Chucupal)|100|0|25|0|100
 7790150079973|Café en saquitos (La Virginia)|80|0|20|0|100
 77901729|Alfajores (Jorgito)|391|6.4|60|14.1|100
-7790787003518|Queso Ilolay Crem Light|133|0|5.3|9|100
 7792129003521|Sucralosa (Sucaryl)|354|0|88.6|0|100
 7793890251029|Alfajor relleno de Dulce de Leche con baño de chocolate semiamargo (Va|393|7.5|61.8|12.7|100
 7790580747008|Assorted Bonbons With Chocolate (Arcor)|559|11.8|47.1|35.3|100
@@ -1005,7 +985,6 @@
 7798011770021|Tomate triturado|25|0.6|5|0|100
 7790895007385|crush lima limon (coca cola company)|0|0|0|0|100
 7790895646355|coca cola con cafe|0|0|0|0|100
-7790070033864|Milanesa 4 vegetales (Granja del sol)|232|4.1|28.8|4.1|100
 77907943|Lengüetazo|51|1|11|1|100
 7790580984311|Jugo en polvo sabor mango naranja (BC)|312|0|62.5|0|100
 23243453|Galletas saladas con soja y remolacha (Eva's snack)|98|2.6|13|3.9|100
@@ -1035,7 +1014,6 @@
 7613034453600|Nesquick (Nesquik)|393|5.4|78.6|0|100
 7613035161580|Nescafé Dolca|440|15.2|64|15.2|100
 7798334580109|Sopa Thai (Molé)|355|8.3|70|4.3|100
-04204617|tostadas dulces (Manieri)|396|47|75|0|100
 7798113302052|Placer sabor Pomelo (Manaos)|18|0|5|0|100
 7798041710042|Maní tortado|584|22.8|14.4|48|100
 7798336290051|Vrink Vainilla|31|0.5|4.8|1.1|100
@@ -1050,7 +1028,6 @@
 7790524324364|Granola Crunch! (GoNatural)|435|8.8|79|12|100
 7791337008151|Yogurt Ser Vainilla|55|6.7|7|0|100
 8480017284617|Queso Feteado Danbo Light (DIA)|303|31|0|20|100
-7798183770454|Helado palito cremoso crema americana|181|3.1|10|7.6|100
 7798343751057|Barra sin gluten semillas y choco|131|7|16|4.3|100
 7791620187655|Mayonesa|208|0|9.2|19.2|100
 7790742214201|Protein chocolate líquido (La Serenísima)|36|4.6|4.3|0|100
@@ -1059,13 +1036,10 @@
 7790070336118|Fideos Spaghetti (Lucchetti)|331|10.8|70|1|100
 7613287793867|Nesquick Extra Cacao (Nesquik)|340|9|77|0|100
 0779566113065|Tortellini|276|12|45.8|5.3|100
-7798094223858|Crocbar|590|24.1|55.2|41.4|100
-7798138553729|Aceite de oliva (Molto)|823|0|7.7|100|100
 7790147002922|Vainillas (Vea)|370|7|70|0.7|100
 7790742034526|Manteca Clásica (La Serenisima)|740|0|0|82|100
 7798334440090|Manteca (Teodoro)|675|0|0|75|100
 8904150126264|Cow's Pure Ghee (SriSri Tattva)|900|0|0|100|100
-7798165591268|Ghee (Beepure)|929|0|0|100|100
 7794820000601|manteca (Milkaut)|750|0|0|83|100
 7798060850019|Manteca (Tonadita)|750|0|0|85|100
 7798085370073|Manteca calidad extra (Primer Premio)|760|0|0|82|100
@@ -1175,11 +1149,9 @@
 7790742239907|Mozzarella (La Serenísima)|307|24.3|0|23|100
 7790524323732|Granola Tropical Fruits (GO Natural)|322|12|56|15|100
 7790040143739|Cofler Choco-Cookies Bon o Bon (Arcor)|515|9.1|57|28|100
-7622210813237|Clight|8|0|0|0|100
 7790040704800|Serranas Sandwich (Arcor)|444|15|67|15|100
 7790045000907|Galletitas Crackers Sin Sal (Granix)|411|10.3|68.5|13.7|100
 7794820902196|Yogur sin lactosa sabor frutilla (Milkaut)|98|4|15|2.5|100
-7798342150295|Not burger|269|1|3.2|20|100
 4009900545402|سكيتلز فواكه استواءية (Skittles)|400|0|89.5|4.2|100
 7798117740089|Azeite de oliva extra virgem (D’Aguirre)|900|0|0|100|100
 7790070418449|bizcochos de arroz tortita negra (Snacks)|114|1.5|27|0|100
@@ -1259,7 +1231,6 @@
 7791337999763|Copa Danette - Dulce de leche con Crema (Danone)|168|4.2|19|8.3|100
 7790070412478|Postre Vainilla (Exquisita)|76|2.8|10|2.8|100
 7790503198856|Tostaditas de arroz (Dos Hermanos)|367|7.8|84|0|100
-7798138290716|Vauquita alfajor junior|582|7.5|85.1|22.7|100
 7790895642104|Sin azúcares (Coca-Cola)|0|0|0|0|100
 8480017300652|Postre sabor chocolate (Dia)|124|3.9|20.8|2.8|100
 7790580485009|Postre Bon o Bon (Arcor)|510|14|53|27|100
@@ -1271,7 +1242,6 @@
 7795522000302|Maní con chocolate|434|10|69|13|100
 7797457010111|Galles|339|7.2|72.2|2.2|100
 7791875101956|Alfajor Mar del Plata (Havanna)|374|6.6|54.4|14.4|100
-7790580128043|Maní bañado (Arcor)|515|4.7|17|29|100
 0473434300747|Alfajor Dulce de Leche (Cerro Azul)|318|5.4|56|8|100
 0763571696101|Kombucha (Bravia)|5|0.4|0.8|0|100
 7798146139007|Big Tau|367|0|9.2|36.7|100
@@ -1292,7 +1262,6 @@
 7798169802834|Tarta de acelga y ricotta (Casero)|148|5.1|7.1|7.9|100
 8480017163233|Postre Dulce leche (Dia)|139|3.3|23|3.6|100
 0754697505125|Wrap (Tibax)|318|7.8|56|7|100
-7792684001734|Mini alfajor (Solitas)|410|6.5|65|0|100
 7840531002271|edulcorante de mesa líquido (Dul-Cesar)|0|0|0|0|100
 7791813555025|Pepsi cola|28|0|7.5|0|100
 7790971002327|Gelatina|16|1.4|2.6|0|100
@@ -1342,7 +1311,6 @@
 7790580106560|Tres Placeres (Cofler)|547|7.6|55|33|100
 7791720027738|Tapas para Empanadas Rotiseras (Carrefour)|353|6.7|50|14|100
 7790503199082|Dos hermanos arroz|354|8|80|0|100
-7790070418227|Chocoarroz el original|450|5|24|25|100
 7798101202357|Protein Bar Dulce de Leche (Prosnick)|367|32.6|32.6|14.3|100
 7791708617500|practiricas (veneziana)|302|8.7|54|5.6|100
 7798182438423|Tomate triturado (Coinco)|20|0.6|3.7|0|100
@@ -1485,12 +1453,10 @@
 7794000004184|Quick (Knorr)|44|0.6|9|0.6|100
 7790040484801|Alfajor Tofi negro 3x|397|7|60|14|100
 7798101200490|1001843 (GENTECH)|384|80|16|0|100
-7798116160116|Acero balsamico (Tahiti)|8|0|0|0|100
 7790380016199|Flow cereal frutos del bosque yogur (Georgalos)|389|3.7|64.8|11.1|100
 7790080015201|Quesabores light en hebras cuatro quesos (Sancor)|29|3.2|0|1.8|100
 7790150211793|Té en Saquitos|0|0|0|0|100
 7790070031976|Medallones de Merluza|205|10|23.8|3.8|100
-7790380420170|Flow (Flow cereal light)|321|2.9|54.2|0|100
 7798132270271|Burger de pollo (Calisa)|115|11|1.8|7|100
 7790080026696|Queso untable clásico (Tholem)|45|3.3|0.6|3.3|100
 7798085681407|Jugo de naranja (Citric)|41|0.7|9.5|0|100
@@ -1688,7 +1654,6 @@
 0779489200293|Anchois séchées (Kotoko)|100|19|0|2|100
 7798343751040|Barra sin TACC (Integra)|353|20.6|41.2|11.5|100
 7798016980012|Pretzels (Natural Feeding)|393|10|78.6|3.9|100
-7792684000133|Galletas dulces aritos - Solitas|453|5.3|70|26|100
 7798304851338|Papas Fritas Tradicionales (Simplot)|126|0|24.7|2.6|100
 7794000007949|Granola Con Arandanos Y Semillas (Maizena)|393|7.3|76.7|6.7|100
 7798187760925|Granola caju, coco y pasas|147|5.4|21|4.6|100
@@ -1886,7 +1851,6 @@
 7791568005660|Mini Pamela avena y pasas (Firenze)|450|7.6|69|16|100
 7790045825401|Frutigran Avena, sésamo, amaranto y girasol (Granix)|453|8.1|67|17|100
 7798094225616|Minitorta Rapsodia (Nevares)|370|3.8|60|12.5|100
-7791113000959|Mermelada dietética de durazno (Emeth)|24|0|0|0|100
 7792052180429|Atún Lomitos al natural (Cuisine)|102|23.3|0|0|100
 7792006000117|Arroz 00000 Largo Fino (Tío Carlos)|358|7.6|80|0|100
 7790580146115|Pure de Tomate (Arcor)|28|1.1|6.1|0|100
@@ -1900,7 +1864,6 @@
 7790369007842|Mini coronitas sabor vainilla|493|5|66.7|22.7|100
 7613287598592|Nesquik|371|5.5|80|3.3|100
 7790040143357|Surtido Bagley|448|7.4|67.7|15.8|100
-7793913013238|Yogurt Tregar Frutilla|156|3.7|15|4|100
 7613038038827|leche protein + svelty (Nestlé)|346|36.5|46.2|0|100
 7791241961696|Lactis|39|1.3|6.1|1|100
 7793913002355|Yogur descremado (Tregar)|70|4.5|12.9|0|100
@@ -1928,7 +1891,6 @@
 7790070412126|Arroz largo fino (Máximo)|340|6.8|78|0|100
 7791875000105|Tableta de Chocolate Blanco (Havanna)|536|7.2|60|30|100
 7791875000334|Galletitas de Limón (Havanna)|440|5.2|64|20|100
-5000267023601|Black Label (Johnnie Walker)|22|0|0|0|100
 7790480000166|Yerba Mate|8|0.5|3.3|0|100
 7790040127944|Cofler Cookies (Arcor)|481|7.5|63|22|100
 7790070318077|Mostachol 3 Vegetales (Matarazzo)|328|11|68.8|1|100
@@ -2121,7 +2083,6 @@
 7791337004139|Natural Endulzado (Yogurísimo)|95|4.8|11.6|3.3|100
 7790606000360|Pan Multicereal (Noly)|234|10|40|3.8|100
 7790349851281|Amaretti (Sobrino)|423|9|76.7|9|100
-7790206509027|Chocolate (Cereal Fort)|516|7.9|78.9|18.9|100
 7751271019606|Leche descremada sin lactosa (Gloria)|46|3|5|1.5|100
 7798179490014|galletas tradicionales con maíz (NS)|467|9.7|63.3|20.3|100
 7790380019602|Almohaditas rellenas sabor frutillas (Flow Cereal)|433|6.5|66|16|100
@@ -2167,7 +2128,6 @@
 7798141714346|Tomate Perita (Carrefour)|22|0.7|4.6|0|100
 7798241870171|Vinagre de vino Maelca|12|0|3|0|100
 7791241962457|Leche larga vida|49|3|4.8|2|100
-7798159718817|Galletitas Multicereal (Carrefour)|423|11.6|60|0|100
 7791241961313|Yogur (La Lacteo)|148|4.2|26|3|100
 7793890258752|Pan Lac tal familiar (Lactal)|261|9.6|48.1|3.3|100
 7798060852419|Queso Para Untar Patagonia Clásico (Tonadita)|277|7.3|7|24.3|100
@@ -2298,7 +2258,6 @@
 7790070031563|Rebozado de Pollo tipo Supremas (Granja del Sol)|205|14.6|10.8|11.5|100
 7790742335500|Leche Larga Vida Clásica (La Serenisima)|57|3|4.5|3|100
 7790040613607|Alfajor blanco (Bon o Bon)|517|9.3|56|28|100
-7798165593316|Manteca clarificada (Beepure)|929|0|0|100|100
 7795735000335|Bizcocho Dulce (Don Satur)|497|8.7|60|25.3|100
 7793450000364|Palmeritas Selección (Hojalmar)|500|9|56.7|26.3|100
 7793984409336|Budín con chips (Nutrovo)|217|3.4|31|8.8|100
@@ -2418,7 +2377,6 @@
 7798009939270|Pasta de mani|620|25|20|50|100
 7791337003347|casan crem (La Serenisima)|227|6|6|20|100
 7790427102090|fideos guiseros semolados (Dintel)|354|11|71.2|2.6|100
-77980267|Guaymallen triple blanco (Guaymallén)|714|11.7|129|20.3|100
 7790070321664|Fettuccini Espinaca (Don Vicente)|350|12.4|68.8|2.9|100
 7798096030850|Puré de tomate doña pupa|1|1|1|1|100
 7790895640018|Powerade Manzana (Coca-cola)|25|0|6|0|100
@@ -2565,7 +2523,6 @@
 7794000005846|Sopa de vegetales con caracolcitos verdes|61|2.3|13|0|100
 7798124098135|barra de cereales sabor chocolate (cereanola)|93|1|15|3|100
 7790040126794|Hogareñas (Arcor)|434|10|63|16|100
-7790326012032|Fécula de mandioca (Montecarlo)|532|0|88|0|100
 7793890253924|Magnas|112|2.4|17|3.2|100
 72848548|levite pomelo (Villa del sur)|36|0|8.5|0|100
 7613038152530|Nesquik Frutilla|43|2|7|1|100
@@ -2611,13 +2568,11 @@
 7790130000065|Vinagre de Vino (Menoyo)|0|0|0|0|100
 7790580110284|Cofler Block Maní con Chocolate con Leche (Arcor)|572|18|31|42|100
 7771702000904|Mini X-6 (Casal)|41|0.6|5|2|100
-7792052175654|Mermelada de frutilla light (Cuisine & Co)|700|0|175|0|100
 7790742162106|Leche Descremada 1LT La Serenisima Tetra|45|3.2|4.7|1.5|100
 7790080031904|Dulce de Leche Repostero (Sancor)|310|8.5|49|9|100
 7891167831179|Lomos de Atún Claro (Gomes da costa)|135|25|0|4.2|100
 7793046008477|Mermelada de Ciruela (Dulcor)|265|0|65|0|100
 7798334587092|Sopa deshidratada thai (Molé)|355|8.3|70|4.3|100
-7798048720396|Lenteja (Olinto)|500|36.1|88.9|0|100
 7622201806538|Oreo Golden|500|5|68.8|23.1|100
 7798146300889|Bizcochos de arroz Salados (Lulemuu)|355|7.8|77|1.8|100
 77954411|Limu Relleno sabor Limón (Lulemuu)|507|4.7|62.7|26.7|100
@@ -2711,7 +2666,6 @@
 7798125810682|Polvorones Limón (Tostex)|460|6.7|73.3|17|100
 7790580133474|Natural break (Arcor)|170|6.9|6.7|13|100
 7792180137883|Chatitas integrales (Paseo)|383|10.3|46.7|20|100
-7798085990639|Atun|200|18.3|0|8.3|100
 7798357470029|Bambú medallón de quinoa con cebolla caramelizada|198|4.9|25.6|8.4|100
 7798141972388|La Providencia (Cass)|446|11|67|15|100
 7791720017821|Formados de pollo (Carrefour)|171|16.8|8.5|7.6|100
@@ -2719,7 +2673,6 @@
 7790320000035|Café (Crysf)|80|0|20|0|100
 7798334580086|Risoto al pesto (Molé)|186|2.8|41|1.3|100
 7790236001300|Tapas para empanadas criollas (la salteña)|304|6.4|46.4|9.6|100
-7792180136336|Mini crackers espinaca (Paseo)|360|6.7|53.3|0|100
 7791672002104|Sport alfajor chocolate (Fantoche)|238|3.6|28.9|8.9|100
 7790070621290|Ravioles de jamon y queso (La salteña)|273|9|46|5.8|100
 7797906054628|Papas con onda (Mc Cain)|106|2.4|16.5|2.5|100
@@ -2727,7 +2680,6 @@
 7798321150704|Queso blanco ligth (Lechelita)|40|2.3|2.4|2.3|100
 7792758001066|Secco gaseosa de cola|45|0|11|0|100
 7790580110468|Postre de dulce de leche (Godet)|31|0|8|0|100
-7792900916606|baño de reposteria (Dos Anclas)|690|5|55|49.5|100
 7790522002844|Ñoquis de papa (Mendia)|186|5.9|39|0.7|100
 7793798000231|Yogurt (Cerros Tucumanos)|82|2.4|15|1.5|100
 3021690019919|CASSOULET|102|6.8|9.7|3.3|100
@@ -2796,7 +2748,6 @@
 7790503000272|Snacks de Arroz sabor Queso Horneados (Dos Hermanos)|402|6.1|64|13|100
 2302782007290|Pollo|120|21|0|4|100
 7798108348867|Papas Fritas|556|6|56|35.2|100
-7792129004528|Endulzante líquido con Stevia (Chucker)|18|0|0|0|100
 7798136180545|fideos secos|273|9|57|0.9|100
 7791913000746|Pritty|97|0|23|0|100
 7791337004627|Danette sabor chocolate (Danone)|137|3.7|21.1|4.2|100
@@ -2962,7 +2913,6 @@
 8480017142719|Yogur firme vainilla (Dia)|102|4|15.2|2.8|100
 7798302870034|galletitas dulces sabor vainilla|438|8.1|72|13|100
 7790411001507|Yerba Rosamonte Plus x 500 G|21|0.6|4.7|0|100
-7792710000113|Yerba Mate Amanda Organic 500G|9|0|0|0|100
 7798059750078|Yerba Mate Organica|0|0|0|0|100
 7791017000611|Aceite de Oliva Extra Virgen (Yancanelo)|831|0|0|92.3|100
 2588906001942|Jamón Cocido (Cuisine & Co.)|98|18|0.5|3|100
@@ -3048,7 +2998,6 @@
 7790580221904|Puré de Tomate (Arcor)|22|1.6|3.8|0|100
 7790244000241|For Export Dulce De Leche (lata 1000 Grs) (San Ignacio)|333|5.6|61.1|6.9|100
 8480017174383|Obleas Chocolate y Naranja (Dia)|496|4.4|64|24.8|100
-8445290060990|Puré de papas (Nestlé)|572|14|88|18|100
 8904150127438|barritas de frutos rojos (Ladubar)|400|5.3|63.3|14|100
 7798029030179|Sémola de trigo (Ecosan)|330|12.6|70|0|100
 7790045823865|Bizcochitos con semillas de Sésamo (Granix)|140|3|17|7.3|100
@@ -3132,7 +3081,6 @@
 7798342714008|leche descremado 1% (sp)|40|3|4.8|1|100
 7790787004416|queso untable clásico (ilolay)|267|10.7|2|24|100
 7791337012097|Casancrem Light (La Serenisima)|39|2.6|2.3|2.1|100
-0755009394666|Yofrey dulce de leche (Manfrey)|107|2.5|12.9|1.4|100
 7790244941216|Queso Crema Light (San Ignacio)|48|1.2|2.6|3.6|100
 7798054220804|Rellenas sabor a frutos del bosque (Terepin)|420|4.3|70|14|100
 7790499017742|porotos rojos (La Banda)|84|5.3|16|0|100
@@ -3256,7 +3204,6 @@
 7790503199112|Arroz Doble Carolina (Dos Hermanos)|352|6|78|0|100
 7793281493519|Patys|261|17.5|0|21.3|100
 7622201807405|Cadbury Chocolate con Almendras|540|8.8|48|34.8|100
-77914217|Shot|549|10|17|34|100
 7790070225023|Aceite Mezcla (Cocinero)|831|0|0|92.3|100
 0754697476487|Cocontus Bites (Crunch Granola)|552|12.7|27.5|45|100
 7794000005143|Mayonesa|78|0|0|8.5|100
@@ -3264,7 +3211,6 @@
 7798187211717|Alfajor Blanco (Quento Snacks)|368|6|56.7|13.5|100
 7793360000089|Tomate enlatado|18|0.7|3.5|0|100
 7790538010338|Galleta de arroz|111|2.9|23.7|1|100
-7798060853379|Queso untable - Patagonia|170|8|6.7|7.3|100
 7791337004719|Yogur sabor vainilla - Danonino|57|4.5|7.6|0.5|100
 7792180139788|Galletitas 9 de Oro Azucarados|453|7|70|9.3|100
 7798146138161|Mayonesa (Heinz)|408|0.8|5.8|42.5|100
@@ -3411,7 +3357,6 @@
 7790040123700|Galletitas de maiz (bagley)|440|9.2|66|16|100
 7794820902820|Yogur cremoso colchón de durazno (Milkaut)|113|3.6|21.3|1.4|100
 7791875101598|Alfajor super dulce de leche (Havanna)|393|7.1|52.9|17.1|100
-7790174001202|Medallones de legumbres y quinoa (Vegetalex)|267|5.6|32|5.6|100
 7794000005792|Galletitas sabor Chocolate (Maizena)|433|3.3|66.7|17.3|100
 7798085681490|Jugo De Naranja (Citric)|41|0.7|9.5|0|100
 7798013100567|Salame tipo Milan|132|7.9|7|11|100
@@ -3455,7 +3400,6 @@
 7793890001174|Pan de hamburguesa (Lactal)|274|10|48|4.4|100
 7790040125728|Alfajor mini chocolate blanco (Águila)|411|6.8|62|15|100
 7790070411808|Arroz lucchetti|166|3.5|38|0|100
-7792180136145|Pasta en '5 con salsa de brócoli (Mamá Cocina)|491|12.4|59.7|10|100
 7790606086012|Pan salvado liviano (Noly)|114|5|24|1.4|100
 7798184271295|Hongos congelados|16|2|0|0.5|100
 7798141132348|Fruta (Karinar)|66|0.7|15|0.1|100
@@ -3505,7 +3449,6 @@
 7790895641800|Cepita Naranja Tentación|52|0|12.5|0|100
 7798127970148|Miel|306|0|78|0|100
 7798301130177|Galletitas de arroz bañada DDL (Deluxe)|453|6.7|70|14|100
-7790742331304|Leche en polvo entera Armonia|512|20.4|40|14|100
 7798041520245|Burrata Edicion Limitada|327|15.6|3.6|26.7|100
 7791337606012|Yogurt|70|3.5|11.6|1|100
 7791100000283|Azúcar Chango|20|0|5|0|100
@@ -3809,9 +3752,7 @@
 7790150830857|Chocolino (La Virginia)|390|6.5|85|2.5|100
 8005121000801|Paccheri Napoletani 80 (Divella)|355|13|72|1.7|100
 7794058700885|Milanesa de Merluza crocante (Artico)|210|11.5|18.5|10|100
-7793207000098|Mayonesa con aceitunas (Benidorm)|225|0|0|16.7|100
 7790490998293|Zucra (Hileret)|0|0|0|0|100
-7792360071938|Huevo de pascuas Nugaton (Bonafide)|560|5.6|14|34.4|100
 7798001880488|Grasa Porcina|90|0|0|10|100
 7798060140530|Agua (IVESS)|0|0|0|0|100
 7792360071914|Huevo de Pascua (Nugaton)|528|5.2|60|29.2|100
@@ -3848,7 +3789,6 @@
 00006685|Lentejas remojadas (Tarragona)|89|6.2|16.2|0|100
 7790070322340|Lasagna (Matarazzo)|334|11.2|70|1|100
 7791826000192|Papas Fritas Clásicas|140|1.7|13|9|100
-7794136300129|Biscoito de polvilho (Vale D’Ouro)|500|3.3|80|20|100
 7798082000188|Premezcla panadería y repostería (Natuzen)|363|2.2|88|0.8|100
 7798321151411|Postre sabor chocolate con dulce de leche (SanCor)|151|3.7|27.4|3.1|100
 7792308000099|Crema de leche|393|1.3|2.7|43.3|100
@@ -3937,7 +3877,6 @@
 7790957000545|Alfajores Jorgito Negros|205|3.2|31|7.7|100
 7790206509805|Tivis (FelFort)|468|5.2|52|26.4|100
 7792180138705|Aceite girasol (Pureza)|815|0|0|92.3|100
-7792390621042|Macaron sabor pollo (Gianocomolisto!)|484|0|80.7|1.2|100
 7798054840040|Pulpo|102|15|0|4|100
 7798027481096|Dulce de leche (Punta Del Agua)|330|6|60|7|100
 7791120098895|Arroz integral (Molinos Ala)|332|8.2|70|2|100
@@ -3950,7 +3889,6 @@
 7798053339446|Riccato (Fideos Semolados Decis)|247|10|56|1|100
 7791249020111|Tres Sueños (Cadbury)|545|7|56|33|100
 7790580134723|Tirabuzón (La Campagnola)|336|12.5|70|0.7|100
-7792180138514|Cokie (9 de oro)|463|7|63|7|100
 7798183771451|Yogurt Helado (Grido)|128|1|18|5.4|100
 7790411000142|Te clásico (Rosamonte)|2|0|0|0|100
 7791476005271|7791475949568 (Egran)|108|5.1|20|0.8|100
@@ -4106,7 +4044,6 @@
 7798343750241|Chocolate y avellanas (Íntegra)|400|13.3|46.7|17.7|100
 7622201491611|Scons (Terrabusi)|463|7|63.3|20|100
 7798343750258|Galletas Almendra y Coco (integra)|390|13.3|43.3|18|100
-7790580103354|Duo - Chocolate con leche y chocolate blanco (Arcor)|535|6.4|61|40|100
 7798334800191|American Mayonnaise (Kansas)|542|0|5|58.3|100
 7622201804305|Variedad (Terrabusi)|138|1.8|21|5|100
 7790199603207|polenta instantánea (Morixe)|344|11.2|72|0|100
@@ -4286,7 +4223,6 @@
 0842595111071|C4 Energy Performance Cherry Limeade|0|0|0|0|100
 01310405|Honeyracha (Heinz)|194|0|47.2|0|100
 8003340060507|Lindor Lait (Lindt)|623|5|44|47|100
-7773435220093|Pan Lactal (Las Delicias)|336|8.4|46|3.2|100
 7771224009812|Chiqui Drink (Delizia)|54|1.4|9.6|1.4|100
 77716088|Coca-Cola sabor Original|30|0|7.8|0|100
 7771609001639|Fanta sabor Guaraná|30|0|7.5|0|100
@@ -4329,7 +4265,6 @@
 7772622211111|Amaranto Orgánico Instantáneo (Verde Madre)|105|3.6|22.5|0.1|100
 0602938513630|Hydrolyzed Whey Protein ISOLATE Cookies & Cream (Sascha Fitness)|351|79.9|3.2|0|100
 0015000012120|Chicken and Gravy (Gerber)|127|9.9|2.8|8.5|100
-7779604120188|Cereal avena y pasas de uva (Alina)|460|6.5|70|0|100
 0860006506810|Hydrolyzed Multi Collagen Unflavored (Sascha Fitness)|336|79.8|0|0|100
 7772830180339|Gelatina Light sabor a Naranja (Miki)|390|5|87.1|0|100
 77718634124|Fresh Medium Salsa (Farmstand)|33|0|6.7|0|100
@@ -4365,7 +4300,6 @@
 7772619001817|Ligeras (La Suprema)|453|11.1|73.7|12.7|100
 2000000150392|Harina de Haba Deshidratada (De la Puna)|343|21.4|60.7|1.7|100
 7772619000070|Fideos Nido (La Suprema)|365|13|73|1.4|100
-7896015976606|Mezcla para Pan de Queso (Pinduca)|815|0|200|0|100
 7771605000063|Simba sabor Piña|29|0|7.5|0|100
 7771609001653|Fanta sabor Papaya|29|0|7.5|0|100
 7771609001998|Coca-Cola Sin Azúcar|0|0|0|0|100
@@ -4440,7 +4374,6 @@
 7772830180032|Gelatina sabor Fresa (Miki)|402|4.3|94.7|0.7|100
 7779604030265|Pito de Quinoa (Andes Trópico)|427|15|63|5|100
 7779970570013|Premium Tahini (Don Sésamo)|557|25.9|27.8|40.9|100
-7773435220055|Pan Molde Dietético (La Delicia)|327|10.6|44|2.4|100
 7896800777715|Arroz Integral (Arroz Brilhante)|350|7.6|78|2|100
 7778608450017|Arroz de Grano Largo (La Guadalupana)|354|5.9|81|0.5|100
 7771711001770|Barra de Chocolate con Castaña Amazónica (El Ceibo)|556|8.4|53|34.5|100
@@ -4479,7 +4412,6 @@
 7772622211951|Harina de Arroz (Montecristo)|377|8|85.6|1|100
 0030000059500|Original Syrup (Aunt Jemima)|350|0|86.7|0|100
 7772619002906|Avena Instantánea (La Suprema)|395|13.2|67.4|8.1|100
-5011013100132|Original Irish Cream (Baileys)|314|2|22|14|100
 0741117000926|Filipitos (El Ceibo)|474|7|67.9|19.9|100
 78040267|Krapulito (Inco)|477|4|78|17|100
 7771258140628|Choclo en Granos (ebia)|57|2.4|8.5|1.5|100
@@ -4591,7 +4523,6 @@
 7898380411553|Protein Brownie Double Chocolate (Belive)|300|15|32.5|17.5|100
 5999076228775|Crush Protein Bar Chocolate Peanut Butter (BioTechUSA)|371|32|27|17|100
 0014100077084|Chesapeake Dark Chocolate Pecan (Pepperidge Farm)|538|7.7|61.5|30.8|100
-0034000270019|Sugar free Chocolates (Hershey's)|406|3.1|62.5|31.2|100
 7802215303241|Gran Cereal Cacao (Costa)|453|7.7|62.3|19.3|100
 2000000145655|Galletitas de Chuño (Quisbert)|425|14.2|69.7|9.9|100
 8412170029002|Galletas Integrales Choco Chips (Santiveri)|428|6.2|61|19|100
@@ -4662,7 +4593,6 @@
 7771717001231|Chocolate Blanco Sin Azúcar (Breick)|562|11.7|49|35.7|100
 7771258730683|Quinua Real en grano (EBA)|378|16|67|4.3|100
 0020662000064|Balsamic Vinaigrette (Newman's Own)|367|0|6.7|36.7|100
-7771701001995|Pipocas (La Estrella)|424|9.7|59.9|1.4|100
 7891000502204|Tempero para Carnes Gril (Maggi)|162|7.1|29|1.6|100
 7771224001755|Citrus Punch (Tampico)|32|0|7.6|0|100
 0888849006632|Nacho Cheese Protein Chips (Quest)|469|56.2|15.6|18.8|100
@@ -4827,7 +4757,6 @@
 7896336006624|Paçoquita (Santa Helena)|515|17.5|48.5|28|100
 0016000487697|Multi Grain Cheerios (General Mills)|379|6.9|82.8|5.2|100
 7772908000828|Requesón Light (San Javier)|218|16.7|0|15.7|100
-6001495062508|Cream (Amarula)|287|2.1|21|10.9|100
 7772602000766|ChíAvena (Princesa)|403|14.9|62|10.8|100
 0041224721043|Couscous Pre-Cooked (Roland)|367|13.3|76.7|0|100
 7773420000082|Tortillas de Harina de Trigo Integral (Tortitacos)|286|9.6|47.7|6.3|100
@@ -4842,14 +4771,11 @@
 7774112101162|Sandwich de Chola (Sofía)|139|24.6|1.5|3.9|100
 7840009650058|Yerba Mate Refrescante (Campesino)|47|1|9.7|0|100
 7773403000689|Panettone Nelly (Victoria)|455|11.3|78.1|9.9|100
-7773400002259|Andean Quinoa Cookies Chocolate Chips (Mesonot)|566|4.6|72.3|28.7|100
 7779604100012|Galletas de Almendra (Biscotti)|542|9.4|51.5|35.1|100
 7771430110173|Arroz Japonés (Caisy)|356|7|75|1|100
 7774440750087|Maní Horneado (Manicito's)|546|28|13.9|46.8|100
-7773420000044|Tortitacos Tradicional|530|6.4|69.9|24.9|100
 7702025100156|Miel (Tosh)|433|10|76.7|10|100
 7775710060295|Cuñapé abizcochado Crujitos|498|15|56.2|23.6|100
-0015000047320|Yogurt Melts Peach (Gerber)|429|14.3|71.4|0|100
 8412170013117|Pan Integral Dextrin Lino (Santiveri)|375|15|56.6|6.5|100
 0757528037475|Blue Heat (Takis)|536|7.1|60.7|28.6|100
 2000000148511|Tropical|443|4.4|85.1|9|100
@@ -4875,7 +4801,6 @@
 0016000160712|Cheerios Oat Crunch Cinnamon (General Mills)|426|7.4|77.8|9.3|100
 0016000435094|Cheerios Original (General Mills)|359|12.8|74.4|6.4|100
 04139140|Soy Sauce (Kikkoman)|67|13.3|6.7|0|100
-0015000047306|Yogurt Melts Strawberry (Gerber)|429|14.3|71.4|0|100
 7771711000049|Cocoa Orgánica en Polvo (El Ceibo)|470|21.7|60.1|11|100
 7894000010014|Almidón de Maíz (Duryea)|350|0|85|0|100
 0044000068547|Oreo Chocolate Hazelnut (Nabisco)|483|3.5|72.4|20.7|100
@@ -4929,7 +4854,6 @@
 0040000015024|MiNiS (Snickers)|472|8.3|61.1|22.2|100
 8437009282106|Colágeno Natural Frutos del Bosque (Complex)|365|90|1|0|100
 8436545622537|Espaguetis de sorgo (Finestra Ciela)|357|6.4|81|1.8|100
-7804651620074|AluSweet Alulosa Gotas (Biofoods)|115|0.1|19|0.1|100
 0051000015419|Chicken & Starts (Campbell's)|58|2.5|8.3|1.3|100
 0016000813311|Supreme Chocolate Chunk Brownie Mix (Betty Crocker)|406|3.1|78.1|7.8|100
 0653121044387|A.1. Steak Sauce (Kraft)|88|0|17.6|0|100
@@ -4950,7 +4874,6 @@
 7772830180131|Refresco en Polvo sabor a Chicha Morada (Miki)|378|0.6|93.9|0|100
 7752230003155|Gelatina sabor a Fresa (Universal)|6|1.5|0|0|100
 7771711001237|Ceibolitos (El Ceibo)|561|7.6|58|34.7|100
-7802800576517|Livean sabor a Frutilla|285|5|42|0|100
 7702011110800|Bon Bon Bum Fresa/Strawberry|353|0|94.1|0|100
 7702011110794|Bon Bon Bum Surtido/Assorted|353|0|94.1|0|100
 7771609003077|del Valle Manzana|29|0|7.5|0|100
@@ -4990,7 +4913,6 @@
 7802575353047|Pomarola Italiana (Carozzi)|40|1.3|8.4|0.1|100
 0770190693138|Pulpa de Mocochinchi (CIN)|38|1.8|7.6|0.1|100
 7779604030081|Barra de Quinoa (Andes Trópico)|425|4.7|71.7|13.2|100
-8413700263286|Pescado y Marisco (Carmencita)|127|3.5|15.9|1|100
 8413700110269|Paella Sazonador (Carmencita)|230|11.1|31.2|3.5|100
 7622210719829|Bis! Oreo (Milka)|509|5.5|63.6|25.8|100
 7891079011515|Yakissoba (Nissin)|329|11.1|68.8|1|100
@@ -5046,8 +4968,6 @@
 0658342001102|Italian Salad Dressing (Promos)|267|0|3.3|26.7|100
 7771718070922|Choco-Like Light|400|1|85|4|100
 0029000073456|Honey Roasted Peanuts (Planters)|571|25|25|46.4|100
-03414406|Peanut Butter Chips (Reese's)|533|20|53.3|30|100
-01366103|Hot Dog Relish (Heinz)|667|0|178|0|100
 01313703|Sweet Relish (Heinz)|67|0|20|0|100
 01303007|Carolina Mustard Style Sweet Mustard BBQ Sauce (Heinz)|143|0|34.3|0|100
 01312403|Tomato Ketchup (Heinz)|118|0|29.4|0|100
@@ -5160,7 +5080,6 @@
 7773401006515|Wafer Limón (Mabel's)|500|4.4|73.9|20.9|100
 7501058637680|OPTIPRO 1|522|9.5|58.7|27.7|100
 7908240863863|Lingzhi Coffee 3 en 1 Lite (DXN)|476|4.8|76.2|14.3|100
-7772619002616|Snacks Saladitas (La Suprema)|467|11|76.4|15.3|100
 7802215501401|Agua (Costa)|140|2|28|3|100
 7772905007349|Picolé (Pil)|80|0|20|0|100
 7772905005543|Té helado (Pil)|67|0|17|0|100
@@ -5275,7 +5194,6 @@
 0038000207501|Frosted Mini Wheats Original (Kellogg's)|350|8.3|85|2.5|100
 5999076228782|Crush Protein Bar Cookies & Cream (BioTechUSA)|375|31|36|17|100
 7501017004416|Frijoles Bayos Enteros (La Costeña)|60|4|14|1|100
-0070200010635|Garlic & Butter Croutons (NewYork Bakery)|500|14.3|71.4|21.4|100
 7771609001264|del Valle Durazno|38|0|9.5|0|100
 7772993984799|Agua Tónica (Schweppes)|37|0|9|0|100
 0880911163656|Aloe Grape (Ace Farm)|35|0|9|0|100
@@ -5346,7 +5264,6 @@
 7771260010681|Santé Sport Zero sabor Mango|3|0|0|0|100
 0777193000086|Kefir (Pinehedge Farms)|100|4|9|5|100
 7702032253869|3 en 1 (Colcafé)|474|5.3|73.7|15.8|100
-7611174451180|Protein Low Carb Choco Brownie (Sponser)|333|35|4.6|12|100
 438615|Quaker Low Sugar Instant Oatmeal Variety|354|11.1|71.7|5.6|100
 7613032490669|5 Cereales y Leche (Cerelac)|418|15|67|10|100
 2000000151518|Api Morado (Nuevo Milenio)|379|4.8|86.9|1.3|100
@@ -5512,7 +5429,6 @@
 0041000022463|Pasta Sides Chicken Flavor (Knorr)|372|13.2|74.4|3.3|100
 0049000027280|Inca Kola Golden Kola|42|0|11|0|100
 0051000000071|Tomato Juice from Concentrate (Campbell's)|18|0.6|4.3|0|100
-0051500550113|Coconut Oil (Crisco)|929|0|0|100|100
 0793573933300|Chocolate Brownie (Quest)|300|33.3|38.3|10|100
 0818094000024|Rockstar|1|0|0.2|0|100
 0829515301552|Garden Veggie Straws Zesty Ranch (Sensible Portions)|464|3.6|53.6|25|100
@@ -5622,7 +5538,6 @@
 7771228000372|Sabor Original (Campo Verde)|560|3|65|32|100
 7840029401005|Granos de Choclo (Norte)|82|2.9|14.6|1.2|100
 0090388001546|Atún Lomitos en Agua (Real)|127|27.3|0|1.8|100
-0635000047313|Yogurt Melts Mixed Berries (Gerber)|429|14.3|71.4|0|100
 0051000027252|Raviolios (Campbell's)|103|4|14.3|3.2|100
 7702025144266|Festival Recreo (Noel)|473|5.5|77|16|100
 7702993031292|Gomitas Trululu Aros|333|8.3|83.3|0|100
@@ -5665,7 +5580,6 @@
 7891000351840|Nesfit Tradicional (Nestlé)|309|11|69|2|100
 7771259754350|Leche Semidescremada UHT (Bonlé)|54|3|4.5|2.7|100
 7841503001582|Crackers con Quinoa (Mazzei)|377|8.3|67|8.6|100
-7841503000172|Crackers Clásicas (Mazzei)|440|13.3|76.7|12.7|100
 8410010240150|Aceitunas Verdes Sin Hueso (Carbonell)|166|1|0|18|100
 2000000146855|Palitos de Tarhui (CERENAT)|448|0|59.2|19.7|100
 7804000002131|Muesli Multi Semilla (En Línea)|359|12|59|8|100
@@ -5758,7 +5672,6 @@
 0613008715267|Green Tea with Ginseng and Honey (Arizona)|25|0|6.5|0|100
 7771718300128|Chocolate Blanco sabor a Menta (Chocolates Ruah)|715|10.7|19|66.7|100
 7891167036871|Sardinhas com Óleo (Gomes da Costa)|191|22|0|11|100
-7771258040447|Llajua Churrasquera (b & r foods)|329|0|0|28.6|100
 8001860259869|Le Bio Croccanti Risette Riso e Mais (Riso Scotti)|375|7.5|82.5|1.3|100
 0096619067169|Milk Chocolate Raisins (Kirkland Signature)|475|5|67.5|22.5|100
 7893000394209|Qualy cremosa com sal|720|0|0|80|100
@@ -5950,7 +5863,6 @@
 0613008720711|Diet Green Tea with Ginseng (Arizona)|0|0|0.3|0|100
 0613008735807|Iced Tea with Raspberry Flavor (Arizona)|38|0|9.7|0|100
 7896041156010|Milho Verde (Oderich)|59|3|7.7|1.7|100
-7773400000002|Galletas de agua PANCREK (La Francesa)|425|12.1|78.2|12.1|100
 7773401003354|Wafer Chocolate (Mabel's)|130|1.6|19|5.5|100
 7896419701576|Granos de choclo Lar (Milho)|82|2.9|14.6|1.2|100
 7774112101636|La Despensa (Sofia)|74|0.3|18.2|0.1|100
@@ -6021,7 +5933,6 @@
 0777034013602|Gourmet Jelly Beans (Waterbridge)|375|0|92.5|0|100
 0041321006265|Italian (Wish-bone)|267|0|16.7|23.3|100
 0033844002503|Cúrcuma Molida Ecológica (Badia)|354|8|65|10|100
-7772830250988|Avena Instantánea con Colágeno sabor Chocolate (NutriFood)|718|14.4|125|13.4|100
 7891079013335|Nissin Ramen Sabor a Costilla|447|9.7|62.4|17.6|100
 7771214006302|Mayonesa Real|170|0|8|16|100
 7772905003242|Soy sabor Chocolate|86|3.2|11.5|2.9|100
@@ -6066,7 +5977,6 @@
 77714121|Cornatur Nuggets (Migros)|235|16|19|9.7|100
 7772830270078|Puri-Fruit's sabor Durazno/Piña/Naranja (Purita)|32|0.1|7.7|0|100
 7771621060065|Sabor de Oro|27|0|6.7|0|100
-7773401006003|Cremosidad (Mabel's)|467|7.9|75|0|100
 0777709485895|Grilled Chicken Salad (Wegmans)|257|15|2.7|20.4|100
 7772106008848|Pepsi Black|0|0|0|0|100
 77718998936|FarmStand Fresh Mild Salsa (Tabla Fresca)|33|0|6.7|0|100
@@ -6225,7 +6135,6 @@
 2000000045405|Chocapic Trocitos|380|7.5|70|7.4|100
 7801620003654|Té verde ice tea (Lipton)|1|0|0|0|100
 7802920221328|Manjar (Colun)|290|8.7|53.7|4.7|100
-2998819677675|Galletas con mantenquilla (Falabella)|511|5.4|23|26|100
 4000446017064|Grape & Nut Muesli (Viola)|348|10.9|57.5|5.7|100
 5601069111147|Cocoa Cookies (Danesita)|475|6.1|66|20|100
 7750885014700|Cereal Bar Nuts Almendras (Costa)|486|9.9|51.5|26.7|100
@@ -6307,7 +6216,6 @@
 8850987101175|Mama Instant Noodles - Yentafo Flavour - 1 X 60G|408|8.2|58|17|100
 8445291178977|Vainilla Latte (Nescafé)|77|1.5|12.9|2.1|100
 7807910026846|Poroto verde (Cuisine & Co)|21|1.5|6.5|0|100
-7802225427210|Rocklets|479|4.6|89|21|100
 7804612222064|Snack de maravilla salada (Sembrasol)|420|17.5|27.5|26.2|100
 7805633023425|Cranberry 7500mg (Spring life)|0|0|0.1|0|100
 7808709504187|Leche de chocolate surlat|47|3.1|5.4|1.4|100
@@ -6448,7 +6356,6 @@
 7802225690096|Cereal Kids (arcor)|81|1.4|16|0.5|100
 00013499|Poulet cuit fume (Lionor)|200|23|0.5|12|100
 7803468001564|Pan Integral|239|9.4|44|2.8|100
-7802930004942|queso vegano (quillayes)|280|1|0|20|100
 7800009910712|Leche bebes|100|3.2|10.7|4.9|100
 7804918401019|Endulzante dulsuc|25|0|5.7|0.3|100
 8850227022741|Coconut beverage cholotate flavor (Thai coco)|50|0.7|5|2.9|100
@@ -6792,7 +6699,6 @@
 7801965005603|Salchichas de Pollo (Montina)|254|0|3.4|21.2|100
 7802900056070|Leche de chocolate (soprole)|50|2.9|5.9|1.6|100
 7804646450198|Mizos barrita natural|366|7|62.1|13.7|100
-0892592000021|Qrunchies with Quinoa (Coronilla)|425|7.1|71.4|0|100
 7807910031789|Salsa de tomate (Cuisine & co)|43|1.2|9.2|1.2|100
 7802920002712|Yoghurt + granola berries colun light|75|4.7|12.5|0.7|100
 7803520001617|Biscuit Zanahoria (ecovida)|376|5.8|63.4|14|100
@@ -6844,7 +6750,6 @@
 7613030612247|Costilla con fideos (Maggi)|19|0.5|3.8|0.2|100
 7804619850116|Mani Japonés Aji Limón (Kazai)|543|13.3|43.3|36.7|100
 7802930002559|Queso untable fresco quillayes|102|6.3|2.8|7.2|100
-7802200266063|Jugo en Polvo Manzana (Vivo)|305|0.1|50|0.3|100
 7801220004440|Mix smoothie red antiox (Minuto verde)|34|1|8.7|0.7|100
 7801323004194|Dinos de merluza (El golfo)|149|7|11|9|100
 7802408061064|Lúcuma (Fruna)|99|1.4|15.5|3.5|100
@@ -7042,7 +6947,6 @@
 7804630010063|Sweet Potato Exitic Potatoes and Beets|130|2|15|7|100
 5601069111130|Cinnamon Cookies|476|5.9|69|19|100
 7808743600555|Aceite vegetal (Bonanza)|827|0|0|92|100
-7803500000265|Salvena|339|0|42|11|100
 7801620300203|PAP|36|0|9.1|0|100
 0070847009511|Monster Energy Regular|46|0|11|0|100
 7802337000561|Aji pebre|24|0|3.8|0.7|100
@@ -7104,7 +7008,6 @@
 7802930004164|Queso Mantecoso (Quillayes)|363|22.1|0.5|30|100
 7801323000318|Salmón En Porciones (El Golfo)|127|20.8|0|4.4|100
 7807910027188|Spaghetti|349|10.9|73|2.3|100
-7802575223456|Jugo sprim|18|0|0|0|100
 7804000001226|Mermelada|111|0.3|28|0.2|100
 7802000015557|Doritos (Evercrisp)|508|5.4|60|27|100
 7809558104870|Endulzante Daily con stevia|34|0|8.5|0|100
@@ -7135,7 +7038,6 @@
 7802800576449|Livean|279|0|30|12|100
 6923744360664|Mushroom flavor noodles|453|10.4|53.5|18.7|100
 7801875055019|Té con sabor a canela (Supremo)|1|0|0.2|0|100
-7822502050061|Aceite de coco|929|0|0|100|100
 7802410605027|Cacao amargo|285|19.6|20.9|13.7|100
 7801610220016|Coca-Cola|44|0|10.8|0|100
 7803111001903|Tallarines 77 (Lider)|363|12.4|75|0.4|100
@@ -7168,7 +7070,6 @@
 7801568993543|Mini panes blé oignons (Repere)|280|13|24|14|100
 7802410001423|Aliño Cesar Salad (Gourmet)|206|1.7|5.2|19.8|100
 7802095180123|Tortillas XL (Pancho Villa)|275|0|48|5.7|100
-7801907010306|Salchichas Tradicional (San Jorge)|168|0|0.6|13|100
 7802810006677|nectar de damasco (watts)|22|0.2|5|0.1|100
 7801505001720|Sucralosa|2|0|0.5|0|100
 7802810001627|Margarina vegetal|173|0|0.5|19|100
@@ -7262,10 +7163,8 @@
 7802900002176|Soprole Yoghurt Light|84|5.4|11.9|1.6|100
 7804068004474|Castaña de cajú tostada (Almifrut)|553|18.3|30.3|43.7|100
 7802000019012|gatolate (evercrisp)|496|5.2|68|22|100
-7802946000761|Yoghurt Skyr sabor Maracuya (San Benito)|140|7.5|4.1|5.8|100
 7802821000039|Ciruelas Deshidratadas (Sofruco)|240|2.2|57|0.4|100
 7891991001342|Guarana (Antarctica)|42|0|10|0|100
-7802215301742|Barra proteína|363|37.5|17.3|6.3|100
 7802900003463|Leche oreo|49|3.1|5.9|1.4|100
 7802215503429|Palmeritas - Costa|429|6|78.9|10|100
 7801614010231|Brioche Sesam Burgerbrød|304|9.2|46.4|8.3|100
@@ -7421,7 +7320,6 @@
 7802215502002|Vivo Soda (Costa)|404|7.8|70.3|9.6|100
 7802000014956|Avena (Quaker)|402|13.1|66.3|8.3|100
 0614143153730|Hexacore Hardcore Seires muscle whey 4.8lb|341|79|0|0|100
-7622300722197|Galletas Oreo 126 GR|170|1|14|7|100
 7802900001421|Leche protein (Soprole)|63|6|6|1.9|100
 7803480001269|Pan linaza chía (Fuchs)|247|13.1|40.3|3.8|100
 0606110333375|Ghee|900|0|0|100|100
@@ -7456,7 +7354,6 @@
 7803468004183|Berries y granola|91|4.2|13.8|2.1|100
 7800955252140|Barra Proteica - Choco Coco (Gibit)|308|35|12.4|11.5|100
 7802800588275|Barra de Proteína sabor Chocolate Maní (Livean)|326|36.2|15.3|8.7|100
-7801620009571|Agua con jugo de fruta natural (+mas)|10|0|0|0|100
 7801930001234|Vegetal Buger Porotos Negros con Zapallo italiano - La Crianza - La Cr|130|7.7|12.8|5.3|100
 7804658010304|Quinoa Roll (Sana Locura)|397|11.2|70.5|7.8|100
 7801235001274|Filetes de merluza (San José)|53|11|0|1|100
@@ -7510,7 +7407,6 @@
 7804676870027|Barra chocolate (Under Five)|365|22.5|51.3|8.8|100
 7803468004268|Centeno sesamo (Castaño)|253|10.9|40.9|4.8|100
 7804651860180|Levadura nutricional|392|46|40|4|100
-7802800576692|pera agua (livean)|325|4.4|58|0|100
 7803403003615|Pan molde integral|245|12|45|1.9|100
 7804673910955|Barra de proteína (Wild)|366|34|19.6|11.3|100
 7803468004008|Fruta castaño|93|1.1|21.3|0.4|100
@@ -7530,7 +7426,6 @@
 8004690751060|Cous cous (La Molisana)|355|12|70|1.9|100
 7809558101091|Edulcorant|0|0|0|0|100
 7801620001216|Pap (CCU)|72|0|18.1|0|100
-7803908001819|Pure de maracuya - Guayarauco|100|0.9|16|0.1|100
 7804644451135|Clara de gallina libre - Ecoterrq|382|81.2|7.8|0|100
 7802910005938|break cappuccino (lonco leche)|50|0|6.3|1.4|100
 7802800001347|Protein bar (Livean)|144|16|11.4|2.3|100
@@ -7616,10 +7511,8 @@
 7802200361096|Gelatina sabor a piña (ambrofoli)|381|11.3|82.5|0|100
 7807910034605|Pan de Molde Blanco (Cuisine&Co)|242|10|44.8|2.6|100
 7804609253262|Whey Protein (Chocolate) (NTG Sport)|400|73.5|10.6|7.1|100
-8445290305077|Leche buen día nido|484|18|48.2|10.6|100
 7802900003746|Yogurt koefir|101|4.7|14.6|2.3|100
 78000231403|Soda, Citrus, Diet - Sun Drop - Sun Drop - Sun Drop|4|0|0.2|0|100
-7802000019371|Papas lays|467|3.6|41.7|15.3|100
 0735745134306|Barra Cookies & Cream (Just Protein)|318|36|39|7.9|100
 7804672820279|Crackers (Tottus)|454|9.7|74|14|100
 7708513000014|Vinagre de manzana (Del Pedregal)|1|0|0.1|0|100
@@ -7779,7 +7672,6 @@
 7807910036296|Huevos|130|12.5|1.1|8|100
 7802920000435|Crema colum (Colun)|317|2|4.9|33|100
 7802095000384|Tortilla xl (Pancho villa)|273|8.4|46.1|6.1|100
-7804673910085|Wild Protein Chocolate - Maní (Wild Foods)|652|74.1|79|21.7|100
 7802960626541|Crema de ricotta (Santa ROSA)|87|6.7|0|6.7|100
 7802955010355|Yogurt (Danone)|54|4.5|6.5|1|100
 7802200107175|Masticable halloween (Ambrosoli)|400|0.5|90.5|3.8|100
@@ -7864,7 +7756,6 @@
 7591869001121|Casabito (CASABE GOURMET)|367|0|91.7|0|100
 7804630010308|Tika crackers artesanales|339|6.5|72.1|3.7|100
 7802640403103|Mayonesa|306|0.6|7.5|30.5|100
-7809558105266|Manjar Daily|270|6.8|29|7.9|100
 7804630010285|Galletas horneadas de maiz con curcuma y sesamo (Tika)|357|7|68.7|6|100
 7802910007123|Leche Protein Extra Proteina Sabor Chocolate (Lonco leche)|40|4.6|5|0.2|100
 0021000640140|Real Mayo (Kraft)|793|0.7|2.3|86.7|100
@@ -7891,7 +7782,6 @@
 7808760900461|aceite de oliva extra virgen (Huasco)|816|0.1|0.5|90.7|100
 7804659651070|Not Mayo (Notco)|489|0.6|6.5|51.1|100
 7804633010411|Extra virgin olive oil (Deleyda)|900|0|0|100|100
-7802810006752|Naranja (Watts)|13|0|0|0|100
 7801620001834|Nectar de fruta (Watts)|41|0|10|0|100
 7804608221644|Salsa de Tomate Italiana (Coliseo)|50|1.7|10.3|0.2|100
 7802930004867|Natural yogurt|35|3.8|4|0.4|100
@@ -8034,7 +7924,6 @@
 7893000047297|delixe (Sadia)|252|0|0|28|100
 7807910026242|Huevos de gallinas libres! (Cuisine & Co)|130|12.5|2.1|8|100
 7802910003897|Mantecoso (Lonco Leche)|360|26|1|28|100
-8410764014830|Chorizo Castellano (La Preferida)|389|0|0|33|100
 7802215301452|Barra De Cereal Chocolate (Costa)|385|5.2|71.5|9.3|100
 7802215505300|Vino (Costa)|458|4.8|78.5|13.9|100
 7804651860548|Barra de chocolate orgánico sin azúcar endulzado con eritritol 79% cac|525|8.8|17|47|100
@@ -8117,7 +8006,6 @@
 7804000003190|Súper Proteína (En Línea)|366|41|27|16|100
 7804665210025|Jugo manzana (Bless)|99|0.7|23|0.4|100
 7803111001293|Corbatas (Líder)|322|12|66.2|1.1|100
-7804637360918|Pure science|743|0|37|69|100
 0070847033219|Monster energy 0|0|0|1|0|100
 7804673912423|Low Carb (Wild + fit)|394|16.1|21|23.7|100
 7809611719461|Palnt based burger|180|13.1|0|12.6|100
@@ -8168,7 +8056,6 @@
 2000413761817|Café instantáneo Liofilizado|282|21.1|48.9|0.2|100
 7802832101121|Manzanaroja|56|0|13.9|0|100
 60532718|cappuccino french vanilla (great value)|444|0|74.1|14.8|100
-7802000003462|Ramitas|507|9.5|71.4|26.2|100
 7801610305560|Coca Cola sin azucar (Coca-Cola)|0|0|0|0|100
 7802000010873|Lay's Stax Pizza Flavored (Chile)|492|5.6|58|26|100
 7802820851021|Powerade (Coca-Cola)|21|0|4.9|0|100
@@ -8209,7 +8096,6 @@
 7804658851631|Barra cereal|345|4.5|78.2|5.4|100
 7801930005089|salchichas (Pf)|200|14.8|2.8|14.6|100
 7802215507250|Galletas Con Chips De Chocolate (Costa)|508|4.8|65.9|25|100
-4005009106889|Weizenkleie (Bio-Zentrale)|267|16|18|4.7|100
 7802920010892|Queso Ranco (Colun)|330|24|0|26|100
 7809611702845|Molida De Truto Pavo (Soproval)|130|17.5|0.6|6.4|100
 7801235002424|Lomos De Jurel Ahumado (San José)|225|21.2|0|15.6|100
@@ -8316,7 +8202,6 @@
 7702007080742|Chocolate & Nuts Bar (Jumbo)|588|11.2|48|39.2|100
 0770795700217|Very berry|325|2.5|80|0|100
 7700304811090|Tocineta ahumada|21|1.1|0.1|1.8|100
-7708736709596|Surtidito|543|30|56|35|100
 7700304839223|Brasset Alitas BBQ|129|12|0.7|8.7|100
 7707240271049|Pan de queso|303|11|56|5.2|100
 2000000119773|Alpinette sabor a cereza Pack x 3 und (140 gr c.u.) (Alpina)|121|2.9|21.4|2.9|100
@@ -8439,7 +8324,6 @@
 7700304944446|Nuthos Maíz Gigante del Cusco|460|5.6|76|17.2|100
 0770981094199|Brownie & Cake (Two-bite)|414|3.4|51.7|24.1|100
 0770981352039|Frosted sugar cookie (Kimberley’s)|160|1|25|6|100
-0770795710476|Super MAC nut mix (Dan D Pak)|660|16|22|40|100
 0770106796014|Ruby - Fruggies|321|5.3|58.2|1.8|100
 7702024258322|Fitness whole wheat cracker|423|11|63|13|100
 7702001072064|Crema de Leche (Alpina)|400|0|6.7|40|100
@@ -8468,13 +8352,11 @@
 7707369351530|Don Chicharrón Barbecue|571|57.1|0|37.1|100
 7702398025650|Salchicha Llanera (Rica)|90|4|0|7|100
 7702354944193|Vive 100% Açai (Quala)|8|0|2.1|0|100
-7702622628060|Leche de Soya 40 y Tantos Sabor Original (Toning)|636|45.5|84.8|15.2|100
 7702622624154|Leche de Soya Integral Sabor Vainilla (Toning)|424|39.4|36.4|15.2|100
 7702193623389|Avena en Hojuelas Original (Quaker)|409|13.6|72.7|9.1|100
 7702354934859|Insta crem|375|0|75|12.5|100
 7707226572023|Queso Mozarella|90|6|1|7|100
 7702025144235|Parsnip, Sweet Potato and Beetroot Chips|500|3.6|60.7|25|100
-7702007054972|Chocolate Corona Delicatto (Nutresa)|571|7.1|71.4|25|100
 7709857080397|Golden mix|10|0|3|0|100
 7702189045287|De Todito Mañanita Delicias Horneadas (Frito Lay)|425|15|65|15|100
 7702312280011|ARVEJA AL NATURAL (LA CORUÑA)|45|3|9|0|100
@@ -8528,9 +8410,7 @@
 7702007042276|Chocolatina (Jet)|130|2|12|8|100
 17020907|Uva Postobón|0|0|0|0|100
 06111076|Tosh Barra Chocolate (Nutresa)|391|8.7|65.2|15.2|100
-7707203350224|Papas fritas|129|0|22.4|0|100
 0770807001042|Canneberges et pommes|238|8.8|45.2|2.6|100
-7709890086707|Açaí|667|0|0|50|100
 7701101310021|Chorizó|238|14.3|0|19|100
 7708854058347|Ginger Ale con Extracto Natural de Jengibre (RTD)|0|0|0|0|100
 7709011372689|Te Deluxe Matcha Latte (Fit Me)|42|1|5|2|100
@@ -8609,13 +8489,11 @@
 6146176604124|Cereal Granola de Coco y Pasas (Fit-Graan)|367|6.7|76.7|3.3|100
 7709572245293|Yogurt sin dulce (Zörba)|47|3.3|3.3|2|100
 7704269114845|Hiel Granola Semillas Ancestrales (Heil)|400|6.7|83.3|5|100
-7701001654249|Granola (Éxito)|418|10.9|36.4|10.9|100
 7702025141920|Galleta de coco (Festival Noel)|220|2|36|8|100
 7701001642390|Galletas wafer vainilla (Taeq)|170|2|19|10|100
 7702025136735|Galleta (Festival)|220|2|36|8|100
 7702001133611|Quesito (Alpina)|167|10|6.7|11.7|100
 7702001041848|Yogurt Deslactosado Fresa (Alpina)|80|3|11.5|2|100
-7709990726329|Panela La Gloria|360|2|90|13|100
 7701008505636|Mayonesa|267|0|20|20|100
 3222471055113|Ratatouille à la provençale (Casino)|47|1.4|5.1|2|100
 7702001041961|Yox con Defensis Multifrutas (Alpina)|90|3|16|2|100
@@ -8653,7 +8531,6 @@
 7702193149315|Avena|55|3.6|9.9|0.2|100
 7705326081599|Artesano Pan Para Hamburguesa (Bimbo)|248|10|50|1.9|100
 0770985314286|Strawberry Delight Cupcake|340|2|46|16|100
-7702025186471|Galletas wafer noel|507|5.9|78|19|100
 7703963625190|Galletas avena (Greco)|125|2|17|5|100
 0770981360881|Two-bite pumpkin tarts|420|6|51|21|100
 7702001170647|Griego (Alpina)|190|18|12|7.9|100
@@ -8703,7 +8580,6 @@
 8410109113051|Valorcao a la taza|382|5.6|80|2.6|100
 7702001159949|Yogurt Griego Gotas de Cacao Edición Especial (Alpina)|107|6|8|5.3|100
 7702020112062|Ducales (Nutresa)|462|6.2|70.8|18.5|100
-7707220540004|Chelitas (Servipan)|490|10|94.6|7.9|100
 7701961015258|Tostadas Integrales (Rolly)|68|2.2|13.2|0.9|100
 7702417004024|Arepa de Yuca|333|6.3|41.4|15.7|100
 7702417002464|Arepa de yuca con queso (Don maíz)|340|6.9|47.1|14|100
@@ -8805,7 +8681,6 @@
 7702001049097|Regeneris Fresa (Alpina)|80|3.3|14|1.3|100
 7702001042425|Avena Original (Alpina)|80|2|13.5|2|100
 0614143474668|Waira Frutos Exóticos del Amazonas|0|0|0.4|0|100
-2000000109972|FRUITS & FIBRES (Casino)|467|10|100|5|100
 2000000109975|Musli Arándanos (Kellogg´s)|367|6.7|86.7|1.7|100
 2000000110321|Fitness Fruits (Nestlé)|400|6.7|80|3.3|100
 2000000110323|Kellogg's Corn Flakes (Kellogg´s)|367|6.7|86.7|0|100
@@ -8866,7 +8741,6 @@
 7709521810190|Cacao Hunters (Minis)|604|7.6|44|48|100
 2000000119763|Má Compota de Pera (San Jorge)|31|0|8.1|0|100
 7702024067863|Galletas Milo (Nestlé)|480|4|76|16|100
-7707334211401|Paleta Frutosita Coco (Tree Fruts)|17|0|0|0|100
 7709665301769|Nutella|520|8|56|32|100
 7709693916270|Sagú Burguer Bun (Mauka)|264|9.9|40|6.9|100
 7702011074294|Grissly Gomas Splash Acid (Colombina)|375|0|91.7|0|100
@@ -8901,7 +8775,6 @@
 5025066502997|Omega 3 capsules (B complete)|0|0|0|0|100
 7709559154532|Nutle kids|325|27.5|52.5|1|100
 7700304227396|Harina precocida de maíz blanco|352|6.9|81|1.7|100
-7709731662923|Gainz (Megaplex)|550|32.5|104|0.5|100
 7707203353805|Arvejas (McCain)|77|5.2|14.1|0.4|100
 0770802174765|Tomatencremesuppe mit mozzarella|49|1.5|7.1|1.6|100
 7700505197108|Pan De Quinoa (Dañar)|320|4.3|48.6|12.6|100
@@ -8996,7 +8869,6 @@
 7702007060553|Lyme fresa (Tosh)|304|8.7|78.3|2.2|100
 7707211976645|Tostaditas|119|4.1|20|2.9|100
 7702129020107|Queso pera (Colanta)|244|22.2|0|17.8|100
-7709824281581|Almond flour|467|20|20|50|100
 7709296944137|Pancake mix|400|16|60|12|100
 7707312650383|Rosquillas integrales de arroz (Naturela)|467|16.7|56.7|13.3|100
 7701023414050|Agua Mineral con Gas (Alkosto)|0|0|0|0|100
@@ -9012,7 +8884,6 @@
 7702398001449|Mortadela (Rica)|212|12.1|6.1|15.2|100
 7702007062991|Lyne fresa sin azúcar (Tosh)|304|8.7|78.3|2.2|100
 7702025103133|Festival|485|6.1|78.8|15.2|100
-7700886000448|Pechuga de pavo|111|13.9|0|2.8|100
 7702090036831|Colombiana Sin Calorías (Postobon)|0|0|0|0|100
 0614143421433|Tibitó Chocó|157|1|10|12|100
 7506105606077|Trident Freshmint|0|0|1|0|100
@@ -9058,8 +8929,6 @@
 7707272490074|Mogolla Integral Tres Cereales Sabor a Coco (Pan El Country)|325|10|57.5|6.3|100
 7702409011917|Manitoba Arándanos Deshidratados|333|0|86.7|0|100
 7702014502985|Gel'hada Frutos Rojos (Levapan)|375|25|75|0|100
-7708961838641|Free Zen Deditos con Proteína Recubiertos con Chocolate|433|16.7|46.7|30|100
-7702354032340|Frutiño Limonada|556|0|111|0|100
 7702152122700|Todo Rico Criollo (Super Ricas)|400|10|46|20|100
 1011009039013|Meli Mellow Sabor a Vainilla|321|3.6|78.6|0|100
 0064144101016|PAM Original|0|0|0|0|100
@@ -9072,7 +8941,6 @@
 7709899035201|Benditos pop (Del origen)|224|12.9|25|7.9|100
 7706772916275|Eggy Chocolate New (Santa Anita)|401|22|61|8|100
 7702024588726|Cocossette (Nestlé)|125|1|17.1|5.8|100
-7702354957339|Amper - Amper|15|0|0|0|100
 2228860003858|pilon (delhaize)|134|19|0.5|6.5|100
 7613035651258|Fitness Original (Nestlé)|367|10|80|3.3|100
 7861036400522|Mamma Quinoa Natural|433|13.3|73.3|8.3|100
@@ -9151,7 +9019,6 @@
 7704269111530|Paco Taco|406|9.4|78.1|7.8|100
 7702025136629|Festival Vainilla (Nutresa)|446|3|71.4|14.9|100
 7708801735901|Salsa Boloñesa (Sapore)|96|4|7.2|5.6|100
-7702025135486|Galleta integral con 9 grants (TOSH)|423|7.7|76.9|19.2|100
 7706642006532|Rosquillas con semillas de girasol y tomate (LaVictoria)|411|5|77.8|8.9|100
 7705326070593|Submarinos Fresa (Marinela)|369|4.9|57.1|14|100
 1014025030576|Kumis Clásico (Latti)|90|3|12.5|3|100
@@ -9251,7 +9118,6 @@
 7701101357187|Jamón serrano (Monticello)|235|29.4|0|11.8|100
 7709990095821|Chocolate oscuro|230|2|21|15|100
 7702090031973|Seven up|0|0|0|0|100
-7702402054386|Polet cookies and cream|329|3|25|13|100
 7702020178402|Canola Life|50|0|0|6|100
 7702535007914|Coca-Cola Sin Azúcar|0|0|0|0|100
 7702011276179|Cocaditas (Colombina)|130|1|20|5|100
@@ -9280,7 +9146,6 @@
 7702025147779|Tortilla de arroz oliva y romero|500|7.5|60.7|27.5|100
 7702007031560|Cocina superior|375|25|50|12.5|100
 7709935980038|Arándano Deleite (Nature's Heart)|333|0|83.3|0|100
-7702581100232|Chicharrón (Calima)|533|77|2|27|100
 7708914839114|Doraditos|150|4|16|8|100
 77013323|Chocolatina Jet más leche (Jer)|558|7.5|54.2|35|100
 7706302102468|Mogollas|641|5|9|65|100
@@ -9690,7 +9555,6 @@
 7702001170357|Gelatina Finesse Fresa Mora Y Jamaica (Alpina)|14|1.5|2.1|0|100
 7700002945189|Doce de leite (Verdemar)|335|6.5|60|7.5|100
 0770981093864|Two bites citrouille|370|2|42|21|100
-7704135201891|Lion's mane|283|20.1|23.9|2.8|100
 7704686020026|Salchichón De Vegetales (Alves)|150|18|3.5|7|100
 8436548165505|Jamon Serrano (1901)|260|28|0|16|100
 7709954901892|Tofu (Apetei)|173|11|9.5|11|100
@@ -9716,7 +9580,6 @@
 7702189059055|Maní Moto Flamin Hot (Frito Lay)|501|20|49|27|100
 0708914018882|Torta De Nueces Sabor Brownie (Elemental Zero)|340|25|38|12|100
 7702189045362|Chicharron americano|82|9.3|0.1|4.9|100
-0606110141673|Mass Evolution (Smart Nutrition)|569|41|99|1|100
 7703386000734|Arepas Con Yuca Y Queso (Sary)|274|9|35.7|11|100
 7700304357307|Gelatina|31|1.1|6.7|0|100
 7707317202228|Atún Lomitos En Agua (Isabel)|113|25|0|1.3|100
@@ -9881,7 +9744,6 @@
 7702025146451|Galletas|121|2|19|4|100
 7702090063462|Hatsu soda|10|0|3|0|100
 7702090464627|H2OH|0|0|0|0|100
-7702152125299|Papas Fosforitos|596|5.2|60|38|100
 7709019398148|Mezcla lista para pancakes y waffles|242|14|15|14|100
 7702617022415|nectar California|46|0.4|11.2|0|100
 7622300212230|Ritz|130|2|20|5|100
@@ -9901,7 +9763,6 @@
 2000000119774|HERSHEYS BLANCA/NEGRA 43GHERSHEYS BLANCA/NEGRA 43G|210|4|21|14|100
 7706642004835|Chicharrón Carnudo Americano Familiar (La Victoria)|500|70|0|25|100
 7705326016485|Tortillinas 100% Integrales (Bimbo)|290|9.7|41.9|8.1|100
-7702032113903|Gelatina Colageno (Diversa)|417|83.3|0|0|100
 55548311|Speed Max (Postobón)|25|0|5.8|0|100
 82246730|Tosh Mix Primaveral|514|14.3|51.4|28.6|100
 7896016604805|Ducoco Bebida de coco|33|0.4|1.3|2.9|100
@@ -9955,7 +9816,6 @@
 7701001095745|Morcilla (Porchi)|190|3.2|22.2|9.5|100
 7702011303455|Chocolate|444|3.7|81.5|11.1|100
 7705326016232|Tostados Bimbo|409|13.6|68.2|9.1|100
-7101307968581|Comarrico Macarrón Queso|560|20|122|0|100
 7707237417306|Fideos Pastas La Nieve|350|13.8|75|0|100
 7702993028957|Besitos|321|3.6|78.6|0|100
 1016002014630|Ponqués (Horneaditos)|367|8.3|50|15|100
@@ -10009,7 +9869,6 @@
 7702746063914|Ice Tea Light Limón (Hindú)|200|0|50|0|100
 7702090027839|Mr Tea limón|40|0|10|0|100
 7702133465390|Oreo (Nabisco)|508|6.7|64|25|100
-2000000119657|Supercoco Agua de Coco|24|0|0|0|100
 7702001158058|Queso parmesano|450|33|0.8|35|100
 7700304472123|Mini Chocohorneaditos|446|4.8|55|23|100
 7705326002280|Pan blanco (bimbo)|315|11.1|59.3|2.8|100
@@ -10062,7 +9921,6 @@
 7709761526844|Brownie Bites (Mercari)|463|6.7|65|18.3|100
 7702090066623|Hatsu water|0|0|0|0|100
 7702007071634|Mani de limon|441|13|45|23|100
-7709134890442|Queso tajado|269|23|4.6|11|100
 7707348300405|Queso Campesino (Queso Campesino La Calidad)|210|16|0.3|16|100
 7702511073889|Jasmine Rice (Castellano)|344|7.4|80|0.2|100
 0770981604404|Field Strawberry Cupcakes|290|1|41|13|100
@@ -10106,7 +9964,6 @@
 7702160002537|Salchichas viena de pollo (blony)|106|8.2|7.1|4.7|100
 7704269098145|Deditos de Chocolate (Mi Petit Choc)|542|12.5|58.3|25|100
 7702535014240|Fuze Tea Limón Sin Calorías (Coca-Cola)|0|0|0.3|0|100
-7702011271679|Piazza (Colombina)|513|8.6|76.9|17.1|100
 7709183593905|Yogurt Griego Fresa (Zörba)|111|5.2|13.3|3.7|100
 7702402055819|Drácula Refugios Tenebrosos (Nutresa)|317|3.3|30|20|100
 7702622229151|Multi Granola (Toning)|383|6.7|76.7|6.7|100
@@ -10187,7 +10044,6 @@
 7707366633868|Queso Mozarella (Seletti)|282|21|0|22|100
 0814465012115|Whey Elite (Vitanas)|400|83.3|3.3|3.3|100
 0770550078902|Sint choco bomb|529|6|58|30|100
-7702129005173|Leche en polvo colanta entera 200 g|252|12.8|20|6.8|100
 7707357440741|Linaza Molida (Karavansay)|451|20|36|33|100
 7702354955816|Vive100 ultra|20|0|5|0|100
 7703080733228|Granola Cacao Con Stevia (DisproNat)|418|25|42|17|100
@@ -10284,7 +10140,6 @@
 7700512521712|Kokoribites (Kokoriko)|173|17|10|7|100
 7707222299122|Arroz Zulia|360|6|80|0|100
 8590081875106|Club Social Original (Nabisco)|462|7.7|69.2|19.2|100
-7708118955061|Sancao 75% Cacao Chocolate Colombiano|587|10.7|40|26.7|100
 7702177020999|Deslactosada de Fácil Digestión (Alquería)|46|2.9|5|1.7|100
 7704269105874|Heil Granola Tradicional|400|10|62.5|11.2|100
 7702001106707|Yogo Yogo Cereal (Alpina)|100|2.3|19.2|1.2|100
@@ -10335,7 +10190,6 @@
 7701001688107|Taeq Gelatina Fresa (Éxito)|400|80|0|0|100
 7702090044577|H2OH! Limonata (Postobón)|0|0|0|0|100
 7701001844442|Palomitas taeq|400|4|84|8|100
-7702189055811|Doritos|150|2|19|3|100
 7701001768014|Trocitos de pollo (Frescampo)|90|1|3|5|100
 7702085021736|Spaghettini|350|13.8|73.8|0|100
 7702007045383|barra de granola yogurt griego (Nutresa)|407|18.5|44.4|16.7|100
@@ -10428,7 +10282,6 @@
 4607072778224|Мёд лесное разнотравье Берестов А.С. (ООО Частные пасеки Берестова)|321|0|80.3|0|100
 7702007063899|Mix Arandanos (La Especial)|220|6|19|13|100
 7702024056447|Nesquik Chocolate (Nestlé)|346|7.7|84.6|0|100
-7801875068019|Yerba Mate Argentina con Palo Supremo|167|3|25.6|1.4|100
 0070309041363|Beef summer sausage|357|16.1|1.8|32.1|100
 7709720753243|Dark chocholate bars|60|1|4|5|100
 7702993023235|Bianchi caramelo|70|0|14|1|100
@@ -10466,10 +10319,8 @@
 7708507552123|Agua sin gas (Cielo)|0|0|0|0|100
 7702025131662|Tosh Triangulitos de Arroz con Tomates Secos y Parmesano (Nutresa)|500|6.7|63.3|23.3|100
 7702097058645|Vinagrete Salad Dressing|50|0|13.3|0|100
-06874278|Creamy Mash Peanut Butter (Manitoba SAS)|700|26.7|30|53.3|100
 7861001236712|Chocolate blanco con leche y arroz crocante (Galak)|550|8.5|54.6|33|100
 7861004911036|Galletas Integrales con Linaza (Siluet)|130|2|21|4|100
-7861048690225|Achiote|929|0|0|100|100
 7861042589716|Yogurt griego sabor Mora - Aki|120|13|15|1|100
 7861021207990|Infusión de jengibre, cardamomo y esencia de rosas con stevia (Dulcet |0|0|0|0|100
 7861031540575|Kids (Miraflores)|90|3|14|2|100
@@ -10557,7 +10408,6 @@
 7861009944138|7861010169856 (Bimbo tortillas)|300|0|50|10|100
 2500000001512|Lomo De Atún En Agua (Marbelize)|91|23.6|0|0|100
 7862126491901|Yogurt vainilla (Kaaru)|150|20|13|1|100
-7861006752033|RYSKOS|250|3|32|6|100
 7861002824826|Empanadas De Verde (Mr Cook)|167|6.7|23.3|6.7|100
 0786560000000|Big 100 Salted Caramel Brownie Crunch (Met-Rx)|390|30|47|12|100
 7861138608901|Rey Rocker (Lactobacillus)|58|0|6.7|2.5|100
@@ -10647,7 +10497,6 @@
 0759494998422|Bebida energética|50|0|13|0|100
 0786162411341|Forever you (Vitamin Water)|1|0|0|0|100
 7861004911166|Galletas Integrales Siluet con avena sabor a miel (Superior)|130|2|21|4|100
-2500000003349|Leche frutilla|155|6|15|4|100
 7861042559405|Agua mineral natural|0|0|0|0|100
 7897393605089|Fruit Rings|117|1.2|27|0.5|100
 7861012513901|Yogurt (Toni)|104|3.3|15.8|2.9|100
@@ -10695,7 +10544,6 @@
 7861050600458|Tallarín chino|364|12.7|76.4|0.9|100
 7861003021545|Nueces|520|14|8|50|100
 7861004914174|Cookie 🍪|433|6.7|80|8.3|100
-0722008000089|Van camp’s|110|16|0|1.5|100
 7861024609388|Incakola|0|0|0|0|100
 7868000931617|Chifle|318|1.2|38.8|16.5|100
 7862106459815|Zambj|520|4|72|24|100
@@ -10779,7 +10627,6 @@
 7861009944091|Pan|140|4|27|2|100
 7863734785857|ISO zéro (Nutragene)|367|90|1.6|1|100
 7861009980334|Pan integral - Supan|267|11.7|46.7|3.3|100
-7868000974720|Miel de abeja - Hive|533|0|86.7|0|100
 7861002899107|Nuggets De Pechuga De Pavo (Mr Cook)|254|15.9|11.1|15.9|100
 7864841603157|Miel de fleurs (Coop)|320|0|80|0|100
 7862124830870|Chocolat au lait caramélisé (Republica del cacao)|600|9|46|42|100
@@ -10787,11 +10634,9 @@
 7862100603450|Lomitos en aceite de oliva|137|17.5|0|7.5|100
 7862109430712|7 Up|0|0|0|0|100
 7862109270202|Pepas de cacao (Pacari)|50|1|5|3|100
-7868001014104|Nachos proteicos con grillo (crick superfoods)|480|22|68|18|100
 7868001121918|Salve do|120|2|20|3|100
 7862109820711|Megatech|57|0|14|0|100
 7862117321958|Kriz|500|6.7|73.3|20|100
-7861002560854|Manteca vegetal comestible (Los 3 Chanchitos)|923|0|0|100|100
 0759494005021|Agua mineral natural sin gas|0|0|0|0|100
 7861021201639|Ketchup|0|0|0|0|100
 7862130230077|Gourmet Popcorn|150|0|21|6|100
@@ -10849,7 +10694,6 @@
 7863735084225|Idolate zero - Eden Nutrition - Eden Nutrition|383|86|4.9|2.3|100
 7861015160027|Palm hearts|25|2|5|0|100
 7862104180186|rosquitas de canela (kroipan)|450|12.5|70|12.5|100
-7861012514083|Toni|290|6|26|8|100
 7862115180243|Juguito Del Valle 40 ctvs (??)|32|0|7.2|0|100
 7861012514229|Yogurt griego|60|9.3|8.7|1|100
 7863601487525|Canistrella pate a tartiner|457|7.2|41.5|28.3|100
@@ -10882,7 +10726,6 @@
 7501058640505|Gerber Colado de manzana|50|0|13|0|100
 7862122741062|Bebida de Almendras (liv)|35|2|0|3|100
 0786119007566|Chicken Salami (Don Filo)|350|45|10|12.5|100
-7861042572596|Aceite comestible de soya|929|0|0|100|100
 0121410727988|Aceite de Oliva Vincenzo Salvó s.p.a. (Arbolito)|800|0|0|92|100
 7861015103796|Mayonesa sin colorantes (Gustadina)|643|0|0|71.4|100
 7861042568247|Aki Chocolate con Leche y Arroz Croquante|533|10|56.7|30|100
@@ -10904,7 +10747,6 @@
 7861153905443|Carne molida de res (La Italia)|91|20|0|1.8|100
 7862107787115|Quinoa con Spicy Thai (Nature's Heart)|200|8|34|3|100
 7861021704895|Maiz Dulce (La Europea)|69|2.3|14.6|0|100
-7861048690188|Mezcla de aceites vegetales comestibles|929|0|0|100|100
 7861007305030|Vinagreta Balsamica (Mccormick)|233|0|3.3|23.3|100
 7861124400946|Carlis|400|3.3|90|3.3|100
 7861042532873|Torta de naranj@ (Supermaxi)|350|5|85|2.5|100
@@ -10912,7 +10754,6 @@
 7862105453951|Más Proteína Leche Deslactosada (Tru)|58|4.6|5.4|2.1|100
 0786440451779|Yaourt (Bio)|72|3.9|3.8|4.2|100
 7862115880037|Bolones de verde rellenos de queso - D' Karlos|14|0.6|2.2|0.4|100
-7862120580410|Salsa inglesa - Chef Daniel - Chef Daniel - Chef Daniel - Chef Daniel|10|0|0|0|100
 7862124100263|Soya polvo (Abby’s)|56|5.2|4.8|2|100
 7861042567448|Yogurt|102|2.2|17.3|2.7|100
 7863764539970|100 % Whey protéine Brownie-Crunchy (Coretech-Nutrition)|369|72.7|15.7|4.7|100
@@ -10946,10 +10787,8 @@
 7861001237924|Ricacao (Nestle)|60|0|13|0|100
 8719200452879|Bonella|571|0|0|60|100
 7861018512557|Doritos (Frito Lay)|533|6.7|60|30|100
-2302595090007|Avena en Hojuelas|272|1|40|4|100
 0614143811043|Infusion de fruits déshydratés - MIX|348|5|75|3|100
 7861012510986|Toni Strawberry Milk (Nestlé)|110|4|14|4|100
-7861002502335|Vivi Canola (Danec)|929|0|0|100|100
 2500000001406|Margarina|643|0|0|71.4|100
 7862109430422|Pepsi|29|0|7.1|0|100
 7861009944336|Pan blanco (Bimbo)|279|9.3|53.5|3.5|100
@@ -10957,11 +10796,9 @@
 7861033610672|Leche Descremada (FLORALP)|33|3.3|4.6|0.2|100
 7861003023754|Queso Cheddar|350|25|0|30|100
 7861003024294|Arándanos|333|0|80|0|100
-7861004110927|Chocolat Salty Caramel (Kamm)|170|2|0|12|100
 7862106704458|VIVE100|80|0|19|0|100
 7861160801677|Palmipasta|50|1.8|6.4|0|100
 7861042521303|Mantequilla con sal|786|0|0|85.7|100
-7868000677812|Granola del Austro (GranOrt)|140|4|21|1|100
 7863734846428|Nutragene iso-zero|348|88.4|1.4|1.2|100
 7863734992767|ISO French protein triple chocolate (La french)|367|86.7|2.7|2.4|100
 7861009944367|Integrales|400|16|68|8|100
@@ -10974,7 +10811,6 @@
 7861030590526|Toronja Imperial|24|0|6|0|100
 7861042556671|Chifles (Supermaxi)|378|2.2|37.8|24.4|100
 7862107786958|Avena Instantánea Manzana y Canela (Nature's Heart)|100|2.5|20|2.5|100
-7861008522450|Chicle|455|0|90.9|0|100
 0722008000102|Atun|70|15|0|0.5|100
 7861001244236|Crema de Tomate (Maggi)|400|6.7|66.7|10|100
 7862104122681|Cereal|333|3.3|86.7|0|100
@@ -11000,14 +10836,12 @@
 7862106704472|Vive 100 CERo|0|0|0|0|100
 7862115360782|Queso fresco vegano|45|1|4|5|100
 7861049300260|Azúcar morena de la pura miel de caña|20|0|5|0|100
-7861124402582|Panchitos|500|6.7|70|10|100
 7868000594041|Yogurt|130|9|20|1|100
 7861001241556|Nectar de Manzana (Nestlé)|70|1|18|0|100
 7862126490461|Kaaru|250|17|25|7|100
 7868000005233|Galletas de maiz (De muller)|417|16.7|83.3|0|100
 7861007306945|Jarabe sabor a maple (Mccormick)|160|0|40|0|100
 78600508|Inake (Inacake)|140|2|23|5|100
-7861092155237|Bon yurt black|150|4|19|3|100
 7861024631525|Dasani de manzana|0|0|0|0|100
 7861012510535|Leche Semidescremada (TONI)|48|3.2|4.8|1.6|100
 7861029407248|Vita avena y leche|58|2.1|7.9|2.1|100
@@ -11031,7 +10865,6 @@
 7862113116039|100% jugo de naranja zanahoria|120|2|28|0|100
 7750126001292|King kong (San roque)|347|8|66.7|4.7|100
 7752056001984|Pan molde blanco unión - Unión|278|10.7|47.8|5|100
-7750126001964|Merenfresa (San roque)|500|8.3|75|20.8|100
 7750885020473|Avena (3 Ositos)|352|11.7|55.8|8|100
 7750151221993|Queso tradicional sabor Cheddar (Laive)|274|15.8|10.5|21.1|100
 7758149000117|Chocolate Intenso 91% Orgánico (Quma)|640|10|31.8|52.5|100
@@ -11186,10 +11019,8 @@
 7756378000274|Sal de Maras con Hierbas Mediterraneas (Onza)|0|0|0|0|100
 7750885011792|Vizzio (Costa)|548|11|54.2|31.9|100
 7613036552011|Reina del Campo|100|3.7|10|5|100
-7754295000865|Barra de cereal|410|8|90|7|100
 8719200193659|Margarina|540|0|0|60|100
 7750151000826|Bio defensa|24|0|4|1|100
-7756523000180|Whey Power Protein (Pro Nutrition)|361|64.3|0|2|100
 7750243025805|mezcla en polvo para preparar bebida sabor Chicha Morada (Negrita)|0|0|0|0|100
 7751188001220|Cacao Nibs (EcoAndino)|560|0|40|40|100
 7751271020756|Crema de leche (Gloria)|347|2|3.3|36|100
@@ -11216,7 +11047,6 @@
 0775864181850|Pre cooked noodles|190|6|34|4|100
 7758574004728|Cuates picantes|550|7|51|35|100
 7758574005336|Cheetos|433|6.7|63.3|20|100
-7757218000409|Aceituna verde deshuesada (Oli 21)|23|0|0|0|100
 77519559|Mini cookies spiruline & cranberries|278|4|38|10|100
 7750844000072|Bitter Chocolate Artesanal Kiwicha (La Ñusta)|556|6.8|38.8|30|100
 7751271001205|Parmesano (Bonle)|380|34|4|26|100
@@ -11224,12 +11054,10 @@
 7750060003345|Milky Frambuesa (La Iberica)|480|6|44|30|100
 7502268547004|Electrolife Bebida Con Electrolitos Sabor Uva|16|0|4|0|100
 7750243166201|Chocó bum (Victoria)|515|6.1|69.7|24.2|100
-7752992001758|Frutos secos mix (Villa natural)|791|24|42|54|100
 0775462980220|Jus de mangue et orange|48|0.4|11.6|0.1|100
 7759471000110|Lucuma Powder (The SuperFood Company)|321|7.1|78.6|0|100
 7756849000659|Queso Andino (Lácteos Hogar)|504|23|0|45.7|100
 7752460001624|Hamburguesa de Pollo (OREGON FOODS)|188|19.2|5.3|10|100
-00002644|Nutrek (GoLife)|511|86.8|40.9|0|100
 7750885016421|Cereal Bar (Costa)|383|6|78.2|5.1|100
 7750106002646|Rellenitas|500|5.6|72.2|19.4|100
 7750151008990|Salchicha Rendidora Embutido Cocido A Base De Pollo Y Cerdo (Salchiche|197|12.1|9.1|12.1|100
@@ -11275,7 +11103,6 @@
 7758963000010|Barra de quinoa|448|6.9|69.9|15.6|100
 0775665416069|Réglisse (Mondoux)|333|2.4|81|0|100
 0736684997526|Tahini|89|3|3|8.1|100
-7759471000035|Maca powder (The superfood company)|357|0|64.3|0|100
 7750151852074|Yogurt Sbelt (Vainilla) (Laive)|37|3|5.5|0|100
 7750151852050|Yogurt Sbelt (Vainilla) (Laive)|37|3|5.5|0|100
 7759826001335|Tito Almohada (Angel)|444|11.1|72.2|11.1|100
@@ -11300,7 +11127,6 @@
 7750885021241|Frac Sabor Chocolate (Costa)|473|6.3|68.3|19.3|100
 7753534001762|Chocotejas de Pecanas (Helena)|500|7.7|65.3|24|100
 7750885018845|Cereal bar|418|5.2|70|10|100
-7750243037617|Penne (Don vittorio)|438|15|93.8|0|100
 0775768542658|Chocolate chunk cookie bites|407|6|52.7|21.3|100
 7756305001343|Yogurt De Guanabana (Vakimu)|59|4|5.9|2.1|100
 7750310000056|Cacao butter|130|8|5|8|100
@@ -11317,7 +11143,6 @@
 7752339002943|Bravi|600|5|40|45|100
 7756305001022|yogur de arandano|61|3.6|4.9|3.1|100
 7750408003242|Atún agua (Campomar)|120|20.9|0.1|4|100
-7750243044202|Aceite Primor Corazón|929|0|0|100|100
 7613287296535|Mini jet|246|2.1|23.7|15.9|100
 7750151295468|Yogurt Probioticos (Laive)|66|2.7|10|2|100
 0775462176067|Pomme et Poire (Traditions)|40|0.2|10|0|100
@@ -11410,6 +11235,5 @@
 7751158011112|Trocitos De Atún (Florida)|129|18.6|0|5.7|100
 7750310000803|Cacao butter|130|7|8|8|100
 7750151008600|Yogurt griego frutos rojos|86|6|9|0.1|100
-7752748008062|Chinchín a|500|12.5|87.5|18.8|100
 0775462176159|Clementine lemonade (Tradition)|40|0.1|10|0|100
 7750148000990|Chocolate Bitter - Con Café (Candela Organic)|604|8.6|47.1|42.9|100

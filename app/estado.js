@@ -4,6 +4,8 @@ let bd; const abre = () => bd ||= new Promise((ok, mal) => { const r = indexedDB
 const op = async (caja, modo, f) => { const t = (await abre()).transaction(caja, modo), r = f(t.objectStore(caja)); return new Promise((ok, mal) => { t.oncomplete = () => ok(r?.result); t.onerror = t.onabort = () => mal(t.error); }); };
 export const audio = { pon: (id, b) => op('audios', 'readwrite', s => s.put(b, id)), dame: id => op('audios', 'readonly', s => s.get(id)), quita: id => op('audios', 'readwrite', s => s.delete(id)), todos: () => op('audios', 'readonly', s => s.getAllKeys()) };
 export const S = {}; const oyen = new Set(), sucias = new Set(); let reloj;
+/** El apodo que le puse a esa persona, o su nombre. Se guarda en mi cuenta y nunca se le envía a nadie. */
+export const claveA = a => a.uid || a.alias || ''; export const apodo = a => claveA(a) && S.ajustes.apodos?.[claveA(a)] || a.nombre;
 export const alCambiar = f => oyen.add(f);
 export async function cargar() { for (const k of Object.keys(VACIO)) S[k] = completa(k, await op('datos', 'readonly', s => s.get(k))); }
 /** Cambia una caja y la guarda sola. [callado]: sin volver a pintar. */

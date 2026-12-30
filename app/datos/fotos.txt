@@ -1,0 +1,175 @@
+alitas|\balitas\b
+arepa|^arepas?\b
+apio|^apio\b
+kion|^(kion|jengibre)\b
+croissant|^(mini )?(croissants?|cruasan)\b
+jalea|jalea mixta
+carapulcra|carapulcra
+pachamanca|pachamanca
+ceviche|ceviche|cebiche|tiradito|leche de tigre
+chaufa|chaufa
+lomo_saltado|lomo saltado|saltado de
+aji_gallina|aji de gallina
+huancaina|huancaina|ocopa
+causa|^causa|causa (limena|de)|causa rellena
+tallarin_verde|tallarines verdes|pesto
+tallarin_saltado|tallarin saltado|fideos salteados|chow mein
+anticucho|anticucho|corazon de res
+pollo_brasa|brasa|pollo al horno|pollo asado|rotisserie
+salchipapa|salchipapa
+chicharron|chicharron
+tamal|tamal|humita|juane
+empanada|empanad
+sopa|^sopa|^caldo|sopa de|caldo de|aguadito|chupe|menestron|sancochado de
+frejol|frejol|frijol|pallar|menestra|poroto|judia|alubia|tacu
+lenteja|lentej
+garbanzo|garbanz|hummus
+risotto|risotto|atamalad|trigo guisad|quinotto
+paella|paella|arroz con mariscos
+sushi|sushi|maki|nigiri
+ramen|ramen|fideos instant|noodle|ajinomen
+curry|curry|tikka|masala
+dumpling|wantan|dumpling|gyoza|siu mai
+lasana|lasan|lasagn
+mac_queso|macarrones con queso|mac and cheese|mac & cheese
+espagueti|tallarin|espagueti|spaghetti|^pasta|fideo|macarr|ravioli|fettuc|penne|noqui
+pizza|pizza
+hamburguesa|hamburguesa|burger
+hot_dog|hot ?dog|perro caliente
+burrito|burrito|wrap|shawarma|kebab|durum
+taco|^tacos?\b|taco de|fajita
+quesadilla|quesadilla
+nachos|nacho|tortilla chips|doritos
+sandwich|sandwich|sanguche|sanwich|butifarra|club sand
+pan_palta|pan con palta|tostada con palta
+croqueta|croqueta|nugget
+milanesa|milanesa|broaster|pollo frito|apanad|empaniz
+albondiga|albondiga
+salchicha|salchich|chorizo|embutid|morcilla|longaniza|frankfurt|wurst
+jamon|jamon|jamonada|mortadela|prosciutto|ham\b
+tocino|tocino|bacon|panceta
+pollo|pollo|gallina|chicken|poulet
+cerdo|cerdo|chancho|chuleta|pork
+bistec|bistec|res\b|carne|lomo|bife|asado|steak|beef|churrasco|alpaca|cordero|cabrito|venado
+salmon|salmon|trucha|saumon
+sardina|sardina|caballa|anchov|jurel
+camaron|camaron|langostino|marisco|gamba|concha|pulpo|calamar|cangrejo|choro
+pescado|pescado|tilapia|corvina|bonito|merluza|lenguado|perico|cojinova|fish|bacalao
+huevo_frito|huevo frito|huevos fritos
+tortilla|omelet|tortilla de (huevo|clara|verdura|papa|espinaca)|revuelto|revueltos
+huevo|huevo|clara de|yema|\begg
+aceite|aceite|^oil|huile
+mayonesa|mayones|alioli
+ketchup|ketchup|catsup
+sillao|sillao|salsa de soya|soja sauce|soy sauce
+aji|^aji|crema de aji|rocoto|salsa picante|chile|hot sauce
+helado|helado|ice cream|paleta|sorbete|raspadilla
+brownie|brownie
+dona|dona|donut|berlines
+churro|churro
+torta|torta|keke|queque|pastel de|bizcocho|cake|muffin|cupcake|magdalena
+panqueque|panqueque|pancake|crepe|hotcake
+waffle|waffle|gofre
+flan|flan|creme caramel|crema volteada|leche asada
+arroz_leche|arroz con leche
+mazamorra|mazamorra|gelatina
+picaron|picaron|bunuelo
+alfajor|alfajor
+paneton|paneton|panettone|chocoton
+galleta|galleta|cookie|oblea|biscuit|wafer
+barra|barra|barrita|protein bar
+chocolate|chocolat|cacao|cocoa|sublime|bombon
+papas_bolsa|papitas|chips|piqueo|chifle|snack|canchita
+popcorn|popcorn|pop corn|palomita|cancha
+papas_fritas|papas fritas|papa frita|patatas fritas|french fries
+pure|pure de papa|papa rellena|pastel de papa
+camote|camote|batata|sweet potato
+papa|papa\b|papas\b|patata|olluco|oca\b|mashua|chuno|potato
+yuca|yuca|casabe|tapioca
+choclo|choclo|maiz|mote|elote|corn
+quinua|quin(u|o)a|kiwicha|amaranto|canihua|quinoa|trigo mote
+arroz_integral|arroz integral|brown rice
+arroz|arroz|rice|riz\b
+granola|granola|muesli
+cereal|cereal|corn flakes|hojuelas de maiz|angel
+avena|avena|quaker|oat|porridge
+pan_molde|pan de molde|pan blanco|pan bimbo|tostada|toast
+pan_integral|pan integral|pan de centeno|whole wheat
+pan|^pan\b|^pan |baguette|ciabatta|\bbread|pain\b|chapata|bollo
+harina|harina|flour|farine|trigo|cebada|maicena|almidon
+queso|queso|cheese|fromage|mozzarella|ricotta|parmesano
+mantequilla|mantequilla$|mantequilla (con|sin)|margarina|butter$
+mant_mani|mantequilla de mani|crema de mani|peanut butter
+yogur|yogur|yoghurt|yaourt|kefir|skyr
+batido|batido|smoothie|milkshake|merengada|licuado|whey|proteina en polvo
+leche|leche|\bmilk|lait\b
+cafe_leche|cafe con leche|capuchino|cappuccino|latte
+cafe|cafe\b|coffee|espresso|nescafe
+te|^te\b|infusion|mate de|manzanilla|^tea|\btea\b|emoliente
+vino|vino|wine|\bvin\b|champ
+cerveza|cerveza|\bbeer|cusquena|pilsen
+pisco_sour|pisco|coctel|chilcano|ron\b|whisk|vodka|licor
+chicha_morada|chicha
+limonada|limonada|lemonade
+gaseosa|gaseosa|coca.?cola|inca kola|inka cola|pepsi|sprite|fanta|refresco|soda\b|cola\b|energizante|sporade|gatorade
+jugo_naranja|jugo|zumo|juice|jus\b|nectar|frugos
+agua|^agua|water\b|^eau
+ens_frutas|ensalada de frutas|macedonia|fruta picada
+ens_papa|ensalada de papa|ensalada rusa
+ensalada|ensalada|salad
+palta|palta|aguacate|guacamole|avocado
+mani|\bmani\b|manies|cacahuate|peanut
+frutos_secos|frutos secos|almendra|nuez|nueces|castana|pecana|pistacho|avellana|sacha inchi|semilla|marañon|nuts
+chia|\bchia\b|linaza|ajonjoli
+miel|\bmiel\b|honey|algarrobina
+mermelada|mermelada|\bjam\b|confitura
+azucar|azucar|chancaca|panela|stevia|endulzante
+platano|platano|banana|guineo
+manzana|manzana(?! *illa)|\bapple
+naranja|naranja|toronja|pomelo
+mandarina|mandarina|tangelo
+limon|limon|lima\b
+fresa|fresa|frutilla|strawberr
+pina|\bpina\b|pineapple
+papaya|papaya
+mango|mango
+uva|\buvas?\b|grape|pasas
+granada|granada\b
+sandia|sandia|watermelon
+melon|melon\b
+pera|\bpera\b|membrillo
+durazno|durazno|melocoton|damasco|nectarina
+kiwi|kiwi
+maracuya|maracuya|granadilla|tumbo
+aguaymanto|aguaymanto|capuli
+lucuma|lucuma
+tuna|tuna\b|higo chumbo
+coco|\bcoco\b|coconut
+cereza|cereza|guinda|camu camu
+arandano|arandano|mora\b|moras|blueberr
+frambuesa|frambuesa
+ciruela|ciruela
+datil|datil
+higo|\bhigos?\b
+brocoli|brocoli
+coliflor|coliflor
+zapallito|zapallito|calabacin|zucchini
+zapallo|zapallo|calabaza|loche
+pepino|pepin
+pimiento|pimiento|pimenton
+champinon|champin|hongo|seta|mushroom
+tomate|tomate
+zanahoria|zanahoria
+cebolla|cebolla|poro\b|puerro
+lechuga|lechuga|berro|rucula
+espinaca|espinaca|acelga
+arveja|arveja|guisante|haba|vainita
+ajo|\bajos?\b
+beterraga|beterraga|remolacha|rabano|nabo
+col|\bcol\b|repollo|kale
+esparrago|esparrago
+berenjena|berenjena
+aceituna|aceituna|olive
+tofu|tofu|soya|soja|tempeh
+culantro|culantro|cilantro|perejil|albahaca|hierba|huacatay|oregano
+chirimoya|chirimoya|guanabana

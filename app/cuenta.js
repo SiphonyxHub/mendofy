@@ -68,10 +68,10 @@ async function guarda(r, t) { const x = await busca(); if (x?.md5Checksum !== r?
 export const ahora = () => vale() ? sincroniza() : (entrar(!!mem.correo), false);
 /** Deja de sincronizar en este equipo. Los datos se quedan aquí y en la cuenta. */
 export async function salir() { if (vale()) await sincroniza(); for (const k in mem) delete mem[k]; localStorage.removeItem(CAJA); Red.cierra(); C.mal = ''; avisa(); }
-/** [f]: volver a pintar. Se sincroniza al abrir, al volver, tras cada cambio y cada minuto con la ventana a la vista. */
+/** [f]: volver a pintar. Se sincroniza al abrir, al volver, tras cada cambio y cada tres minutos con la ventana a la vista. */
 export function arranca(f) {
     avisa = f; if (!C.lista) return () => { }; let t; const luego = ms => { clearTimeout(t); t = setTimeout(() => (mem.correo || vale()) && sincroniza(), ms); };
-    addEventListener('visibilitychange', () => luego(document.hidden ? 0 : 300)); addEventListener('online', () => luego(500)); setInterval(() => !document.hidden && vale() && mem.correo && sincroniza(), 60000);
+    addEventListener('visibilitychange', () => luego(document.hidden ? 0 : 300)); addEventListener('online', () => luego(500)); setInterval(() => !document.hidden && vale() && mem.correo && sincroniza(), 180000);
     if (vale()) luego(0); else if (mem.correo && navigator.onLine && !sessionStorage.renovo && !C.mal) { sessionStorage.renovo = 1; entrar(true); }
     return () => mem.correo && vale() && luego(6000);
 }

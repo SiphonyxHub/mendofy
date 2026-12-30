@@ -7,7 +7,14 @@ const anota = x => { Object.assign(mem, x); localStorage[CAJA] = JSON.stringify(
 export const R = { get dentro() { return !!mem.refresco; }, get uid() { return mem.uid || ''; }, get alias() { return mem.alias || ''; }, get dueno() { return !!mem.refresco && mem.alias === DUENO; }, /** Regalado y retirado por quien hizo la app; lo dice el servidor. */ get cosas() { return mem.cosas || []; }, get fuera() { return mem.fuera || []; }, /** Plan que regaló el dueño, de 0 a 3. */ get regalado() { return mem.regalado ?? (mem.completa ? 3 : 0); }, get ins() { return mem.ins || {}; } };
 export const cierra = () => { mem = {}; pase = ''; localStorage.removeItem(CAJA); };
 class Falla extends Error { constructor(c) { super('Red ' + c); this.c = c; } }
-async function llama(u, cuerpo, llave) { const r = await fetch(u, { method: cuerpo ? 'POST' : 'GET', ...(cuerpo && { body: JSON.stringify(cuerpo) }), headers: { ...(cuerpo && { 'Content-Type': 'application/json' }), ...(llave && { Authorization: 'Bearer ' + llave }) } }); if (!r.ok) throw new Falla(r.status); return r.json(); }
+/** Si la base se queda sin cupo (429), se deja de insistir un rato, cada vez más largo y con azar: la app sigue con lo guardado aquí. */
+let fallos = 0, pausa = 0;
+export const esperaDe = (n, azar = Math.random()) => Math.min(3600, 30 * 2 ** Math.min(7, Math.max(0, n - 1))) * (.5 + azar / 2);
+async function llama(u, cuerpo, llave) {
+    if (!u.startsWith(BASE)) return pideA(u, cuerpo, llave); if (Date.now() < pausa) throw new Falla(429);
+    try { const j = await pideA(u, cuerpo, llave); fallos = 0; return j; } catch (e) { if ((e.c === 429 || e.c === 503) && Date.now() >= pausa) pausa = Date.now() + esperaDe(++fallos) * 1000; throw e; }
+}
+async function pideA(u, cuerpo, llave) { const r = await fetch(u, { method: cuerpo ? 'POST' : 'GET', ...(cuerpo && { body: JSON.stringify(cuerpo) }), headers: { ...(cuerpo && { 'Content-Type': 'application/json' }), ...(llave && { Authorization: 'Bearer ' + llave }) } }); if (!r.ok) throw new Falla(r.status); return r.json(); }
 /** Con el permiso que acaba de dar Google. */
 export async function entra(acceso) { const j = await llama('https://identitytoolkit.googleapis.com/v1/accounts:signInWithIdp?key=' + CLAVE, { postBody: new URLSearchParams({ access_token: acceso, providerId: 'google.com' }).toString(), requestUri: 'https://mendofy.firebaseapp.com', returnSecureToken: true }); await abre(j); }
 export async function abre(j) { pase = j.idToken; vence = Date.now() + 3300000; anota({ refresco: j.refreshToken, uid: j.localId }); await miAlias(); }
@@ -19,7 +26,7 @@ const v = x => typeof x === 'boolean' ? { booleanValue: x } : typeof x === 'stri
 const campo = (o, k) => Object.values(o?.fields?.[k] || {})[0], idDe = o => o.name.split('/').pop();
 const pon = (r, c, nuevo) => ({ update: { name: `${NOMBRE}/${r}`, fields: Object.fromEntries(Object.entries(c).map(([k, x]) => [k, v(x)])) }, ...(nuevo && { currentDocument: { exists: false } }) }), borra = r => ({ delete: `${NOMBRE}/${r}` });
 const escribe = async (...w) => llama(BASE + ':commit', { writes: w }, await llave()), lee = async r => { try { return await llama(`${BASE}/${r}`, null, await llave()); } catch (e) { if (e.c === 404) return null; throw e; } };
-const aFicha = o => ({ uid: idDe(o), alias: String(campo(o, 'alias') || '').slice(0, 20), nombre: String(campo(o, 'nombre') || '').slice(0, 24), rango: Math.min(3, Math.max(0, +campo(o, 'rango') || 0)) });
+const aFicha = o => ({ uid: idDe(o), alias: String(campo(o, 'alias') || '').slice(0, 20), nombre: String(campo(o, 'nombre') || '').slice(0, 24), rango: Math.min(3, Math.max(0, +campo(o, 'rango') || 0)), desde: Date.parse(o.createTime) || 0 });
 export async function miAlias() { anota({ alias: campo(await lee('usuarios/' + mem.uid), 'alias') || '' }); }
 
 export const malAlias = t => t.length < 3 ? 'Mínimo 3 letras' : t.length > 20 ? 'Máximo 20 letras' : /^[a-z0-9_]+$/.test(t) ? '' : 'Solo letras sin tilde, números y guion bajo';
@@ -39,7 +46,7 @@ export async function busca(t) {
 export async function persona(uid, amigo) {
     if (!/^\w{1,128}$/.test(uid)) return null; const o = await lee('usuarios/' + uid); if (!o) return null; const f = aFicha(o); let d = null;
     for (const r of [...(amigo ? ['detalle/'] : []), 'publico/']) { try { d = await lee(r + uid); } catch (e) { if (e.c !== 403) throw e; } if (d) break; }
-    if (d) try { f.perfil = JSON.parse(campo(d, 'perfil')); const x = campo(d, 'foto') || ''; if (/^[A-Za-z0-9+/=]+$/.test(x)) f.foto = 'data:image/jpeg;base64,' + x; f.vivo = Date.now() - (+campo(d, 'visto') || 0) < 360000; } catch { }
+    if (d) try { f.perfil = JSON.parse(campo(d, 'perfil')); const x = campo(d, 'foto') || ''; if (/^[A-Za-z0-9+/=]+$/.test(x)) f.foto = 'data:image/jpeg;base64,' + x; f.vivo = Date.now() - (+campo(d, 'visto') || 0) < 660000; } catch { }
     return f;
 }
 /** Canal donde su celular escucha «revisa tu buzón». */
@@ -61,8 +68,10 @@ export async function fotos(uid, amigo) {
 const textos = (o, k) => (o?.fields?.[k]?.arrayValue?.values || []).map(x => x.stringValue).filter(Boolean), docs = async r => (await lee(r))?.documents || [], ts = () => Date.now(), lee1 = (t, d) => { try { return JSON.parse(t); } catch { return d; } };
 /** Lo que me dieron o quitaron y lo que espera en mi buzón. Los de un amigo traen quién es según el servidor. */
 export async function regalos() {
-    if (!R.alias) return []; const u = mem.uid, [g, d, c, l] = await Promise.all([lee('global/app'), lee('regalos/' + u), lee('completa/' + u), docs(`regalos/${u}/cosas?pageSize=30`)]);
-    anota({ ins: lee1(campo(g, 'insignias') || '{}', {}), cosas: textos(d, 'cosas'), fuera: textos(d, 'fuera'), regalado: planR(c) });
+    if (!R.alias) return []; const u = mem.uid, [d, l] = await Promise.all([lee('regalos/' + u), docs(`regalos/${u}/cosas?pageSize=30`)]), marca = String(campo(d, 'ts') || ''), toca = marca !== mem.marca || !(ts() - mem.global < 216e5);
+    // Lo común y el plan se vuelven a leer si me cambiaron algo o cada seis horas: cada lectura gasta del cupo de todos.
+    const [g, c] = toca ? await Promise.all([lee('global/app'), lee('completa/' + u)]) : [];
+    anota({ cosas: textos(d, 'cosas'), fuera: textos(d, 'fuera'), ...(toca && { ins: lee1(campo(g, 'insignias') || '{}', {}), regalado: planR(c), marca, global: ts() }) });
     const an = lee1(campo(g, 'anuncio') || 'null'), sale = an?.id && ts() - an.ts < 14 * 864e5 && !R.dueno ? [{ id: an.id, que: String(an.que || ''), nota: String(an.nota || '').slice(0, 200), todos: true }] : [];
     for (const o of l) { const de = campo(o, 'de'), f = de ? await lee('usuarios/' + de).catch(() => null) : null; if (de && !f) continue; sale.push({ id: `${idDe(o)}@${campo(o, 'ts')}`, que: String(campo(o, 'que') || '').slice(0, 60), nota: String(campo(o, 'nota') || '').slice(0, 200), quita: !de && campo(o, 'quita') === true, callado: !de && campo(o, 'callado') === true, de: f && aFicha(f) }); }
     return sale;
@@ -96,7 +105,8 @@ export async function mover(f, que, nota, quita, callado, TIPOS) {
     await escribe(...w);
 }
 export const anunciar = a => escribe(mascara('anuncio', a)), anuncio = async () => { const a = lee1(campo(await lee('global/app'), 'anuncio') || 'null'); return a?.id ? a : null; };
-export const recientes = async () => (await llama(BASE + ':runQuery', { structuredQuery: { from: [{ collectionId: 'usuarios' }], limit: 20, orderBy: [{ field: { fieldPath: 'ts' }, direction: 'DESCENDING' }] } }, await llave())).filter(o => o.document).map(o => aFicha(o.document)).filter(f => f.uid !== mem.uid);
+/** Las mil que entraron último: quien se acaba de registrar siempre está entre ellas. shortcut: tope de 1000 fichas, ordenar en el servidor cuando haya más de 1000 personas activas a la vez. */
+export const recientes = async () => (await llama(BASE + ':runQuery', { structuredQuery: { from: [{ collectionId: 'usuarios' }], limit: 1000, orderBy: [{ field: { fieldPath: 'ts' }, direction: 'DESCENDING' }] } }, await llave())).filter(o => o.document).map(o => aFicha(o.document)).filter(f => f.uid !== mem.uid);
 export const denuncias = async () => Promise.all((await docs('denuncias?pageSize=30')).map(async d => { const u = campo(d, 'a') || '', o = await lee('usuarios/' + u); return { id: idDe(d), f: o ? aFicha(o) : { uid: u, alias: '', nombre: 'Cuenta eliminada' }, motivo: String(campo(d, 'motivo') || '') }; })), descarta = id => escribe(borra('denuncias/' + id));
 export const vetados = async () => (await docs('vetados?pageSize=50')).map(o => ({ uid: idDe(o), alias: String(campo(o, 'alias') || '') })), perdona = uid => escribe(borra('vetados/' + uid));
 export async function veta(f) { const l = await docs(`fotos/${f.uid}/dias?pageSize=30`); await escribe(pon('vetados/' + f.uid, { alias: f.alias, ts: ts() }), borra('usuarios/' + f.uid), ...(f.alias ? [borra('alias/' + f.alias)] : []), borra('publico/' + f.uid), ...l.map(o => borra(`fotos/${f.uid}/dias/${idDe(o)}`))); await borraSocial(f.uid); }
@@ -132,3 +142,35 @@ export async function borraNota(n) { const c = n.de === mem.uid ? await consulta
 export async function borraSocial(u) { for (const [c, k] of [['comentarios', 'de'], ['comentarios', 'a'], ['notas', 'de'], ['sigue', 'de'], ['sigue', 'a']]) for (let l; ;) { l = await consulta(c, 300, '', [k, 'EQUAL', u]); await tira(l.map(o => c + '/' + idDe(o))); if (l.length < 300) break; } }
 /** Al cerrar el perfil se esconde lo publicado; al abrirlo, vuelve. */
 export async function abreSocial(si) { for (const [c, k] of [['notas', 'de'], ['comentarios', 'a']]) for (let l, tras = ''; ;) { l = await consulta(c, 300, tras, [k, 'EQUAL', mem.uid]); if (l.length) await escribe(...l.map(o => ({ ...pon(c + '/' + idDe(o), { publica: si }), updateMask: { fieldPaths: ['publica'] } }))); if (l.length < 300) break; tras = idDe(l.at(-1)); } }
+
+// ---------- Grupos ----------
+/* Cada quien tiene doce lugares, «uid_0» a «uid_11»; el plan dice cuántos usa. Se entra con un código de doce letras. */
+export const esMio = g => !!mem.uid && g.startsWith(mem.uid + '_');
+export const codigoGrupo = () => [...crypto.getRandomValues(new Uint8Array(12))].map(b => '23456789ABCDEFGHJKMNPQRSTUVWXYZ'[b % 31]).join('');
+const socio = (g, codigo, nombre) => pon(`grupos/${g}/miembros/${mem.uid}`, { codigo, nombre: (nombre || mem.alias).slice(0, 24), alias: mem.alias, ts: ts() }), CAMPOS = ['nombre', 'texto', 'foto', 'color', 'parte', 'abierto', 'codigo'];
+const soloG = o => Object.fromEntries(CAMPOS.map(k => [k, o[k]]));
+/** Usa el primer lugar libre entre los que da el plan. Null: ya están todos ocupados, y devuelve cuáles en [ocupados]. */
+export async function creaGrupo(o, lugares, nombre, ocupados) {
+    for (let n = 0; n < lugares; n++) { const g = `${mem.uid}_${n}`, codigo = codigoGrupo(); if (await lee('grupos/' + g)) { ocupados.push(g); continue; }
+        await escribe(pon('grupos/' + g, { ...soloG({ ...o, codigo }), ts: ts() }, true), pon('codigos/' + codigo, { g }, true), socio(g, codigo, nombre)); return g; }
+    return null;
+}
+export const guardaGrupo = (g, o) => escribe(pon('grupos/' + g, { ...soloG(o), ts: ts() }));
+/** El código viejo deja de servir: quien salió no vuelve a entrar con él. */
+export async function cambiaCodigo(g, o) { const codigo = codigoGrupo(); await escribe(pon('grupos/' + g, { ...soloG({ ...o, codigo }), ts: ts() }), pon('codigos/' + codigo, { g }, true), borra('codigos/' + o.codigo)); return codigo; }
+export async function entraGrupo(codigo, nombre) { const g = campo(await lee('codigos/' + codigo), 'g'); if (!g) return null; await escribe(socio(g, codigo, nombre)); return g; }
+const fotoB = x => /^[A-Za-z0-9+/=]+$/.test(x || '') ? x : '', letras = (x, n) => String(x || '').slice(0, n);
+/** La portada del grupo: una sola lectura. */
+export async function grupo(g) {
+    const o = await lee('grupos/' + g); return o && { id: g, nombre: letras(campo(o, 'nombre'), 40), texto: letras(campo(o, 'texto'), 300), foto: fotoB(campo(o, 'foto')), color: /^[0-9A-Fa-f]{6}$/.test(campo(o, 'color')) ? campo(o, 'color') : '1ED760', parte: campo(o, 'parte') === 'gym' ? 'gym' : 'musica', abierto: !!campo(o, 'abierto'), codigo: letras(campo(o, 'codigo'), 12) };
+}
+/** Solo lo agregado después de [desde]: con miles de personas mirando, volver a bajar todo agotaría el servidor. */
+export const cosasG = async (g, desde) => (await llama(`${BASE}/grupos/${g}:runQuery`, { structuredQuery: { from: [{ collectionId: 'cosas' }], where: { fieldFilter: { field: { fieldPath: 'ts' }, op: 'GREATER_THAN', value: v(desde) } }, orderBy: [{ field: { fieldPath: 'ts' }, direction: 'DESCENDING' }], limit: 40 } }, await llave())).filter(x => x.document)
+    .map(({ document: x }) => ({ id: idDe(x), de: letras(campo(x, 'de'), 128), nombre: letras(campo(x, 'nombre'), 60), tipo: campo(x, 'tipo'), datos: lee1(campo(x, 'datos'), null), ts: +campo(x, 'ts') || 0 })).filter(x => x.datos);
+export const genteG = async g => (await docs(`grupos/${g}/miembros?pageSize=100`)).map(x => ({ uid: idDe(x), nombre: letras(campo(x, 'nombre'), 24), alias: letras(campo(x, 'alias'), 20), ts: +campo(x, 'ts') || 0 })).sort((a, b) => esAdmin(g, b.uid) - esAdmin(g, a.uid) || a.ts - b.ts);
+export const esAdmin = (g, uid) => g.replace(/_\d+$/, '') === uid;
+export const ponCosa = (g, id, tipo, nombre, datos) => escribe(pon(`grupos/${g}/cosas/${mem.uid}_${id}`.slice(0, 1400), { de: mem.uid, nombre: nombre.slice(0, 60) || 'Lista', tipo, datos: JSON.stringify(datos), ts: ts() }));
+export const quitaCosa = (g, id) => escribe(borra(`grupos/${g}/cosas/${id}`));
+export const saca = (g, uid) => escribe(borra(`grupos/${g}/miembros/${uid}`));
+/** Lo de adentro se borra antes que el grupo: el lugar se vuelve a usar y no debe heredar a nadie. */
+export async function borraGrupo(g) { const o = await lee('grupos/' + g); for (const k of ['cosas', 'miembros']) for (let l; (l = await docs(`grupos/${g}/${k}?pageSize=300&mask.fieldPaths=ts`)).length;) await escribe(...l.map(x => borra(`grupos/${g}/${k}/${idDe(x)}`))); await escribe(borra('grupos/' + g), ...(campo(o, 'codigo') ? [borra('codigos/' + campo(o, 'codigo'))] : [])); }

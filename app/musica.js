@@ -1,5 +1,5 @@
 // Reproductor: audio propio (archivos, podcasts, Audius) y el reproductor oficial de YouTube, con la misma cola.
-import { S, cambia, audio } from './estado.js'; import { hoy, nuevoId, plano } from './nucleo.js';
+import { S, cambia, audio } from './estado.js'; import { hoy, nuevoId, plano, marchaDe } from './nucleo.js';
 const AP = 'https://api.audius.co/v1', APP = 'app_name=Mendofy';
 export const PC = location.hostname === 'localhost' && /^478\d\d$/.test(location.port); // la versión de PC trae el motor que busca, suena y descarga
 export const seg = s => { s = Math.max(0, Math.floor(s || 0)); const m = Math.floor(s / 60) % 60, x = String(s % 60).padStart(2, '0'); return s >= 3600 ? `${Math.floor(s / 3600)}:${String(m).padStart(2, '0')}:${x}` : `${m}:${x}`; };
@@ -30,9 +30,12 @@ export async function estado() {
 export async function bajar(l) { l = l.filter(p => p.fuente !== 'local' && !DES.hay[p.id] && !(p.id in DES.va)); if (!l.length) return 0; recordar(l); cambia('musica', m => { m.biblioteca.unshift(...l.filter(p => p.fuente !== 'podcast' && !m.biblioteca.includes(p.id)).map(p => p.id)); }); for (const p of l) await manda('bajar', { ...liviana(p), cal: cal(), mp3: S.ajustes.mp3 !== false }); estado(); return l.length; }
 export const cancela = async id => { await mo('cancela', { id }); estado(); }, borraBajada = async id => { await mo('borra', { id }); await estado(); }, abreCarpeta = () => fetch('api/carpeta', { method: 'POST' });
 async function nombra(id) { try { const o = await json('https://noembed.com/embed?url=' + encodeURIComponent('https://www.youtube.com/watch?v=' + id)); return deYT(id, o.title, o.author_name); } catch { return deYT(id); } }
+/** El programa de PC trae el video y aquí queda guardado como audio propio. shortcut: guarda el MP4 entero, extraer solo el sonido si llega a pesar. */
+async function tiktok(u) { const r = await fetch('api/tiktok?u=' + encodeURIComponent(u)); if (!r.ok) throw Error('TikTok ' + r.status); const c = k => decodeURIComponent(r.headers.get(k) || ''), id = 'web:tt' + c('X-Id'); if (S.musica.pistas[id]) return S.musica.pistas[id];
+    const f = new File([await r.blob()], 'tiktok.m4a', { type: 'audio/mp4' }), p = { id, url: '', titulo: c('X-Titulo') || 'Audio de ' + c('X-Autor'), artista: c('X-Autor'), duracion: await dura(f), miniatura: '', fuente: 'local' }; await audio.pon(id, f); navigator.storage?.persist?.(); recordar([p]); cambia('musica', m => { if (!m.biblioteca.includes(id)) m.biblioteca.unshift(id); }); aviso(`Guardado: ${p.titulo}`); return p; }
 /** Un enlace de YouTube da un tema o una lista entera; null si no es un enlace. */
 export async function enlaceYT(t) {
-    if (PC) { if (!/^https?:\/\/\S+$/.test(t.trim())) return null; const o = await abreEnlace(t.trim()); return o && Object.assign(o.pistas, { nombre: o.lista ? o.nombre : '' }); }
+    if (PC) { if (!/^https?:\/\/\S+$/.test(t.trim())) return null; if (/^https:\/\/([\w-]+\.)*tiktok\.com\//.test(t.trim())) return [await tiktok(t.trim())]; const o = await abreEnlace(t.trim()); return o && Object.assign(o.pistas, { nombre: o.lista ? o.nombre : '' }); }
     let u; try { u = new URL(t.trim()); } catch { return null; } if (!/(^|\.)(youtube\.com|youtu\.be)$/.test(u.hostname)) return null;
     const lista = u.searchParams.get('list'), v = u.hostname === 'youtu.be' ? u.pathname.slice(1) : u.searchParams.get('v') || /\/(?:shorts|embed|live)\/([\w-]{11})/.exec(u.pathname)?.[1];
     if (lista && !lista.startsWith('RD')) { const ids = await YT.lista(lista); const r = []; for (let i = 0; i < ids.length; i += 8) r.push(...await Promise.all(ids.slice(i, i + 8).map(nombra))); return r; }
@@ -71,7 +74,7 @@ export function sonido() {
     cx.resume(); for (const c of filtros) { BANDAS.forEach((_, i) => { c[i + 1].gain.value = eq[i] || 0; }); const k = c[6], g = c[7]; k.threshold.value = j.nivelar ? -24 : 0; k.ratio.value = j.nivelar ? 4 : 1; k.knee.value = j.nivelar ? 30 : 0; g.gain.value = 10 ** (-Math.max(0, ...eq) / 40); g.channelCountMode = j.mono ? 'explicit' : 'max'; g.channelCount = j.mono ? 1 : 2; }
 }
 export const R = {
-    cola: [], i: -1, suena: false, repite: 0, azar: false, cargada: null, hasta: 0, alFinal: false, oye: new Set(), vel: 1, oficial: null, vol: +(typeof localStorage === 'undefined' ? 1 : localStorage.vol ?? 1),
+    cola: [], i: -1, suena: false, repite: 0, azar: false, cargada: null, hasta: 0, alFinal: false, oye: new Set(), get vel() { return this.enJam?.() ? 1 : marchaDe(S.ajustes, this.p?.id).vel; }, oficial: null, vol: +(typeof localStorage === 'undefined' ? 1 : localStorage.vol ?? 1),
     get p() { return this.cola[this.i] || null; }, get quiereMas() { return PC && S.ajustes.radio !== false && !this.repite && this.p && !['podcast', 'local'].includes(this.p.fuente) && !this.enJam?.(); }, get enYT() { return this.oficialDe(this.p); }, oficialDe(p) { return p?.fuente === 'youtube' && (!PC || this.oficial === p.id); }, // en la PC suena por el motor; el reproductor oficial queda para ver el video
     volumen(v) { this.vol = v; localStorage.vol = v; clearInterval(cruza); cruza = 0; b.pause(); a.volume = v; YT.j?.setVolume?.(v * 100); },
     async video(si) { const s = this.pos(), x = this.suena; this.oficial = si ? this.p.id : null; await this.carga(s, x); this.di('tema'); },
@@ -81,14 +84,14 @@ export const R = {
     /** [desde] en segundos; [suena] false deja el tema listo sin sonar. */
     async toca(l, i = 0, desde = 0, suena = true) { recordar(l); this.cola = [...l]; this.i = i; await this.carga(desde, suena); },
     async carga(desde = 0, suena = true, cruce = 0) {
-        const p = this.p; if (!p) return this.para(); const yo = ++pend; this.suena = suena; clearInterval(cruza); cruza = 0; if (this.oficial && this.oficial !== p.id) this.oficial = null;
+        this.guarda(); const p = this.p; if (!p) return this.para(); const yo = ++pend; this.suena = suena; clearInterval(cruza); cruza = 0; if (this.oficial && this.oficial !== p.id) this.oficial = null;
         if (cruce) { [a, b] = [b, a]; const t0 = Date.now(), x = a, y = b, v = this.vol; x.volume = 0; cruza = setInterval(() => { const k = Math.min(1, (Date.now() - t0) / cruce / 1000); x.volume = v * Math.sin(k * Math.PI / 2); y.volume = v * Math.cos(k * Math.PI / 2); if (k === 1) { clearInterval(cruza); cruza = 0; y.pause(); } }, 60); } else { a.pause(); b.pause(); a.volume = this.vol; } if (!this.enYT) YT.j?.pauseVideo?.(); this.di('tema'); this.sesion();
         const av = S.musica.avances[p.id]; if (!desde && p.fuente === 'podcast' && av && !av.listo) desde = Math.max(0, av.ms / 1000 - 5);
         try {
             if (this.enYT) { const j = await YT.abre(); if (yo !== pend) return; this.cargada = p.id; j.setVolume?.(this.vol * 100); const v = { videoId: p.id.slice(3), startSeconds: desde }; suena ? j.loadVideoById(v) : j.cueVideoById(v); }
             else {
                 let u = location.protocol === 'https:' ? p.url.replace(/^http:/, 'https:') : p.url; if (p.fuente === 'local') { const f = await audio.dame(p.id); if (yo !== pend) return; if (!f) throw Error('Este archivo está en otro equipo'); if (url) URL.revokeObjectURL(url); u = url = URL.createObjectURL(f); } else if (PC) u = 'api/motor/suena?' + new URLSearchParams({ ...params(p), cal: cal() }); sonido();
-                a.src = u; a.playbackRate = p.fuente === 'podcast' ? this.vel : 1; this.cargada = p.id; if (desde) a.addEventListener('loadedmetadata', () => { if (yo === pend) a.currentTime = desde; }, { once: true });
+                a.src = u; this.marcha(); this.cargada = p.id; if (desde) a.addEventListener('loadedmetadata', () => { if (yo === pend) a.currentTime = desde; }, { once: true });
                 if (suena) await a.play();
             }
             if (yo === pend) try { localStorage.cola = JSON.stringify({ l: this.cola.slice(0, 300), i: this.i }); } catch { }
@@ -99,20 +102,23 @@ export const R = {
          aviso(m === 'Este archivo está en otro equipo' ? m : `No se pudo reproducir “${this.p.titulo}”`); this.suena = false; if (this.enJam?.()) return this.di('error'); // en una jam el fallo es solo mío: a los demás les sigue sonando
         this.di('estado'); if (this.i + 1 < this.cola.length && ++marca < 3) setTimeout(() => this.sig(), 1500); },
     sigue() { if (!this.p) return; if (this.cargada !== this.p.id) return this.carga(); this.suena = true; this.enYT ? YT.j.playVideo() : a.play().catch(() => { this.suena = false; this.di('estado'); }); this.di('estado'); },
-    pausa() { this.suena = false; b.pause(); this.enYT ? YT.j?.pauseVideo?.() : a.pause(); this.di('estado'); },
+    /** Anota por dónde va el episodio que está cargado, también si ya se eligió otro. */
+    guarda() { const p = this.cargada, s = a?.currentTime, d = a?.duration; if (!p?.startsWith('po:') || !(s > 5) || this.enJam?.()) return; cambia('musica', m => { m.avances[p] = { ms: Math.round(s * 1000), listo: d > 0 && s > d * .95, ts: Date.now() }; }, true); },
+    pausa() { this.guarda(); this.suena = false; b.pause(); this.enYT ? YT.j?.pauseVideo?.() : a.pause(); this.di('estado'); },
     cambia() { this.suena ? this.pausa() : this.sigue(); },
     ir(s) { s = Math.max(0, s); this.enYT ? YT.j?.seekTo?.(s, true) : a.currentTime = s; this.di('salto'); },
     async sig(solo) { if (solo && this.repite === 1) { this.ir(0); return this.sigue(); } if (this.i + 1 < this.cola.length) this.i++; else if (this.quiereMas && await this.mas()) this.i++; else if (this.repite === 2 || !solo) this.i = 0; else { this.pausa(); return; } return this.carga(); },
     /** Al acabar la cola sigue con temas parecidos que no hayas puesto hace poco. */
     async mas() { const p = this.p, ya = new Set([...this.cola.map(x => x.id), ...S.musica.recientes.slice(0, 40), ...S.musica.ocultas]), n = x => clavePista(x), yaN = new Set(this.cola.map(n)); try { const l = (await parecidas(p)).filter(x => !ya.has(x.id) && !yaN.has(n(x)) && yaN.add(n(x))).slice(0, 12); if (this.p !== p || !l.length) return false; recordar(l); this.cola.push(...l); this.di('cola'); return true; } catch { return false; } },
     ant() { if (this.pos() > 4 || !this.i) return this.ir(0); this.i--; return this.carga(); },
-    velocidad(v) { this.vel = v; if (this.p?.fuente === 'podcast') a.playbackRate = v; },
-    para() { pend++; clearInterval(cruza); cruza = 0; b.pause(); a.pause(); a.removeAttribute('src'); try { delete localStorage.cola; } catch { } YT.j?.stopVideo?.(); this.cola = []; this.i = -1; this.suena = false; this.cargada = null; this.di('tema'); },
+    /** Pone la velocidad de este tema. YouTube llega a 2× y no deja tocar el tono. */
+    marcha() { const v = this.vel; if (this.enYT) return void YT.j?.setPlaybackRate?.(Math.min(2, v)); if (!a) return; a.preservesPitch = a.webkitPreservesPitch = marchaDe(S.ajustes, this.p?.id).fijo; a.defaultPlaybackRate = a.playbackRate = v; },
+    para() { this.guarda(); pend++; clearInterval(cruza); cruza = 0; b.pause(); a.pause(); a.removeAttribute('src'); try { delete localStorage.cola; } catch { } YT.j?.stopVideo?.(); this.cola = []; this.i = -1; this.suena = false; this.cargada = null; this.di('tema'); },
     mezcla() { const p = this.p, r = this.cola.filter(x => x !== p); for (let k = r.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [r[k], r[j]] = [r[j], r[k]]; } this.cola = p ? [p, ...r] : r; this.i = 0; this.di('cola'); },
     luego(p) { recordar([p]); if (!this.p) return this.toca([p]); this.cola.splice(this.i + 1, 0, p); this.di('cola'); }, alFin(p) { recordar([p]); if (!this.p) return this.toca([p]); this.cola.push(p); this.di('cola'); },
     saca(k) { if (k === this.i) return; this.cola.splice(k, 1); if (k < this.i) this.i--; this.di('cola'); },
     _fin() { marca = 0; const p = this.p; if (p?.fuente === 'podcast') cambia('musica', m => { m.avances[p.id] = { ms: 0, listo: true, ts: Date.now() }; }, true); if (this.alFinal) { this.alFinal = false; return this.pausa(); } this.sig(true); },
-    _yt(e) { if (!this.enYT || this.cargada !== this.p?.id) return; if (e === 0) return this._fin(); if (e === 1 && !this.suena || e === 2 && this.suena) { this.suena = e === 1; this.di('estado'); } if (e === 1) marca = 0; },
+    _yt(e) { if (!this.enYT || this.cargada !== this.p?.id) return; if (e === 0) return this._fin(); if (e === 1 && !this.suena || e === 2 && this.suena) { this.suena = e === 1; this.di('estado'); } if (e === 1) { marca = 0; const v = Math.min(2, this.vel); if (YT.j.getPlaybackRate?.() !== v) this.marcha(); } },
     sesion() { const s = navigator.mediaSession, p = this.p; if (!s || !p) return; s.metadata = new MediaMetadata({ title: p.titulo, artist: p.artista, artwork: p.miniatura ? [{ src: p.miniatura, sizes: '480x480' }] : [{ src: 'icono-512.png', sizes: '512x512' }] }); const h = { play: () => this.sigue(), pause: () => this.pausa(), previoustrack: () => this.ant(), nexttrack: () => this.sig(), seekto: e => this.ir(e.seekTime) }; for (const k in h) try { s.setActionHandler(k, h[k]); } catch { } },
 };
 if (a) {
@@ -122,7 +128,7 @@ if (a) {
     let n = 0, t0 = Date.now(), pidio = '';
     setInterval(() => {
         const ya = Date.now(), d = Math.min(5, (ya - t0) / 1000); t0 = ya; if (!R.suena || !R.p) return; n += d; R.di('tiempo'); if (R.i + 1 >= R.cola.length && R.quiereMas && !R.alFinal && pidio !== R.p.id && R.dur() > 40 && R.dur() - R.pos() < 25) { pidio = R.p.id; R.mas(); } { const f = cruzable(); if (f) { marca = 0; R.i++; R.carga(0, true, f); } } if (R.hasta && ya > R.hasta) { R.hasta = 0; R.pausa(); }
-        if (n >= 10) { const s = Math.round(n), p = R.p; n = 0; if (S.ajustes.privada) return; cambia('musica', m => { m.segundos[hoy()] = (m.segundos[hoy()] || 0) + s; if (p.fuente === 'podcast') m.avances[p.id] = { ms: Math.round(R.pos() * 1000), listo: false, ts: ya }; }, true); }
+        if (n >= 10) { const s = Math.round(n), p = R.p; n = 0; R.guarda(); if (S.ajustes.privada) return; cambia('musica', m => { m.segundos[hoy()] = (m.segundos[hoy()] || 0) + s; }, true); }
     }, 500);
 }
 export const pista = id => S.musica.pistas[id];

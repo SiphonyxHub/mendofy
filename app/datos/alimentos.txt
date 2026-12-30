@@ -152,7 +152,7 @@ x_melon|Melón|34|0.8|8|0.2|200|
 x_kiwi|Kiwi|61|1.1|15|0.5|75|
 x_maracuya|Maracuyá|97|2.2|23|0.7|50|fruta de la pasion
 x_granadilla|Granadilla|97|2.4|23|0.7|90|
-x_aguaymanto|Aguaymanto|53|1.9|11|0.7|50|physalis
+x_aguaymanto|Aguaymanto|51|1.9|12.4|0|50|physalis
 x_lucuma|Lúcuma|99|1.5|25|0.5|100|
 x_guanabana|Guanábana|66|1|17|0.3|150|
 x_tuna_fruta|Tuna (fruta)|41|0.7|10|0.5|100|higo chumbo
@@ -187,7 +187,7 @@ x_perejil|Perejil|36|3|6.3|0.8|5|
 x_albahaca|Albahaca|23|3.2|2.7|0.6|5|
 x_huacatay|Huacatay|40|3|7|0.5|5|
 x_kion|Kion|80|1.8|18|0.8|5|jengibre
-x_aji_amarillo_fresco|Ají amarillo fresco|40|1.9|9|0.4|15|
+x_aji_amarillo_fresco|Ají amarillo fresco|39|0.9|8.8|0.7|15|
 x_rocoto|Rocoto|40|1.9|9|0.4|30|
 x_aji_limo|Ají limo|40|1.9|9|0.4|5|
 x_olluco|Olluco|59|1.1|14.3|0.1|150|ulluco
@@ -219,10 +219,10 @@ x_avena_en_hojuelas|Avena en hojuelas|333|13.3|61.6|4|40|avena cruda quaker
 x_cereal_azucarado|Cereal azucarado|380|7|84|2|30|zucaritas chocapic
 x_corn_flakes|Corn flakes|357|7.5|84|0.4|30|hojuelas de maiz
 x_pan_de_molde|Pan de molde|317|6.8|66.8|2.5|30|pan blanco bimbo
-x_pan_ciabatta|Pan ciabatta|271|9|51|3.5|60|
-x_pan_de_yema|Pan de yema|300|8|52|6|50|
+x_pan_ciabatta|Pan ciabatta|265|9.2|52.6|2|60|
+x_pan_de_yema|Pan de yema|321|9.4|52.5|8.1|50|
 x_pan_chuta|Pan chuta|280|8|56|2|80|
-x_pan_arabe|Pan árabe|275|9|56|1.2|60|pita
+x_pan_arabe|Pan árabe|290|10.3|54.3|3.5|60|pita
 x_bizcocho|Bizcocho|380|6|60|13|50|
 x_tostadas|Tostadas|407|11|74|7|20|pan tostado
 x_galletas_de_soda|Galletas de soda|421|9|71|11|25|soda crackers
@@ -273,7 +273,7 @@ x_leche_de_soya|Leche de soya|43|3.3|3|1.8|250|
 x_yogur_griego|Yogur griego|97|9|4|5|150|
 x_yogur_light|Yogur light|45|4|6|0.2|200|
 x_yogur_bebible|Yogur bebible|75|2.5|13|1.4|200|
-x_queso_mantecoso|Queso mantecoso|330|23|1|26|30|
+x_queso_mantecoso|Queso mantecoso|396|28|3.3|30|30|
 x_queso_edam|Queso edam|357|25|1.4|28|30|
 x_queso_parmesano|Queso parmesano|431|38|4|29|10|
 x_queso_crema|Queso crema|342|6|4|34|20|philadelphia
@@ -358,7 +358,7 @@ x_manteca|Manteca|900|0|0|100|10|manteca de cerdo
 x_mayonesa_light|Mayonesa light|330|1|8|33|15|
 x_ketchup|Kétchup|112|1.3|26|0.2|15|ketchup
 x_mostaza|Mostaza|66|4|5|4|10|
-x_crema_de_aji|Crema de ají|80|2|8|5|20|aji salsa picante
+x_crema_de_aji|Crema de ají ligera|80|2|8|5|20|aji salsa picante
 x_ocopa|Ocopa|200|5|9|16|80|salsa ocopa
 x_salsa_golf|Salsa golf|400|1|12|39|15|
 x_vinagreta|Vinagreta|300|0|3|32|15|alino
@@ -452,13 +452,11 @@ t_a43|Maíz, polenta cruda de|324|8.3|72.4|1.2|100|peru
 t_a44|Maíz, tocosh crudo|192|2.6|41.3|2.2|100|peru
 t_a45|Pan de cebada (serrano)|295|7.2|66.2|0.2|100|peru
 t_a46|Pan de labranza|328|9.6|71.8|0.3|100|peru
-t_a47|Pan de molde|317|6.8|66.8|2.5|100|peru
 t_a48|Pan bollo o bollitos de queso de Huancavelica|310|9.5|51.7|7.3|100|peru
 t_a49|Pan francés fortificado con hierro|277|8.4|60.5|0.2|100|peru
 t_a50|Quinua, afrecho de (crudo)|351|10.7|65.9|4.5|100|peru
 t_a51|Quinua blanca, (Junín) (crudo)|334|12.5|56|6.5|100|peru
 t_a52|Quinua blanca (�uno) (crudo)|355|13.3|61.2|6.1|100|peru
-t_a53|Quinua cocida|89|2.8|16.3|1.3|100|peru
 t_a54|Quinua (crudo)|351|13.6|60.7|5.8|100|peru
 t_a55|Quinua dulce, blanca (�unín)|361|11.1|61.5|7.7|100|peru
 t_a56|Quinua dulce, blanca (�uno)|349|11.6|63|5.3|100|peru
@@ -510,10 +508,8 @@ t_a101|Llipta sara, variedad de maíz (crudo)|370|7.4|75.9|4.2|100|peru
 t_a102|Maíz blanco, harina|343|5.5|71|5|100|peru
 t_a103|Maíz blanco precocido, harina de (chochoca)|328|6.8|65.9|5.2|100|peru
 t_a104|Maíz morado, harina de (api)|318|8.5|64.5|4.2|100|peru
-t_a105|Pan árabe|290|10.3|54.3|3.5|100|peru
 t_a106|Pan cachanga|445|7.7|47.4|26.1|100|peru
 t_a107|Pan campesino de Lima|276|10|46|5.7|100|peru
-t_a108|Pan ciabatta|265|9.2|52.6|2|100|peru
 t_a109|Pan chapla|321|9.3|63.2|3.5|100|peru
 t_a111|Pan cortadillo de Cajamarca|361|6.9|67.2|7.1|100|peru
 t_a112|Pan cuay de trigo de Carhuaz|358|10|53.4|11.6|100|peru
@@ -527,7 +523,6 @@ t_a120|Pan de maíz de Carhuaz|323|9.2|53.5|8|100|peru
 t_a121|Pan de maíz de Huaraz|359|8|47.5|15.2|100|peru
 t_a122|Pan de quinua de Lima|241|9.5|47|1.7|100|peru
 t_a123|Pan de trigo artesanal de Carhuaz|286|8.8|52.4|4.6|100|peru
-t_a124|Pan de yema|321|9.4|52.5|8.1|100|peru
 t_a125|Pan de yema de Cajamarca|365|9.2|52.9|12.9|100|peru
 t_a126|Pan dulce de Lima|290|11.9|49.5|5|100|peru
 t_a128|Pan Huascarán de Lima|265|9.4|46.3|4.8|100|peru
@@ -563,7 +558,6 @@ t_a159|Trigo sin tostar (chaquepa) (crudo)|338|7|77.9|2.2|100|peru
 t_a160|Trigo tostado (chaquepa)|369|7.6|84.9|2.5|100|peru
 t_b1|Acelga, hojas de (sin tallo)|8|2.1|0.8|0.1|100|peru
 t_b2|Acelga, tallos de|9|0.7|1.2|0.3|100|peru
-t_b3|Ají amarillo fresco|39|0.9|8.8|0.7|100|peru
 t_b4|Ají amarillo molido fresco sin sal|52|1.9|9.2|1.7|100|peru
 t_b5|Ají amarillo seco|199|7.3|36.1|6.3|100|peru
 t_b7|Ají colorado no picante (molido con sal)|43|1.9|7.7|1.3|100|peru
@@ -673,7 +667,6 @@ t_c84|Shiwawaco (semilla)|249|6.6|45.5|7.5|100|peru
 t_c86|Mango ciruelo (taperibá)|56|0.6|14.2|0.3|100|peru
 t_c89|Tumbo serrano sin cáscara|37|2.1|7.4|0.4|100|peru
 t_c94|Uva borgoña|79|0.9|20.4|0.3|100|peru
-t_c100|Aguaymanto|51|1.9|12.4|0|100|peru
 t_c101|Blanquillo|47|1|11.6|0.3|100|peru
 t_c103|Carambola, refresco cocido de|6|0.2|0.9|0.3|100|peru
 t_c104|Carambola, refresco natural de|5|0.2|0.5|0.3|100|peru
@@ -916,7 +909,6 @@ t_g11|Leche fresca de vaca|63|3.1|4.9|3.5|100|peru
 t_g12|Leche materna|70|1|6.9|4.4|100|peru
 t_g13|Queso fresco de cabra|173|16.3|3.4|10.3|100|peru
 t_g14|Queso fresco de vaca|264|17.5|3.3|20.1|100|peru
-t_g15|Queso mantecoso|396|28|3.3|30|100|peru
 t_g16|Queso parmesano duro|440|39.1|1.8|30.3|100|peru
 t_g17|Yogurt de leche entera|61|3.5|4.7|3.3|100|peru
 t_g18|Yogurt frutado de leche semidescremada|97|4.1|18.2|2.8|100|peru

@@ -15,6 +15,7 @@ export function agrega(t) {
 }
 const redondo = () => Red.R.dentro && Red.misAmigos(Object.values(g().amigos).map(a => a.uid).filter(Boolean)).catch(() => { }); // el celular lo repite al abrirse
 /** Pide amistad por su @, igual que la app: ella avisa a la otra persona. */
+export const invitaGrupo = (c, o) => di(c, 'grupo', { grupo: o.codigo, nombre: o.nombre }, false);
 export async function pideA(f) { miCodigo(); const c = nuevoCodigo(), q = g(); await Red.pide(f.uid, { de: yo(), a: { ...yoMismo(), musculos: {}, inv: c } }); G(() => { q.pedidosA = Object.fromEntries([...Object.entries(q.pedidosA || {}).filter(([, a]) => a !== f.alias), [c, f.alias]].slice(-20)); }); escucha(); if (PC) manda(await Red.timbre(f.uid), { k: 'toc' }); }
 /** Las solicitudes por @ que esperan en el servidor pasan a la lista de pedidos. */
 export async function revisa() { if (!PC || !Red.R.alias) return; const l = await Red.solicitudes(), q = g(); for (const { f, de, a } of l) { const x = limpia(a, f); if (!de || de === yo() || !x.codigo || !x.inv) continue; if (de in q.amigos) { Red.atendida(f.uid).catch(() => { }); di(x.codigo, 'acepto', { inv: x.inv }); } else if (JSON.stringify(q.pedidos[de]) !== JSON.stringify(x)) G(() => { q.pedidos[de] = x; }); } }
@@ -50,6 +51,7 @@ function atiende(cod, o) {
     else if (o.k === 'yo') { if (a && am && a.ts > am.ts) G(() => { q.amigos[de] = { ...a, codigo: am.codigo, uid: am.uid || a.uid, alias: am.alias || a.alias }; }); }
     else if (o.k === 'adios') { if (am) G(() => { q.amigos = sinId(q.amigos, de); }); }
     else if (o.k === 'jam') { const c = limpiar(String(o.jam || '')); if (am && c && Date.now() - o.ts < 1800000) ofrece('jam', am.nombre, c, ''); }
+    else if (o.k === 'grupo') { const c = String(o.grupo || ''); if (am && /^[2-9A-HJ-NP-Z]{12}$/.test(c)) ofrece('grupo', am.nombre, c, String(o.nombre || '').slice(0, 40)); }
     else if (o.k === 'lista') { const c = limpiar(String(o.lista || '')); if (am && c && !compartidas().some(l => l.codigo === c)) ofrece('lista', am.nombre, c, String(o.nombre || '').slice(0, 40)); }
 }
 const canales = () => { const q = g(); return [...(q.miCodigo ? [q.miCodigo] : []), ...Object.entries(q.invitaciones).filter(([, t]) => Date.now() - t < DURA).map(x => x[0])].map(c => [c, 'a']).concat(compartidas().map(l => [l.codigo, 'l'])); };
