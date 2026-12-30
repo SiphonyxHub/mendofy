@@ -2882,6 +2882,111 @@ Limpia tu música	Riordina la tua musica
 Borra una búsqueda o todas, y mantén presionada una canción para que deje de aparecer.	Cancella una ricerca o tutte, e tieni premuto un brano per non vederlo più.
 Alguien está escribiendo	Qualcuno sta scrivendo
 En la jam ves cuando un amigo te está escribiendo.	Nella jam vedi quando un amico sta scrivendo.
+32 trucos de calistenia más	Altre 32 abilità di calisthenics
+Front lever paso a paso, flexión de tigre, pino a una mano, manna y otros, con 27 ejercicios nuevos animados.	Front lever passo dopo passo, tiger bend, verticale su una mano, manna e altri, con 27 nuovi esercizi animati.
+Radios de tu país	Le radio del tuo Paese
+Aparecen primero las de donde estás, y al buscar un nombre también.	Quelle del tuo Paese vengono per prime, anche quando cerchi un nome.
+La radio va a la hora	La radio resta in diretta
+Si la pausas y vuelves más tarde, se conecta de nuevo y oyes lo que suena en ese momento.	Se la metti in pausa e torni più tardi, si ricollega e senti quello che va in onda in quel momento.
+Tus amigos cargan antes	I tuoi amici si caricano prima
+Se guardan en tu celular y solo se pide lo que cambió.	Restano salvati sul tuo telefono e si chiede solo ciò che è cambiato.
+Radios en vivo de {}	Radio in diretta: {}
+Muscle up sin impulso	Muscle-up rigoroso
+Vuelta a la barra	Capovolta alla sbarra
+Front lever con una pierna	Front lever a una gamba
+Front lever con piernas abiertas	Front lever a gambe divaricate
+Remo en front lever	Rematore in front lever
+Back lever con una pierna	Back lever a una gamba
+Plancha en el aire con piernas abiertas	Planche a gambe divaricate
+Plancha en el aire abierta	Planche divaricata
+Flexión en plancha recogida	Piegamento in planche raccolta
+Flexión arquera	Piegamento dell'arciere
+Flexión superman	Piegamento superman
+Dominada arquera	Trazione dell'arciere
+Dominada máquina de escribir	Trazione macchina da scrivere
+Dominada con palmada	Trazione con battito di mani
+Bajada a una mano	Discesa a un braccio
+Pino sobre los antebrazos	Verticale sugli avambracci
+Flexión de tigre	Tiger bend
+Pino a una mano	Verticale su una mano
+De sentado a pararte de manos	Dalla squadra alla verticale
+Del cuervo al pino	Dal corvo alla verticale
+Pistola con salto	Pistol squat con salto
+Sentadilla dragón	Dragon squat
+Nórdico inverso	Nordic inverso
+L-sit con una pierna	L-sit a una gamba
+Bandera con piernas abiertas	Bandiera a gambe divaricate
+Bandera humana abierta	Bandiera umana divaricata
+Equilibrio sobre un codo	Equilibrio su un gomito
+Levantarte de un impulso	Kip-up
+5 flexiones a una mano	5 piegamenti a un braccio
+Bajar a una mano	Scendere a un braccio
+Trepar la cuerda	Salire sulla fune
+10 flexiones de pino	10 piegamenti in verticale
+10 pistolas por pierna	10 pistol squat per gamba
+10 banderas de dragón	10 dragon flag
+Subes por pura fuerza, sin balanceo.	Sali di pura forza, senza slancio.
+Las piernas pasan por encima y terminas arriba.	Le gambe passano sopra e finisci in alto.
+El paso que sigue al recogido.	Il passo dopo il raccolto.
+A un paso del completo.	A un passo da quello completo.
+Jalas sin perder la línea del cuerpo.	Tiri senza perdere la linea del corpo.
+Prepara codos y hombros para el completo.	Prepara gomiti e spalle per quello completo.
+Con las piernas separadas pesa menos adelante.	Con le gambe aperte pesa meno davanti.
+Bajas y subes sin que los pies toquen.	Scendi e sali senza toccare con i piedi.
+Un brazo empuja y el otro solo acompaña.	Un braccio spinge, l'altro accompagna.
+Cuando la primera ya no tiembla.	Quando la prima non trema più.
+Todo el cuerpo despega del suelo.	Tutto il corpo si stacca da terra.
+Subes hacia una mano y luego hacia la otra.	Sali verso una mano e poi verso l'altra.
+Arriba, vas de una mano a la otra sin bajar.	In alto, vai da una mano all'altra senza scendere.
+Sueltas la barra arriba y la vuelves a agarrar.	Lasci la sbarra in alto e la riafferri.
+Lento y con control, el camino a la dominada con un brazo.	Lento e controllato, la via per la trazione a un braccio.
+Desde el suelo hasta arriba.	Da terra fino in cima.
+Más bajo y más estable que el de manos.	Più bassa e più stabile di quella sulle mani.
+Del antebrazo a la mano, cabeza abajo.	Dall'avambraccio alla mano, a testa in giù.
+Uno de los más difíciles. Toma años.	Una delle più difficili. Ci vogliono anni.
+Del L-sit al pino sin tocar el suelo.	Dall'L-sit alla verticale senza toccare terra.
+Estiras las piernas sin perder el equilibrio.	Distendi le gambe senza perdere l'equilibrio.
+Hombros de hierro.	Spalle di ferro.
+El primer paso si el L-sit no sale.	Il primo passo se l'L-sit non riesce.
+Las caderas suben por delante de los hombros.	Le anche salgono davanti alle spalle.
+Con las piernas separadas cuesta menos.	Con le gambe aperte costa meno.
+Una mano en el suelo y la otra libre.	Una mano a terra e l'altra libera.
+La pierna libre cruza por detrás.	La gamba libera passa dietro.
+De abajo hasta despegar con una sola pierna.	Dal basso fino al salto su una gamba sola.
+Fuerza y equilibrio de sobra.	Forza ed equilibrio da vendere.
+De rodillas, te inclinas atrás y vuelves.	In ginocchio, ti inclini indietro e torni.
+De espaldas al suelo a estar de pie.	Dalla schiena a terra a in piedi.
+Abdomen que no se rinde.	Addominali che non mollano.
+Calienta muñecas y hombros antes de subir.	Scalda polsi e spalle prima di salire.
+Empuja el suelo, costillas adentro y glúteos firmes.	Spingi il pavimento, costole in dentro e glutei stretti.
+Practica con espacio libre y aprende a bajar de lado.	Allenati con spazio libero e impara a scendere di lato.
+Brazos rectos y omóplatos abajo antes de levantar el cuerpo.	Braccia tese e scapole basse prima di sollevarti.
+Cadera a la altura de los hombros, sin arquear la espalda.	Anche all'altezza delle spalle, senza inarcare la schiena.
+Aguantes cortos y limpios valen más que uno largo doblado.	Tenute brevi e pulite valgono più di una lunga e storta.
+Baja despacio: codos y hombros necesitan semanas para acostumbrarse.	Scendi piano: gomiti e spalle hanno bisogno di settimane per abituarsi.
+Aprieta abdomen y glúteos en todo el recorrido.	Stringi addome e glutei per tutto il movimento.
+Si te duele el codo, vuelve al paso anterior.	Se ti fa male il gomito, torna al passo precedente.
+Codos bloqueados y hombros por delante de las manos.	Gomiti bloccati e spalle davanti alle mani.
+Redondea la parte alta de la espalda y empuja el suelo.	Arrotonda la parte alta della schiena e spingi il pavimento.
+Calienta bien las muñecas y para si duelen.	Scalda bene i polsi e fermati se fanno male.
+El brazo de abajo empuja y el de arriba jala.	Il braccio in basso spinge e quello in alto tira.
+Hombros y cadera en la misma línea, mirando al frente.	Spalle e anche sulla stessa linea, rivolte in avanti.
+Usa un poste firme y baja con control.	Usa un palo stabile e scendi con controllo.
+Brazos rectos y hombros lejos de las orejas.	Braccia tese e spalle lontane dalle orecchie.
+Estira las rodillas y lleva las puntas de los pies hacia ti.	Distendi le ginocchia e porta le punte dei piedi verso di te.
+Suelta si pierdes la forma y descansa antes de repetir.	Lascia se perdi la forma e riposa prima di ripetere.
+Clava el codo junto al ombligo, no en las costillas.	Appoggia il gomito accanto all'ombelico, non sulle costole.
+Inclínate adelante hasta que los pies floten.	Inclinati in avanti finché i piedi si sollevano.
+Mira un punto fijo delante de tus manos.	Guarda un punto fisso davanti alle mani.
+Rodillas sobre algo blando y cadera estirada.	Ginocchia su qualcosa di morbido e anche distese.
+Inclínate atrás en una sola línea, de rodillas a cabeza.	Inclinati indietro in un'unica linea, dalle ginocchia alla testa.
+Baja solo hasta donde puedas volver sin doblarte.	Scendi solo fin dove riesci a tornare senza piegarti.
+Hazlo sobre pasto o colchoneta, con espacio alrededor.	Fallo sull'erba o su un tappetino, con spazio intorno.
+Lleva las rodillas al pecho y patea arriba y adelante.	Porta le ginocchia al petto e calcia in alto e in avanti.
+Empuja con las manos y cae con los pies bajo la cadera.	Spingi con le mani e atterra con i piedi sotto le anche.
+Domina antes la versión con las dos manos.	Padroneggia prima la versione a due mani.
+Aprieta el abdomen para que el cuerpo no gire.	Stringi l'addome perché il corpo non ruoti.
+Haz lo mismo con cada lado y descansa de más.	Fai lo stesso per ogni lato e riposa di più.
 Entra con tu cuenta y tus listas, comidas, rutinas y rachas te siguen a cualquier celular.	Accedi e playlist, pasti, routine e serie ti seguono su ogni telefono.
 Entrando…	Accesso…
 Entrar con Google	Accedi con Google

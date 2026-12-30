@@ -856,6 +856,33 @@ cal_tocar_pies|Tocar los pies sentado|hamstring,lower-back|Peso corporal|tiempo|
 cal_cuclillas|Cuclillas profundas|quadriceps,gluteal|Peso corporal|tiempo|0|figura
 cal_colgado_una|Colgado a una mano|forearm,upper-back|Peso corporal|tiempo|0|figura
 cal_dominada_l|Dominada en L|upper-back,biceps,abs|Peso corporal|corporal|0|figura
+cal_muscle_estricto|Muscle up sin impulso|upper-back,triceps,chest|Peso corporal|corporal|0|figura
+cal_vuelta_barra|Vuelta a la barra|upper-back,biceps,abs|Peso corporal|corporal|0|figura
+cal_front_una|Front lever con una pierna|upper-back,abs|Peso corporal|tiempo|0|figura
+cal_front_abierto|Front lever con piernas abiertas|upper-back,abs|Peso corporal|tiempo|0|figura
+cal_front_remo|Remo en front lever|upper-back,biceps,abs|Peso corporal|corporal|0|figura
+cal_back_una|Back lever con una pierna|upper-back,biceps,abs|Peso corporal|tiempo|0|figura
+cal_plancha_abierta|Plancha en el aire con piernas abiertas|deltoids,chest,abs|Peso corporal|tiempo|0|figura
+cal_plancha_flexion|Flexión en plancha recogida|deltoids,chest,triceps|Peso corporal|corporal|0|figura
+cal_arquera|Flexión arquera|chest,triceps,deltoids|Peso corporal|corporal|0|figura
+cal_superman_flexion|Flexión superman|chest,triceps,abs|Peso corporal|corporal|0|figura
+cal_dominada_arquera|Dominada arquera|upper-back,biceps|Peso corporal|corporal|0|figura
+cal_maquina|Dominada máquina de escribir|upper-back,biceps|Peso corporal|corporal|0|figura
+cal_dominada_palmada|Dominada con palmada|upper-back,biceps|Peso corporal|corporal|0|figura
+cal_bajada_una|Bajada a una mano|upper-back,biceps,forearm|Peso corporal|corporal|0|figura
+cal_pino_antebrazos|Pino sobre los antebrazos|deltoids,abs|Peso corporal|tiempo|0|figura
+cal_tigre|Flexión de tigre|triceps,deltoids|Peso corporal|corporal|0|figura
+cal_pino_una|Pino a una mano|deltoids,abs,forearm|Peso corporal|tiempo|0|figura
+cal_press_l|De sentado a pararte de manos|deltoids,abs,triceps|Peso corporal|corporal|0|figura
+cal_cuervo_pino|Del cuervo al pino|deltoids,abs|Peso corporal|corporal|0|figura
+cal_pistola_salto|Pistola con salto|quadriceps,gluteal|Peso corporal|corporal|0|figura
+cal_dragon_sentadilla|Sentadilla dragón|quadriceps,gluteal|Peso corporal|corporal|0|figura
+cal_nordico_inverso|Nórdico inverso|quadriceps,abs|Peso corporal|corporal|0|figura
+cal_l_una|L-sit con una pierna|abs,triceps|Peso corporal|tiempo|0|figura
+cal_manna|Manna|abs,triceps,deltoids|Peso corporal|tiempo|0|figura
+cal_bandera_abierta|Bandera con piernas abiertas|abs,upper-back,deltoids|Peso corporal|tiempo|0|figura
+cal_codo_una|Equilibrio sobre un codo|abs,triceps,lower-back|Peso corporal|tiempo|0|figura
+cal_kip|Levantarte de un impulso|abs,quadriceps|Peso corporal|corporal|0|figura
 pil_cien|El cien|abs|Peso corporal|tiempo|0|figura
 pil_enrollar|Enrollar y desenrollar la columna|abs|Peso corporal|corporal|0|figura
 pil_circulos|Círculos de pierna|abs,quadriceps|Peso corporal|corporal|0|figura

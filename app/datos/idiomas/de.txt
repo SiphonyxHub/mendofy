@@ -2882,6 +2882,111 @@ Limpia tu música	Räum deine Musik auf
 Borra una búsqueda o todas, y mantén presionada una canción para que deje de aparecer.	Lösche eine Suche oder alle und halte einen Song gedrückt, damit er nicht mehr erscheint.
 Alguien está escribiendo	Jemand schreibt
 En la jam ves cuando un amigo te está escribiendo.	In der Jam siehst du, wenn ein Freund schreibt.
+32 trucos de calistenia más	32 weitere Calisthenics-Skills
+Front lever paso a paso, flexión de tigre, pino a una mano, manna y otros, con 27 ejercicios nuevos animados.	Front Lever Schritt für Schritt, Tiger Bend, einarmiger Handstand, Manna und mehr, mit 27 neuen animierten Übungen.
+Radios de tu país	Radios aus deinem Land
+Aparecen primero las de donde estás, y al buscar un nombre también.	Sender aus deinem Land kommen zuerst, auch bei der Namenssuche.
+La radio va a la hora	Das Radio bleibt live
+Si la pausas y vuelves más tarde, se conecta de nuevo y oyes lo que suena en ese momento.	Wenn du pausierst und später zurückkommst, verbindet es sich neu und du hörst, was gerade läuft.
+Tus amigos cargan antes	Freunde laden schneller
+Se guardan en tu celular y solo se pide lo que cambió.	Sie werden auf deinem Handy gespeichert und nur Änderungen werden abgerufen.
+Radios en vivo de {}	Live-Radio: {}
+Muscle up sin impulso	Strikter Muscle-up
+Vuelta a la barra	Felgaufschwung
+Front lever con una pierna	Einbeiniger Front Lever
+Front lever con piernas abiertas	Front Lever mit gegrätschten Beinen
+Remo en front lever	Rudern im Front Lever
+Back lever con una pierna	Einbeiniger Back Lever
+Plancha en el aire con piernas abiertas	Planche mit gegrätschten Beinen
+Plancha en el aire abierta	Gegrätschte Planche
+Flexión en plancha recogida	Tuck-Planche-Liegestütz
+Flexión arquera	Archer-Liegestütz
+Flexión superman	Superman-Liegestütz
+Dominada arquera	Archer-Klimmzug
+Dominada máquina de escribir	Typewriter-Klimmzug
+Dominada con palmada	Klatsch-Klimmzug
+Bajada a una mano	Einarmiges Ablassen
+Pino sobre los antebrazos	Unterarmstand
+Flexión de tigre	Tiger Bend
+Pino a una mano	Einarmiger Handstand
+De sentado a pararte de manos	Vom L-Sit in den Handstand
+Del cuervo al pino	Von der Krähe in den Handstand
+Pistola con salto	Gesprungene Pistol Squat
+Sentadilla dragón	Dragon Squat
+Nórdico inverso	Reverse Nordic Curl
+L-sit con una pierna	Einbeiniger L-Sit
+Bandera con piernas abiertas	Menschliche Flagge gegrätscht
+Bandera humana abierta	Gegrätschte menschliche Flagge
+Equilibrio sobre un codo	Einarmiger Ellbogenhebel
+Levantarte de un impulso	Kip-up
+5 flexiones a una mano	5 einarmige Liegestütze
+Bajar a una mano	Einarmig ablassen
+Trepar la cuerda	Seilklettern
+10 flexiones de pino	10 Handstand-Liegestütze
+10 pistolas por pierna	10 Pistol Squats pro Bein
+10 banderas de dragón	10 Dragon Flags
+Subes por pura fuerza, sin balanceo.	Du kommst mit reiner Kraft hoch, ohne Schwung.
+Las piernas pasan por encima y terminas arriba.	Die Beine gehen darüber und du endest oben.
+El paso que sigue al recogido.	Der Schritt nach dem Tuck.
+A un paso del completo.	Einen Schritt vor dem vollen.
+Jalas sin perder la línea del cuerpo.	Du ziehst, ohne die Körperlinie zu verlieren.
+Prepara codos y hombros para el completo.	Bereitet Ellbogen und Schultern auf den vollen vor.
+Con las piernas separadas pesa menos adelante.	Mit gegrätschten Beinen liegt weniger Gewicht vorn.
+Bajas y subes sin que los pies toquen.	Runter und hoch, ohne dass die Füße aufkommen.
+Un brazo empuja y el otro solo acompaña.	Ein Arm drückt, der andere hilft nur.
+Cuando la primera ya no tiembla.	Wenn die erste nicht mehr wackelt.
+Todo el cuerpo despega del suelo.	Der ganze Körper hebt vom Boden ab.
+Subes hacia una mano y luego hacia la otra.	Du ziehst zu einer Hand, dann zur anderen.
+Arriba, vas de una mano a la otra sin bajar.	Oben wanderst du von Hand zu Hand, ohne abzusenken.
+Sueltas la barra arriba y la vuelves a agarrar.	Oben loslassen und die Stange wieder greifen.
+Lento y con control, el camino a la dominada con un brazo.	Langsam und kontrolliert, der Weg zum einarmigen Klimmzug.
+Desde el suelo hasta arriba.	Vom Boden bis ganz nach oben.
+Más bajo y más estable que el de manos.	Niedriger und stabiler als auf den Händen.
+Del antebrazo a la mano, cabeza abajo.	Vom Unterarm auf die Hand, kopfüber.
+Uno de los más difíciles. Toma años.	Einer der schwersten. Er dauert Jahre.
+Del L-sit al pino sin tocar el suelo.	Vom L-Sit in den Handstand, ohne den Boden zu berühren.
+Estiras las piernas sin perder el equilibrio.	Du streckst die Beine, ohne die Balance zu verlieren.
+Hombros de hierro.	Schultern aus Stahl.
+El primer paso si el L-sit no sale.	Der erste Schritt, wenn der L-Sit nicht klappt.
+Las caderas suben por delante de los hombros.	Die Hüfte steigt vor den Schultern hoch.
+Con las piernas separadas cuesta menos.	Mit gegrätschten Beinen ist es leichter.
+Una mano en el suelo y la otra libre.	Eine Hand am Boden, die andere frei.
+La pierna libre cruza por detrás.	Das freie Bein kreuzt hinten.
+De abajo hasta despegar con una sola pierna.	Von unten bis zum Absprung auf einem Bein.
+Fuerza y equilibrio de sobra.	Kraft und Balance im Überfluss.
+De rodillas, te inclinas atrás y vuelves.	Auf den Knien lehnst du dich zurück und kommst wieder hoch.
+De espaldas al suelo a estar de pie.	Vom Rücken auf die Füße.
+Abdomen que no se rinde.	Bauchmuskeln, die nicht aufgeben.
+Calienta muñecas y hombros antes de subir.	Wärme Handgelenke und Schultern auf, bevor du hochgehst.
+Empuja el suelo, costillas adentro y glúteos firmes.	Drück dich vom Boden weg, Rippen rein, Gesäß fest.
+Practica con espacio libre y aprende a bajar de lado.	Übe mit freiem Platz und lerne, seitlich abzusteigen.
+Brazos rectos y omóplatos abajo antes de levantar el cuerpo.	Arme gestreckt und Schulterblätter tief, bevor du dich hebst.
+Cadera a la altura de los hombros, sin arquear la espalda.	Hüfte auf Schulterhöhe, ohne Hohlkreuz.
+Aguantes cortos y limpios valen más que uno largo doblado.	Kurze saubere Halteübungen sind besser als eine lange krumme.
+Baja despacio: codos y hombros necesitan semanas para acostumbrarse.	Langsam absenken: Ellbogen und Schultern brauchen Wochen zur Gewöhnung.
+Aprieta abdomen y glúteos en todo el recorrido.	Spann Bauch und Gesäß die ganze Bewegung über an.
+Si te duele el codo, vuelve al paso anterior.	Wenn der Ellbogen schmerzt, geh einen Schritt zurück.
+Codos bloqueados y hombros por delante de las manos.	Ellbogen durchgedrückt, Schultern vor den Händen.
+Redondea la parte alta de la espalda y empuja el suelo.	Runde den oberen Rücken und drück dich vom Boden weg.
+Calienta bien las muñecas y para si duelen.	Wärme die Handgelenke gut auf und hör auf, wenn sie schmerzen.
+El brazo de abajo empuja y el de arriba jala.	Der untere Arm drückt, der obere zieht.
+Hombros y cadera en la misma línea, mirando al frente.	Schultern und Hüfte in einer Linie, nach vorn gerichtet.
+Usa un poste firme y baja con control.	Nimm eine feste Stange und lass dich kontrolliert ab.
+Brazos rectos y hombros lejos de las orejas.	Arme gestreckt, Schultern weg von den Ohren.
+Estira las rodillas y lleva las puntas de los pies hacia ti.	Streck die Knie und zieh die Zehen zu dir.
+Suelta si pierdes la forma y descansa antes de repetir.	Lös auf, wenn die Form bricht, und ruh dich vor dem nächsten Satz aus.
+Clava el codo junto al ombligo, no en las costillas.	Setz den Ellbogen neben den Nabel, nicht auf die Rippen.
+Inclínate adelante hasta que los pies floten.	Lehn dich vor, bis die Füße schweben.
+Mira un punto fijo delante de tus manos.	Schau auf einen festen Punkt vor deinen Händen.
+Rodillas sobre algo blando y cadera estirada.	Knie auf etwas Weichem, Hüfte gestreckt.
+Inclínate atrás en una sola línea, de rodillas a cabeza.	Lehn dich in einer Linie zurück, von den Knien bis zum Kopf.
+Baja solo hasta donde puedas volver sin doblarte.	Geh nur so weit, wie du ohne Einknicken zurückkommst.
+Hazlo sobre pasto o colchoneta, con espacio alrededor.	Mach es auf Gras oder einer Matte, mit Platz drumherum.
+Lleva las rodillas al pecho y patea arriba y adelante.	Zieh die Knie zur Brust und kick nach oben und vorn.
+Empuja con las manos y cae con los pies bajo la cadera.	Drück mit den Händen und lande mit den Füßen unter der Hüfte.
+Domina antes la versión con las dos manos.	Beherrsche zuerst die beidhändige Version.
+Aprieta el abdomen para que el cuerpo no gire.	Spann den Bauch an, damit sich der Körper nicht dreht.
+Haz lo mismo con cada lado y descansa de más.	Mach auf jeder Seite dasselbe und ruh dich länger aus.
 Entra con tu cuenta y tus listas, comidas, rutinas y rachas te siguen a cualquier celular.	Melde dich an: Playlists, Mahlzeiten, Routinen und Serien folgen dir auf jedes Handy.
 Entrando…	Anmelden…
 Entrar con Google	Mit Google anmelden

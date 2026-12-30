@@ -2882,6 +2882,111 @@ Limpia tu música	Limpe sua música
 Borra una búsqueda o todas, y mantén presionada una canción para que deje de aparecer.	Apague uma busca ou todas, e segure uma música para ela parar de aparecer.
 Alguien está escribiendo	Alguém está digitando
 En la jam ves cuando un amigo te está escribiendo.	Na jam você vê quando um amigo está digitando.
+32 trucos de calistenia más	Mais 32 truques de calistenia
+Front lever paso a paso, flexión de tigre, pino a una mano, manna y otros, con 27 ejercicios nuevos animados.	Front lever passo a passo, flexão tigre, parada de mão com um braço, manna e outros, com 27 exercícios novos animados.
+Radios de tu país	Rádios do seu país
+Aparecen primero las de donde estás, y al buscar un nombre también.	As de onde você está aparecem primeiro, e também ao buscar um nome.
+La radio va a la hora	O rádio fica ao vivo
+Si la pausas y vuelves más tarde, se conecta de nuevo y oyes lo que suena en ese momento.	Se você pausar e voltar mais tarde, ele reconecta e você ouve o que está tocando na hora.
+Tus amigos cargan antes	Seus amigos carregam mais rápido
+Se guardan en tu celular y solo se pide lo que cambió.	Ficam salvos no seu celular e só se pede o que mudou.
+Radios en vivo de {}	Rádios ao vivo: {}
+Muscle up sin impulso	Muscle-up estrito
+Vuelta a la barra	Giro na barra
+Front lever con una pierna	Front lever com uma perna
+Front lever con piernas abiertas	Front lever com pernas abertas
+Remo en front lever	Remada em front lever
+Back lever con una pierna	Back lever com uma perna
+Plancha en el aire con piernas abiertas	Prancha no ar com pernas abertas
+Plancha en el aire abierta	Prancha no ar aberta
+Flexión en plancha recogida	Flexão em prancha grupada
+Flexión arquera	Flexão arqueiro
+Flexión superman	Flexão superman
+Dominada arquera	Barra fixa arqueiro
+Dominada máquina de escribir	Barra fixa máquina de escrever
+Dominada con palmada	Barra fixa com palma
+Bajada a una mano	Descida com um braço
+Pino sobre los antebrazos	Parada de antebraços
+Flexión de tigre	Flexão tigre
+Pino a una mano	Parada de mão com um braço
+De sentado a pararte de manos	De sentado à parada de mão
+Del cuervo al pino	Do corvo à parada de mão
+Pistola con salto	Agachamento pistola com salto
+Sentadilla dragón	Agachamento dragão
+Nórdico inverso	Nórdico invertido
+L-sit con una pierna	L-sit com uma perna
+Bandera con piernas abiertas	Bandeira com pernas abertas
+Bandera humana abierta	Bandeira humana aberta
+Equilibrio sobre un codo	Equilíbrio em um cotovelo
+Levantarte de un impulso	Levantar de um impulso
+5 flexiones a una mano	5 flexões com um braço
+Bajar a una mano	Descer com um braço
+Trepar la cuerda	Subir na corda
+10 flexiones de pino	10 flexões de parada de mão
+10 pistolas por pierna	10 pistolas por perna
+10 banderas de dragón	10 dragon flags
+Subes por pura fuerza, sin balanceo.	Sobe na pura força, sem balanço.
+Las piernas pasan por encima y terminas arriba.	As pernas passam por cima e você termina no alto.
+El paso que sigue al recogido.	O passo depois do grupado.
+A un paso del completo.	A um passo do completo.
+Jalas sin perder la línea del cuerpo.	Você puxa sem perder a linha do corpo.
+Prepara codos y hombros para el completo.	Prepara cotovelos e ombros para o completo.
+Con las piernas separadas pesa menos adelante.	Com as pernas separadas pesa menos na frente.
+Bajas y subes sin que los pies toquen.	Desce e sobe sem os pés tocarem.
+Un brazo empuja y el otro solo acompaña.	Um braço empurra e o outro só acompanha.
+Cuando la primera ya no tiembla.	Quando a primeira já não treme.
+Todo el cuerpo despega del suelo.	O corpo todo sai do chão.
+Subes hacia una mano y luego hacia la otra.	Sobe em direção a uma mão e depois à outra.
+Arriba, vas de una mano a la otra sin bajar.	No alto, vai de uma mão à outra sem descer.
+Sueltas la barra arriba y la vuelves a agarrar.	Solta a barra no alto e agarra de novo.
+Lento y con control, el camino a la dominada con un brazo.	Lento e com controle, o caminho para a barra com um braço.
+Desde el suelo hasta arriba.	Do chão até o alto.
+Más bajo y más estable que el de manos.	Mais baixo e mais estável que o de mãos.
+Del antebrazo a la mano, cabeza abajo.	Do antebraço à mão, de cabeça para baixo.
+Uno de los más difíciles. Toma años.	Um dos mais difíceis. Leva anos.
+Del L-sit al pino sin tocar el suelo.	Do L-sit à parada de mão sem tocar o chão.
+Estiras las piernas sin perder el equilibrio.	Estica as pernas sem perder o equilíbrio.
+Hombros de hierro.	Ombros de ferro.
+El primer paso si el L-sit no sale.	O primeiro passo se o L-sit não sai.
+Las caderas suben por delante de los hombros.	O quadril sobe na frente dos ombros.
+Con las piernas separadas cuesta menos.	Com as pernas separadas é mais fácil.
+Una mano en el suelo y la otra libre.	Uma mão no chão e a outra livre.
+La pierna libre cruza por detrás.	A perna livre cruza por trás.
+De abajo hasta despegar con una sola pierna.	De baixo até decolar com uma perna só.
+Fuerza y equilibrio de sobra.	Força e equilíbrio de sobra.
+De rodillas, te inclinas atrás y vuelves.	De joelhos, inclina para trás e volta.
+De espaldas al suelo a estar de pie.	De costas no chão a ficar de pé.
+Abdomen que no se rinde.	Abdômen que não desiste.
+Calienta muñecas y hombros antes de subir.	Aqueça punhos e ombros antes de subir.
+Empuja el suelo, costillas adentro y glúteos firmes.	Empurre o chão, costelas para dentro e glúteos firmes.
+Practica con espacio libre y aprende a bajar de lado.	Treine com espaço livre e aprenda a descer de lado.
+Brazos rectos y omóplatos abajo antes de levantar el cuerpo.	Braços retos e escápulas para baixo antes de levantar o corpo.
+Cadera a la altura de los hombros, sin arquear la espalda.	Quadril na altura dos ombros, sem arquear as costas.
+Aguantes cortos y limpios valen más que uno largo doblado.	Sustentações curtas e limpas valem mais que uma longa e torta.
+Baja despacio: codos y hombros necesitan semanas para acostumbrarse.	Desça devagar: cotovelos e ombros precisam de semanas para se acostumar.
+Aprieta abdomen y glúteos en todo el recorrido.	Contraia abdômen e glúteos em todo o percurso.
+Si te duele el codo, vuelve al paso anterior.	Se o cotovelo doer, volte ao passo anterior.
+Codos bloqueados y hombros por delante de las manos.	Cotovelos travados e ombros à frente das mãos.
+Redondea la parte alta de la espalda y empuja el suelo.	Arredonde a parte alta das costas e empurre o chão.
+Calienta bien las muñecas y para si duelen.	Aqueça bem os punhos e pare se doerem.
+El brazo de abajo empuja y el de arriba jala.	O braço de baixo empurra e o de cima puxa.
+Hombros y cadera en la misma línea, mirando al frente.	Ombros e quadril na mesma linha, olhando para a frente.
+Usa un poste firme y baja con control.	Use um poste firme e desça com controle.
+Brazos rectos y hombros lejos de las orejas.	Braços retos e ombros longe das orelhas.
+Estira las rodillas y lleva las puntas de los pies hacia ti.	Estique os joelhos e puxe as pontas dos pés para você.
+Suelta si pierdes la forma y descansa antes de repetir.	Solte se perder a forma e descanse antes de repetir.
+Clava el codo junto al ombligo, no en las costillas.	Apoie o cotovelo ao lado do umbigo, não nas costelas.
+Inclínate adelante hasta que los pies floten.	Incline-se para a frente até os pés flutuarem.
+Mira un punto fijo delante de tus manos.	Olhe um ponto fixo à frente das mãos.
+Rodillas sobre algo blando y cadera estirada.	Joelhos sobre algo macio e quadril esticado.
+Inclínate atrás en una sola línea, de rodillas a cabeza.	Incline-se para trás em uma só linha, dos joelhos à cabeça.
+Baja solo hasta donde puedas volver sin doblarte.	Desça só até onde consiga voltar sem dobrar.
+Hazlo sobre pasto o colchoneta, con espacio alrededor.	Faça na grama ou em um colchonete, com espaço ao redor.
+Lleva las rodillas al pecho y patea arriba y adelante.	Leve os joelhos ao peito e chute para cima e para a frente.
+Empuja con las manos y cae con los pies bajo la cadera.	Empurre com as mãos e caia com os pés sob o quadril.
+Domina antes la versión con las dos manos.	Domine antes a versão com as duas mãos.
+Aprieta el abdomen para que el cuerpo no gire.	Contraia o abdômen para o corpo não girar.
+Haz lo mismo con cada lado y descansa de más.	Faça o mesmo de cada lado e descanse mais.
 Entra con tu cuenta y tus listas, comidas, rutinas y rachas te siguen a cualquier celular.	Entre e suas listas, refeições, rotinas e sequências acompanham você em qualquer celular.
 Entrando…	Entrando…
 Entrar con Google	Entrar com Google

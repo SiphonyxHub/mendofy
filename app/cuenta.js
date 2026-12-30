@@ -1,77 +1,9 @@
-// Cuenta de Google: los mismos datos en el celular, la PC y la web. Viven en la carpeta oculta que Drive le da a Mendofy.
-import * as Red from './red.js'; import { S, poner } from './estado.js'; import { leerCopia, une, iguales, nuevoId } from './nucleo.js';
-/** Identificador público del cliente web en Google Cloud. Vacío = el ingreso no se muestra. */
-export const CLIENTE = '432251562666-qb66a9eq2t81si3bgqhjcu948ucvdll3.apps.googleusercontent.com';
-const ARCHIVO = 'mendofy.json', PERMISO = 'https://www.googleapis.com/auth/drive.appdata', CAJA = 'mendofy-cuenta';
-const lee = () => { try { return JSON.parse(localStorage[CAJA] || '{}'); } catch { return {}; } }, mem = lee(); // {correo, llave, vence, md5, texto, vez, yo}
-const anota = x => { Object.assign(mem, x); try { localStorage[CAJA] = JSON.stringify(mem); } catch { delete mem.texto; delete mem.md5; try { localStorage[CAJA] = JSON.stringify(mem); } catch { } } };
-export const C = { lista: !!CLIENTE, get dentro() { return !!mem.correo; }, get vez() { return mem.vez; }, mal: '', trabajando: false }; let avisa = () => { };
-/** El número con el que la cuenta te conoce (el del celular); vacío si no hay cuenta. */
-export const yoNube = () => mem.correo ? mem.yo : '';
-const vale = () => mem.llave && mem.vence > Date.now() + 60000;
-
-/** Va a Google y vuelve a esta misma página con el permiso. [callado]: sin preguntar nada, si ya se había entrado. */
-export function entrar(callado, red) { // red: además del guardado, el correo para tener @
-
-    const estado = nuevoId() + nuevoId(); sessionStorage.estado = estado; sessionStorage.volver = location.hash;
-    location.href = 'https://accounts.google.com/o/oauth2/v2/auth?' + new URLSearchParams({ client_id: CLIENTE, redirect_uri: location.origin + location.pathname, response_type: 'token', scope: PERMISO + (red ? ' openid email profile' : ''), state: estado, include_granted_scopes: 'false', ...(callado ? { prompt: 'none', login_hint: mem.correo } : { prompt: 'select_account', ...(mem.correo && { login_hint: mem.correo }) }) });
-}
-/** Al abrir: recoge la respuesta de Google si la hay. Se llama antes de leer la ruta. */
-export function vuelta() {
-    const p = new URLSearchParams(location.hash.slice(1)); if (!p.has('state') || !p.has('access_token') && !p.has('error')) return false;
-    const bien = p.get('state') === sessionStorage.estado, antes = sessionStorage.volver || ''; delete sessionStorage.estado; history.replaceState(null, '', location.pathname + antes);
-    if (!bien) C.mal = 'No se completó el ingreso.'; else if (p.has('error')) C.mal = mem.correo ? 'Vuelve a entrar con Google para seguir guardando.' : 'No se completó el ingreso.';
-    else if (!(p.get('scope') || '').includes('drive.appdata')) C.mal = 'Falta el permiso para guardar tus datos. Entra otra vez y márcalo.';
-    else { anota({ llave: p.get('access_token'), vence: Date.now() + (+p.get('expires_in') || 3600) * 1000 }); return (p.get('scope') || '').includes('email') ? p.get('access_token') : true; }
-    return false;
-}
-class Falla extends Error { constructor(c) { super('Drive ' + c); this.c = c; } }
-async function pide(u, o = {}) { const r = await fetch('https://www.googleapis.com/' + u, { ...o, headers: { Authorization: 'Bearer ' + mem.llave, ...(o.headers || {}) } }); if (!r.ok) throw new Falla(r.status); return r; }
-const busca = async () => (await (await pide(`drive/v3/files?spaces=appDataFolder&q=${encodeURIComponent(`name='${ARCHIVO}'`)}&orderBy=${encodeURIComponent('modifiedTime desc')}&fields=files(id,md5Checksum)`)).json()).files[0];
-async function sube(id, t) {
-    const q = 'fields=id,md5Checksum', J = 'application/json; charset=utf-8'; if (id) return (await pide(`upload/drive/v3/files/${id}?uploadType=media&${q}`, { method: 'PATCH', headers: { 'Content-Type': J }, body: t })).json();
-    const l = 'mendofy' + nuevoId(); return (await pide(`upload/drive/v3/files?uploadType=multipart&${q}`, { method: 'POST', headers: { 'Content-Type': `multipart/related; boundary=${l}` }, body: `--${l}\r\nContent-Type: ${J}\r\n\r\n${JSON.stringify({ name: ARCHIVO, parents: ['appDataFolder'] })}\r\n--${l}\r\nContent-Type: ${J}\r\n\r\n${t}\r\n--${l}--` })).json();
-}
-/** Lo que viaja: sin la foto de este equipo, y con el número de jam del celular (dos equipos con el mismo no se oirían). */
-export const aNube = (s, yo) => { const { fotoWeb, bannerWeb, ...a } = s.ajustes; return { ajustes: { ...a, yo }, musica: s.musica, comida: s.comida, gym: s.gym, vida: s.vida }; };
-/** Qué hacer con lo de aquí y lo de la cuenta. Devuelve {pon} si hay que cambiar este equipo y {sube} si hay que subir. */
-export function decide(aqui, alla, base, listo) {
-    if (!alla) return listo ? { sube: aqui } : {}; if (!listo) return { pon: alla };
-    const r = base ? une(base, aqui, alla) : une(null, alla, aqui); // sin base es la primera vez aquí: mandan los datos de la cuenta y se suma lo de este equipo
-    return { ...(!iguales(r, aqui) && { pon: r }), ...(!iguales(r, alla) && { sube: r }) };
-}
-let otra = false;
-export async function sincroniza() {
-    if (!C.lista || !mem.correo && !vale()) return false; if (C.trabajando) { otra = true; return false; }
-    if (!vale()) { C.mal = 'Toca «Sincronizar» para seguir guardando.'; avisa(); return false; }
-    C.trabajando = true; avisa();
-    try {
-        if (!mem.correo) { const u = (await (await pide('drive/v3/about?fields=user(displayName,emailAddress)')).json()).user; anota({ correo: u.emailAddress, md5: null, texto: null }); if (!S.ajustes.nombre) S.ajustes.nombre = (u.displayName || '').split(' ')[0].slice(0, 24); }
-        const r = await busca(); if (!mem.yo) anota({ yo: nuevoId() });
-        const T = () => aNube(S, mem.yo); let aqui = JSON.stringify(T());
-        if (r && r.md5Checksum === mem.md5) { if (aqui !== mem.texto) await guarda(r, aqui); }
-        else {
-            const alla = r && leerCopia(await (await pide(`drive/v3/files/${r.id}?alt=media`)).text()); if (alla?.ajustes.yo) anota({ yo: alla.ajustes.yo });
-            const d = decide(T(), alla, mem.texto ? JSON.parse(mem.texto) : null, S.ajustes.listo);
-            if (d.pon) await poner({ ...d.pon, ajustes: { ...d.pon.ajustes, yo: S.ajustes.yo, listo: true, ...(S.ajustes.fotoWeb && { fotoWeb: S.ajustes.fotoWeb }), ...(S.ajustes.bannerWeb && { bannerWeb: S.ajustes.bannerWeb }) } });
-            aqui = JSON.stringify(T()); if (d.sube) await guarda(r, aqui); else if (r) anota({ md5: r.md5Checksum, texto: aqui });
-        }
-        C.mal = ''; anota({ vez: Date.now() }); return true;
-    } catch (x) {
-        console.warn('cuenta', x); if (x.c === 401) anota({ llave: null });
-        C.mal = x instanceof Falla ? x.c === 401 ? 'Toca «Sincronizar» para seguir guardando.' : x.c === 403 ? 'Google no aceptó los datos. Revisa si tu Drive tiene espacio.' : 'Google no respondió bien. Se intentará otra vez.' : x.message === 'copia' || x instanceof SyntaxError ? 'Los datos de tu cuenta no se pueden leer. No se cambió nada.' : 'Sin conexión con Google. Se intentará otra vez.'; return false;
-    } finally { C.trabajando = false; avisa(); if (otra) { otra = false; setTimeout(sincroniza, 1500); } }
-}
-// shortcut: Drive no permite «guarda solo si nadie cambió»; se vuelve a mirar justo antes. Con un servidor propio se cerraría del todo.
-async function guarda(r, t) { const x = await busca(); if (x?.md5Checksum !== r?.md5Checksum) { otra = true; return; } const n = await sube(r?.id, t); anota({ md5: n.md5Checksum, texto: t }); }
-/** Sincroniza ya; si el permiso venció, lo renueva yendo a Google. */
-export const ahora = () => vale() ? sincroniza() : (entrar(!!mem.correo), false);
-/** Deja de sincronizar en este equipo. Los datos se quedan aquí y en la cuenta. */
-export async function salir() { if (vale()) await sincroniza(); for (const k in mem) delete mem[k]; localStorage.removeItem(CAJA); Red.cierra(); C.mal = ''; avisa(); }
-/** [f]: volver a pintar. Se sincroniza al abrir, al volver, tras cada cambio y cada tres minutos con la ventana a la vista. */
-export function arranca(f) {
-    avisa = f; if (!C.lista) return () => { }; let t; const luego = ms => { clearTimeout(t); t = setTimeout(() => (mem.correo || vale()) && sincroniza(), ms); };
-    addEventListener('visibilitychange', () => luego(document.hidden ? 0 : 300)); addEventListener('online', () => luego(500)); setInterval(() => !document.hidden && vale() && mem.correo && sincroniza(), 180000);
-    if (vale()) luego(0); else if (mem.correo && navigator.onLine && !sessionStorage.renovo && !C.mal) { sessionStorage.renovo = 1; entrar(true); }
-    return () => mem.correo && vale() && luego(6000);
-}
+import*as C from"./red.js";import{S as i,poner as T}from"./estado.js";import{leerCopia as N,une as h,iguales as v,nuevoId as m}from"./nucleo.js";const y="432251562666-qb66a9eq2t81si3bgqhjcu948ucvdll3.apps.googleusercontent.com",b="mendofy.json",$="https://www.googleapis.com/auth/drive.appdata",f="mendofy-cuenta",k=()=>{try{return JSON.parse(localStorage[f]||"{}")}catch{return{}}},t=k(),c=e=>{Object.assign(t,e);try{localStorage[f]=JSON.stringify(t)}catch{delete t.texto,delete t.md5;try{localStorage[f]=JSON.stringify(t)}catch{}}},s={lista:!!y,get dentro(){return!!t.correo},get vez(){return t.vez},mal:"",trabajando:!1};let u=()=>{};const I=()=>t.correo?t.yo:"",l=()=>t.llave&&t.vence>Date.now()+6e4;function w(e,o){const a=m()+m();sessionStorage.estado=a,sessionStorage.volver=location.hash,location.href="https://accounts.google.com/o/oauth2/v2/auth?"+new URLSearchParams({client_id:y,redirect_uri:location.origin+location.pathname,response_type:"token",scope:$+(o?" openid email profile":""),state:a,include_granted_scopes:"false",...e?{prompt:"none",login_hint:t.correo}:{prompt:"select_account",...t.correo&&{login_hint:t.correo}}})}function R(){const e=new URLSearchParams(location.hash.slice(1));if(!e.has("state")||!e.has("access_token")&&!e.has("error"))return!1;const o=e.get("state")===sessionStorage.estado,a=sessionStorage.volver||"";if(delete sessionStorage.estado,history.replaceState(null,"",location.pathname+a),!o)s.mal="No se completó el ingreso.";else if(e.has("error"))s.mal=t.correo?"Vuelve a entrar con Google para seguir guardando.":"No se completó el ingreso.";else if(!(e.get("scope")||"").includes("drive.appdata"))s.mal="Falta el permiso para guardar tus datos. Entra otra vez y márcalo.";else return c({llave:e.get("access_token"),vence:Date.now()+(+e.get("expires_in")||3600)*1e3}),(e.get("scope")||"").includes("email")?e.get("access_token"):!0;return!1}class S extends Error{constructor(o){super("Drive "+o),this.c=o}}async function d(e,o={}){const a=await fetch("https://www.googleapis.com/"+e,{...o,headers:{Authorization:"Bearer "+t.llave,...o.headers||{}}});if(!a.ok)throw new S(a.status);return a}const j=async()=>(await(await d(`drive/v3/files?spaces=appDataFolder&q=${encodeURIComponent(`name='${b}'`)}&orderBy=${encodeURIComponent("modifiedTime desc")}&fields=files(id,md5Checksum)`)).json()).files[0];async function _(e,o){const a="fields=id,md5Checksum",n="application/json; charset=utf-8";if(e)return(await d(`upload/drive/v3/files/${e}?uploadType=media&${a}`,{method:"PATCH",headers:{"Content-Type":n},body:o})).json();const r="mendofy"+m();return(await d(`upload/drive/v3/files?uploadType=multipart&${a}`,{method:"POST",headers:{"Content-Type":`multipart/related; boundary=${r}`},body:`--${r}\r
+Content-Type: ${n}\r
+\r
+${JSON.stringify({name:b,parents:["appDataFolder"]})}\r
+--${r}\r
+Content-Type: ${n}\r
+\r
+${o}\r
+--${r}--`})).json()}const O=(e,o)=>{const{fotoWeb:a,bannerWeb:n,...r}=e.ajustes;return{ajustes:{...r,yo:o},musica:e.musica,comida:e.comida,gym:e.gym,vida:e.vida}};function z(e,o,a,n){if(!o)return n?{sube:e}:{};if(!n)return{pon:o};const r=a?h(a,e,o):h(null,o,e);return{...!v(r,e)&&{pon:r},...!v(r,o)&&{sube:r}}}let g=!1;async function p(){if(!s.lista||!t.correo&&!l())return!1;if(s.trabajando)return g=!0,!1;if(!l())return s.mal="Toca «Sincronizar» para seguir guardando.",u(),!1;s.trabajando=!0,u();try{if(!t.correo){const n=(await(await d("drive/v3/about?fields=user(displayName,emailAddress)")).json()).user;c({correo:n.emailAddress,md5:null,texto:null}),i.ajustes.nombre||(i.ajustes.nombre=(n.displayName||"").split(" ")[0].slice(0,24))}const e=await j();t.yo||c({yo:m()});const o=()=>O(i,t.yo);let a=JSON.stringify(o());if(e&&e.md5Checksum===t.md5)a!==t.texto&&await x(e,a);else{const n=e&&N(await(await d(`drive/v3/files/${e.id}?alt=media`)).text());n?.ajustes.yo&&c({yo:n.ajustes.yo});const r=z(o(),n,t.texto?JSON.parse(t.texto):null,i.ajustes.listo);r.pon&&await T({...r.pon,ajustes:{...r.pon.ajustes,yo:i.ajustes.yo,listo:!0,...i.ajustes.fotoWeb&&{fotoWeb:i.ajustes.fotoWeb},...i.ajustes.bannerWeb&&{bannerWeb:i.ajustes.bannerWeb}}}),a=JSON.stringify(o()),r.sube?await x(e,a):e&&c({md5:e.md5Checksum,texto:a})}return s.mal="",c({vez:Date.now()}),!0}catch(e){return console.warn("cuenta",e),e.c===401&&c({llave:null}),s.mal=e instanceof S?e.c===401?"Toca «Sincronizar» para seguir guardando.":e.c===403?"Google no aceptó los datos. Revisa si tu Drive tiene espacio.":"Google no respondió bien. Se intentará otra vez.":e.message==="copia"||e instanceof SyntaxError?"Los datos de tu cuenta no se pueden leer. No se cambió nada.":"Sin conexión con Google. Se intentará otra vez.",!1}finally{s.trabajando=!1,u(),g&&(g=!1,setTimeout(p,1500))}}async function x(e,o){if((await j())?.md5Checksum!==e?.md5Checksum){g=!0;return}const n=await _(e?.id,o);c({md5:n.md5Checksum,texto:o})}const W=()=>l()?p():(w(!!t.correo),!1);async function A(){l()&&await p();for(const e in t)delete t[e];localStorage.removeItem(f),C.cierra(),s.mal="",u()}function D(e){if(u=e,!s.lista)return()=>{};let o;const a=n=>{clearTimeout(o),o=setTimeout(()=>(t.correo||l())&&p(),n)};return addEventListener("visibilitychange",()=>a(document.hidden?0:300)),addEventListener("online",()=>a(500)),setInterval(()=>!document.hidden&&l()&&t.correo&&p(),18e4),l()?a(0):t.correo&&navigator.onLine&&!sessionStorage.renovo&&!s.mal&&(sessionStorage.renovo=1,w(!0)),()=>t.correo&&l()&&a(6e3)}export{s as C,y as CLIENTE,O as aNube,W as ahora,D as arranca,z as decide,w as entrar,A as salir,p as sincroniza,R as vuelta,I as yoNube};
