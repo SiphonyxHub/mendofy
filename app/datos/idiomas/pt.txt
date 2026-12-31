@@ -3149,7 +3149,7 @@ Revisa tu internet y vuelve a cargar la página.	Verifique sua internet e recarr
 Mendofy se abrió en otra pestaña.	O Mendofy foi aberto em outra aba.
 Cada bloque que terminas te da un mineral, hasta {} al día.	Cada bloco terminado dá um mineral, até {} por dia.
 Pon la alarma en el reloj de tu celular o de tu equipo.	Coloque o alarme no relógio do celular ou do computador.
-Más de 3.000 adornos nuevos	Mais de 3.000 enfeites novos
+Más de 1.800 adornos nuevos	Mais de 1.800 enfeites novos
 Marcos, banners, fondos, placas y nombres con luz, neón y movimiento, y temas inspirados en podcasts, series, animes y videojuegos.	Molduras, banners, fundos, placas e nomes com luz, neon e movimento, e temas inspirados em podcasts, séries, animes e games.
 Todo con tus colores	Tudo com as suas cores
 Toca «Cambiar colores» en cualquier adorno animado y elige los tuyos. Con Pro, los colores también se mueven.	Toque em «Mudar cores» em qualquer enfeite animado e escolha as suas. Com Pro, as cores também se movem.

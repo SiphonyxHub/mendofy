@@ -3149,7 +3149,7 @@ Revisa tu internet y vuelve a cargar la página.	Check your connection and reloa
 Mendofy se abrió en otra pestaña.	Mendofy is open in another tab.
 Cada bloque que terminas te da un mineral, hasta {} al día.	Each block you finish gives you a mineral, up to {} a day.
 Pon la alarma en el reloj de tu celular o de tu equipo.	Set the alarm in your phone’s or computer’s clock.
-Más de 3.000 adornos nuevos	Over 3,000 new decorations
+Más de 1.800 adornos nuevos	Over 1,800 new decorations
 Marcos, banners, fondos, placas y nombres con luz, neón y movimiento, y temas inspirados en podcasts, series, animes y videojuegos.	Frames, banners, backgrounds, plates and names with light, neon and motion, plus themes inspired by podcasts, shows, anime and video games.
 Todo con tus colores	Everything in your colors
 Toca «Cambiar colores» en cualquier adorno animado y elige los tuyos. Con Pro, los colores también se mueven.	Tap “Change colors” on any animated decoration and pick your own. With Pro, the colors move too.

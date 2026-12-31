@@ -3149,7 +3149,7 @@ Revisa tu internet y vuelve a cargar la página.	Prüf deine Verbindung und lade
 Mendofy se abrió en otra pestaña.	Mendofy ist in einem anderen Tab offen.
 Cada bloque que terminas te da un mineral, hasta {} al día.	Jeder fertige Block gibt ein Mineral, bis zu {} am Tag.
 Pon la alarma en el reloj de tu celular o de tu equipo.	Stell den Wecker in der Uhr deines Handys oder Computers.
-Más de 3.000 adornos nuevos	Über 3.000 neue Verzierungen
+Más de 1.800 adornos nuevos	Über 1.800 neue Verzierungen
 Marcos, banners, fondos, placas y nombres con luz, neón y movimiento, y temas inspirados en podcasts, series, animes y videojuegos.	Rahmen, Banner, Hintergründe, Schilder und Namen mit Licht, Neon und Bewegung, dazu Themen nach Podcasts, Serien, Anime und Spielen.
 Todo con tus colores	Alles in deinen Farben
 Toca «Cambiar colores» en cualquier adorno animado y elige los tuyos. Con Pro, los colores también se mueven.	Tippe bei einer animierten Verzierung auf „Farben ändern“ und wähle deine. Mit Pro bewegen sie sich auch.
