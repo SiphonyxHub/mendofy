@@ -1,163 +1,170 @@
-marco|pro_electrico|Marco Pro · Azul añil|2|DIAMANTE|0|pulsar|4B8BE0,1D3F86,08101F,F3E6C6
-marco|pro_menta|Marco Pro · Eucalipto|2|DIAMANTE|0|pulsar|8CCBB0,3A7D68,0C1F1A,F5EED8
-marco|pro_mandarina|Marco Pro · Mandarina|2|DIAMANTE|0|pulsar|F2873C,B93A2B,1C0C08,FCE6C4
-marco|pro_violeta|Marco Pro · Ciruela|2|DIAMANTE|0|pulsar|B57AA8,5E2F5E,170B1A,F5DED2
-marco|pro_titanio|Marco Pro · Titanio|2|DIAMANTE|0|pulsar|C2C8CB,687176,0E1113,F6F3EC
-banner|pro_electrico|Banner Pro · Azul añil|2|DIAMANTE|0|seda|4B8BE0,1D3F86,08101F,F3E6C6
-banner|pro_menta|Banner Pro · Eucalipto|2|DIAMANTE|0|seda|8CCBB0,3A7D68,0C1F1A,F5EED8
-banner|pro_mandarina|Banner Pro · Mandarina|2|DIAMANTE|0|seda|F2873C,B93A2B,1C0C08,FCE6C4
-banner|pro_violeta|Banner Pro · Ciruela|2|DIAMANTE|0|seda|B57AA8,5E2F5E,170B1A,F5DED2
-banner|pro_titanio|Banner Pro · Titanio|2|DIAMANTE|0|seda|C2C8CB,687176,0E1113,F6F3EC
-escena|pro_electrico|Fondo Pro · Azul añil|2|DIAMANTE|0|seda|4B8BE0,1D3F86,08101F,F3E6C6
-escena|pro_menta|Fondo Pro · Eucalipto|2|DIAMANTE|0|seda|8CCBB0,3A7D68,0C1F1A,F5EED8
-escena|pro_mandarina|Fondo Pro · Mandarina|2|DIAMANTE|0|seda|F2873C,B93A2B,1C0C08,FCE6C4
-escena|pro_violeta|Fondo Pro · Ciruela|2|DIAMANTE|0|seda|B57AA8,5E2F5E,170B1A,F5DED2
-escena|pro_titanio|Fondo Pro · Titanio|2|DIAMANTE|0|seda|C2C8CB,687176,0E1113,F6F3EC
-repro|pro_electrico|Reproductor Pro · Azul añil|2|DIAMANTE|0|seda|4B8BE0,1D3F86,08101F,F3E6C6
-repro|pro_menta|Reproductor Pro · Eucalipto|2|DIAMANTE|0|seda|8CCBB0,3A7D68,0C1F1A,F5EED8
-repro|pro_mandarina|Reproductor Pro · Mandarina|2|DIAMANTE|0|seda|F2873C,B93A2B,1C0C08,FCE6C4
-repro|pro_violeta|Reproductor Pro · Ciruela|2|DIAMANTE|0|seda|B57AA8,5E2F5E,170B1A,F5DED2
-repro|pro_titanio|Reproductor Pro · Titanio|2|DIAMANTE|0|seda|C2C8CB,687176,0E1113,F6F3EC
-placa|pro_electrico|Placa Pro · Azul añil|2|DIAMANTE|0|seda|4B8BE0,1D3F86,08101F,F3E6C6
-placa|pro_menta|Placa Pro · Eucalipto|2|DIAMANTE|0|seda|8CCBB0,3A7D68,0C1F1A,F5EED8
-placa|pro_mandarina|Placa Pro · Mandarina|2|DIAMANTE|0|seda|F2873C,B93A2B,1C0C08,FCE6C4
-placa|pro_violeta|Placa Pro · Ciruela|2|DIAMANTE|0|seda|B57AA8,5E2F5E,170B1A,F5DED2
-placa|pro_titanio|Placa Pro · Titanio|2|DIAMANTE|0|seda|C2C8CB,687176,0E1113,F6F3EC
-nombre|pro_electrico|Nombre Pro · Azul añil|2|DIAMANTE|0|brillo|4B8BE0,1D3F86,08101F,F3E6C6
-nombre|pro_menta|Nombre Pro · Eucalipto|2|DIAMANTE|0|brillo|8CCBB0,3A7D68,0C1F1A,F5EED8
-nombre|pro_mandarina|Nombre Pro · Mandarina|2|DIAMANTE|0|brillo|F2873C,B93A2B,1C0C08,FCE6C4
-nombre|pro_violeta|Nombre Pro · Ciruela|2|DIAMANTE|0|brillo|B57AA8,5E2F5E,170B1A,F5DED2
-nombre|pro_titanio|Nombre Pro · Titanio|2|DIAMANTE|0|brillo|C2C8CB,687176,0E1113,F6F3EC
+marco|pro_electrico|Marco Pro · Azul añil|2|DIAMANTE|0|m_neon|0973FF,0037A9,08101F,F3E6C6
+marco|pro_menta|Marco Pro · Eucalipto|2|DIAMANTE|0|m_hud|89F9C9,239F78,0C1F1A,F5EED8
+marco|pro_mandarina|Marco Pro · Mandarina|2|DIAMANTE|0|m_fuego|FF6900,E41800,1C0C08,FCE6C4
+marco|pro_violeta|Marco Pro · Ciruela|2|DIAMANTE|0|m_runas|DF76C8,7B227B,170B1A,F5DED2
+marco|pro_titanio|Marco Pro · Titanio|2|DIAMANTE|0|m_hielo|E9F3F9,7D8E97,0E1113,F6F3EC
+banner|pro_electrico|Banner Pro · Azul añil|2|DIAMANTE|0|x_hiper|0973FF,0037A9,08101F,F3E6C6
+banner|pro_menta|Banner Pro · Eucalipto|2|DIAMANTE|0|x_aurora|89F9C9,239F78,0C1F1A,F5EED8
+banner|pro_mandarina|Banner Pro · Mandarina|2|DIAMANTE|0|x_retro|FF6900,E41800,1C0C08,FCE6C4
+banner|pro_violeta|Banner Pro · Ciruela|2|DIAMANTE|0|x_nebulosa|DF76C8,7B227B,170B1A,F5DED2
+banner|pro_titanio|Banner Pro · Titanio|2|DIAMANTE|0|x_reactor|E9F3F9,7D8E97,0E1113,F6F3EC
+escena|pro_electrico|Fondo Pro · Azul añil|2|DIAMANTE|0|x_hiper|0973FF,0037A9,08101F,F3E6C6
+escena|pro_menta|Fondo Pro · Eucalipto|2|DIAMANTE|0|x_aurora|89F9C9,239F78,0C1F1A,F5EED8
+escena|pro_mandarina|Fondo Pro · Mandarina|2|DIAMANTE|0|x_retro|FF6900,E41800,1C0C08,FCE6C4
+escena|pro_violeta|Fondo Pro · Ciruela|2|DIAMANTE|0|x_nebulosa|DF76C8,7B227B,170B1A,F5DED2
+escena|pro_titanio|Fondo Pro · Titanio|2|DIAMANTE|0|x_reactor|E9F3F9,7D8E97,0E1113,F6F3EC
+repro|pro_electrico|Reproductor Pro · Azul añil|2|DIAMANTE|0|x_hiper|0973FF,0037A9,08101F,F3E6C6
+repro|pro_menta|Reproductor Pro · Eucalipto|2|DIAMANTE|0|x_aurora|89F9C9,239F78,0C1F1A,F5EED8
+repro|pro_mandarina|Reproductor Pro · Mandarina|2|DIAMANTE|0|x_retro|FF6900,E41800,1C0C08,FCE6C4
+repro|pro_violeta|Reproductor Pro · Ciruela|2|DIAMANTE|0|x_nebulosa|DF76C8,7B227B,170B1A,F5DED2
+repro|pro_titanio|Reproductor Pro · Titanio|2|DIAMANTE|0|x_reactor|E9F3F9,7D8E97,0E1113,F6F3EC
+placa|pro_electrico|Placa Pro · Azul añil|2|DIAMANTE|0|x_hiper|0973FF,0037A9,08101F,F3E6C6
+placa|pro_menta|Placa Pro · Eucalipto|2|DIAMANTE|0|x_aurora|89F9C9,239F78,0C1F1A,F5EED8
+placa|pro_mandarina|Placa Pro · Mandarina|2|DIAMANTE|0|x_retro|FF6900,E41800,1C0C08,FCE6C4
+placa|pro_violeta|Placa Pro · Ciruela|2|DIAMANTE|0|x_nebulosa|DF76C8,7B227B,170B1A,F5DED2
+placa|pro_titanio|Placa Pro · Titanio|2|DIAMANTE|0|x_reactor|E9F3F9,7D8E97,0E1113,F6F3EC
+nombre|pro_electrico|Nombre Pro · Azul añil|2|DIAMANTE|0|n_luz|0973FF,0037A9,08101F,F3E6C6
+nombre|pro_menta|Nombre Pro · Eucalipto|2|DIAMANTE|0|n_agua|89F9C9,239F78,0C1F1A,F5EED8
+nombre|pro_mandarina|Nombre Pro · Mandarina|2|DIAMANTE|0|n_fuego|FF6900,E41800,1C0C08,FCE6C4
+nombre|pro_violeta|Nombre Pro · Ciruela|2|DIAMANTE|0|n_neon|DF76C8,7B227B,170B1A,F5DED2
+nombre|pro_titanio|Nombre Pro · Titanio|2|DIAMANTE|0|n_cromo|E9F3F9,7D8E97,0E1113,F6F3EC
 tema|pro_electrico|Tema Pro · Azul añil|2|DIAMANTE|0|noche|4B8BE0,1D3F86,08101F,F3E6C6
 tema|pro_menta|Tema Pro · Eucalipto|2|DIAMANTE|0|noche|8CCBB0,3A7D68,0C1F1A,F5EED8
 tema|pro_mandarina|Tema Pro · Mandarina|2|DIAMANTE|0|noche|F2873C,B93A2B,1C0C08,FCE6C4
 tema|pro_violeta|Tema Pro · Ciruela|2|DIAMANTE|0|noche|B57AA8,5E2F5E,170B1A,F5DED2
 tema|pro_titanio|Tema Pro · Titanio|2|DIAMANTE|0|noche|C2C8CB,687176,0E1113,F6F3EC
+chapa|pro_0|Miembro Pro|2|DIAMANTE|0|chapa|4B8BE0,FFFFFF,000000,FFFFFF
+chapa|pro_1|Con pase|2|DIAMANTE|0|chapa|8CCBB0,FFFFFF,000000,FFFFFF
+chapa|pro_2|Detrás de cámaras|2|DIAMANTE|0|chapa|B57AA8,FFFFFF,000000,FFFFFF
 titulo|pro_0|Miembro Pro|2|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
 titulo|pro_1|Con estilo propio|2|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
 titulo|pro_2|Un paso más|2|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
 titulo|pro_3|Brilla en silencio|2|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
 titulo|pro_4|Buen gusto|2|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
-marco|max_nebulosa|Marco Max · Buganvilia|3|DIAMANTE|0|eclipse|E45C93,7C2A55,1A0914,FBE3D3
-marco|max_reactor|Marco Max · Matcha|3|DIAMANTE|0|eclipse|A8C65A,4F7A3A,0D160B,F6F2D2
-marco|max_solar|Marco Max · Azafrán|3|DIAMANTE|0|eclipse|F4B03C,C4482A,1A0A06,FFEBC2
-marco|max_abismo|Marco Max · Mar adentro|3|DIAMANTE|0|eclipse|3FA6C9,164A7C,050F1C,EAE6D2
-marco|max_rubi|Marco Max · Granada|3|DIAMANTE|0|eclipse|DB3C4E,7E1730,18060C,F9DDCB
-marco|max_hielo|Marco Max · Nevado|3|DIAMANTE|0|eclipse|BCD9E4,4A6E8C,0A131C,FFFFFF
-banner|max_nebulosa|Banner Max · Buganvilia|3|DIAMANTE|0|tunel|E45C93,7C2A55,1A0914,FBE3D3
-banner|max_reactor|Banner Max · Matcha|3|DIAMANTE|0|tunel|A8C65A,4F7A3A,0D160B,F6F2D2
-banner|max_solar|Banner Max · Azafrán|3|DIAMANTE|0|tunel|F4B03C,C4482A,1A0A06,FFEBC2
-banner|max_abismo|Banner Max · Mar adentro|3|DIAMANTE|0|tunel|3FA6C9,164A7C,050F1C,EAE6D2
-banner|max_rubi|Banner Max · Granada|3|DIAMANTE|0|tunel|DB3C4E,7E1730,18060C,F9DDCB
-banner|max_hielo|Banner Max · Nevado|3|DIAMANTE|0|tunel|BCD9E4,4A6E8C,0A131C,FFFFFF
-escena|max_nebulosa|Fondo Max · Buganvilia|3|DIAMANTE|0|tunel|E45C93,7C2A55,1A0914,FBE3D3
-escena|max_reactor|Fondo Max · Matcha|3|DIAMANTE|0|tunel|A8C65A,4F7A3A,0D160B,F6F2D2
-escena|max_solar|Fondo Max · Azafrán|3|DIAMANTE|0|tunel|F4B03C,C4482A,1A0A06,FFEBC2
-escena|max_abismo|Fondo Max · Mar adentro|3|DIAMANTE|0|tunel|3FA6C9,164A7C,050F1C,EAE6D2
-escena|max_rubi|Fondo Max · Granada|3|DIAMANTE|0|tunel|DB3C4E,7E1730,18060C,F9DDCB
-escena|max_hielo|Fondo Max · Nevado|3|DIAMANTE|0|tunel|BCD9E4,4A6E8C,0A131C,FFFFFF
-repro|max_nebulosa|Reproductor Max · Buganvilia|3|DIAMANTE|0|tunel|E45C93,7C2A55,1A0914,FBE3D3
-repro|max_reactor|Reproductor Max · Matcha|3|DIAMANTE|0|tunel|A8C65A,4F7A3A,0D160B,F6F2D2
-repro|max_solar|Reproductor Max · Azafrán|3|DIAMANTE|0|tunel|F4B03C,C4482A,1A0A06,FFEBC2
-repro|max_abismo|Reproductor Max · Mar adentro|3|DIAMANTE|0|tunel|3FA6C9,164A7C,050F1C,EAE6D2
-repro|max_rubi|Reproductor Max · Granada|3|DIAMANTE|0|tunel|DB3C4E,7E1730,18060C,F9DDCB
-repro|max_hielo|Reproductor Max · Nevado|3|DIAMANTE|0|tunel|BCD9E4,4A6E8C,0A131C,FFFFFF
-placa|max_nebulosa|Placa Max · Buganvilia|3|DIAMANTE|0|tunel|E45C93,7C2A55,1A0914,FBE3D3
-placa|max_reactor|Placa Max · Matcha|3|DIAMANTE|0|tunel|A8C65A,4F7A3A,0D160B,F6F2D2
-placa|max_solar|Placa Max · Azafrán|3|DIAMANTE|0|tunel|F4B03C,C4482A,1A0A06,FFEBC2
-placa|max_abismo|Placa Max · Mar adentro|3|DIAMANTE|0|tunel|3FA6C9,164A7C,050F1C,EAE6D2
-placa|max_rubi|Placa Max · Granada|3|DIAMANTE|0|tunel|DB3C4E,7E1730,18060C,F9DDCB
-placa|max_hielo|Placa Max · Nevado|3|DIAMANTE|0|tunel|BCD9E4,4A6E8C,0A131C,FFFFFF
-nombre|max_nebulosa|Nombre Max · Buganvilia|3|DIAMANTE|0|fluido|E45C93,7C2A55,1A0914,FBE3D3
-nombre|max_reactor|Nombre Max · Matcha|3|DIAMANTE|0|fluido|A8C65A,4F7A3A,0D160B,F6F2D2
-nombre|max_solar|Nombre Max · Azafrán|3|DIAMANTE|0|fluido|F4B03C,C4482A,1A0A06,FFEBC2
-nombre|max_abismo|Nombre Max · Mar adentro|3|DIAMANTE|0|fluido|3FA6C9,164A7C,050F1C,EAE6D2
-nombre|max_rubi|Nombre Max · Granada|3|DIAMANTE|0|fluido|DB3C4E,7E1730,18060C,F9DDCB
-nombre|max_hielo|Nombre Max · Nevado|3|DIAMANTE|0|fluido|BCD9E4,4A6E8C,0A131C,FFFFFF
+marco|max_nebulosa|Marco Max · Buganvilia|3|DIAMANTE|0|m_galaxia|FF227C,9E0656,1A0914,FBE3D3
+marco|max_reactor|Marco Max · Matcha|3|DIAMANTE|0|m_ritmo|BEF333,4C9C25,0D160B,F6F2D2
+marco|max_solar|Marco Max · Azafrán|3|DIAMANTE|0|m_sol|FFA100,F12F00,1A0A06,FFEBC2
+marco|max_abismo|Marco Max · Mar adentro|3|DIAMANTE|0|m_agua|01B8F6,00509E,050F1C,EAE6D2
+marco|max_rubi|Marco Max · Granada|3|DIAMANTE|0|m_rayo|FF001D,A00027,18060C,F9DDCB
+marco|max_hielo|Marco Max · Nevado|3|DIAMANTE|0|m_alas|BEEDFF,387AB0,0A131C,FFFFFF
+banner|max_nebulosa|Banner Max · Buganvilia|3|DIAMANTE|0|x_portal|FF227C,9E0656,1A0914,FBE3D3
+banner|max_reactor|Banner Max · Matcha|3|DIAMANTE|0|x_tesla|BEF333,4C9C25,0D160B,F6F2D2
+banner|max_solar|Banner Max · Azafrán|3|DIAMANTE|0|x_eclipse|FFA100,F12F00,1A0A06,FFEBC2
+banner|max_abismo|Banner Max · Mar adentro|3|DIAMANTE|0|x_abismo|01B8F6,00509E,050F1C,EAE6D2
+banner|max_rubi|Banner Max · Granada|3|DIAMANTE|0|x_dragon|FF001D,A00027,18060C,F9DDCB
+banner|max_hielo|Banner Max · Nevado|3|DIAMANTE|0|x_meteoros|BEEDFF,387AB0,0A131C,FFFFFF
+escena|max_nebulosa|Fondo Max · Buganvilia|3|DIAMANTE|0|x_portal|FF227C,9E0656,1A0914,FBE3D3
+escena|max_reactor|Fondo Max · Matcha|3|DIAMANTE|0|x_tesla|BEF333,4C9C25,0D160B,F6F2D2
+escena|max_solar|Fondo Max · Azafrán|3|DIAMANTE|0|x_eclipse|FFA100,F12F00,1A0A06,FFEBC2
+escena|max_abismo|Fondo Max · Mar adentro|3|DIAMANTE|0|x_abismo|01B8F6,00509E,050F1C,EAE6D2
+escena|max_rubi|Fondo Max · Granada|3|DIAMANTE|0|x_dragon|FF001D,A00027,18060C,F9DDCB
+escena|max_hielo|Fondo Max · Nevado|3|DIAMANTE|0|x_meteoros|BEEDFF,387AB0,0A131C,FFFFFF
+repro|max_nebulosa|Reproductor Max · Buganvilia|3|DIAMANTE|0|x_portal|FF227C,9E0656,1A0914,FBE3D3
+repro|max_reactor|Reproductor Max · Matcha|3|DIAMANTE|0|x_tesla|BEF333,4C9C25,0D160B,F6F2D2
+repro|max_solar|Reproductor Max · Azafrán|3|DIAMANTE|0|x_eclipse|FFA100,F12F00,1A0A06,FFEBC2
+repro|max_abismo|Reproductor Max · Mar adentro|3|DIAMANTE|0|x_abismo|01B8F6,00509E,050F1C,EAE6D2
+repro|max_rubi|Reproductor Max · Granada|3|DIAMANTE|0|x_dragon|FF001D,A00027,18060C,F9DDCB
+repro|max_hielo|Reproductor Max · Nevado|3|DIAMANTE|0|x_meteoros|BEEDFF,387AB0,0A131C,FFFFFF
+placa|max_nebulosa|Placa Max · Buganvilia|3|DIAMANTE|0|x_portal|FF227C,9E0656,1A0914,FBE3D3
+placa|max_reactor|Placa Max · Matcha|3|DIAMANTE|0|x_tesla|BEF333,4C9C25,0D160B,F6F2D2
+placa|max_solar|Placa Max · Azafrán|3|DIAMANTE|0|x_eclipse|FFA100,F12F00,1A0A06,FFEBC2
+placa|max_abismo|Placa Max · Mar adentro|3|DIAMANTE|0|x_abismo|01B8F6,00509E,050F1C,EAE6D2
+placa|max_rubi|Placa Max · Granada|3|DIAMANTE|0|x_dragon|FF001D,A00027,18060C,F9DDCB
+placa|max_hielo|Placa Max · Nevado|3|DIAMANTE|0|x_meteoros|BEEDFF,387AB0,0A131C,FFFFFF
+nombre|max_nebulosa|Nombre Max · Buganvilia|3|DIAMANTE|0|n_galaxia|FF227C,9E0656,1A0914,FBE3D3
+nombre|max_reactor|Nombre Max · Matcha|3|DIAMANTE|0|n_toxico|BEF333,4C9C25,0D160B,F6F2D2
+nombre|max_solar|Nombre Max · Azafrán|3|DIAMANTE|0|n_oro|FFA100,F12F00,1A0A06,FFEBC2
+nombre|max_abismo|Nombre Max · Mar adentro|3|DIAMANTE|0|n_agua|01B8F6,00509E,050F1C,EAE6D2
+nombre|max_rubi|Nombre Max · Granada|3|DIAMANTE|0|n_lava|FF001D,A00027,18060C,F9DDCB
+nombre|max_hielo|Nombre Max · Nevado|3|DIAMANTE|0|n_hielo|BEEDFF,387AB0,0A131C,FFFFFF
 tema|max_nebulosa|Tema Max · Buganvilia|3|DIAMANTE|0|noche|E45C93,7C2A55,1A0914,FBE3D3
 tema|max_reactor|Tema Max · Matcha|3|DIAMANTE|0|noche|A8C65A,4F7A3A,0D160B,F6F2D2
 tema|max_solar|Tema Max · Azafrán|3|DIAMANTE|0|noche|F4B03C,C4482A,1A0A06,FFEBC2
 tema|max_abismo|Tema Max · Mar adentro|3|DIAMANTE|0|noche|3FA6C9,164A7C,050F1C,EAE6D2
 tema|max_rubi|Tema Max · Granada|3|DIAMANTE|0|noche|DB3C4E,7E1730,18060C,F9DDCB
 tema|max_hielo|Tema Max · Nevado|3|DIAMANTE|0|noche|BCD9E4,4A6E8C,0A131C,FFFFFF
-efecto|max_nebulosa|Efecto Max · Buganvilia|3|DIAMANTE|0|bokeh|E45C93,7C2A55,1A0914,FBE3D3
-efecto|max_reactor|Efecto Max · Matcha|3|DIAMANTE|0|bokeh|A8C65A,4F7A3A,0D160B,F6F2D2
-efecto|max_solar|Efecto Max · Azafrán|3|DIAMANTE|0|bokeh|F4B03C,C4482A,1A0A06,FFEBC2
-efecto|max_abismo|Efecto Max · Mar adentro|3|DIAMANTE|0|bokeh|3FA6C9,164A7C,050F1C,EAE6D2
-efecto|max_rubi|Efecto Max · Granada|3|DIAMANTE|0|bokeh|DB3C4E,7E1730,18060C,F9DDCB
-efecto|max_hielo|Efecto Max · Nevado|3|DIAMANTE|0|bokeh|BCD9E4,4A6E8C,0A131C,FFFFFF
+efecto|max_nebulosa|Efecto Max · Buganvilia|3|DIAMANTE|0|e_meteoros|FF227C,9E0656,1A0914,FBE3D3
+efecto|max_reactor|Efecto Max · Matcha|3|DIAMANTE|0|e_brasas|BEF333,4C9C25,0D160B,F6F2D2
+efecto|max_solar|Efecto Max · Azafrán|3|DIAMANTE|0|e_orbes|FFA100,F12F00,1A0A06,FFEBC2
+efecto|max_abismo|Efecto Max · Mar adentro|3|DIAMANTE|0|e_meteoros|01B8F6,00509E,050F1C,EAE6D2
+efecto|max_rubi|Efecto Max · Granada|3|DIAMANTE|0|e_brasas|FF001D,A00027,18060C,F9DDCB
+efecto|max_hielo|Efecto Max · Nevado|3|DIAMANTE|0|e_orbes|BEEDFF,387AB0,0A131C,FFFFFF
 cuerpo|max_nebulosa|Cuerpo Max · Buganvilia|3|DIAMANTE|0|cuerpo|E45C93,7C2A55,1A0914,FBE3D3
 cuerpo|max_reactor|Cuerpo Max · Matcha|3|DIAMANTE|0|cuerpo|A8C65A,4F7A3A,0D160B,F6F2D2
 cuerpo|max_solar|Cuerpo Max · Azafrán|3|DIAMANTE|0|cuerpo|F4B03C,C4482A,1A0A06,FFEBC2
 cuerpo|max_abismo|Cuerpo Max · Mar adentro|3|DIAMANTE|0|cuerpo|3FA6C9,164A7C,050F1C,EAE6D2
 cuerpo|max_rubi|Cuerpo Max · Granada|3|DIAMANTE|0|cuerpo|DB3C4E,7E1730,18060C,F9DDCB
 cuerpo|max_hielo|Cuerpo Max · Nevado|3|DIAMANTE|0|cuerpo|BCD9E4,4A6E8C,0A131C,FFFFFF
+chapa|max_0|Miembro Max|3|DIAMANTE|0|chapa|E45C93,FFFFFF,000000,FFFFFF
+chapa|max_1|Zona VIP|3|DIAMANTE|0|chapa|F4B03C,FFFFFF,000000,FFFFFF
+chapa|max_2|A otro nivel|3|DIAMANTE|0|chapa|3FA6C9,FFFFFF,000000,FFFFFF
+chapa|max_3|Alto voltaje|3|DIAMANTE|0|chapa|A8C65A,FFFFFF,000000,FFFFFF
 titulo|max_0|Miembro Max|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
 titulo|max_1|Sin límites|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
 titulo|max_2|Energía total|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
 titulo|max_3|Nivel superior|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
 titulo|max_4|Fuera de serie|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
 titulo|max_5|A toda potencia|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
-marco|ultra_holograma|Marco Ultra · Concha de abanico|4|DIAMANTE|0|supernova|F0B8A8,86BDB8,14161F,FFF6E0
-marco|ultra_oro|Marco Ultra · Oro viejo|4|DIAMANTE|0|supernova|E8BE5C,A06A22,150D04,FFF3D2
-marco|ultra_aurora|Marco Ultra · Quetzal|4|DIAMANTE|0|supernova|4FC0A0,2C5F8C,06141B,F0F4DC
-marco|ultra_supernova|Marco Ultra · Brasa|4|DIAMANTE|0|supernova|F26B3A,F0C05A,170806,FFF1DC
-marco|ultra_agujero|Marco Ultra · Tinta|4|DIAMANTE|0|supernova|D9577E,3B2A5C,07050C,F7E2D6
-marco|ultra_madre|Marco Ultra · Noche de Lunahuaná|4|DIAMANTE|0|supernova|7E9BE0,B9729A,090C1C,F8EED6
-marco|ultra_dragon|Marco Ultra · Diablada|4|DIAMANTE|0|supernova|E8432E,2E8F6A,120605,FFE2A0
-marco|ultra_trono|Marco Ultra · Terciopelo|4|DIAMANTE|0|supernova|EAC96A,6E1F3A,12060D,FFF2D0
-marco|ultra_polar|Marco Ultra · Glaciar|4|DIAMANTE|0|supernova|C6E6EC,5C98BE,08161F,FFFFFF
-marco|ultra_medianoche|Marco Ultra · Medianoche|4|DIAMANTE|0|supernova|6A7CE0,22306F,05071A,E8E6DA
-banner|ultra_holograma|Banner Ultra · Concha de abanico|4|DIAMANTE|0|galaxia|F0B8A8,86BDB8,14161F,FFF6E0
-banner|ultra_oro|Banner Ultra · Oro viejo|4|DIAMANTE|0|galaxia|E8BE5C,A06A22,150D04,FFF3D2
-banner|ultra_aurora|Banner Ultra · Quetzal|4|DIAMANTE|0|galaxia|4FC0A0,2C5F8C,06141B,F0F4DC
-banner|ultra_supernova|Banner Ultra · Brasa|4|DIAMANTE|0|galaxia|F26B3A,F0C05A,170806,FFF1DC
-banner|ultra_agujero|Banner Ultra · Tinta|4|DIAMANTE|0|galaxia|D9577E,3B2A5C,07050C,F7E2D6
-banner|ultra_madre|Banner Ultra · Noche de Lunahuaná|4|DIAMANTE|0|galaxia|7E9BE0,B9729A,090C1C,F8EED6
-banner|ultra_dragon|Banner Ultra · Diablada|4|DIAMANTE|0|galaxia|E8432E,2E8F6A,120605,FFE2A0
-banner|ultra_trono|Banner Ultra · Terciopelo|4|DIAMANTE|0|galaxia|EAC96A,6E1F3A,12060D,FFF2D0
-banner|ultra_polar|Banner Ultra · Glaciar|4|DIAMANTE|0|galaxia|C6E6EC,5C98BE,08161F,FFFFFF
-banner|ultra_medianoche|Banner Ultra · Medianoche|4|DIAMANTE|0|galaxia|6A7CE0,22306F,05071A,E8E6DA
-escena|ultra_holograma|Fondo Ultra · Concha de abanico|4|DIAMANTE|0|galaxia|F0B8A8,86BDB8,14161F,FFF6E0
-escena|ultra_oro|Fondo Ultra · Oro viejo|4|DIAMANTE|0|galaxia|E8BE5C,A06A22,150D04,FFF3D2
-escena|ultra_aurora|Fondo Ultra · Quetzal|4|DIAMANTE|0|galaxia|4FC0A0,2C5F8C,06141B,F0F4DC
-escena|ultra_supernova|Fondo Ultra · Brasa|4|DIAMANTE|0|galaxia|F26B3A,F0C05A,170806,FFF1DC
-escena|ultra_agujero|Fondo Ultra · Tinta|4|DIAMANTE|0|galaxia|D9577E,3B2A5C,07050C,F7E2D6
-escena|ultra_madre|Fondo Ultra · Noche de Lunahuaná|4|DIAMANTE|0|galaxia|7E9BE0,B9729A,090C1C,F8EED6
-escena|ultra_dragon|Fondo Ultra · Diablada|4|DIAMANTE|0|galaxia|E8432E,2E8F6A,120605,FFE2A0
-escena|ultra_trono|Fondo Ultra · Terciopelo|4|DIAMANTE|0|galaxia|EAC96A,6E1F3A,12060D,FFF2D0
-escena|ultra_polar|Fondo Ultra · Glaciar|4|DIAMANTE|0|galaxia|C6E6EC,5C98BE,08161F,FFFFFF
-escena|ultra_medianoche|Fondo Ultra · Medianoche|4|DIAMANTE|0|galaxia|6A7CE0,22306F,05071A,E8E6DA
-repro|ultra_holograma|Reproductor Ultra · Concha de abanico|4|DIAMANTE|0|galaxia|F0B8A8,86BDB8,14161F,FFF6E0
-repro|ultra_oro|Reproductor Ultra · Oro viejo|4|DIAMANTE|0|galaxia|E8BE5C,A06A22,150D04,FFF3D2
-repro|ultra_aurora|Reproductor Ultra · Quetzal|4|DIAMANTE|0|galaxia|4FC0A0,2C5F8C,06141B,F0F4DC
-repro|ultra_supernova|Reproductor Ultra · Brasa|4|DIAMANTE|0|galaxia|F26B3A,F0C05A,170806,FFF1DC
-repro|ultra_agujero|Reproductor Ultra · Tinta|4|DIAMANTE|0|galaxia|D9577E,3B2A5C,07050C,F7E2D6
-repro|ultra_madre|Reproductor Ultra · Noche de Lunahuaná|4|DIAMANTE|0|galaxia|7E9BE0,B9729A,090C1C,F8EED6
-repro|ultra_dragon|Reproductor Ultra · Diablada|4|DIAMANTE|0|galaxia|E8432E,2E8F6A,120605,FFE2A0
-repro|ultra_trono|Reproductor Ultra · Terciopelo|4|DIAMANTE|0|galaxia|EAC96A,6E1F3A,12060D,FFF2D0
-repro|ultra_polar|Reproductor Ultra · Glaciar|4|DIAMANTE|0|galaxia|C6E6EC,5C98BE,08161F,FFFFFF
-repro|ultra_medianoche|Reproductor Ultra · Medianoche|4|DIAMANTE|0|galaxia|6A7CE0,22306F,05071A,E8E6DA
-placa|ultra_holograma|Placa Ultra · Concha de abanico|4|DIAMANTE|0|galaxia|F0B8A8,86BDB8,14161F,FFF6E0
-placa|ultra_oro|Placa Ultra · Oro viejo|4|DIAMANTE|0|galaxia|E8BE5C,A06A22,150D04,FFF3D2
-placa|ultra_aurora|Placa Ultra · Quetzal|4|DIAMANTE|0|galaxia|4FC0A0,2C5F8C,06141B,F0F4DC
-placa|ultra_supernova|Placa Ultra · Brasa|4|DIAMANTE|0|galaxia|F26B3A,F0C05A,170806,FFF1DC
-placa|ultra_agujero|Placa Ultra · Tinta|4|DIAMANTE|0|galaxia|D9577E,3B2A5C,07050C,F7E2D6
-placa|ultra_madre|Placa Ultra · Noche de Lunahuaná|4|DIAMANTE|0|galaxia|7E9BE0,B9729A,090C1C,F8EED6
-placa|ultra_dragon|Placa Ultra · Diablada|4|DIAMANTE|0|galaxia|E8432E,2E8F6A,120605,FFE2A0
-placa|ultra_trono|Placa Ultra · Terciopelo|4|DIAMANTE|0|galaxia|EAC96A,6E1F3A,12060D,FFF2D0
-placa|ultra_polar|Placa Ultra · Glaciar|4|DIAMANTE|0|galaxia|C6E6EC,5C98BE,08161F,FFFFFF
-placa|ultra_medianoche|Placa Ultra · Medianoche|4|DIAMANTE|0|galaxia|6A7CE0,22306F,05071A,E8E6DA
-nombre|ultra_holograma|Nombre Ultra · Concha de abanico|4|DIAMANTE|0|fluido|F0B8A8,86BDB8,14161F,FFF6E0
-nombre|ultra_oro|Nombre Ultra · Oro viejo|4|DIAMANTE|0|fluido|E8BE5C,A06A22,150D04,FFF3D2
-nombre|ultra_aurora|Nombre Ultra · Quetzal|4|DIAMANTE|0|fluido|4FC0A0,2C5F8C,06141B,F0F4DC
-nombre|ultra_supernova|Nombre Ultra · Brasa|4|DIAMANTE|0|fluido|F26B3A,F0C05A,170806,FFF1DC
-nombre|ultra_agujero|Nombre Ultra · Tinta|4|DIAMANTE|0|fluido|D9577E,3B2A5C,07050C,F7E2D6
-nombre|ultra_madre|Nombre Ultra · Noche de Lunahuaná|4|DIAMANTE|0|fluido|7E9BE0,B9729A,090C1C,F8EED6
-nombre|ultra_dragon|Nombre Ultra · Diablada|4|DIAMANTE|0|fluido|E8432E,2E8F6A,120605,FFE2A0
-nombre|ultra_trono|Nombre Ultra · Terciopelo|4|DIAMANTE|0|fluido|EAC96A,6E1F3A,12060D,FFF2D0
-nombre|ultra_polar|Nombre Ultra · Glaciar|4|DIAMANTE|0|fluido|C6E6EC,5C98BE,08161F,FFFFFF
-nombre|ultra_medianoche|Nombre Ultra · Medianoche|4|DIAMANTE|0|fluido|6A7CE0,22306F,05071A,E8E6DA
+marco|ultra_holograma|Marco Ultra · Concha de abanico|4|DIAMANTE|0|m_holo|FFA990,86E9E0,14161F,FFF6E0
+marco|ultra_oro|Marco Ultra · Oro viejo|4|DIAMANTE|0|m_corona|FFBC20,C77200,150D04,FFF3D2
+marco|ultra_aurora|Marco Ultra · Quetzal|4|DIAMANTE|0|m_dragon|23ECB3,015EB0,06141B,F0F4DC
+marco|ultra_supernova|Marco Ultra · Brasa|4|DIAMANTE|0|m_fenix|FF4400,FFB518,170806,FFF1DC
+marco|ultra_agujero|Marco Ultra · Tinta|4|DIAMANTE|0|m_vacio|FF2164,3A1A79,07050C,F7E2D6
+marco|ultra_madre|Marco Ultra · Noche de Lunahuaná|4|DIAMANTE|0|m_saturno|5D8DFF,E465AD,090C1C,F8EED6
+marco|ultra_dragon|Marco Ultra · Diablada|4|DIAMANTE|0|m_dragon|FF1D00,03B470,120605,FFE2A0
+marco|ultra_trono|Marco Ultra · Terciopelo|4|DIAMANTE|0|m_corona|FFCB35,8E0030,12060D,FFF2D0
+marco|ultra_polar|Marco Ultra · Glaciar|4|DIAMANTE|0|m_alas|C3F6FF,3BA6EA,08161F,FFFFFF
+marco|ultra_medianoche|Marco Ultra · Medianoche|4|DIAMANTE|0|m_galaxia|3C5AFF,001A8F,05071A,E8E6DA
+banner|ultra_holograma|Banner Ultra · Concha de abanico|4|DIAMANTE|0|x_holo|FFA990,86E9E0,14161F,FFF6E0
+banner|ultra_oro|Banner Ultra · Oro viejo|4|DIAMANTE|0|x_oroliq|FFBC20,C77200,150D04,FFF3D2
+banner|ultra_aurora|Banner Ultra · Quetzal|4|DIAMANTE|0|x_aurora|23ECB3,015EB0,06141B,F0F4DC
+banner|ultra_supernova|Banner Ultra · Brasa|4|DIAMANTE|0|x_fenix|FF4400,FFB518,170806,FFF1DC
+banner|ultra_agujero|Banner Ultra · Tinta|4|DIAMANTE|0|x_singular|FF2164,3A1A79,07050C,F7E2D6
+banner|ultra_madre|Banner Ultra · Noche de Lunahuaná|4|DIAMANTE|0|x_espiral|5D8DFF,E465AD,090C1C,F8EED6
+banner|ultra_dragon|Banner Ultra · Diablada|4|DIAMANTE|0|x_dragon|FF1D00,03B470,120605,FFE2A0
+banner|ultra_trono|Banner Ultra · Terciopelo|4|DIAMANTE|0|x_fiesta|FFCB35,8E0030,12060D,FFF2D0
+banner|ultra_polar|Banner Ultra · Glaciar|4|DIAMANTE|0|x_meteoros|C3F6FF,3BA6EA,08161F,FFFFFF
+banner|ultra_medianoche|Banner Ultra · Medianoche|4|DIAMANTE|0|x_neon|3C5AFF,001A8F,05071A,E8E6DA
+escena|ultra_holograma|Fondo Ultra · Concha de abanico|4|DIAMANTE|0|x_holo|FFA990,86E9E0,14161F,FFF6E0
+escena|ultra_oro|Fondo Ultra · Oro viejo|4|DIAMANTE|0|x_oroliq|FFBC20,C77200,150D04,FFF3D2
+escena|ultra_aurora|Fondo Ultra · Quetzal|4|DIAMANTE|0|x_aurora|23ECB3,015EB0,06141B,F0F4DC
+escena|ultra_supernova|Fondo Ultra · Brasa|4|DIAMANTE|0|x_fenix|FF4400,FFB518,170806,FFF1DC
+escena|ultra_agujero|Fondo Ultra · Tinta|4|DIAMANTE|0|x_singular|FF2164,3A1A79,07050C,F7E2D6
+escena|ultra_madre|Fondo Ultra · Noche de Lunahuaná|4|DIAMANTE|0|x_espiral|5D8DFF,E465AD,090C1C,F8EED6
+escena|ultra_dragon|Fondo Ultra · Diablada|4|DIAMANTE|0|x_dragon|FF1D00,03B470,120605,FFE2A0
+escena|ultra_trono|Fondo Ultra · Terciopelo|4|DIAMANTE|0|x_fiesta|FFCB35,8E0030,12060D,FFF2D0
+escena|ultra_polar|Fondo Ultra · Glaciar|4|DIAMANTE|0|x_meteoros|C3F6FF,3BA6EA,08161F,FFFFFF
+escena|ultra_medianoche|Fondo Ultra · Medianoche|4|DIAMANTE|0|x_neon|3C5AFF,001A8F,05071A,E8E6DA
+repro|ultra_holograma|Reproductor Ultra · Concha de abanico|4|DIAMANTE|0|x_holo|FFA990,86E9E0,14161F,FFF6E0
+repro|ultra_oro|Reproductor Ultra · Oro viejo|4|DIAMANTE|0|x_oroliq|FFBC20,C77200,150D04,FFF3D2
+repro|ultra_aurora|Reproductor Ultra · Quetzal|4|DIAMANTE|0|x_aurora|23ECB3,015EB0,06141B,F0F4DC
+repro|ultra_supernova|Reproductor Ultra · Brasa|4|DIAMANTE|0|x_fenix|FF4400,FFB518,170806,FFF1DC
+repro|ultra_agujero|Reproductor Ultra · Tinta|4|DIAMANTE|0|x_singular|FF2164,3A1A79,07050C,F7E2D6
+repro|ultra_madre|Reproductor Ultra · Noche de Lunahuaná|4|DIAMANTE|0|x_espiral|5D8DFF,E465AD,090C1C,F8EED6
+repro|ultra_dragon|Reproductor Ultra · Diablada|4|DIAMANTE|0|x_dragon|FF1D00,03B470,120605,FFE2A0
+repro|ultra_trono|Reproductor Ultra · Terciopelo|4|DIAMANTE|0|x_fiesta|FFCB35,8E0030,12060D,FFF2D0
+repro|ultra_polar|Reproductor Ultra · Glaciar|4|DIAMANTE|0|x_meteoros|C3F6FF,3BA6EA,08161F,FFFFFF
+repro|ultra_medianoche|Reproductor Ultra · Medianoche|4|DIAMANTE|0|x_neon|3C5AFF,001A8F,05071A,E8E6DA
+placa|ultra_holograma|Placa Ultra · Concha de abanico|4|DIAMANTE|0|x_holo|FFA990,86E9E0,14161F,FFF6E0
+placa|ultra_oro|Placa Ultra · Oro viejo|4|DIAMANTE|0|x_oroliq|FFBC20,C77200,150D04,FFF3D2
+placa|ultra_aurora|Placa Ultra · Quetzal|4|DIAMANTE|0|x_aurora|23ECB3,015EB0,06141B,F0F4DC
+placa|ultra_supernova|Placa Ultra · Brasa|4|DIAMANTE|0|x_fenix|FF4400,FFB518,170806,FFF1DC
+placa|ultra_agujero|Placa Ultra · Tinta|4|DIAMANTE|0|x_singular|FF2164,3A1A79,07050C,F7E2D6
+placa|ultra_madre|Placa Ultra · Noche de Lunahuaná|4|DIAMANTE|0|x_espiral|5D8DFF,E465AD,090C1C,F8EED6
+placa|ultra_dragon|Placa Ultra · Diablada|4|DIAMANTE|0|x_dragon|FF1D00,03B470,120605,FFE2A0
+placa|ultra_trono|Placa Ultra · Terciopelo|4|DIAMANTE|0|x_fiesta|FFCB35,8E0030,12060D,FFF2D0
+placa|ultra_polar|Placa Ultra · Glaciar|4|DIAMANTE|0|x_meteoros|C3F6FF,3BA6EA,08161F,FFFFFF
+placa|ultra_medianoche|Placa Ultra · Medianoche|4|DIAMANTE|0|x_neon|3C5AFF,001A8F,05071A,E8E6DA
+nombre|ultra_holograma|Nombre Ultra · Concha de abanico|4|DIAMANTE|0|n_holo|FFA990,86E9E0,14161F,FFF6E0
+nombre|ultra_oro|Nombre Ultra · Oro viejo|4|DIAMANTE|0|n_oro|FFBC20,C77200,150D04,FFF3D2
+nombre|ultra_aurora|Nombre Ultra · Quetzal|4|DIAMANTE|0|n_aurora|23ECB3,015EB0,06141B,F0F4DC
+nombre|ultra_supernova|Nombre Ultra · Brasa|4|DIAMANTE|0|n_fuego|FF4400,FFB518,170806,FFF1DC
+nombre|ultra_agujero|Nombre Ultra · Tinta|4|DIAMANTE|0|n_galaxia|FF2164,3A1A79,07050C,F7E2D6
+nombre|ultra_madre|Nombre Ultra · Noche de Lunahuaná|4|DIAMANTE|0|n_rayo|5D8DFF,E465AD,090C1C,F8EED6
+nombre|ultra_dragon|Nombre Ultra · Diablada|4|DIAMANTE|0|n_lava|FF1D00,03B470,120605,FFE2A0
+nombre|ultra_trono|Nombre Ultra · Terciopelo|4|DIAMANTE|0|n_arco|FFCB35,8E0030,12060D,FFF2D0
+nombre|ultra_polar|Nombre Ultra · Glaciar|4|DIAMANTE|0|n_hielo|C3F6FF,3BA6EA,08161F,FFFFFF
+nombre|ultra_medianoche|Nombre Ultra · Medianoche|4|DIAMANTE|0|n_neon|3C5AFF,001A8F,05071A,E8E6DA
 tema|ultra_holograma|Tema Ultra · Concha de abanico|4|DIAMANTE|0|noche|F0B8A8,86BDB8,14161F,FFF6E0
 tema|ultra_oro|Tema Ultra · Oro viejo|4|DIAMANTE|0|noche|E8BE5C,A06A22,150D04,FFF3D2
 tema|ultra_aurora|Tema Ultra · Quetzal|4|DIAMANTE|0|noche|4FC0A0,2C5F8C,06141B,F0F4DC
@@ -168,16 +175,16 @@ tema|ultra_dragon|Tema Ultra · Diablada|4|DIAMANTE|0|noche|E8432E,2E8F6A,120605
 tema|ultra_trono|Tema Ultra · Terciopelo|4|DIAMANTE|0|noche|EAC96A,6E1F3A,12060D,FFF2D0
 tema|ultra_polar|Tema Ultra · Glaciar|4|DIAMANTE|0|noche|C6E6EC,5C98BE,08161F,FFFFFF
 tema|ultra_medianoche|Tema Ultra · Medianoche|4|DIAMANTE|0|noche|6A7CE0,22306F,05071A,E8E6DA
-efecto|ultra_holograma|Efecto Ultra · Concha de abanico|4|DIAMANTE|0|prismas|F0B8A8,86BDB8,14161F,FFF6E0
-efecto|ultra_oro|Efecto Ultra · Oro viejo|4|DIAMANTE|0|prismas|E8BE5C,A06A22,150D04,FFF3D2
-efecto|ultra_aurora|Efecto Ultra · Quetzal|4|DIAMANTE|0|prismas|4FC0A0,2C5F8C,06141B,F0F4DC
-efecto|ultra_supernova|Efecto Ultra · Brasa|4|DIAMANTE|0|prismas|F26B3A,F0C05A,170806,FFF1DC
-efecto|ultra_agujero|Efecto Ultra · Tinta|4|DIAMANTE|0|prismas|D9577E,3B2A5C,07050C,F7E2D6
-efecto|ultra_madre|Efecto Ultra · Noche de Lunahuaná|4|DIAMANTE|0|prismas|7E9BE0,B9729A,090C1C,F8EED6
-efecto|ultra_dragon|Efecto Ultra · Diablada|4|DIAMANTE|0|prismas|E8432E,2E8F6A,120605,FFE2A0
-efecto|ultra_trono|Efecto Ultra · Terciopelo|4|DIAMANTE|0|prismas|EAC96A,6E1F3A,12060D,FFF2D0
-efecto|ultra_polar|Efecto Ultra · Glaciar|4|DIAMANTE|0|prismas|C6E6EC,5C98BE,08161F,FFFFFF
-efecto|ultra_medianoche|Efecto Ultra · Medianoche|4|DIAMANTE|0|prismas|6A7CE0,22306F,05071A,E8E6DA
+efecto|ultra_holograma|Efecto Ultra · Concha de abanico|4|DIAMANTE|0|e_velo|FFA990,86E9E0,14161F,FFF6E0
+efecto|ultra_oro|Efecto Ultra · Oro viejo|4|DIAMANTE|0|e_polvo|FFBC20,C77200,150D04,FFF3D2
+efecto|ultra_aurora|Efecto Ultra · Quetzal|4|DIAMANTE|0|e_rayos|23ECB3,015EB0,06141B,F0F4DC
+efecto|ultra_supernova|Efecto Ultra · Brasa|4|DIAMANTE|0|e_luciernagas|FF4400,FFB518,170806,FFF1DC
+efecto|ultra_agujero|Efecto Ultra · Tinta|4|DIAMANTE|0|e_velo|FF2164,3A1A79,07050C,F7E2D6
+efecto|ultra_madre|Efecto Ultra · Noche de Lunahuaná|4|DIAMANTE|0|e_polvo|5D8DFF,E465AD,090C1C,F8EED6
+efecto|ultra_dragon|Efecto Ultra · Diablada|4|DIAMANTE|0|e_rayos|FF1D00,03B470,120605,FFE2A0
+efecto|ultra_trono|Efecto Ultra · Terciopelo|4|DIAMANTE|0|e_luciernagas|FFCB35,8E0030,12060D,FFF2D0
+efecto|ultra_polar|Efecto Ultra · Glaciar|4|DIAMANTE|0|e_velo|C3F6FF,3BA6EA,08161F,FFFFFF
+efecto|ultra_medianoche|Efecto Ultra · Medianoche|4|DIAMANTE|0|e_polvo|3C5AFF,001A8F,05071A,E8E6DA
 cuerpo|ultra_holograma|Cuerpo Ultra · Concha de abanico|4|DIAMANTE|0|cuerpo|F0B8A8,86BDB8,14161F,FFF6E0
 cuerpo|ultra_oro|Cuerpo Ultra · Oro viejo|4|DIAMANTE|0|cuerpo|E8BE5C,A06A22,150D04,FFF3D2
 cuerpo|ultra_aurora|Cuerpo Ultra · Quetzal|4|DIAMANTE|0|cuerpo|4FC0A0,2C5F8C,06141B,F0F4DC
@@ -188,6 +195,11 @@ cuerpo|ultra_dragon|Cuerpo Ultra · Diablada|4|DIAMANTE|0|cuerpo|E8432E,2E8F6A,1
 cuerpo|ultra_trono|Cuerpo Ultra · Terciopelo|4|DIAMANTE|0|cuerpo|EAC96A,6E1F3A,12060D,FFF2D0
 cuerpo|ultra_polar|Cuerpo Ultra · Glaciar|4|DIAMANTE|0|cuerpo|C6E6EC,5C98BE,08161F,FFFFFF
 cuerpo|ultra_medianoche|Cuerpo Ultra · Medianoche|4|DIAMANTE|0|cuerpo|6A7CE0,22306F,05071A,E8E6DA
+chapa|ultra_0|Miembro Ultra|4|DIAMANTE|0|chapa|E8BE5C,FFFFFF,000000,FFFFFF
+chapa|ultra_1|Realeza|4|DIAMANTE|0|chapa|EAC96A,FFFFFF,000000,FFFFFF
+chapa|ultra_2|Galáctico|4|DIAMANTE|0|chapa|7E9BE0,FFFFFF,000000,FFFFFF
+chapa|ultra_3|Trono propio|4|DIAMANTE|0|chapa|E8432E,FFFFFF,000000,FFFFFF
+chapa|ultra_4|Diamante puro|4|DIAMANTE|0|chapa|C6E6EC,FFFFFF,000000,FFFFFF
 titulo|ultra_0|Miembro Ultra|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
 titulo|ultra_1|Más allá del límite|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
 titulo|ultra_2|Realeza|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
@@ -198,3 +210,184 @@ titulo|ultra_6|La cumbre|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
 titulo|ultra_7|Imposible de copiar|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
 titulo|ultra_8|Leyenda viva|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
 titulo|ultra_9|Hecho de estrellas|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+banner|max_t_sable|Galaxia lejana|3|DIAMANTE|0|x_sable|3FA0FF,FF2438,04060E,F2FAFF
+escena|max_t_sable|Galaxia lejana|3|DIAMANTE|0|x_sable|3FA0FF,FF2438,04060E,F2FAFF
+repro|max_t_sable|Galaxia lejana|3|DIAMANTE|0|x_sable|3FA0FF,FF2438,04060E,F2FAFF
+placa|max_t_sable|Galaxia lejana|3|DIAMANTE|0|x_sable|3FA0FF,FF2438,04060E,F2FAFF
+tema|max_t_sable|Galaxia lejana|3|DIAMANTE|0|x_sable|3FA0FF,FF2438,04060E,F2FAFF
+marco|max_t_sable|Galaxia lejana|3|DIAMANTE|0|m_sable|3FA0FF,FF2438,04060E,F2FAFF
+nombre|max_t_sable|Galaxia lejana|3|DIAMANTE|0|n_neon|3FA0FF,FF2438,04060E,F2FAFF
+efecto|max_t_sable|Galaxia lejana|3|DIAMANTE|0|e_polvo|3FA0FF,FF2438,04060E,F2FAFF
+titulo|max_t_sable|Caballero de la luz|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|max_t_sable|Lado luminoso|3|DIAMANTE|0|chapa|3FA0FF,FFFFFF,000000,FFFFFF
+banner|ultra_t_esferas|Siete esferas|4|DIAMANTE|0|x_esferas|FF9A1E,E0480A,1C0A30,FFF0A8
+escena|ultra_t_esferas|Siete esferas|4|DIAMANTE|0|x_esferas|FF9A1E,E0480A,1C0A30,FFF0A8
+repro|ultra_t_esferas|Siete esferas|4|DIAMANTE|0|x_esferas|FF9A1E,E0480A,1C0A30,FFF0A8
+placa|ultra_t_esferas|Siete esferas|4|DIAMANTE|0|x_esferas|FF9A1E,E0480A,1C0A30,FFF0A8
+tema|ultra_t_esferas|Siete esferas|4|DIAMANTE|0|x_esferas|FF9A1E,E0480A,1C0A30,FFF0A8
+marco|ultra_t_esferas|Siete esferas|4|DIAMANTE|0|m_esferas|FF9A1E,E0480A,1C0A30,FFF0A8
+nombre|ultra_t_esferas|Siete esferas|4|DIAMANTE|0|n_fuego|FF9A1E,E0480A,1C0A30,FFF0A8
+efecto|ultra_t_esferas|Siete esferas|4|DIAMANTE|0|e_orbes|FF9A1E,E0480A,1C0A30,FFF0A8
+titulo|ultra_t_esferas|Buscador de las siete esferas|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|ultra_t_esferas|Pide un deseo|4|DIAMANTE|0|chapa|FF9A1E,FFFFFF,000000,FFFFFF
+banner|max_t_hechizos|Escuela de hechizos|3|DIAMANTE|0|x_hechizos|FFC24A,5A2F7A,0A0D22,FFF0C8
+escena|max_t_hechizos|Escuela de hechizos|3|DIAMANTE|0|x_hechizos|FFC24A,5A2F7A,0A0D22,FFF0C8
+repro|max_t_hechizos|Escuela de hechizos|3|DIAMANTE|0|x_hechizos|FFC24A,5A2F7A,0A0D22,FFF0C8
+placa|max_t_hechizos|Escuela de hechizos|3|DIAMANTE|0|x_hechizos|FFC24A,5A2F7A,0A0D22,FFF0C8
+tema|max_t_hechizos|Escuela de hechizos|3|DIAMANTE|0|x_hechizos|FFC24A,5A2F7A,0A0D22,FFF0C8
+marco|max_t_hechizos|Escuela de hechizos|3|DIAMANTE|0|m_runas|FFC24A,5A2F7A,0A0D22,FFF0C8
+nombre|max_t_hechizos|Escuela de hechizos|3|DIAMANTE|0|n_oro|FFC24A,5A2F7A,0A0D22,FFF0C8
+efecto|max_t_hechizos|Escuela de hechizos|3|DIAMANTE|0|e_luciernagas|FFC24A,5A2F7A,0A0D22,FFF0C8
+titulo|max_t_hechizos|Primer año de magia|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|max_t_hechizos|Hechicería|3|DIAMANTE|0|chapa|FFC24A,FFFFFF,000000,FFFFFF
+banner|max_t_pirata|Rumbo al gran tesoro|4|DIAMANTE|0|x_pirata|FF8A4A,C43A2A,1A1420,FFE9C0
+escena|max_t_pirata|Rumbo al gran tesoro|4|DIAMANTE|0|x_pirata|FF8A4A,C43A2A,1A1420,FFE9C0
+repro|max_t_pirata|Rumbo al gran tesoro|4|DIAMANTE|0|x_pirata|FF8A4A,C43A2A,1A1420,FFE9C0
+placa|max_t_pirata|Rumbo al gran tesoro|4|DIAMANTE|0|x_pirata|FF8A4A,C43A2A,1A1420,FFE9C0
+tema|max_t_pirata|Rumbo al gran tesoro|4|DIAMANTE|0|x_pirata|FF8A4A,C43A2A,1A1420,FFE9C0
+marco|max_t_pirata|Rumbo al gran tesoro|4|DIAMANTE|0|m_timon|FF8A4A,C43A2A,1A1420,FFE9C0
+nombre|max_t_pirata|Rumbo al gran tesoro|4|DIAMANTE|0|n_oro|FF8A4A,C43A2A,1A1420,FFE9C0
+titulo|max_t_pirata|Rey de los mares|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|max_t_pirata|Tripulación|4|DIAMANTE|0|chapa|FF8A4A,FFFFFF,000000,FFFFFF
+banner|ultra_t_anillo|Un solo anillo|3|DIAMANTE|0|x_anillo|FFC23A,B8660E,140703,FFF6CC
+escena|ultra_t_anillo|Un solo anillo|3|DIAMANTE|0|x_anillo|FFC23A,B8660E,140703,FFF6CC
+repro|ultra_t_anillo|Un solo anillo|3|DIAMANTE|0|x_anillo|FFC23A,B8660E,140703,FFF6CC
+placa|ultra_t_anillo|Un solo anillo|3|DIAMANTE|0|x_anillo|FFC23A,B8660E,140703,FFF6CC
+tema|ultra_t_anillo|Un solo anillo|3|DIAMANTE|0|x_anillo|FFC23A,B8660E,140703,FFF6CC
+marco|ultra_t_anillo|Un solo anillo|3|DIAMANTE|0|m_anillo|FFC23A,B8660E,140703,FFF6CC
+nombre|ultra_t_anillo|Un solo anillo|3|DIAMANTE|0|n_oro|FFC23A,B8660E,140703,FFF6CC
+efecto|ultra_t_anillo|Un solo anillo|3|DIAMANTE|0|e_brasas|FFC23A,B8660E,140703,FFF6CC
+titulo|ultra_t_anillo|Portador del anillo|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|ultra_t_anillo|Lo guardo yo|3|DIAMANTE|0|chapa|FFC23A,FFFFFF,000000,FFFFFF
+banner|ultra_t_aliento|Aliento de agua|3|DIAMANTE|0|x_ola|D8412F,1F4E7A,0E1A2B,F6EBD3
+escena|ultra_t_aliento|Aliento de agua|3|DIAMANTE|0|x_ola|D8412F,1F4E7A,0E1A2B,F6EBD3
+repro|ultra_t_aliento|Aliento de agua|3|DIAMANTE|0|x_ola|D8412F,1F4E7A,0E1A2B,F6EBD3
+placa|ultra_t_aliento|Aliento de agua|3|DIAMANTE|0|x_ola|D8412F,1F4E7A,0E1A2B,F6EBD3
+tema|ultra_t_aliento|Aliento de agua|3|DIAMANTE|0|x_ola|D8412F,1F4E7A,0E1A2B,F6EBD3
+marco|ultra_t_aliento|Aliento de agua|3|DIAMANTE|0|m_agua|D8412F,1F4E7A,0E1A2B,F6EBD3
+nombre|ultra_t_aliento|Aliento de agua|3|DIAMANTE|0|n_agua|D8412F,1F4E7A,0E1A2B,F6EBD3
+efecto|ultra_t_aliento|Aliento de agua|3|DIAMANTE|0|e_burbujas|D8412F,1F4E7A,0E1A2B,F6EBD3
+titulo|ultra_t_aliento|Cazador de demonios|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|ultra_t_aliento|Aliento de agua|3|DIAMANTE|0|chapa|D8412F,FFFFFF,000000,FFFFFF
+banner|ultra_t_dragones|Casa de dragones|3|DIAMANTE|0|x_dragon|FF3B1E,7A1010,0C0304,FFD9A0
+escena|ultra_t_dragones|Casa de dragones|3|DIAMANTE|0|x_dragon|FF3B1E,7A1010,0C0304,FFD9A0
+repro|ultra_t_dragones|Casa de dragones|3|DIAMANTE|0|x_dragon|FF3B1E,7A1010,0C0304,FFD9A0
+placa|ultra_t_dragones|Casa de dragones|3|DIAMANTE|0|x_dragon|FF3B1E,7A1010,0C0304,FFD9A0
+tema|ultra_t_dragones|Casa de dragones|3|DIAMANTE|0|x_dragon|FF3B1E,7A1010,0C0304,FFD9A0
+marco|ultra_t_dragones|Casa de dragones|3|DIAMANTE|0|m_dragon|FF3B1E,7A1010,0C0304,FFD9A0
+nombre|ultra_t_dragones|Casa de dragones|3|DIAMANTE|0|n_lava|FF3B1E,7A1010,0C0304,FFD9A0
+efecto|ultra_t_dragones|Casa de dragones|3|DIAMANTE|0|e_brasas|FF3B1E,7A1010,0C0304,FFD9A0
+titulo|ultra_t_dragones|Jinete de dragones|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|ultra_t_dragones|Sangre de dragón|3|DIAMANTE|0|chapa|FF3B1E,FFFFFF,000000,FFFFFF
+banner|max_t_lunar|Guerrera lunar|4|DIAMANTE|0|x_corazon|FF6FB5,7A6BFF,160B2E,FFF3C8
+escena|max_t_lunar|Guerrera lunar|4|DIAMANTE|0|x_corazon|FF6FB5,7A6BFF,160B2E,FFF3C8
+repro|max_t_lunar|Guerrera lunar|4|DIAMANTE|0|x_corazon|FF6FB5,7A6BFF,160B2E,FFF3C8
+placa|max_t_lunar|Guerrera lunar|4|DIAMANTE|0|x_corazon|FF6FB5,7A6BFF,160B2E,FFF3C8
+tema|max_t_lunar|Guerrera lunar|4|DIAMANTE|0|x_corazon|FF6FB5,7A6BFF,160B2E,FFF3C8
+marco|max_t_lunar|Guerrera lunar|4|DIAMANTE|0|m_luna|FF6FB5,7A6BFF,160B2E,FFF3C8
+nombre|max_t_lunar|Guerrera lunar|4|DIAMANTE|0|n_caramelo|FF6FB5,7A6BFF,160B2E,FFF3C8
+efecto|max_t_lunar|Guerrera lunar|4|DIAMANTE|0|e_corazones|FF6FB5,7A6BFF,160B2E,FFF3C8
+titulo|max_t_lunar|Justicia de la luna|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|max_t_lunar|Poder lunar|4|DIAMANTE|0|chapa|FF6FB5,FFFFFF,000000,FFFFFF
+banner|ultra_t_maldito|Dominio maldito|3|DIAMANTE|0|x_singular|8A5CFF,FF2A6A,050210,EAF2FF
+escena|ultra_t_maldito|Dominio maldito|3|DIAMANTE|0|x_singular|8A5CFF,FF2A6A,050210,EAF2FF
+repro|ultra_t_maldito|Dominio maldito|3|DIAMANTE|0|x_singular|8A5CFF,FF2A6A,050210,EAF2FF
+placa|ultra_t_maldito|Dominio maldito|3|DIAMANTE|0|x_singular|8A5CFF,FF2A6A,050210,EAF2FF
+tema|ultra_t_maldito|Dominio maldito|3|DIAMANTE|0|x_singular|8A5CFF,FF2A6A,050210,EAF2FF
+marco|ultra_t_maldito|Dominio maldito|3|DIAMANTE|0|m_vacio|8A5CFF,FF2A6A,050210,EAF2FF
+nombre|ultra_t_maldito|Dominio maldito|3|DIAMANTE|0|n_aurora|8A5CFF,FF2A6A,050210,EAF2FF
+titulo|ultra_t_maldito|El más fuerte|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|ultra_t_maldito|Dominio abierto|3|DIAMANTE|0|chapa|8A5CFF,FFFFFF,000000,FFFFFF
+banner|max_t_sombras|Monarca de las sombras|3|DIAMANTE|0|x_portal|6A4BFF,1BA8FF,04030F,E4E0FF
+escena|max_t_sombras|Monarca de las sombras|3|DIAMANTE|0|x_portal|6A4BFF,1BA8FF,04030F,E4E0FF
+repro|max_t_sombras|Monarca de las sombras|3|DIAMANTE|0|x_portal|6A4BFF,1BA8FF,04030F,E4E0FF
+placa|max_t_sombras|Monarca de las sombras|3|DIAMANTE|0|x_portal|6A4BFF,1BA8FF,04030F,E4E0FF
+tema|max_t_sombras|Monarca de las sombras|3|DIAMANTE|0|x_portal|6A4BFF,1BA8FF,04030F,E4E0FF
+marco|max_t_sombras|Monarca de las sombras|3|DIAMANTE|0|m_rayo|6A4BFF,1BA8FF,04030F,E4E0FF
+nombre|max_t_sombras|Monarca de las sombras|3|DIAMANTE|0|n_galaxia|6A4BFF,1BA8FF,04030F,E4E0FF
+efecto|max_t_sombras|Monarca de las sombras|3|DIAMANTE|0|e_orbes|6A4BFF,1BA8FF,04030F,E4E0FF
+titulo|max_t_sombras|Sube de nivel en solitario|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|max_t_sombras|Rango S|3|DIAMANTE|0|chapa|6A4BFF,FFFFFF,000000,FFFFFF
+banner|max_t_vortice|63 · El vórtice|3|DIAMANTE|0|x_vortice|F26A12,2F9BE0,060708,F4F0F6
+escena|max_t_vortice|63 · El vórtice|3|DIAMANTE|0|x_vortice|F26A12,2F9BE0,060708,F4F0F6
+repro|max_t_vortice|63 · El vórtice|3|DIAMANTE|0|x_vortice|F26A12,2F9BE0,060708,F4F0F6
+placa|max_t_vortice|63 · El vórtice|3|DIAMANTE|0|x_vortice|F26A12,2F9BE0,060708,F4F0F6
+tema|max_t_vortice|63 · El vórtice|3|DIAMANTE|0|x_vortice|F26A12,2F9BE0,060708,F4F0F6
+marco|max_t_vortice|63 · El vórtice|3|DIAMANTE|0|m_expediente|F26A12,2F9BE0,060708,F4F0F6
+nombre|max_t_vortice|63 · El vórtice|3|DIAMANTE|0|n_expediente|F26A12,2F9BE0,060708,F4F0F6
+titulo|max_t_vortice|Cayó en el vórtice|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|max_t_vortice|Vórtice 63|3|DIAMANTE|0|chapa|F26A12,FFFFFF,000000,FFFFFF
+banner|ultra_t_rostro|63 · La mente|4|DIAMANTE|0|x_rostro|F26A12,2F9BE0,070809,F1E9F2
+escena|ultra_t_rostro|63 · La mente|4|DIAMANTE|0|x_rostro|F26A12,2F9BE0,070809,F1E9F2
+repro|ultra_t_rostro|63 · La mente|4|DIAMANTE|0|x_rostro|F26A12,2F9BE0,070809,F1E9F2
+placa|ultra_t_rostro|63 · La mente|4|DIAMANTE|0|x_rostro|F26A12,2F9BE0,070809,F1E9F2
+tema|ultra_t_rostro|63 · La mente|4|DIAMANTE|0|x_rostro|F26A12,2F9BE0,070809,F1E9F2
+marco|ultra_t_rostro|63 · La mente|4|DIAMANTE|0|m_expediente|F26A12,2F9BE0,070809,F1E9F2
+nombre|ultra_t_rostro|63 · La mente|4|DIAMANTE|0|n_expediente|F26A12,2F9BE0,070809,F1E9F2
+titulo|ultra_t_rostro|Sueña en colores|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|ultra_t_rostro|Yo soy del futuro|4|DIAMANTE|0|chapa|F26A12,FFFFFF,000000,FFFFFF
+banner|max_t_mundos|Dos mundos|4|DIAMANTE|0|x_mundos|FFE81A,1583D6,050608,F2F6FA
+escena|max_t_mundos|Dos mundos|4|DIAMANTE|0|x_mundos|FFE81A,1583D6,050608,F2F6FA
+repro|max_t_mundos|Dos mundos|4|DIAMANTE|0|x_mundos|FFE81A,1583D6,050608,F2F6FA
+placa|max_t_mundos|Dos mundos|4|DIAMANTE|0|x_mundos|FFE81A,1583D6,050608,F2F6FA
+tema|max_t_mundos|Dos mundos|4|DIAMANTE|0|x_mundos|FFE81A,1583D6,050608,F2F6FA
+marco|max_t_mundos|Dos mundos|4|DIAMANTE|0|m_mundos|FFE81A,1583D6,050608,F2F6FA
+nombre|max_t_mundos|Dos mundos|4|DIAMANTE|0|n_glitch|FFE81A,1583D6,050608,F2F6FA
+titulo|max_t_mundos|Entre dos mundos|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|max_t_mundos|Los dos lados|4|DIAMANTE|0|chapa|FFE81A,FFFFFF,000000,FFFFFF
+banner|ultra_t_seleccion|Selección artificial|3|DIAMANTE|0|x_seleccion|5BE08A,2FB8FF,050A14,F0FFF6
+escena|ultra_t_seleccion|Selección artificial|3|DIAMANTE|0|x_seleccion|5BE08A,2FB8FF,050A14,F0FFF6
+repro|ultra_t_seleccion|Selección artificial|3|DIAMANTE|0|x_seleccion|5BE08A,2FB8FF,050A14,F0FFF6
+placa|ultra_t_seleccion|Selección artificial|3|DIAMANTE|0|x_seleccion|5BE08A,2FB8FF,050A14,F0FFF6
+tema|ultra_t_seleccion|Selección artificial|3|DIAMANTE|0|x_seleccion|5BE08A,2FB8FF,050A14,F0FFF6
+marco|ultra_t_seleccion|Selección artificial|3|DIAMANTE|0|m_tubo|5BE08A,2FB8FF,050A14,F0FFF6
+nombre|ultra_t_seleccion|Selección artificial|3|DIAMANTE|0|n_matrix|5BE08A,2FB8FF,050A14,F0FFF6
+titulo|ultra_t_seleccion|Mitad código|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|ultra_t_seleccion|Nueva especie|3|DIAMANTE|0|chapa|5BE08A,FFFFFF,000000,FFFFFF
+banner|max_t_letrero|Callejón de neón|4|DIAMANTE|0|x_letrero|FF2F86,1E8BFF,05060F,FFF2D8
+escena|max_t_letrero|Callejón de neón|4|DIAMANTE|0|x_letrero|FF2F86,1E8BFF,05060F,FFF2D8
+repro|max_t_letrero|Callejón de neón|4|DIAMANTE|0|x_letrero|FF2F86,1E8BFF,05060F,FFF2D8
+placa|max_t_letrero|Callejón de neón|4|DIAMANTE|0|x_letrero|FF2F86,1E8BFF,05060F,FFF2D8
+tema|max_t_letrero|Callejón de neón|4|DIAMANTE|0|x_letrero|FF2F86,1E8BFF,05060F,FFF2D8
+marco|max_t_letrero|Callejón de neón|4|DIAMANTE|0|m_marquesina|FF2F86,1E8BFF,05060F,FFF2D8
+nombre|max_t_letrero|Callejón de neón|4|DIAMANTE|0|n_tubo|FF2F86,1E8BFF,05060F,FFF2D8
+titulo|max_t_letrero|Camina bajo la lluvia|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|max_t_letrero|Abierto 24 h|4|DIAMANTE|0|chapa|FF2F86,FFFFFF,000000,FFFFFF
+banner|ultra_t_titan|Rey de los titanes|3|DIAMANTE|0|x_titan|35F0D0,1E5C8C,05090F,EFFFFB
+escena|ultra_t_titan|Rey de los titanes|3|DIAMANTE|0|x_titan|35F0D0,1E5C8C,05090F,EFFFFB
+repro|ultra_t_titan|Rey de los titanes|3|DIAMANTE|0|x_titan|35F0D0,1E5C8C,05090F,EFFFFB
+placa|ultra_t_titan|Rey de los titanes|3|DIAMANTE|0|x_titan|35F0D0,1E5C8C,05090F,EFFFFB
+tema|ultra_t_titan|Rey de los titanes|3|DIAMANTE|0|x_titan|35F0D0,1E5C8C,05090F,EFFFFB
+marco|ultra_t_titan|Rey de los titanes|3|DIAMANTE|0|m_tubo|35F0D0,1E5C8C,05090F,EFFFFB
+nombre|ultra_t_titan|Rey de los titanes|3|DIAMANTE|0|n_aurora|35F0D0,1E5C8C,05090F,EFFFFB
+titulo|ultra_t_titan|Despertó en el mar|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|ultra_t_titan|Titán|3|DIAMANTE|0|chapa|35F0D0,FFFFFF,000000,FFFFFF
+banner|max_t_esporas|Bosque de esporas|3|DIAMANTE|0|x_esporas|35E8C8,6B3FD0,070B1C,F2FFF0
+escena|max_t_esporas|Bosque de esporas|3|DIAMANTE|0|x_esporas|35E8C8,6B3FD0,070B1C,F2FFF0
+repro|max_t_esporas|Bosque de esporas|3|DIAMANTE|0|x_esporas|35E8C8,6B3FD0,070B1C,F2FFF0
+placa|max_t_esporas|Bosque de esporas|3|DIAMANTE|0|x_esporas|35E8C8,6B3FD0,070B1C,F2FFF0
+tema|max_t_esporas|Bosque de esporas|3|DIAMANTE|0|x_esporas|35E8C8,6B3FD0,070B1C,F2FFF0
+marco|max_t_esporas|Bosque de esporas|3|DIAMANTE|0|m_rosas|35E8C8,6B3FD0,070B1C,F2FFF0
+nombre|max_t_esporas|Bosque de esporas|3|DIAMANTE|0|n_aurora|35E8C8,6B3FD0,070B1C,F2FFF0
+efecto|max_t_esporas|Bosque de esporas|3|DIAMANTE|0|e_luciernagas|35E8C8,6B3FD0,070B1C,F2FFF0
+titulo|max_t_esporas|Sobrevive y sigue|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|max_t_esporas|Inmune|3|DIAMANTE|0|chapa|35E8C8,FFFFFF,000000,FFFFFF
+banner|ultra_t_meteoro|Séptima fantasía|4|DIAMANTE|0|x_meteoro|FF6A24,1F7A6E,060A10,FFE9B8
+escena|ultra_t_meteoro|Séptima fantasía|4|DIAMANTE|0|x_meteoro|FF6A24,1F7A6E,060A10,FFE9B8
+repro|ultra_t_meteoro|Séptima fantasía|4|DIAMANTE|0|x_meteoro|FF6A24,1F7A6E,060A10,FFE9B8
+placa|ultra_t_meteoro|Séptima fantasía|4|DIAMANTE|0|x_meteoro|FF6A24,1F7A6E,060A10,FFE9B8
+tema|ultra_t_meteoro|Séptima fantasía|4|DIAMANTE|0|x_meteoro|FF6A24,1F7A6E,060A10,FFE9B8
+marco|ultra_t_meteoro|Séptima fantasía|4|DIAMANTE|0|m_fuego|FF6A24,1F7A6E,060A10,FFE9B8
+nombre|ultra_t_meteoro|Séptima fantasía|4|DIAMANTE|0|n_lava|FF6A24,1F7A6E,060A10,FFE9B8
+efecto|ultra_t_meteoro|Séptima fantasía|4|DIAMANTE|0|e_brasas|FF6A24,1F7A6E,060A10,FFE9B8
+titulo|ultra_t_meteoro|Alma del planeta|4|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|ultra_t_meteoro|Exsoldado|4|DIAMANTE|0|chapa|FF6A24,FFFFFF,000000,FFFFFF
+banner|max_t_arcopista|Pista arcoíris|3|DIAMANTE|0|x_arcopista|FF5FA8,4A5BFF,070518,FFFFFF
+escena|max_t_arcopista|Pista arcoíris|3|DIAMANTE|0|x_arcopista|FF5FA8,4A5BFF,070518,FFFFFF
+repro|max_t_arcopista|Pista arcoíris|3|DIAMANTE|0|x_arcopista|FF5FA8,4A5BFF,070518,FFFFFF
+placa|max_t_arcopista|Pista arcoíris|3|DIAMANTE|0|x_arcopista|FF5FA8,4A5BFF,070518,FFFFFF
+tema|max_t_arcopista|Pista arcoíris|3|DIAMANTE|0|x_arcopista|FF5FA8,4A5BFF,070518,FFFFFF
+marco|max_t_arcopista|Pista arcoíris|3|DIAMANTE|0|m_holo|FF5FA8,4A5BFF,070518,FFFFFF
+nombre|max_t_arcopista|Pista arcoíris|3|DIAMANTE|0|n_arco|FF5FA8,4A5BFF,070518,FFFFFF
+titulo|max_t_arcopista|Vuelta final|3|DIAMANTE|0|titulo|FFFFFF,FFFFFF,000000,FFFFFF
+chapa|max_t_arcopista|Caparazón azul|3|DIAMANTE|0|chapa|FF5FA8,FFFFFF,000000,FFFFFF

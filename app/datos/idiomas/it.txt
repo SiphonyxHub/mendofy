@@ -2987,6 +2987,194 @@ Empuja con las manos y cae con los pies bajo la cadera.	Spingi con le mani e att
 Domina antes la versión con las dos manos.	Padroneggia prima la versione a due mani.
 Aprieta el abdomen para que el cuerpo no gire.	Stringi l'addome perché il corpo non ruoti.
 Haz lo mismo con cada lado y descansa de más.	Fai lo stesso per ogni lato e riposa di più.
+Agregar amigos	Aggiungere amici
+Inicia sesión para usar esta función	Accedi per usare questa funzione
+Estás probando Mendofy sin cuenta. Crearla es gratis y lo que ya anotaste se queda contigo.	Stai provando Mendofy senza account. Crearlo è gratis e quello che hai annotato resta tuo.
+Iniciar sesión	Accedi
+Seguir probando	Continua a provare
+Inicia sesión y elige tu @	Accedi e scegli la tua @
+Guarda tus datos, encuentra a tus amigos y abre todas las funciones.	Salva i tuoi dati, trova i tuoi amici e sblocca tutte le funzioni.
+Probar sin cuenta	Prova senza account
+La prueba trae lo básico. Con tu cuenta se abren todas las funciones.	La prova include le basi. Con il tuo account si sblocca tutto.
+Seguir por ahora	Continua per ora
+Ver perfiles	Vedere i profili
+Los logros	I traguardi
+Los podcasts	I podcast
+El ayuno	Il digiuno
+El resumen	Il riepilogo
+Los rangos	I ranghi
+Las habilidades	Le abilità
+Los programas	I programmi
+Crear rutinas	Creare routine
+Las listas	Le playlist
+Importar listas	Importare playlist
+Los útiles	Gli strumenti
+Las recetas	Le ricette
+La lista de compras	La lista della spesa
+El plan B	Il piano B
+El ecualizador	L’equalizzatore
+Los grupos	I gruppi
+El clip pesa demasiado	La clip è troppo pesante
+Banner en video	Banner video
+Foto en movimiento	Foto in movimento
+Cambiar video	Cambia video
+Un video o un GIF. Se ven 3 segundos, sin sonido.	Un video o una GIF. Si vedono 3 secondi, senza audio.
+Elige un video o un GIF. Una foto normal va en «Usar una foto».	Scegli un video o una GIF. Una foto normale va in «Usa una foto».
+Este navegador no puede leer GIF. Usa un video.	Questo browser non legge le GIF. Usa un video.
+Abriendo tu video…	Apertura del video…
+Dónde empieza	Dove inizia
+Encuadre	Inquadratura
+Usar este clip	Usa questa clip
+Preparando {} %	Preparazione {}%
+Subiendo…	Caricamento…
+Listo, ya se ve en tu perfil	Fatto, si vede già nel tuo profilo
+No se pudo usar ese video. Prueba con otro.	Impossibile usare quel video. Provane un altro.
+Hoy ganas con	Oggi guadagni con
+Cada app paga según lo que avances en su meta.	Ogni app paga in base ai progressi verso l’obiettivo.
+Metas cumplidas el mismo día	Obiettivi raggiunti lo stesso giorno
+Siete días seguidos con alguna meta cumplida dan una netherita.	Sette giorni di fila con un obiettivo raggiunto danno una netherite.
+el triple	il triplo
+el doble	il doppio
+Como usas {}, cada una te paga {}.	Dato che ne usi {}, ognuna ti paga {}.
+{} días de Pro	{} giorni di Pro
+Tienes Pro hasta el {}	Hai Pro fino al {}
+Todo lo de Pro, pagado con diamantes.	Tutto Pro, pagato in diamanti.
+Sumar {} días	Aggiungi {} giorni
+¿Canjear {} días de Pro?	Riscattare {} giorni di Pro?
+Cuesta {} diamantes. Al terminar, vuelves al plan gratis y tus datos se quedan.	Costa {} diamanti. Alla fine torni al piano gratis e i dati restano.
+Ya tienes Pro	Hai già Pro
+Colores de lo que llevas	Colori di ciò che indossi
+{} de 300	{} di 300
+Hoy aún no empiezas	Oggi non hai ancora iniziato
+Meta de hoy cumplida	Obiettivo di oggi raggiunto
+Hoy llevas {}	Oggi sei a {}
+Meta {}	Obiettivo {}
+¿Cuánto tiempo?	Quanto tempo?
+Gira el aro o elige uno. Luego deja el celular.	Gira l’anello o scegline uno. Poi posa il telefono.
+Quedan	Mancano
+Corto	Breve
+Largo	Lungo
+Profundo	Profondo
+¿En qué te vas a concentrar?	Su cosa ti concentrerai?
+Estudiar, leer, limpiar… (opcional)	Studiare, leggere, pulire… (facoltativo)
+Empezar {} minutos	Inizia {} minuti
+Si llegas al final ganas {}. Hoy te quedan {} con premio.	Se arrivi alla fine vinci {}. Oggi ne restano {} con premio.
+Ya ganaste los {} premios de hoy. Este suma a tu meta y a tu racha.	Hai già vinto i {} premi di oggi. Questo conta per obiettivo e serie.
+Toca el reloj de una tarea para concentrarte en ella.	Tocca l’orologio di un’attività per concentrarti.
+Además de tus metas, cada bloque que terminas da uno. Hasta {} al día.	Oltre agli obiettivi, ogni blocco finito ne dà uno. Fino a {} al giorno.
+Reintentar	Riprova
+Actualizar	Aggiorna
+1 rutina	1 routine
+1 lista	1 playlist
+Las cinco apps pagan cuando avanzas en su meta. Cumplir varias el mismo día da los mejores.	Le cinque app pagano quando avanzi. Completarne più di una al giorno dà i migliori.
+Anota tres comidas distintas: se arma con lo que ya comes.	Annota tre cibi diversi: si basa su ciò che già mangi.
+Anota cómo dormiste anoche.	Annota come hai dormito stanotte.
+Pésate cuatro veces y anota tus comidas diez días.	Pesati quattro volte e annota i pasti per dieci giorni.
+Ya llegaste a tu meta de hoy	Hai già raggiunto l’obiettivo di oggi
+Suma {} g de proteína. Te faltan {} kcal y {} g.	Aggiunge {} g di proteine. Ti mancano {} kcal e {} g.
+Entreno completo	Allenamento completo
+Dormiste cerca de tu meta y tu semana va normal. Buen día para intentar subir de peso.	Hai dormito vicino all’obiettivo e la settimana è normale. Buon giorno per aumentare il peso.
+Un poco menos	Un po’ meno
+Haz tu rutina, pero deja una serie menos en cada ejercicio largo.	Fai la tua routine, ma togli una serie da ogni esercizio lungo.
+Día ligero	Giorno leggero
+Haz la mitad de las series con el mismo peso, lejos del fallo. Mañana retomas.	Fai metà delle serie con lo stesso peso, lontano dal cedimento. Domani riprendi.
+Anoche	Stanotte
+Tu meta es {}.	Il tuo obiettivo è {}.
+Tu semana contra lo normal	La tua settimana rispetto al solito
+Series de los últimos 7 días.	Serie degli ultimi 7 giorni.
+Escucha a tu cuerpo	Ascolta il tuo corpo
+Es una guía. Si algo duele o te sientes mal, descansa.	È una guida. Se qualcosa fa male o stai male, riposa.
+Lo que gastas al día	Quanto consumi al giorno
+Sale de tu peso y tus comidas de las últimas cuatro semanas.	Dal tuo peso e dai pasti delle ultime quattro settimane.
+Si comes {} kcal	Se mangi {} kcal
+Te quedas en tu peso.	Mantieni il peso.
+Bajas {} kg en 12 semanas.	Perdi {} kg in 12 settimane.
+Subes {} kg en 12 semanas.	Prendi {} kg in 12 settimane.
+Es una estimación	È una stima
+El cuerpo se adapta y el resultado suele ser algo menor. Para un cambio grande, consulta a un nutricionista.	Il corpo si adatta e il risultato è spesso minore. Per un grande cambiamento, consulta un nutrizionista.
+Terminó tu Mendofy {} de regalo	Il tuo Mendofy {} in regalo è finito
+Etiquetas solo de {}	Etichette solo di {}
+Se ven en tu perfil y no se venden.	Si vedono nel profilo e non si vendono.
+Banner y foto en video	Banner e foto in video
+Tu perfil se mueve entero: 3 segundos de un video tuyo o de un GIF.	Tutto il profilo si muove: 3 secondi di un tuo video o GIF.
+3 segundos de un video tuyo o de un GIF, en tu perfil.	3 secondi di un tuo video o GIF, nel profilo.
+Etiquetas de tu plan	Etichette del tuo piano
+De regalo hasta el {}	In regalo fino al {}
+Elige una en la tienda	Scegline una nel negozio
+Todavía no publicó su perfil.	Non ha ancora pubblicato il profilo.
+Lo tienes por {}	È tuo per {}
+Hasta el {}	Fino al {}
+Otra vez	Di nuovo
+Tus favoritas	Le tue preferite
+De dónde sale tu {}	Da dove viene il tuo {}
+Cuánto dormiste	Quanto hai dormito
+Dormir siempre a la misma hora	Dormire sempre alla stessa ora
+Con cuatro noches anotadas	Con quattro notti annotate
+Tus últimos 7 días	I tuoi ultimi 7 giorni
+Sin noches anotadas esta semana.	Nessuna notte annotata questa settimana.
+En promedio {}. Tu meta es {}.	In media {}. Il tuo obiettivo è {}.
+Esta noche acuéstate a las	Stasera vai a letto alle
+Tócalo al acostarte. Al levantarte tocas «Ya desperté» y las horas se anotan solas.	Toccalo quando vai a letto. Al risveglio tocca «Mi sono svegliato» e le ore si annotano da sole.
+Cambiar colores	Cambia colori
+Volver a la original	Torna all’originale
+Animados {}	Animati {}
+Cumple tus metas en cualquiera de las apps para juntar minerales.	Raggiungi gli obiettivi in una delle app per raccogliere minerali.
+Colores	Colori
+Principal	Principale
+Segundo	Seconda
+Luz	Luce
+Mezclas para empezar	Miscele per iniziare
+Mezcla	Miscela
+Colores en movimiento	Colori in movimento
+Fijos	Fissi
+Se turnan	A turno
+Laten	Pulsano
+Lento	Lento
+Rápido	Veloce
+Los colores en movimiento se guardan con Pro. Los fijos son gratis.	I colori in movimento si salvano con Pro. Quelli fissi sono gratis.
+Pruébalo como quieras. Para usarlo, consíguelo primero.	Provalo come vuoi. Per usarlo, prima ottienilo.
+Ver Mendofy Pro	Vedi Mendofy Pro
+Usar con estos colores	Usa con questi colori
+Colores originales	Colori originali
+Viveza del color	Vivacità del colore
+Luz del color	Luminosità del colore
+Cierra tu día	Chiudi la giornata
+Qué comer para llegar a tu meta, con lo que ya comes	Cosa mangiare per arrivare all’obiettivo, con ciò che già mangi
+Cuánto entrenar hoy	Quanto allenarsi oggi
+Según lo que dormiste y tu semana	In base al sonno e alla settimana
+¿Y si como distinto?	E se mangio diversamente?
+Tu peso en 12 semanas, según lo que comas	Il tuo peso tra 12 settimane, in base a ciò che mangi
+{}: meta cumplida, ganaste minerales	{}: obiettivo raggiunto, hai vinto minerali
+Revisa tu internet y vuelve a cargar la página.	Controlla la connessione e ricarica la pagina.
+Mendofy se abrió en otra pestaña.	Mendofy è aperto in un’altra scheda.
+Cada bloque que terminas te da un mineral, hasta {} al día.	Ogni blocco finito ti dà un minerale, fino a {} al giorno.
+Pon la alarma en el reloj de tu celular o de tu equipo.	Imposta la sveglia nell’orologio del telefono o del computer.
+Más de 3.000 adornos nuevos	Più di 3.000 nuove decorazioni
+Marcos, banners, fondos, placas y nombres con luz, neón y movimiento, y temas inspirados en podcasts, series, animes y videojuegos.	Cornici, banner, sfondi, targhe e nomi con luce, neon e movimento, e temi ispirati a podcast, serie, anime e videogiochi.
+Todo con tus colores	Tutto con i tuoi colori
+Toca «Cambiar colores» en cualquier adorno animado y elige los tuyos. Con Pro, los colores también se mueven.	Tocca «Cambia colori» su una decorazione animata e scegli i tuoi. Con Pro si muovono anche i colori.
+Tu perfil en video	Il tuo profilo in video
+Con Max, 3 segundos de un video en tu banner. Con Ultra, también en tu foto.	Con Max, 3 secondi di video nel banner. Con Ultra, anche nella foto.
+Tres herramientas para decidir	Tre strumenti per decidere
+«Cierra tu día» te dice qué comer con Pro, «Cuánto entrenar hoy» viene con Max y «¿Y si como distinto?» con Ultra.	«Chiudi la giornata» ti dice cosa mangiare con Pro, «Quanto allenarsi oggi» arriva con Max e «E se mangio diversamente?» con Ultra.
+Rutinas de mujer con imágenes de mujer	Routine da donna con immagini di donna
+67 ejercicios de los programas para mujeres, con sus dos posiciones.	67 esercizi dei programmi per donne, nelle due posizioni.
+Sueño más claro	Sonno più chiaro
+Arriba ves cómo dormiste, abajo a qué hora acostarte hoy, y tu puntaje explica de dónde sale.	Vedi come hai dormito, a che ora andare a letto e da dove viene il punteggio.
+Enfoque más simple	Focus più semplice
+Eliges el tiempo girando un aro y tu meta del día está a la vista.	Scegli il tempo girando un anello, con l’obiettivo del giorno in vista.
+Minerales más justos	Minerali più equi
+Ganas con las cinco apps según lo que avances, y cumplir varias metas el mismo día da los mejores.	Guadagni con le cinque app in base ai progressi, e più obiettivi al giorno danno i migliori.
+Regalos con más fiesta	Regali con più festa
+La caja, los colores y los efectos cambian según lo que te regalen.	La scatola, i colori e gli effetti cambiano in base al regalo.
+Imprimir o guardar en PDF	Stampa o salva in PDF
+¿Eliminar este menú?	Eliminare questo menù?
+Este navegador no trae dictado	Questo browser non ha la dettatura
+No pude escucharte. Revisa el permiso del micrófono.	Non ti sento. Controlla il permesso del microfono.
+Revisa las medidas	Controlla le misure
+Los minerales se canjean en la tienda por temas, marcos, sonidos y títulos.	Scambia i minerali nel negozio con temi, cornici, suoni e titoli.
+Los ganas con las cinco apps y con cada bloque de enfoque.	Li guadagni con le cinque app e con ogni blocco di focus.
+Lo de comida, gym y sueño es una guía. Mendofy no es un dispositivo médico y no diagnostica ni trata enfermedades.	Le info su cibo, palestra e sonno sono una guida. Mendofy non è un dispositivo medico e non diagnostica né cura malattie.
 Entra con tu cuenta y tus listas, comidas, rutinas y rachas te siguen a cualquier celular.	Accedi e playlist, pasti, routine e serie ti seguono su ogni telefono.
 Entrando…	Accesso…
 Entrar con Google	Accedi con Google

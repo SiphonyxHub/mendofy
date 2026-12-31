@@ -2987,6 +2987,194 @@ Empuja con las manos y cae con los pies bajo la cadera.	Push with your hands and
 Domina antes la versión con las dos manos.	Master the two-handed version first.
 Aprieta el abdomen para que el cuerpo no gire.	Brace your abs so your body doesn't twist.
 Haz lo mismo con cada lado y descansa de más.	Do the same on each side and rest longer.
+Agregar amigos	Add friends
+Inicia sesión para usar esta función	Sign in to use this feature
+Estás probando Mendofy sin cuenta. Crearla es gratis y lo que ya anotaste se queda contigo.	You’re trying Mendofy without an account. Creating one is free and you keep everything you’ve logged.
+Iniciar sesión	Sign in
+Seguir probando	Keep trying
+Inicia sesión y elige tu @	Sign in and pick your @
+Guarda tus datos, encuentra a tus amigos y abre todas las funciones.	Save your data, find your friends and unlock every feature.
+Probar sin cuenta	Try without an account
+La prueba trae lo básico. Con tu cuenta se abren todas las funciones.	The trial has the basics. Your account unlocks every feature.
+Seguir por ahora	Continue for now
+Ver perfiles	Viewing profiles
+Los logros	Achievements
+Los podcasts	Podcasts
+El ayuno	Fasting
+El resumen	The summary
+Los rangos	Ranks
+Las habilidades	Skills
+Los programas	Programs
+Crear rutinas	Creating routines
+Las listas	Playlists
+Importar listas	Importing playlists
+Los útiles	Tools
+Las recetas	Recipes
+La lista de compras	The shopping list
+El plan B	Plan B
+El ecualizador	The equalizer
+Los grupos	Groups
+El clip pesa demasiado	The clip is too large
+Banner en video	Video banner
+Foto en movimiento	Moving photo
+Cambiar video	Change video
+Un video o un GIF. Se ven 3 segundos, sin sonido.	A video or a GIF. 3 seconds play, without sound.
+Elige un video o un GIF. Una foto normal va en «Usar una foto».	Pick a video or a GIF. A regular photo goes in “Use a photo”.
+Este navegador no puede leer GIF. Usa un video.	This browser can’t read GIFs. Use a video.
+Abriendo tu video…	Opening your video…
+Dónde empieza	Where it starts
+Encuadre	Framing
+Usar este clip	Use this clip
+Preparando {} %	Preparing {}%
+Subiendo…	Uploading…
+Listo, ya se ve en tu perfil	Done, it’s on your profile now
+No se pudo usar ese video. Prueba con otro.	That video couldn’t be used. Try another one.
+Hoy ganas con	Today you earn with
+Cada app paga según lo que avances en su meta.	Each app pays based on progress toward its goal.
+Metas cumplidas el mismo día	Goals met on the same day
+Siete días seguidos con alguna meta cumplida dan una netherita.	Seven days in a row with a goal met give you one netherite.
+el triple	triple
+el doble	double
+Como usas {}, cada una te paga {}.	Since you use {}, each one pays you {}.
+{} días de Pro	{} days of Pro
+Tienes Pro hasta el {}	You have Pro until {}
+Todo lo de Pro, pagado con diamantes.	Everything in Pro, paid with diamonds.
+Sumar {} días	Add {} days
+¿Canjear {} días de Pro?	Redeem {} days of Pro?
+Cuesta {} diamantes. Al terminar, vuelves al plan gratis y tus datos se quedan.	It costs {} diamonds. When it ends you go back to the free plan and keep your data.
+Ya tienes Pro	You already have Pro
+Colores de lo que llevas	Colors of what you wear
+{} de 300	{} of 300
+Hoy aún no empiezas	You haven’t started today
+Meta de hoy cumplida	Today’s goal met
+Hoy llevas {}	{} so far today
+Meta {}	Goal {}
+¿Cuánto tiempo?	How long?
+Gira el aro o elige uno. Luego deja el celular.	Turn the ring or pick one. Then put your phone down.
+Quedan	Left
+Corto	Short
+Largo	Long
+Profundo	Deep
+¿En qué te vas a concentrar?	What will you focus on?
+Estudiar, leer, limpiar… (opcional)	Study, read, clean… (optional)
+Empezar {} minutos	Start {} minutes
+Si llegas al final ganas {}. Hoy te quedan {} con premio.	Finish and you earn {}. {} rewarded blocks left today.
+Ya ganaste los {} premios de hoy. Este suma a tu meta y a tu racha.	You’ve earned today’s {} rewards. This one counts toward your goal and streak.
+Toca el reloj de una tarea para concentrarte en ella.	Tap a task’s clock to focus on it.
+Además de tus metas, cada bloque que terminas da uno. Hasta {} al día.	Besides your goals, each block you finish gives one. Up to {} a day.
+Reintentar	Retry
+Actualizar	Update
+1 rutina	1 routine
+1 lista	1 playlist
+Las cinco apps pagan cuando avanzas en su meta. Cumplir varias el mismo día da los mejores.	All five apps pay as you progress. Meeting several goals in one day gives the best ones.
+Anota tres comidas distintas: se arma con lo que ya comes.	Log three different foods: it’s built from what you already eat.
+Anota cómo dormiste anoche.	Log how you slept last night.
+Pésate cuatro veces y anota tus comidas diez días.	Weigh in four times and log your meals for ten days.
+Ya llegaste a tu meta de hoy	You’ve reached today’s goal
+Suma {} g de proteína. Te faltan {} kcal y {} g.	Adds {} g of protein. You have {} kcal and {} g left.
+Entreno completo	Full workout
+Dormiste cerca de tu meta y tu semana va normal. Buen día para intentar subir de peso.	You slept close to your goal and your week is normal. Good day to try adding weight.
+Un poco menos	A little less
+Haz tu rutina, pero deja una serie menos en cada ejercicio largo.	Do your routine, but drop one set from each long exercise.
+Día ligero	Light day
+Haz la mitad de las series con el mismo peso, lejos del fallo. Mañana retomas.	Do half the sets with the same weight, far from failure. Pick it up tomorrow.
+Anoche	Last night
+Tu meta es {}.	Your goal is {}.
+Tu semana contra lo normal	Your week vs. normal
+Series de los últimos 7 días.	Sets in the last 7 days.
+Escucha a tu cuerpo	Listen to your body
+Es una guía. Si algo duele o te sientes mal, descansa.	This is a guide. If something hurts or you feel unwell, rest.
+Lo que gastas al día	What you burn per day
+Sale de tu peso y tus comidas de las últimas cuatro semanas.	Based on your weight and meals over the last four weeks.
+Si comes {} kcal	If you eat {} kcal
+Te quedas en tu peso.	You stay at your weight.
+Bajas {} kg en 12 semanas.	You lose {} kg in 12 weeks.
+Subes {} kg en 12 semanas.	You gain {} kg in 12 weeks.
+Es una estimación	This is an estimate
+El cuerpo se adapta y el resultado suele ser algo menor. Para un cambio grande, consulta a un nutricionista.	The body adapts and the result is usually a bit smaller. For a big change, see a nutritionist.
+Terminó tu Mendofy {} de regalo	Your gifted Mendofy {} has ended
+Etiquetas solo de {}	Tags only for {}
+Se ven en tu perfil y no se venden.	They show on your profile and aren’t for sale.
+Banner y foto en video	Video banner and photo
+Tu perfil se mueve entero: 3 segundos de un video tuyo o de un GIF.	Your whole profile moves: 3 seconds of your own video or a GIF.
+3 segundos de un video tuyo o de un GIF, en tu perfil.	3 seconds of your own video or a GIF, on your profile.
+Etiquetas de tu plan	Your plan’s tags
+De regalo hasta el {}	Gifted until {}
+Elige una en la tienda	Pick one in the shop
+Todavía no publicó su perfil.	They haven’t published their profile yet.
+Lo tienes por {}	You have it for {}
+Hasta el {}	Until {}
+Otra vez	Again
+Tus favoritas	Your favorites
+De dónde sale tu {}	Where your {} comes from
+Cuánto dormiste	How long you slept
+Dormir siempre a la misma hora	Going to bed at the same time
+Con cuatro noches anotadas	With four nights logged
+Tus últimos 7 días	Your last 7 days
+Sin noches anotadas esta semana.	No nights logged this week.
+En promedio {}. Tu meta es {}.	{} on average. Your goal is {}.
+Esta noche acuéstate a las	Tonight, go to bed at
+Tócalo al acostarte. Al levantarte tocas «Ya desperté» y las horas se anotan solas.	Tap it when you go to bed. When you get up, tap “I’m awake” and the hours log themselves.
+Cambiar colores	Change colors
+Volver a la original	Back to the original
+Animados {}	Animated {}
+Cumple tus metas en cualquiera de las apps para juntar minerales.	Meet your goals in any of the apps to collect minerals.
+Colores	Colors
+Principal	Main
+Segundo	Second
+Luz	Light
+Mezclas para empezar	Mixes to start with
+Mezcla	Mix
+Colores en movimiento	Moving colors
+Fijos	Still
+Se turnan	Taking turns
+Laten	Pulsing
+Lento	Slow
+Rápido	Fast
+Los colores en movimiento se guardan con Pro. Los fijos son gratis.	Moving colors are saved with Pro. Still ones are free.
+Pruébalo como quieras. Para usarlo, consíguelo primero.	Try it any way you like. To use it, get it first.
+Ver Mendofy Pro	See Mendofy Pro
+Usar con estos colores	Use with these colors
+Colores originales	Original colors
+Viveza del color	Color vividness
+Luz del color	Color brightness
+Cierra tu día	Close out your day
+Qué comer para llegar a tu meta, con lo que ya comes	What to eat to hit your goal, using foods you already eat
+Cuánto entrenar hoy	How much to train today
+Según lo que dormiste y tu semana	Based on your sleep and your week
+¿Y si como distinto?	What if I eat differently?
+Tu peso en 12 semanas, según lo que comas	Your weight in 12 weeks, depending on what you eat
+{}: meta cumplida, ganaste minerales	{}: goal met, you earned minerals
+Revisa tu internet y vuelve a cargar la página.	Check your connection and reload the page.
+Mendofy se abrió en otra pestaña.	Mendofy is open in another tab.
+Cada bloque que terminas te da un mineral, hasta {} al día.	Each block you finish gives you a mineral, up to {} a day.
+Pon la alarma en el reloj de tu celular o de tu equipo.	Set the alarm in your phone’s or computer’s clock.
+Más de 3.000 adornos nuevos	Over 3,000 new decorations
+Marcos, banners, fondos, placas y nombres con luz, neón y movimiento, y temas inspirados en podcasts, series, animes y videojuegos.	Frames, banners, backgrounds, plates and names with light, neon and motion, plus themes inspired by podcasts, shows, anime and video games.
+Todo con tus colores	Everything in your colors
+Toca «Cambiar colores» en cualquier adorno animado y elige los tuyos. Con Pro, los colores también se mueven.	Tap “Change colors” on any animated decoration and pick your own. With Pro, the colors move too.
+Tu perfil en video	Your profile in video
+Con Max, 3 segundos de un video en tu banner. Con Ultra, también en tu foto.	With Max, 3 seconds of video on your banner. With Ultra, on your photo too.
+Tres herramientas para decidir	Three tools to help you decide
+«Cierra tu día» te dice qué comer con Pro, «Cuánto entrenar hoy» viene con Max y «¿Y si como distinto?» con Ultra.	“Close out your day” tells you what to eat with Pro, “How much to train today” comes with Max and “What if I eat differently?” with Ultra.
+Rutinas de mujer con imágenes de mujer	Women’s routines with women in the images
+67 ejercicios de los programas para mujeres, con sus dos posiciones.	67 exercises from the women’s programs, each in both positions.
+Sueño más claro	Clearer sleep
+Arriba ves cómo dormiste, abajo a qué hora acostarte hoy, y tu puntaje explica de dónde sale.	See how you slept, when to go to bed tonight, and where your score comes from.
+Enfoque más simple	Simpler focus
+Eliges el tiempo girando un aro y tu meta del día está a la vista.	Pick the time by turning a ring, with your daily goal in view.
+Minerales más justos	Fairer minerals
+Ganas con las cinco apps según lo que avances, y cumplir varias metas el mismo día da los mejores.	You earn with all five apps as you progress, and several goals in one day give the best ones.
+Regalos con más fiesta	Gifts with more party
+La caja, los colores y los efectos cambian según lo que te regalen.	The box, colors and effects change with what you’re given.
+Imprimir o guardar en PDF	Print or save as PDF
+¿Eliminar este menú?	Delete this menu?
+Este navegador no trae dictado	This browser has no dictation
+No pude escucharte. Revisa el permiso del micrófono.	I couldn’t hear you. Check the microphone permission.
+Revisa las medidas	Check the measurements
+Los minerales se canjean en la tienda por temas, marcos, sonidos y títulos.	Trade minerals in the shop for themes, frames, sounds and titles.
+Los ganas con las cinco apps y con cada bloque de enfoque.	You earn them with all five apps and every focus block.
+Lo de comida, gym y sueño es una guía. Mendofy no es un dispositivo médico y no diagnostica ni trata enfermedades.	Food, gym and sleep info is a guide. Mendofy is not a medical device and does not diagnose or treat disease.
 Entra con tu cuenta y tus listas, comidas, rutinas y rachas te siguen a cualquier celular.	Sign in and your playlists, meals, routines and streaks follow you to any phone.
 Entrando…	Signing in…
 Entrar con Google	Sign in with Google
